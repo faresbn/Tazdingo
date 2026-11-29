@@ -303,5 +303,6 @@
 | Wound Poison II | 10920 | 1s 0c | 2026-11-24 16:00 UTC | 7s 10c | 2s 44c | volatile | 3 of 5 | 132 |  |
 | Wound Poison III | 10921 | 3s 90c | 2026-11-24 16:00 UTC | 15s 49c | 4s 90c | volatile | 3 of 5 | 139 | +674% |
 | Wound Poison IV | 10922 | 2s 0c | 2026-11-24 16:00 UTC | 10s 97c | 2s 44c | volatile | 3 of 5 | 106 |  |
+| Wrapped Gift | 13367 | 7g 95s 0c | 2026-11-28 12:53 UTC | 8g 95s 0c |  | too new | 2 of 5 | 6 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

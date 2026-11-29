@@ -7,6 +7,7 @@
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
 | Brass Knuckles | 250602 | 50s 0c | 2026-11-28 12:53 UTC | 54s 89c | 54s 89c | moving | 5 of 5 | 7 | +10% |
+| Clack's Claw | 282023 | 4g 83s 0c | 2026-11-27 | 4g 91s 50c |  | too new | 1 of 5 | 1 |  |
 | Golem Fist | 282551 | 1g 47s 0c | 2026-11-20 06:35 UTC | 1g 47s 0c |  | too new | 0 of 5 |  |  |
 | Iron Fists | 250604 | 92s 9c | 2026-11-28 10:37 UTC | 90s 89c | 89s 69c | moving | 5 of 5 | 6 | +14% |
 | Left-Handed Claw | 15907 | 1g 0s 0c | 2026-11-20 06:35 UTC | 1g 0s 0c |  | too new | 0 of 5 |  |  |

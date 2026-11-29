@@ -233,6 +233,9 @@
 | Ancient Vambraces of the Whale | 15600 | 54s 0c | 2026-11-28 12:53 UTC | 52s 0c | 52s 0c | steady | 3 of 5 | 1 |  |
 | Archon Chestpiece | 7759 | 28g 99s 98c | 2026-11-28 12:53 UTC | 17g 13s 49c | 14g 27s 0c | volatile | 5 of 5 | 4 | +71% |
 | Arena Bands | 18711 | 7g 99s 0c | 2026-11-28 12:53 UTC | 7g 95s 49c | 8g 30s 0c | volatile | 5 of 5 | 7 | +45% |
+| Augmented Chain Belt | 2419 | 1g 49s 99c | 2026-11-27 | 1g 49s 99c |  | too new | 1 of 5 | 1 |  |
+| Augmented Chain Bracers | 2421 | 1g 49s 99c | 2026-11-27 | 1g 49s 99c |  | too new | 1 of 5 | 1 |  |
+| Augmented Chain Gloves | 2422 | 1g 49s 99c | 2026-11-27 | 1g 49s 99c |  | too new | 1 of 5 | 1 |  |
 | Augmented Chain Vest | 2417 | 1g 0s 0c | 2026-11-24 16:00 UTC | 1g 0s 0c | 1g 0s 0c | moving | 3 of 5 | 1 |  |
 | Avenger's Armor | 1488 | 7g 41s 99c | 2026-11-28 12:53 UTC | 7g 99s 99c | 7g 99s 99c | volatile | 5 of 5 | 7 | +47% |
 | Azure Skyforged Chain | 277019 | 49s 0c | 2026-11-28 12:53 UTC | 49s 88c | 49s 89c | volatile | 5 of 5 | 26 | +2% |
@@ -4586,6 +4589,7 @@
 | Light Chain Leggings | 2400 | 42s 0c | 2026-11-28 12:53 UTC | 41s 0c | 42s 0c | volatile | 5 of 5 | 9 | -58% |
 | Light Mail Armor | 2392 | 99s 0c | 2026-11-28 10:37 UTC | 99s 0c |  | steady | 2 of 5 | 2 |  |
 | Light Mail Belt | 2393 | 92s 99c | 2026-11-28 10:37 UTC | 92s 99c |  | steady | 2 of 5 | 4 |  |
+| Light Mail Boots | 2395 | 96s 94c | 2026-11-28 10:37 UTC | 96s 94c |  | steady | 2 of 5 | 3 |  |
 | Light Mail Bracers | 2396 | 57s 94c | 2026-11-28 10:37 UTC | 89s 94c |  | moving | 2 of 5 | 2 |  |
 | Light Mail Gloves | 2397 | 99s 55c | 2026-11-28 10:37 UTC | 99s 27c |  | too new | 1 of 5 | 1 |  |
 | Light Mail Leggings | 2394 | 94s 99c | 2026-11-28 10:37 UTC | 94s 99c |  | volatile | 2 of 5 | 2 |  |
@@ -7363,6 +7367,7 @@
 | Silvered Bronze Gauntlets | 3483 | 13s 22c | 2026-11-28 12:53 UTC | 13s 48c | 13s 75c | moving | 5 of 5 | 272 | +23% |
 | Silvered Bronze Leggings | 10423 | 30s 99c | 2026-11-28 12:53 UTC | 30s 49c | 30s 99c | steady | 5 of 5 | 28 | +2% |
 | Silvered Bronze Shoulders | 3481 | 16s 50c | 2026-11-28 12:53 UTC | 19s 57c | 19s 95c | moving | 5 of 5 | 27 | +16% |
+| Skeletal Gauntlets | 4676 | 1g 0s 9c | 2026-11-28 12:53 UTC | 1g 0s 9c |  | too new | 1 of 5 | 2 |  |
 | Skeletal Shoulders | 13132 | 1g 99s 0c | 2026-11-28 12:53 UTC | 2g 49s 49c | 2g 99s 99c | volatile | 5 of 5 | 23 | +25% |
 | Skullsplitter Helm | 1624 | 75s 22c | 2026-11-28 10:37 UTC | 75s 60c | 75s 98c | steady | 5 of 5 | 22 | +5% |
 | Slayer's Cuffs | 14750 | 16s 19c | 2026-11-28 12:53 UTC | 15s 62c | 15s 25c | moving | 5 of 5 | 14 | +1% |
@@ -8448,7 +8453,13 @@
 | Triumphant Legplates | 15685 | 9g 99s 0c | 2026-11-28 12:53 UTC | 9g 99s 50c |  | moving | 2 of 5 | 1 |  |
 | Triumphant Legplates of the Bandit | 15685 | 10g 0s 0c | 2026-11-24 16:00 UTC | 10g 0s 0c |  | too new | 1 of 5 | 1 |  |
 | Triumphant Legplates of the Bear | 15685 | 9g 99s 0c | 2026-11-28 12:53 UTC | 9g 99s 0c |  | too new | 1 of 5 | 1 |  |
+| Triumphant Sabatons | 15678 | 7g 0s 0c | 2026-11-28 10:37 UTC | 7g 0s 0c |  | too new | 1 of 5 | 1 |  |
+| Triumphant Sabatons of the Bandit | 15678 | 7g 0s 0c | 2026-11-28 10:37 UTC | 7g 0s 0c |  | too new | 1 of 5 | 1 |  |
 | Triumphant Shoulder Pads | 15686 | 6g 0s 0c | 2026-11-21 09:03 UTC | 6g 0s 0c |  | too new | 0 of 5 |  |  |
+| Triumphant Skullcap | 15684 | 14g 98s 99c | 2026-11-28 12:53 UTC | 10g 48s 99c |  | too new | 2 of 5 | 3 |  |
+| Triumphant Skullcap of Nature's Wrath | 15684 | 14g 99s 0c | 2026-11-28 10:37 UTC | 14g 99s 0c |  | too new | 2 of 5 | 1 |  |
+| Triumphant Skullcap of the Bandit | 15684 | 14g 98s 99c | 2026-11-28 12:53 UTC | 10g 48s 99c |  | too new | 2 of 5 | 2 |  |
+| Triumphant Skullcap of the Owl | 15684 | 19g 99s 0c | 2026-11-28 12:53 UTC | 19g 99s 0c |  | too new | 1 of 5 | 1 |  |
 | Turtle Scale Bracers | 8198 | 1g 62s 55c | 2026-11-28 12:53 UTC | 1g 49s 99c | 1g 50s 99c | moving | 5 of 5 | 110 | -19% |
 | Turtle Scale Breastplate | 8189 | 1g 34s 24c | 2026-11-28 12:53 UTC | 1g 39s 87c | 1g 34s 24c | moving | 5 of 5 | 89 | -19% |
 | Turtle Scale Gloves | 8187 | 1g 44s 64c | 2026-11-28 12:53 UTC | 1g 44s 74c | 1g 44s 85c | moving | 5 of 5 | 122 | +1% |
@@ -8773,6 +8784,7 @@
 | Warrior's Tunic | 2965 | 44s 0c | 2026-11-28 12:53 UTC | 31s 99c | 36s 99c | volatile | 5 of 5 | 15 | +69% |
 | Warstrike Armsplints | 14810 | 1g 90s 89c | 2026-11-28 12:53 UTC | 1g 98s 99c | 1g 98s 99c | moving | 5 of 5 | 11 | -22% |
 | Warstrike Belt | 14808 | 1g 90s 97c | 2026-11-28 12:53 UTC | 1g 73s 98c | 1g 73s 98c | steady | 5 of 5 | 7 | -13% |
+| Warstrike Chestguard | 14811 | 4g 49s 0c | 2026-11-27 | 4g 49s 0c |  | too new | 1 of 5 | 1 |  |
 | Warstrike Gauntlets | 14815 | 3g 40s 0c | 2026-11-24 16:00 UTC | 3g 40s 0c | 3g 40s 0c | moving | 3 of 5 | 2 |  |
 | Warstrike Helmet | 14814 | 7g 23s 97c | 2026-11-28 10:37 UTC | 3g 24s 0c | 3g 24s 0c | volatile | 3 of 5 | 1 |  |
 | Warstrike Legguards | 14816 | 3g 45s 0c | 2026-11-28 10:37 UTC | 6g 99s 99c | 5g 37s 49c | volatile | 4 of 5 | 2 | +75% |

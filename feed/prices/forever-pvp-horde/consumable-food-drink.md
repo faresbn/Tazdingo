@@ -24,6 +24,7 @@
 | Briny Seafood Stew | 274971 | 13s 78c | 2026-11-28 12:53 UTC | 9s 46c | 9s 9c | moving | 5 of 5 | 4628 | -25% |
 | Bristle Whisker Catfish | 4593 | 13c | 2026-11-28 12:53 UTC | 8c | 8c | moving | 5 of 5 | 4934 | +0% |
 | Bubbling Water | 9451 | 79c | 2026-11-28 12:53 UTC | 87c | 79c | volatile | 5 of 5 | 436 | +24% |
+| Cabbage Kimchi | 21031 | 21s 99c | 2026-11-28 10:37 UTC | 21s 99c |  | too new | 1 of 5 | 23 |  |
 | Cactus Apple Surprise | 11584 | 69c | 2026-11-28 12:53 UTC | 67c | 69c | moving | 5 of 5 | 178 | +56% |
 | Calcified Smoothie | 249874 | 5s 98c | 2026-11-28 12:53 UTC | 7s 58c | 8s 18c | volatile | 5 of 5 | 1076 | +25% |
 | Carrion Surprise | 12213 | 3s 0c | 2026-11-28 12:53 UTC | 3s 8c | 3s 1c | steady | 5 of 5 | 321 | +3% |

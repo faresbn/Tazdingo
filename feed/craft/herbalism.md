@@ -4,6 +4,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Greenhouse | 140 | 279964 | 1 | 41s 64c | 25s 16c | 16s 48c | Auctionator |
+| Greenhouse | 140 | 279964 | 1 | 41s 64c | 26s 7c | 15s 57c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

@@ -4,8 +4,8 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 45 | 41.4 | Affliction 31, Demonology 5 | Enchanting 220/225, Tailoring 205/300, Cooking 230/300, First Aid 261/300, Fishing 1/75, Riding 75/75 | 2026-11-28 10:45:58 UTC |
-| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-11-28 10:49:07 UTC |
+| Orc Warlock | 45 | 41.4 | Affliction 31, Demonology 5 | Enchanting 251/300, Tailoring 213/300, Cooking 230/300, First Aid 261/300, Fishing 1/75, Riding 75/75 | 2026-11-28 17:46:22 UTC |
+| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-11-28 13:29:35 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -13,7 +13,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 ## Orc Warlock
 
-Horde, level 45, item level 41.4; recorded 2026-11-28 10:45:58 UTC on logout, build 71139.
+Horde, level 45, item level 41.4; recorded 2026-11-28 17:46:22 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -40,43 +40,43 @@ Talents: Affliction 31, Demonology 5, Destruction 0. Loadout code: `CIdBa0K/6fjl
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Enchanting | Profession | 220 | 225 |
-| Tailoring | Profession | 205 | 300 |
+| Enchanting | Profession | 251 | 300 |
+| Tailoring | Profession | 213 | 300 |
 | Cooking | Profession | 230 | 300 |
 | First Aid | Profession | 261 | 300 |
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
 | Daggers | Weapon Skills | 23 | 225 |
-| Defense | Weapon Skills | 218 | 225 |
+| Defense | Weapon Skills | 222 | 225 |
 | Staves | Weapon Skills | 4 | 225 |
 | Swords | Weapon Skills | 1 | 225 |
 | Unarmed | Weapon Skills | 13 | 225 |
-| Wands | Weapon Skills | 203 | 225 |
+| Wands | Weapon Skills | 205 | 225 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Language: Orcish | Languages | 300 | 300 |
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 2220/12000 |
-| Orgrimmar | Honored | 4272/12000 |
-| Thunder Bluff | Honored | 167/12000 |
-| Undercity | Honored | 1023/12000 |
-| Booty Bay | Friendly | 519/6000 |
-| Everlook | Friendly | 96/6000 |
-| Gadgetzan | Friendly | 391/6000 |
-| Powderfuse | Friendly | 1199/6000 |
-| Ratchet | Friendly | 673/6000 |
+| Darkspear Trolls | Honored | 2303/12000 |
+| Orgrimmar | Honored | 4412/12000 |
+| Thunder Bluff | Honored | 371/12000 |
+| Undercity | Honored | 1182/12000 |
+| Booty Bay | Friendly | 726/6000 |
+| Everlook | Friendly | 304/6000 |
+| Gadgetzan | Friendly | 806/6000 |
+| Powderfuse | Friendly | 1406/6000 |
+| Ratchet | Friendly | 880/6000 |
 | Argent Dawn | Neutral | 1250/3000 |
 | Bloodsail Buccaneers | Hated | 32250/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
 | Durotar Supply and Logistics | Neutral | 2250/3000 |
 | Earthen Ring | Neutral | 1500/3000 |
 
-Stats: Health 2799, Mana or energy 4003, Strength 53, Agility 50, Stamina 218, Intellect 216, Spirit 134, Armour 1198. PvP: Honourable kills 0, Dishonourable kills -123, Honour points 81, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 2359, Mana or energy 3853, Strength 0, Agility 0, Stamina 0, Intellect 0, Spirit 0, Armour 0. PvP: Honourable kills 0, Dishonourable kills -65, Honour points 104, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-11-28 10:49:07 UTC on logout, build 71139.
+Horde, level 12, item level 9; recorded 2026-11-28 13:29:35 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -122,7 +122,7 @@ Talents: Assassination 0, Combat 3, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -123, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -82, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 

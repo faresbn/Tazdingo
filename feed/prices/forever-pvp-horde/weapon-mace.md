@@ -367,6 +367,7 @@
 | Diamond-Tip Bludgeon of the Whale | 15227 | 2g 19s 99c | 2026-11-24 16:00 UTC | 2g 19s 99c |  | too new | 2 of 5 | 2 |  |
 | Diamond-Tip Bludgeon of the Wolf | 15227 | 2g 30s 0c | 2026-11-28 10:37 UTC | 2g 25s 0c |  | too new | 2 of 5 | 1 |  |
 | Dreamslayer | 7752 | 2g 14s 0c | 2026-11-28 12:53 UTC | 2g 12s 0c | 2g 14s 0c | moving | 5 of 5 | 11 | +25% |
+| Driftwood Club | 1394 | 7g 98s 99c | 2026-11-28 12:53 UTC | 8g 98s 99c |  | too new | 2 of 5 | 2 |  |
 | Ebony Boneclub | 10571 | 8g 99s 0c | 2026-11-28 12:53 UTC | 3g 0s 0c | 2g 79s 50c | moving | 4 of 5 | 7 | +30% |
 | Enchanted Battlehammer | 12776 | 27g 92s 0c | 2026-11-28 12:53 UTC | 31g 91s 10c | 30g 60s 0c | moving | 5 of 5 | 13 | -22% |
 | Excavator's Brand | 9386 | 7g 99s 0c | 2026-11-28 10:37 UTC | 7g 17s 50c | 7g 99s 0c | moving | 5 of 5 | 7 | +20% |
@@ -407,8 +408,10 @@
 | Fierce Mauler of the Whale | 15266 | 8g 15s 0c | 2026-11-23 15:16 UTC | 8g 37s 0c |  | too new | 2 of 5 | 1 |  |
 | Fierce Mauler of the Wolf | 15266 | 7g 77s 77c | 2026-11-23 15:16 UTC | 7g 77s 77c |  | too new | 1 of 5 | 1 |  |
 | Fight Club | 7736 | 7g 10s 0c | 2026-11-28 12:53 UTC | 7g 30s 49c | 7g 50s 98c | moving | 5 of 5 | 6 | +12% |
+| Flail | 925 | 1g 0s 0c | 2026-11-28 10:37 UTC | 1g 24s 99c |  | too new | 2 of 5 | 2 |  |
 | Flanged Mace | 766 | 28s 98c | 2026-11-28 12:53 UTC | 15s 73c | 28s 98c | volatile | 5 of 5 | 25 | +645% |
 | Foulmountain Family Hammer | 285212 | 40s 0c | 2026-11-28 12:53 UTC | 31s 47c | 32s 95c | moving | 5 of 5 | 12 | +21% |
+| Frostmane Club | 2259 | 9g 99s 99c | 2026-11-27 | 9g 99s 99c |  | too new | 1 of 5 | 1 |  |
 | Giant Club | 15226 | 95s 0c | 2026-11-28 12:53 UTC | 87s 55c | 87s 54c | steady | 5 of 5 | 79 | +0% |
 | Giant Club of Agility | 15226 | 98s 49c | 2026-11-28 12:53 UTC | 91s 6c | 91s 6c | steady | 4 of 5 | 2 |  |
 | Giant Club of Arcane Protection | 15226 | 98s 88c | 2026-11-28 10:37 UTC | 88s 56c | 88s 56c | steady | 4 of 5 | 1 |  |

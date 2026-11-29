@@ -442,6 +442,7 @@
 | Forester's Axe of the Tiger | 790 | 45s 22c | 2026-11-28 12:53 UTC | 45s 15c | 45s 15c | moving | 5 of 5 | 6 |  |
 | Forester's Axe of the Whale | 790 | 49s 99c | 2026-11-28 12:53 UTC | 22s 62c | 22s 62c | steady | 4 of 5 | 2 |  |
 | Forester's Axe of the Wolf | 790 | 29s 0c | 2026-11-28 10:37 UTC | 29s 0c | 29s 0c | moving | 5 of 5 | 3 |  |
+| Frostmane Hand Axe | 2260 | 9g 99s 99c | 2026-11-27 | 9g 99s 99c |  | too new | 1 of 5 | 2 |  |
 | Gigantic War Axe | 15270 | 2g 27s 79c | 2026-11-28 12:53 UTC | 2g 27s 91c | 2g 28s 0c | steady | 5 of 5 | 48 | +0% |
 | Gigantic War Axe of Agility | 15270 | 5g 27s 84c | 2026-11-24 16:00 UTC | 5g 27s 84c |  | too new | 1 of 5 | 4 |  |
 | Gigantic War Axe of Arcane Protection | 15270 | 3g 30s 0c | 2026-11-24 16:00 UTC | 3g 0s 0c | 3g 0s 0c | steady | 3 of 5 | 1 |  |

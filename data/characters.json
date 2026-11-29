@@ -12,7 +12,7 @@
    "faction": "Horde",
    "level": 45,
    "item_level": 41.4,
-   "recorded_at": "2026-11-28T10:45:58Z",
+   "recorded_at": "2026-11-28T17:46:22Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -136,12 +136,12 @@
    "professions": [
     {
      "name": "Enchanting",
-     "skill": 220,
-     "max": 225
+     "skill": 251,
+     "max": 300
     },
     {
      "name": "Tailoring",
-     "skill": 205,
+     "skill": 213,
      "max": 300
     },
     {
@@ -175,7 +175,7 @@
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 218,
+     "skill": 222,
      "max": 225
     },
     {
@@ -199,7 +199,7 @@
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 203,
+     "skill": 205,
      "max": 225
     },
     {
@@ -219,55 +219,55 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 2220,
+     "progress": 2303,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 4272,
+     "progress": 4412,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 167,
+     "progress": 371,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1023,
+     "progress": 1182,
      "needed": 12000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
-     "progress": 519,
+     "progress": 726,
      "needed": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
-     "progress": 96,
+     "progress": 304,
      "needed": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
-     "progress": 391,
+     "progress": 806,
      "needed": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
-     "progress": 1199,
+     "progress": 1406,
      "needed": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
-     "progress": 673,
+     "progress": 880,
      "needed": 6000
     },
     {
@@ -302,19 +302,19 @@
     }
    ],
    "stats": {
-    "Health": 2799,
-    "Mana or energy": 4003,
-    "Strength": 53,
-    "Agility": 50,
-    "Stamina": 218,
-    "Intellect": 216,
-    "Spirit": 134,
-    "Armour": 1198
+    "Health": 2359,
+    "Mana or energy": 3853,
+    "Strength": 0,
+    "Agility": 0,
+    "Stamina": 0,
+    "Intellect": 0,
+    "Spirit": 0,
+    "Armour": 0
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -123,
-    "Honour points": 81,
+    "Dishonourable kills": -65,
+    "Honour points": 104,
     "Renown": 0
    },
    "collected": {
@@ -330,7 +330,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-11-28T10:49:07Z",
+   "recorded_at": "2026-11-28T13:29:35Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -555,7 +555,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -123,
+    "Dishonourable kills": -82,
     "Honour points": 0,
     "Renown": 0
    },

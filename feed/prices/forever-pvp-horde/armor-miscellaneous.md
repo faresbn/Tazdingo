@@ -804,6 +804,7 @@
 | Councillor's Scepter of the Whale | 15939 | 1g 68s 0c | 2026-11-24 16:00 UTC | 1g 69s 0c | 1g 69s 0c | steady | 3 of 5 | 2 |  |
 | Councillor's Scepter of the Wolf | 15939 | 2g 0s 99c | 2026-11-28 10:37 UTC | 1g 74s 99c | 1g 74s 99c | steady | 4 of 5 | 1 |  |
 | Crystal Starfire Medallion | 5003 | 1g 2s 50c | 2026-11-28 12:53 UTC | 1g 1s 25c | 1g 0s 0c | steady | 5 of 5 | 11 | +2% |
+| Dark Green Wedding Hanbok | 13896 | 5g 66s 0c | 2026-11-27 | 5g 66s 0c |  | too new | 1 of 5 | 1 |  |
 | Dark Silk Shirt | 4333 | 23s 50c | 2026-11-28 12:53 UTC | 15s 56c | 15s 59c | moving | 5 of 5 | 56 | -10% |
 | Darkmist Orb | 15980 | 90s 89c | 2026-11-28 12:53 UTC | 84s 99c | 84s 99c | steady | 4 of 5 | 7 | -13% |
 | Darkmist Orb of Agility | 15980 | 1g 8s 0c | 2026-11-23 15:16 UTC | 1g 8s 0c |  | too new | 1 of 5 | 2 |  |
@@ -1072,6 +1073,9 @@
 | Embersilk Stave of the Sorcerer | 15979 | 6g 0s 0c | 2026-11-28 10:37 UTC | 3g 75s 0c |  | too new | 2 of 5 | 2 |  |
 | Embersilk Stave of the Whale | 15979 | 1g 0s 0c | 2026-11-24 16:00 UTC | 1g 0s 0c |  | too new | 1 of 5 | 1 |  |
 | Embersilk Stave of the Wolf | 15979 | 90s 0c | 2026-11-27 | 90s 0c |  | too new | 1 of 5 | 1 |  |
+| Eternal Rod | 15989 | 39g 99s 0c | 2026-11-28 12:53 UTC | 44g 49s 50c |  | too new | 2 of 5 | 2 |  |
+| Eternal Rod of Spirit (2) | 15989 | 39g 99s 0c | 2026-11-28 10:37 UTC | 44g 49s 50c |  | too new | 2 of 5 | 1 |  |
+| Eternal Rod of the Channeler | 15989 | 39g 99s 0c | 2026-11-28 12:53 UTC | 39g 99s 0c |  | too new | 1 of 5 | 1 |  |
 | Eye of Adaegus | 5266 | 1g 76s 0c | 2026-11-28 12:53 UTC | 2g 14s 0c | 1g 98s 0c | volatile | 5 of 5 | 17 | -29% |
 | EZ and SAF Field Transporter: Mt. Hyjal | 260821 | 97g 74s 96c | 2026-11-28 12:53 UTC | 106g 24s 96c |  | too new | 2 of 5 | 2 |  |
 | EZ-Thro Bronze Mortar | 260802 | 99s 94c | 2026-11-28 12:53 UTC | 93s 43c | 86s 99c | moving | 5 of 5 | 105 | +4% |

@@ -2171,11 +2171,13 @@
 | Cindercloth Boots | 10044 | 2g 80s 0c | 2026-11-28 12:53 UTC | 1g 0s 49c | 98s 98c | volatile | 5 of 5 | 12 | -50% |
 | Cindercloth Cloak | 14044 | 1g 99s 85c | 2026-11-28 12:53 UTC | 2g 32s 45c | 1g 99s 90c | volatile | 5 of 5 | 15 | -57% |
 | Cindercloth Gloves | 14043 | 1g 40s 0c | 2026-11-28 12:53 UTC | 1g 40s 0c | 1g 40s 0c | moving | 5 of 5 | 25 | -53% |
+| Cindercloth Leggings | 12256 | 3g 33s 33c | 2026-11-27 | 3g 33s 33c |  | too new | 1 of 5 | 1 |  |
 | Cindercloth Pants | 14045 | 2g 65s 40c | 2026-11-28 12:53 UTC | 2g 67s 70c | 2g 70s 0c | volatile | 5 of 5 | 22 | -53% |
 | Cindercloth Robe | 10042 | 3g 50s 46c | 2026-11-28 12:53 UTC | 3g 7s 47c | 3g 20s 0c | moving | 5 of 5 | 46 | +2% |
 | Cindercloth Vest | 14042 | 5g 60s 40c | 2026-11-28 12:53 UTC | 3g 24s 99c | 3g 50s 10c | moving | 4 of 5 | 9 |  |
 | Circlet of the Order | 5624 | 30s 97c | 2026-11-28 12:53 UTC | 32s 75c | 32s 75c | moving | 5 of 5 | 10 | -16% |
 | Cloak of Fire | 14134 | 5g 0s 0c | 2026-11-28 10:37 UTC | 8g 20s 96c | 8g 70s 98c | volatile | 5 of 5 | 20 | -65% |
+| Cloak of Flames | 3475 | 1,200g 0s 0c | 2026-11-28 10:37 UTC | 1,200g 0s 0c |  | steady | 2 of 5 | 1 |  |
 | Cloak of Warding | 18413 | 61g 82s 88c | 2026-11-28 12:53 UTC | 70g 66s 72c | 65g 84s 95c | moving | 5 of 5 | 4 |  |
 | Cloudy Stormsewn Cord | 277013 | 50s 97c | 2026-11-28 10:37 UTC | 42s 88c | 42s 89c | moving | 5 of 5 | 15 | -29% |
 | Cloudy Stormsewn Cowl | 277046 | 3g 50s 99c | 2026-11-28 12:53 UTC | 2g 94s 96c | 2g 94s 97c | volatile | 5 of 5 | 11 | -37% |
@@ -4352,8 +4354,10 @@
 | Elunarian Boots | 14458 | 1g 99s 0c | 2026-11-28 12:53 UTC | 1g 87s 50c | 1g 76s 0c | moving | 5 of 5 | 7 | -6% |
 | Elunarian Cloak | 14459 | 1g 90s 0c | 2026-11-28 12:53 UTC | 1g 83s 2c | 1g 77s 94c | moving | 5 of 5 | 13 | +17% |
 | Elunarian Cuffs | 14457 | 1g 85s 97c | 2026-11-28 12:53 UTC | 1g 75s 48c | 1g 65s 0c | moving | 5 of 5 | 14 | +7% |
+| Elunarian Diadem | 14460 | 4g 20s 0c | 2026-11-28 12:53 UTC | 4g 85s 0c |  | too new | 2 of 5 | 1 |  |
 | Elunarian Handgrips | 14461 | 3g 20s 15c | 2026-11-28 10:37 UTC | 2g 99s 96c | 2g 85s 49c | steady | 4 of 5 | 3 | -12% |
 | Elunarian Sarong | 14462 | 4g 98s 0c | 2026-11-24 16:00 UTC | 3g 40s 0c | 3g 11s 0c | moving | 4 of 5 | 2 | +21% |
+| Elunarian Silk Robes | 14464 | 3g 50s 0c | 2026-11-25 | 3g 50s 0c |  | too new | 0 of 5 |  |  |
 | Elunarian Spaulders | 14463 | 4g 0s 0c | 2026-11-28 12:53 UTC | 4g 8s 0c | 4g 16s 0c | moving | 5 of 5 | 7 | +4% |
 | Embersilk Boots | 14236 | 30s 50c | 2026-11-28 12:53 UTC | 30s 50c | 30s 50c | steady | 5 of 5 | 8 | -4% |
 | Embersilk Boots of Fire Protection | 14236 | 30s 90c | 2026-11-22 | 30s 90c |  | too new | 1 of 5 | 1 |  |
@@ -4581,7 +4585,10 @@
 | Emblazoned Cloak | 4715 | 14s 21c | 2026-11-28 12:53 UTC | 13s 90c | 14s 0c | moving | 5 of 5 | 16 | +26% |
 | Embossed Leather Cloak | 2310 | 2s 35c | 2026-11-28 12:53 UTC | 2s 42c | 2s 35c | moving | 5 of 5 | 145 | +24% |
 | Embroidered Armor | 2435 | 4g 50s 0c | 2026-11-28 12:53 UTC | 1g 61s 50c | 1g 84s 0c | moving | 3 of 5 | 1 |  |
+| Embroidered Boots | 2438 | 4g 50s 0c | 2026-11-28 12:53 UTC | 4g 50s 0c |  | too new | 1 of 5 | 1 |  |
+| Embroidered Gloves | 2440 | 4g 50s 0c | 2026-11-28 12:53 UTC | 4g 50s 0c |  | too new | 1 of 5 | 1 |  |
 | Embroidered Hat | 3892 | 4g 0s 0c | 2026-11-19 12:56 UTC | 4g 50s 0c |  | steady | 1 of 5 | 1 |  |
+| Embroidered Pants | 2437 | 4g 50s 0c | 2026-11-28 12:53 UTC | 4g 50s 0c |  | too new | 1 of 5 | 1 |  |
 | Enchanter's Cowl | 4322 | 28s 0c | 2026-11-28 12:53 UTC | 37s 48c | 34s 98c | moving | 5 of 5 | 44 | +21% |
 | Enduring Cape | 14763 | 33s 0c | 2026-11-28 12:53 UTC | 34s 58c | 35s 7c | moving | 5 of 5 | 15 | +28% |
 | Energy Cloak | 9397 | 4g 95s 21c | 2026-11-28 10:37 UTC | 1g 58s 99c | 1g 23s 99c | volatile | 5 of 5 | 7 | -20% |
@@ -4764,6 +4771,7 @@
 | Feral Cloak of the Wolf | 15309 | 4s 37c | 2026-11-28 10:37 UTC | 4s 37c | 4s 37c | volatile | 3 of 5 | 1 |  |
 | Fiery Cloak | 4797 | 75s 0c | 2026-11-28 12:53 UTC | 52s 50c | 30s 0c | volatile | 5 of 5 | 2 | +150% |
 | Fine Leather Cloak | 2308 | 10s 0c | 2026-11-28 12:53 UTC | 4s 70c | 5s 0c | volatile | 5 of 5 | 70 | +21% |
+| Fingerbone Bracers | 1351 | 2g 37s 0c | 2026-11-28 10:37 UTC | 2g 37s 0c |  | too new | 1 of 5 | 1 |  |
 | Fire Goggles | 10500 | 2g 80s 70c | 2026-11-28 12:53 UTC | 1g 94s 48c | 1g 97s 99c | steady | 5 of 5 | 37 | +8% |
 | Firebane Cloak | 12979 | 34s 7c | 2026-11-28 12:53 UTC | 52s 0c | 55s 0c | volatile | 5 of 5 | 16 | +110% |
 | Firebird Leggings | 286569 | 1g 9s 64c | 2026-11-28 12:53 UTC | 1g 29s 82c | 1g 50s 0c | moving | 5 of 5 | 9 | +37% |
@@ -4773,6 +4781,7 @@
 | Flying Tiger Goggles | 4368 | 17s 59c | 2026-11-28 12:53 UTC | 5s 9c | 5s 20c | moving | 5 of 5 | 228 | +2% |
 | Footpad's Pants | 48 | 99s 0c | 2026-11-28 10:37 UTC | 99s 0c | 99s 0c | steady | 5 of 5 | 2 |  |
 | Footpad's Shoes | 47 | 99s 0c | 2026-11-21 09:03 UTC | 99s 0c |  | steady | 0 of 5 |  |  |
+| Foreman's Boots | 2168 | 10s 0c | 2026-11-28 12:53 UTC | 10s 0c |  | too new | 1 of 5 | 1 |  |
 | Forest Cloak | 4710 | 20s 0c | 2026-11-28 12:53 UTC | 6s 49c | 6s 50c | moving | 5 of 5 | 19 | +4% |
 | Forgotten Wraps | 9433 | 2g 11s 99c | 2026-11-28 12:53 UTC | 1g 99s 99c | 2g 0s 0c | moving | 5 of 5 | 34 | +18% |
 | Formidable Cape | 15632 | 90s 25c | 2026-11-28 12:53 UTC | 89s 62c | 89s 0c | steady | 5 of 5 | 15 | +3% |
@@ -7962,6 +7971,7 @@
 | Necromancer Leggings | 2277 | 1g 95s 95c | 2026-11-28 12:53 UTC | 2g 7s 97c | 2g 20s 0c | moving | 5 of 5 | 15 | +13% |
 | Neophyte's Boots | 51 | 1g 0s 99c | 2026-11-28 12:53 UTC | 1g 0s 49c | 1g 0s 49c | volatile | 4 of 5 | 3 | -98% |
 | Neophyte's Pants | 52 | 1g 1s 0c | 2026-11-28 12:53 UTC | 1g 1s 0c |  | too new | 2 of 5 | 2 |  |
+| Neophyte's Robe | 6144 | 1g 1s 0c | 2026-11-28 12:53 UTC | 1g 1s 0c |  | too new | 2 of 5 | 2 |  |
 | Nightscape Cloak | 8195 | 85s 76c | 2026-11-28 12:53 UTC | 87s 13c | 85s 76c | steady | 5 of 5 | 178 | +9% |
 | Nightshade Cloak | 10224 | 1g 85s 99c | 2026-11-28 12:53 UTC | 1g 66s 97c | 1g 68s 97c | steady | 5 of 5 | 41 | +1% |
 | Nightshade Cloak of Agility | 10224 | 4g 27s 70c | 2026-11-28 12:53 UTC | 7g 45s 0c | 7g 45s 0c | volatile | 5 of 5 | 3 |  |
@@ -10229,6 +10239,7 @@
 | Runecloth Tunic | 13857 | 1g 60s 0c | 2026-11-28 12:53 UTC | 1g 32s 50c | 1g 40s 0c | moving | 5 of 5 | 23 | +4% |
 | Runed Stygian Belt | 20539 | 20g 0s 0c | 2026-11-28 12:53 UTC | 17g 75s 0c |  | too new | 2 of 5 | 21 |  |
 | Runed Stygian Leggings | 20538 | 14g 45s 99c | 2026-11-28 12:53 UTC | 17g 22s 99c |  | too new | 2 of 5 | 12 |  |
+| Russet Belt | 3593 | 5g 17s 0c | 2026-11-28 12:53 UTC | 3g 17s 0c |  | volatile | 2 of 5 | 2 |  |
 | Russet Boots | 2432 | 24s 0c | 2026-11-20 06:35 UTC | 1g 49s 0c |  | volatile | 1 of 5 | 1 |  |
 | Russet Gloves | 2434 | 2g 16s 0c | 2026-11-28 10:37 UTC | 8g 2s 67c | 10g 0s 0c | volatile | 3 of 5 | 3 |  |
 | Russet Hat | 3889 | 99s 0c | 2026-11-28 12:53 UTC | 1g 0s 2c | 1g 0s 0c | volatile | 5 of 5 | 5 | -57% |
@@ -11328,6 +11339,7 @@
 | Spellbinder Vest | 2969 | 12s 49c | 2026-11-28 10:37 UTC | 8s 98c | 9s 98c | volatile | 5 of 5 | 15 | +52% |
 | Spellpower Goggles Xtreme | 10502 | 75s 95c | 2026-11-28 12:53 UTC | 89s 82c | 80s 76c | moving | 5 of 5 | 23 | -10% |
 | Spellpower Goggles Xtreme Plus | 15999 | 6g 90s 0c | 2026-11-28 12:53 UTC | 5g 36s 0c | 5g 36s 0c | moving | 5 of 5 | 5 | -40% |
+| Spellshock Leggings | 9484 | 2,500g 0s 0c | 2026-11-28 10:37 UTC | 2,500g 0s 0c |  | too new | 1 of 5 | 1 |  |
 | Spider Belt | 4328 | 27s 0c | 2026-11-28 12:53 UTC | 25s 24c | 23s 49c | volatile | 5 of 5 | 27 | -34% |
 | Spider Silk Slippers | 4321 | 45s 96c | 2026-11-28 12:53 UTC | 43s 48c | 45s 96c | moving | 5 of 5 | 71 | +21% |
 | Spider Web Robe | 3328 | 1g 0s 4c | 2026-11-28 12:53 UTC | 3s 44c | 4s 89c | volatile | 5 of 5 | 16 | -24% |
@@ -11817,6 +11829,7 @@
 | Thug Boots | 121 | 91s 50c | 2026-11-28 12:53 UTC | 95s 75c | 95s 75c | volatile | 4 of 5 | 3 | -52% |
 | Thug Boots | 6138 | 3g 3s 60c | 2026-11-28 10:37 UTC | 1g 45s 50c | 1g 90s 0c | volatile | 3 of 5 | 1 | -63% |
 | Thug Pants | 120 | 25s 0c | 2026-11-24 16:00 UTC | 70s 0c | 50s 0c | moving | 4 of 5 | 1 |  |
+| Thug Pants | 6137 | 2g 98s 92c | 2026-11-27 | 2g 98s 92c |  | too new | 1 of 5 | 1 |  |
 | Tigerstrike Mantle | 13108 | 3g 39s 0c | 2026-11-28 12:53 UTC | 3g 99s 99c | 3g 99s 99c | moving | 5 of 5 | 18 | +11% |
 | Tormented Cuffs | 287028 | 11g 0s 11c | 2026-11-28 12:53 UTC | 15g 61s 0c | 15g 32s 0c | moving | 5 of 5 | 4 | +56% |
 | Tough Cloak | 1806 | 4s 69c | 2026-11-28 10:37 UTC | 4s 80c | 4s 80c | steady | 5 of 5 | 7 | +2% |
@@ -12244,6 +12257,7 @@
 | Veteran Cloak | 4677 | 1s 40c | 2026-11-28 12:53 UTC | 1s 50c | 1s 50c | moving | 5 of 5 | 6 | +13% |
 | Vibrant Silk Cape | 5181 | 28s 50c | 2026-11-28 12:53 UTC | 28s 75c | 28s 50c | moving | 5 of 5 | 12 | +20% |
 | Vicar's Robe | 3569 | 18s 90c | 2026-11-28 12:53 UTC | 14s 99c | 13s 99c | moving | 5 of 5 | 12 | +18% |
+| Violet Robes | 5767 | 9g 99s 99c | 2026-11-27 | 9g 99s 99c |  | too new | 1 of 5 | 5 |  |
 | Violet Sorcerer's Leggings | 286988 | 16g 95s 0c | 2026-11-28 12:53 UTC | 17g 97s 50c | 19g 0s 0c | moving | 5 of 5 | 7 | +63% |
 | Violet Sorcerer's Sandals | 286987 | 7g 69s 78c | 2026-11-28 12:53 UTC | 6g 49s 0c | 6g 99s 0c | moving | 5 of 5 | 11 | +62% |
 | Violet Sorcerer's Wraps | 286989 | 7g 19s 99c | 2026-11-28 12:53 UTC | 5g 31s 49c | 5g 70s 0c | volatile | 5 of 5 | 7 | +23% |

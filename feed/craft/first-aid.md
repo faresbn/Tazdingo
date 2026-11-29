@@ -4,12 +4,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Powerful Poultice | 280 | 255719 | 3 | 4g 94s 91c | 4g 89s 95c | 4s 96c | Auctionator |
-| Heavy Runecloth Bandage | 290 | 14530 | 1 | 11s 71c | 10s 32c | 1s 39c | Auctionator |
-| Toxin Study | 140 | 279940 | 1 | 10s 38c | 9s 4c | 1s 34c | Auctionator |
-| Heavy Silk Bandage | 180 | 6451 | 1 | 3s 99c | 3s 62c | 37c | Auctionator |
-| Strong Anti-Venom | 130 | 6453 | 3 | 2s 25c | 1s 94c | 31c | Auctionator |
-| Silk Bandage | 150 | 6450 | 1 | 1s 99c | 1s 81c | 18c | Auctionator |
-| Mageweave Bandage | 210 | 8544 | 1 | 4s 0c | 3s 83c | 17c | Auctionator |
+| Powerful Poultice | 280 | 255719 | 3 | 5g 18s 67c | 5g 5s 44c | 13s 23c | Auctionator |
+| Heavy Runecloth Bandage | 290 | 14530 | 1 | 11s 52c | 10s 12c | 1s 40c | Auctionator |
+| Toxin Study | 140 | 279940 | 1 | 9s 63c | 9s 5c | 58c | Auctionator |
+| Strong Anti-Venom | 130 | 6453 | 3 | 2s 28c | 1s 93c | 35c | Auctionator |
+| Heavy Silk Bandage | 180 | 6451 | 1 | 4s 0c | 3s 70c | 30c | Auctionator |
+| Silk Bandage | 150 | 6450 | 1 | 2s 0c | 1s 85c | 15c | Auctionator |
+| Mageweave Bandage | 210 | 8544 | 1 | 4s 0c | 3s 88c | 12c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

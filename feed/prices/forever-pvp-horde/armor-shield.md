@@ -1307,6 +1307,7 @@
 | Marauder's Crest of the Sorcerer | 15569 | 79s 0c | 2026-11-28 12:53 UTC | 94s 50c |  | too new | 2 of 5 | 1 |  |
 | Marauder's Crest of the Tiger | 15569 | 89s 0c | 2026-11-22 | 89s 0c |  | too new | 1 of 5 | 1 |  |
 | Marauder's Crest of the Whale | 15569 | 90s 0c | 2026-11-22 | 90s 0c |  | too new | 1 of 5 | 1 |  |
+| Masterwork Shield | 10271 | 4g 89s 0c | 2026-11-25 | 4g 89s 0c |  | too new | 0 of 5 |  |  |
 | Merciless Shield | 15657 | 2g 50s 0c | 2026-11-28 10:37 UTC | 2g 88s 0c | 2g 88s 0c | moving | 5 of 5 | 8 | -15% |
 | Merciless Shield of Agility | 15657 | 7g 70s 0c | 2026-11-28 10:37 UTC | 5g 29s 0c |  | too new | 2 of 5 | 2 |  |
 | Merciless Shield of Defense | 15657 | 4g 33s 0c | 2026-11-28 10:37 UTC | 3g 0s 0c | 3g 0s 0c | moving | 3 of 5 | 1 |  |

@@ -345,9 +345,11 @@
 | Hook Dagger of the Tiger | 3184 | 75s 11c | 2026-11-28 12:53 UTC | 75s 11c | 72s 54c | volatile | 4 of 5 | 6 |  |
 | Hook Dagger of the Whale | 3184 | 25s 0c | 2026-11-28 12:53 UTC | 18s 44c | 16s 0c | volatile | 5 of 5 | 2 |  |
 | Hook Dagger of the Wolf | 3184 | 13s 93c | 2026-11-28 12:53 UTC | 68s 81c | 77s 63c | volatile | 3 of 5 | 4 |  |
+| Horn of Antilos | 284283 | 6g 0s 0c | 2026-11-28 12:53 UTC | 7g 99s 50c |  | too new | 2 of 5 | 2 |  |
 | Howling Blade | 6331 | 24g 90s 0c | 2026-11-23 15:16 UTC | 13g 99s 0c |  | moving | 1 of 5 | 2 | +4% |
 | Hunting Knife | 2765 | 9s 0c | 2026-11-28 12:53 UTC | 8s 10c | 8s 10c | steady | 5 of 5 | 9 | +0% |
 | Jambiya | 2207 | 30s 0c | 2026-11-28 12:53 UTC | 64s 25c | 58s 50c | volatile | 5 of 5 | 3 | +157% |
+| Jeweled Dagger | 1917 | 9g 99s 99c | 2026-11-28 12:53 UTC | 4g 99s 99c |  | too new | 1 of 5 | 2 |  |
 | Julie's Dagger | 6660 | 5g 88s 79c | 2026-11-28 12:53 UTC | 7g 92s 39c | 5g 87s 79c | volatile | 5 of 5 | 27 | +22% |
 | Kris | 2209 | 6g 80s 0c | 2026-11-28 12:53 UTC | 6g 80s 0c | 6g 80s 0c | volatile | 3 of 5 | 1 | +2991% |
 | Long Crawler Limb | 2088 | 48s 0c | 2026-11-09 | 48s 0c |  | too new | 0 of 5 |  |  |
@@ -444,6 +446,7 @@
 | Shiny Dirk | 3786 | 48s 49c | 2026-11-28 12:53 UTC | 39s 82c | 39s 95c | steady | 5 of 5 | 14 | +1% |
 | Silithid Piercer | 286534 | 44s 95c | 2026-11-28 12:53 UTC | 49s 39c | 55s 22c | moving | 4 of 5 | 6 | +5% |
 | Simple Dagger | 4565 | 99s 94c | 2026-11-28 12:53 UTC | 2g 90s 0c | 2g 30s 0c | volatile | 5 of 5 | 13 | +779% |
+| Slicer Blade | 820 | 1g 25s 0c | 2026-11-25 | 1g 25s 0c |  | too new | 0 of 5 |  |  |
 | Sliverblade | 5756 | 8g 35s 99c | 2026-11-28 12:53 UTC | 8g 42s 99c | 8g 35s 99c | volatile | 5 of 5 | 7 | +34% |
 | Small Dagger | 2764 | 4s 50c | 2026-11-28 10:37 UTC | 4s 45c | 4s 45c | steady | 5 of 5 | 10 | +0% |
 | Small Green Dagger | 4302 | 60s 60c | 2026-11-28 12:53 UTC | 47s 24c | 44s 48c | volatile | 5 of 5 | 3 | +4% |
@@ -458,6 +461,7 @@
 | The Ziggler | 8006 | 5g 0s 80c | 2026-11-28 12:53 UTC | 3g 26s 94c | 3g 49s 89c | moving | 5 of 5 | 15 | +9% |
 | Threshadon Fang | 5516 | 3s 40c | 2026-11-28 12:53 UTC | 3s 91c | 3s 83c | volatile | 5 of 5 | 17 | +3% |
 | Tigerbane | 1465 | 98s 27c | 2026-11-28 12:53 UTC | 98s 24c | 98s 27c | steady | 5 of 5 | 61 | +0% |
+| Trogg Dagger | 2787 | 9g 99s 99c | 2026-11-27 | 9g 99s 99c |  | too new | 1 of 5 | 1 |  |
 | Tusk of Grunter | 282010 | 1g 50s 0c | 2026-11-15 | 1g 50s 0c |  | too new | 0 of 5 |  |  |
 | Vendetta | 776 | 13g 50s 0c | 2026-11-28 12:53 UTC | 9g 99s 99c | 10g 0s 0c | moving | 5 of 5 | 6 | +20% |
 | Vorpal Dagger | 15245 | 2g 33s 0c | 2026-11-28 12:53 UTC | 2g 36s 94c | 2g 33s 0c | steady | 5 of 5 | 49 | -1% |

@@ -1301,6 +1301,8 @@
 | Exalted Girdle of the Owl | 14977 | 8g 55s 98c | 2026-11-24 16:00 UTC | 8g 55s 98c |  | too new | 1 of 5 | 1 |  |
 | Exalted Girdle of the Tiger | 14977 | 9g 99s 0c | 2026-11-24 16:00 UTC | 7g 43s 50c |  | too new | 2 of 5 | 2 |  |
 | Exalted Girdle of the Wolf | 14977 | 4g 0s 0c | 2026-11-28 10:37 UTC | 4g 0s 0c |  | too new | 1 of 5 | 1 |  |
+| Exalted Harness | 14975 | 10g 4s 0c | 2026-11-27 | 10g 4s 0c |  | too new | 1 of 5 | 1 |  |
+| Exalted Harness of the Physician | 14975 | 10g 4s 0c | 2026-11-27 | 10g 4s 0c |  | too new | 1 of 5 | 1 |  |
 | Exalted Legplates | 14980 | 20g 89s 0c | 2026-11-28 12:53 UTC | 23g 39s 0c |  | volatile | 2 of 5 | 2 | +80% |
 | Exalted Legplates of Frost Protection | 14980 | 39g 89s 0c | 2026-11-22 | 39g 89s 0c |  | too new | 1 of 5 | 1 |  |
 | Exalted Legplates of the Beast | 14980 | 20g 89s 0c | 2026-11-28 12:53 UTC | 6g 89s 0c |  | too new | 1 of 5 | 1 |  |
@@ -3561,6 +3563,8 @@
 | Overlord's Vambraces of the Wolf | 10202 | 86s 0c | 2026-11-24 16:00 UTC | 86s 0c | 86s 0c | moving | 3 of 5 | 1 |  |
 | Pauldrons of the Stone Guardian | 287042 | 25g 99s 0c | 2026-11-28 12:53 UTC | 49g 67s 49c | 49g 35s 0c | moving | 5 of 5 | 3 | +9% |
 | Plated Fist of Hakoo | 13071 | 5g 87s 99c | 2026-11-28 12:53 UTC | 5g 97s 50c | 5g 80s 0c | moving | 5 of 5 | 17 | +9% |
+| Platemail Armor | 8094 | 4g 0s 0c | 2026-11-28 12:53 UTC | 4g 0s 0c |  | too new | 1 of 5 | 1 |  |
+| Platemail Leggings | 8093 | 4g 0s 0c | 2026-11-28 12:53 UTC | 4g 0s 0c |  | too new | 1 of 5 | 1 |  |
 | Revenant Boots | 10131 | 88s 88c | 2026-11-28 12:53 UTC | 96s 0c | 98s 0c | moving | 5 of 5 | 21 | -4% |
 | Revenant Boots of Agility | 10131 | 88s 90c | 2026-11-28 10:37 UTC | 94s 43c | 94s 43c | steady | 4 of 5 | 1 |  |
 | Revenant Boots of Arcane Protection | 10131 | 8g 50s 20c | 2026-11-24 16:00 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 3 of 5 | 1 |  |
