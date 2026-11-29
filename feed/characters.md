@@ -4,8 +4,8 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 45 | 41.4 | Affliction 31, Demonology 5 | Enchanting 251/300, Tailoring 213/300, Cooking 230/300, First Aid 261/300, Fishing 1/75, Riding 75/75 | 2026-11-28 17:46:22 UTC |
-| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-11-28 13:29:35 UTC |
+| Orc Warlock | 46 | 43.6 | Affliction 31, Demonology 6 | Enchanting 251/300, Tailoring 215/300, Cooking 242/300, First Aid 261/300, Fishing 1/75, Riding 75/75 | 2026-11-29 18:28:57 UTC |
+| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-11-29 14:11:54 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -13,7 +13,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 ## Orc Warlock
 
-Horde, level 45, item level 41.4; recorded 2026-11-28 17:46:22 UTC on logout, build 71139.
+Horde, level 46, item level 43.6; recorded 2026-11-29 18:28:57 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -29,54 +29,56 @@ Horde, level 45, item level 41.4; recorded 2026-11-28 17:46:22 UTC on logout, bu
 | Hands | Dreamweave Gloves | 10019 | 45 |
 | Finger | Bloodmaster's Ring | 275043 | 45 |
 | Finger | Purified Ring | 270081 | 44 |
-| Trinket | Satchel of Potions | 280766 | 33 |
-| Trinket | Transformative Cocoon | 276895 | 30 |
+| Trinket | Carrot on a Stick | 11122 | 50 |
+| Trinket | Theka's Last Breath | 274641 | 47 |
 | Back | Brilliant Cloak | 277206 | 41 |
-| Main hand | Shadowlight Athame | 274998 | 45 |
+| Main hand | Farraki Kris | 274647 | 47 |
 | Off hand | Shadow-Seer Orb | 287016 | 45 |
 | Ranged | Greater Mystic Wand | 217287 | 35 |
 
-Talents: Affliction 31, Demonology 5, Destruction 0. Loadout code: `CIdBa0K/6fjlwoPQnhZ43PxtUAAAAAgxMzYMmBzFcC`.
+Talents: Affliction 31, Demonology 6, Destruction 0. Loadout code: `CIdBa0K/6fjlwoPQnhZ43PxtUAAAAAPAMmZGjxMYugTA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
 | Enchanting | Profession | 251 | 300 |
-| Tailoring | Profession | 213 | 300 |
-| Cooking | Profession | 230 | 300 |
+| Tailoring | Profession | 215 | 300 |
+| Cooking | Profession | 242 | 300 |
 | First Aid | Profession | 261 | 300 |
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
-| Daggers | Weapon Skills | 23 | 225 |
-| Defense | Weapon Skills | 222 | 225 |
-| Staves | Weapon Skills | 4 | 225 |
-| Swords | Weapon Skills | 1 | 225 |
-| Unarmed | Weapon Skills | 13 | 225 |
-| Wands | Weapon Skills | 205 | 225 |
+| Daggers | Weapon Skills | 23 | 230 |
+| Defense | Weapon Skills | 226 | 230 |
+| Staves | Weapon Skills | 4 | 230 |
+| Swords | Weapon Skills | 1 | 230 |
+| Unarmed | Weapon Skills | 13 | 230 |
+| Wands | Weapon Skills | 205 | 230 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Language: Orcish | Languages | 300 | 300 |
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 2303/12000 |
-| Orgrimmar | Honored | 4412/12000 |
-| Thunder Bluff | Honored | 371/12000 |
-| Undercity | Honored | 1182/12000 |
-| Booty Bay | Friendly | 726/6000 |
-| Everlook | Friendly | 304/6000 |
-| Gadgetzan | Friendly | 806/6000 |
-| Powderfuse | Friendly | 1406/6000 |
-| Ratchet | Friendly | 880/6000 |
+| Darkspear Trolls | Honored | 2503/12000 |
+| Orgrimmar | Honored | 4650/12000 |
+| Thunder Bluff | Honored | 458/12000 |
+| Undercity | Honored | 1270/12000 |
+| The Defilers | Neutral | 0/3000 |
+| Booty Bay | Friendly | 1014/6000 |
+| Everlook | Friendly | 554/6000 |
+| Gadgetzan | Friendly | 1269/6000 |
+| Powderfuse | Friendly | 1656/6000 |
+| Ratchet | Friendly | 1130/6000 |
 | Argent Dawn | Neutral | 1250/3000 |
-| Bloodsail Buccaneers | Hated | 32250/36000 |
+| Bloodsail Buccaneers | Hated | 31875/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
 | Durotar Supply and Logistics | Neutral | 2250/3000 |
-| Earthen Ring | Neutral | 1500/3000 |
+| Earthen Ring | Neutral | 1800/3000 |
+| Windshapers | Neutral | 0/3000 |
 
-Stats: Health 2359, Mana or energy 3853, Strength 0, Agility 0, Stamina 0, Intellect 0, Spirit 0, Armour 0. PvP: Honourable kills 0, Dishonourable kills -65, Honour points 104, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 2433, Mana or energy 3724, Strength 51, Agility 56, Stamina 148, Intellect 196, Spirit 126, Armour 840. PvP: Honourable kills 33, Dishonourable kills 0, Honour points 104, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-11-28 13:29:35 UTC on logout, build 71139.
+Horde, level 12, item level 9; recorded 2026-11-29 14:11:54 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -122,7 +124,7 @@ Talents: Assassination 0, Combat 3, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -82, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 20, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
