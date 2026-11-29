@@ -10,9 +10,9 @@
    "class": "Warlock",
    "race": "Orc",
    "faction": "Horde",
-   "level": 45,
-   "item_level": 41.4,
-   "recorded_at": "2026-11-28T17:46:22Z",
+   "level": 46,
+   "item_level": 43.6,
+   "recorded_at": "2026-11-29T18:28:57Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -90,15 +90,15 @@
     },
     {
      "slot": "Trinket",
-     "item": 280766,
-     "name": "Satchel of Potions",
-     "item_level": 33
+     "item": 11122,
+     "name": "Carrot on a Stick",
+     "item_level": 50
     },
     {
      "slot": "Trinket",
-     "item": 276895,
-     "name": "Transformative Cocoon",
-     "item_level": 30
+     "item": 274641,
+     "name": "Theka's Last Breath",
+     "item_level": 47
     },
     {
      "slot": "Back",
@@ -108,9 +108,9 @@
     },
     {
      "slot": "Main hand",
-     "item": 274998,
-     "name": "Shadowlight Athame",
-     "item_level": 45
+     "item": 274647,
+     "name": "Farraki Kris",
+     "item_level": 47
     },
     {
      "slot": "Off hand",
@@ -128,10 +128,10 @@
    "talents": {
     "points": {
      "Affliction": 31,
-     "Demonology": 5,
+     "Demonology": 6,
      "Destruction": 0
     },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAAAAgxMzYMmBzFcC"
+    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAAAAPAMmZGjxMYugTA"
    },
    "professions": [
     {
@@ -141,12 +141,12 @@
     },
     {
      "name": "Tailoring",
-     "skill": 213,
+     "skill": 215,
      "max": 300
     },
     {
      "name": "Cooking",
-     "skill": 230,
+     "skill": 242,
      "max": 300
     },
     {
@@ -170,37 +170,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 23,
-     "max": 225
+     "max": 230
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 222,
-     "max": 225
+     "skill": 226,
+     "max": 230
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 4,
-     "max": 225
+     "max": 230
     },
     {
      "name": "Swords",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 225
+     "max": 230
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 13,
-     "max": 225
+     "max": 230
     },
     {
      "name": "Wands",
      "category": "Weapon Skills",
      "skill": 205,
-     "max": 225
+     "max": 230
     },
     {
      "name": "Cloth",
@@ -219,55 +219,61 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 2303,
+     "progress": 2503,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 4412,
+     "progress": 4650,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 371,
+     "progress": 458,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1182,
+     "progress": 1270,
      "needed": 12000
+    },
+    {
+     "name": "The Defilers",
+     "standing": "Neutral",
+     "progress": 0,
+     "needed": 3000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
-     "progress": 726,
+     "progress": 1014,
      "needed": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
-     "progress": 304,
+     "progress": 554,
      "needed": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
-     "progress": 806,
+     "progress": 1269,
      "needed": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
-     "progress": 1406,
+     "progress": 1656,
      "needed": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
-     "progress": 880,
+     "progress": 1130,
      "needed": 6000
     },
     {
@@ -279,7 +285,7 @@
     {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
-     "progress": 32250,
+     "progress": 31875,
      "needed": 36000
     },
     {
@@ -297,23 +303,29 @@
     {
      "name": "Earthen Ring",
      "standing": "Neutral",
-     "progress": 1500,
+     "progress": 1800,
+     "needed": 3000
+    },
+    {
+     "name": "Windshapers",
+     "standing": "Neutral",
+     "progress": 0,
      "needed": 3000
     }
    ],
    "stats": {
-    "Health": 2359,
-    "Mana or energy": 3853,
-    "Strength": 0,
-    "Agility": 0,
-    "Stamina": 0,
-    "Intellect": 0,
-    "Spirit": 0,
-    "Armour": 0
+    "Health": 2433,
+    "Mana or energy": 3724,
+    "Strength": 51,
+    "Agility": 56,
+    "Stamina": 148,
+    "Intellect": 196,
+    "Spirit": 126,
+    "Armour": 840
    },
    "pvp": {
-    "Honourable kills": 0,
-    "Dishonourable kills": -65,
+    "Honourable kills": 33,
+    "Dishonourable kills": 0,
     "Honour points": 104,
     "Renown": 0
    },
@@ -330,7 +342,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-11-28T13:29:35Z",
+   "recorded_at": "2026-11-29T14:11:54Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -555,7 +567,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -82,
+    "Dishonourable kills": 20,
     "Honour points": 0,
     "Renown": 0
    },
