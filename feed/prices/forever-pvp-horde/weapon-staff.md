@@ -129,7 +129,9 @@
 | Enchantresses' Spire | 287025 | 21g 50s 88c | 2026-11-28 12:53 UTC | 22g 49s 94c | 23g 49s 0c | volatile | 5 of 5 | 19 | +50% |
 | Farmer's Broom | 3335 | 58s 0c | 2026-11-28 10:37 UTC | 80s 50c | 84s 0c | volatile | 5 of 5 | 12 | -15% |
 | Foamspittle Staff | 1405 | 1g 23s 50c | 2026-11-21 18:23 UTC | 1g 23s 50c |  | moving | 0 of 5 |  | -13% |
+| Frostbit Staff | 2067 | 3g 99s 99c | 2026-11-28 10:37 UTC | 6g 99s 99c |  | too new | 2 of 5 | 1 |  |
 | Frostbitten Staff | 284704 | 2g 52s 56c | 2026-11-24 16:00 UTC | 99s 99c |  | volatile | 1 of 5 | 1 | +75% |
+| Frostmane Staff | 2257 | 9g 99s 99c | 2026-11-27 | 9g 99s 99c |  | too new | 1 of 5 | 1 |  |
 | Glowing Brightwood Staff | 812 | 190g 0s 0c | 2026-11-28 12:53 UTC | 127g 49s 99c | 125g 99s 99c | moving | 5 of 5 | 14 | +6% |
 | Gnarled Ash Staff | 791 | 1g 0s 0c | 2026-11-28 12:53 UTC | 1g 5s 89c | 1g 4s 78c | moving | 5 of 5 | 10 | +8% |
 | Gnarled Hermit's Staff | 1539 | 19s 0c | 2026-11-28 10:37 UTC | 20s 79c | 22s 58c | moving | 5 of 5 | 12 | +4% |

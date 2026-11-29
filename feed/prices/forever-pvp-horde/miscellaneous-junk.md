@@ -54,6 +54,7 @@
 | An Antique Gun | 24283 | 1,500g 72s 0c | 2026-11-23 15:16 UTC | 1,500g 72s 0c |  | too new | 1 of 5 | 1 |  |
 | An Exotic Cookbook | 5428 | 4s 99c | 2026-11-28 10:37 UTC | 4s 99c | 4s 99c | volatile | 5 of 5 | 9 | -43% |
 | Ancient Tablet | 9242 | 51s 0c | 2026-11-28 12:53 UTC | 25s 64c | 25s 79c | moving | 5 of 5 | 4 | -27% |
+| Autographed Picture of Tigule | 18228 | 5g 0s 0c | 2026-11-28 10:37 UTC | 8g 0s 0c |  | too new | 2 of 5 | 2 |  |
 | Azuredeep Shards | 1706 | 1s 70c | 2026-11-28 10:37 UTC | 1s 70c | 1s 70c | volatile | 5 of 5 | 5 | -43% |
 | Bad Rock | 271893 | 10c | 2026-11-28 12:53 UTC | 20c | 19c | volatile | 5 of 5 | 153 | -73% |
 | Basilisk Heart | 11387 | 10s 14c | 2026-11-28 12:53 UTC | 10s 14c | 10s 14c | steady | 5 of 5 | 35 | -8% |
@@ -94,6 +95,7 @@
 | Broken Scorpid Leg | 4867 | 12c | 2026-11-28 12:53 UTC | 27c | 35c | volatile | 5 of 5 | 37 | -7% |
 | Broken Silithid Chitin | 20499 | 5s 80c | 2026-11-28 10:37 UTC | 6s 40c | 6s 90c | moving | 5 of 5 | 128 | -20% |
 | Broken Spear | 4880 | 97c | 2026-11-28 10:37 UTC | 97c | 97c | moving | 5 of 5 | 10 | -8% |
+| Broken Wand | 3769 | 69g 1s 0c | 2026-11-28 12:53 UTC | 69g 1s 0c |  | too new | 1 of 5 | 1 |  |
 | Broken Weapon | 20763 | 3s 11c | 2026-11-28 12:53 UTC | 3s 17c | 3s 20c | moving | 5 of 5 | 34 | -18% |
 | Broken Wishbone | 5115 | 1s 1c | 2026-11-28 12:53 UTC | 1s 1c | 1s 1c | steady | 5 of 5 | 33 | +0% |
 | Bubbling Green Ichor | 20770 | 6s 25c | 2026-11-28 12:53 UTC | 6s 12c | 6s 0c | moving | 5 of 5 | 8 | -13% |
@@ -139,12 +141,14 @@
 | Damp Diary Page (Day 4) | 6304 | 1s 0c | 2026-11-28 12:53 UTC | 1s 0c | 1s 0c | volatile | 4 of 5 | 1 | -80% |
 | Damp Diary Page (Day 512) | 6306 | 30s 0c | 2026-11-24 16:00 UTC | 30s 0c | 30s 0c | moving | 3 of 5 | 2 | +0% |
 | Damp Diary Page (Day 87) | 6305 | 3g 74s 0c | 2026-11-28 12:53 UTC | 4g 12s 0c | 3g 74s 0c | volatile | 3 of 5 | 2 | +41100% |
+| Dark Iron Baby Booties | 11944 | 1g 33s 0c | 2026-11-28 10:37 UTC | 1g 33s 0c |  | too new | 2 of 5 | 1 |  |
 | Dark Purple Berries | 278029 | 20s 0c | 2026-11-28 12:53 UTC | 2s 40c | 2s 80c | volatile | 5 of 5 | 13 | -85% |
 | Decomposed Boot | 3674 | 95c | 2026-11-28 12:53 UTC | 95c | 95c | steady | 5 of 5 | 17 | -5% |
 | Deed to Thandol Span | 11943 | 3g 30s 0c | 2026-11-22 | 3g 30s 0c |  | too new | 1 of 5 | 1 |  |
 | Delicate Feather | 5636 | 75c | 2026-11-28 10:37 UTC | 75c | 75c | steady | 5 of 5 | 30 | +0% |
 | Delicate Insect Wing | 6302 | 6s 30c | 2026-11-28 12:53 UTC | 6s 28c | 6s 28c | steady | 5 of 5 | 162 | -1% |
 | Delicate Ribcage | 11416 | 3s 28c | 2026-11-28 12:53 UTC | 3s 28c | 3s 28c | steady | 5 of 5 | 64 | +0% |
+| Dire Wolf Fang | 893 | 5s 0c | 2026-11-27 | 5s 0c |  | too new | 1 of 5 | 1 |  |
 | Dirty Kodo Scale | 5121 | 1s 78c | 2026-11-28 12:53 UTC | 2s 0c | 2s 0c | steady | 5 of 5 | 5 | +0% |
 | Discolored Fang | 4814 | 6c | 2026-11-28 12:53 UTC | 8c | 8c | volatile | 5 of 5 | 45 | -20% |
 | Document Box | 274041 | 26g 20s 0c | 2026-11-28 12:53 UTC | 26g 43s 33c | 26g 20s 0c | steady | 5 of 5 | 30 | +2% |
@@ -167,6 +171,7 @@
 | Empty Venom Sac | 19935 | 8s 30c | 2026-11-28 12:53 UTC | 8s 30c | 8s 30c | steady | 5 of 5 | 26 | -2% |
 | Empty Wallet | 5368 | 5s 0c | 2026-11-28 12:53 UTC | 10s 0c | 25s 0c | volatile | 4 of 5 | 9 | +152% |
 | Extinguished Torch | 7296 | 1s 0c | 2026-11-28 10:37 UTC | 1s 0c | 1s 0c | steady | 3 of 5 | 3 |  |
+| Ezra Grimm's Advertisement | 13364 | 31s 0c | 2026-11-27 | 31s 0c |  | too new | 1 of 5 | 1 |  |
 | Fading Echo | 275895 | 66c | 2026-11-28 10:37 UTC | 98c | 98c | volatile | 5 of 5 | 10 | -80% |
 | False Documents | 11941 | 69s 0c | 2026-11-28 10:37 UTC | 75s 0c | 75s 0c | moving | 5 of 5 | 7 | -62% |
 | Feathery Wing | 11417 | 12s 87c | 2026-11-28 12:53 UTC | 12s 4c | 12s 4c | steady | 5 of 5 | 42 | -1% |
@@ -247,6 +252,7 @@
 | Patch of Bat Hair | 6296 | 28c | 2026-11-28 10:37 UTC | 28c | 28c | volatile | 5 of 5 | 12 | -38% |
 | Patch of Fine Fur | 4581 | 8s 62c | 2026-11-28 12:53 UTC | 18s 0c | 19s 0c | volatile | 5 of 5 | 28 | -66% |
 | Peeling the Onion | 19483 | 1c | 2026-11-28 12:53 UTC | 85c | 96c | volatile | 5 of 5 | 35 | -15% |
+| Pet Rock | 20030 | 47g 47s 47c | 2026-11-25 | 47g 47s 47c |  | too new | 0 of 5 |  |  |
 | Piece of Coral | 5371 | 1s 0c | 2026-11-28 10:37 UTC | 23s 0c |  | volatile | 2 of 5 | 4 | -77% |
 | Plucked Feather | 7096 | 9c | 2026-11-28 10:37 UTC | 9c | 10c | volatile | 5 of 5 | 20 | -74% |
 | Pocket Lint | 5263 | 1s 0c | 2026-11-21 09:03 UTC | 23s 5c |  | volatile | 2 of 5 | 2 |  |
@@ -297,6 +303,7 @@
 | Short Stout | 275892 | 20s 0c | 2026-11-28 12:53 UTC | 35s 0c |  | moving | 2 of 5 | 2 | -53% |
 | Silithid Ichor | 5269 | 95c | 2026-11-28 10:37 UTC | 95c | 95c | steady | 5 of 5 | 24 | +0% |
 | Silver Hook | 5567 | 1s 96c | 2026-11-28 12:53 UTC | 1s 96c | 1s 96c | moving | 5 of 5 | 17 | -6% |
+| Silver Necklace | 272014 | 54g 99s 98c | 2026-11-28 12:53 UTC | 55g 49s 98c |  | too new | 2 of 5 | 4 |  |
 | Sleek Bat Pelt | 11402 | 12s 79c | 2026-11-28 12:53 UTC | 13s 51c | 13s 78c | moving | 5 of 5 | 24 | -29% |
 | Sleeveless T-Shirt | 18231 | 99s 54c | 2026-11-28 12:53 UTC | 84s 77c | 99s 54c | volatile | 5 of 5 | 15 | -57% |
 | Slimy Bone | 4875 | 1s 0c | 2026-11-28 10:37 UTC | 79c | 88c | moving | 5 of 5 | 9 | -16% |
@@ -347,5 +354,6 @@
 | Tuft of Gorilla Hair | 4099 | 11s 33c | 2026-11-28 10:37 UTC | 11s 38c | 11s 38c | steady | 5 of 5 | 60 | -7% |
 | Vulture Talon | 3399 | 81c | 2026-11-28 12:53 UTC | 81c | 81c | steady | 5 of 5 | 17 | -10% |
 | Worg Carrier | 12264 | 15s 0c | 2026-11-28 10:37 UTC | 15s 0c | 15s 0c | moving | 5 of 5 | 12 | -37% |
+| Worn Running Shoes | 18225 | 2g 95s 0c | 2026-11-28 12:53 UTC | 5g 3s 0c |  | volatile | 2 of 5 | 6 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

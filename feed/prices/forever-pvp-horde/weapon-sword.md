@@ -107,6 +107,7 @@
 | Beheading Blade of the Tiger | 15253 | 3g 15s 79c | 2026-11-28 10:37 UTC | 3g 19s 15c | 3g 19s 15c | moving | 5 of 5 | 2 |  |
 | Beheading Blade of the Whale | 15253 | 4g 18s 9c | 2026-11-24 16:00 UTC | 4g 18s 9c |  | too new | 1 of 5 | 1 |  |
 | Beheading Blade of the Wolf | 15253 | 3g 15s 79c | 2026-11-28 10:37 UTC | 3g 15s 79c |  | too new | 1 of 5 | 1 |  |
+| Black Metal Greatsword | 2014 | 6g 6s 6c | 2026-11-27 | 6g 6s 6c |  | too new | 1 of 5 | 2 |  |
 | Blackwater Cutlass | 1951 | 1g 37s 58c | 2026-11-28 12:53 UTC | 95s 50c | 1g 0s 0c | moving | 5 of 5 | 32 | +31% |
 | Blade of Hanna | 2801 | 1,249g 99s 99c | 2026-11-28 10:37 UTC | 1,249g 99s 99c | 1,249g 99s 99c | moving | 4 of 5 | 2 | +47% |
 | Blade of the Basilisk | 8223 | 12g 99s 99c | 2026-11-28 12:53 UTC | 8g 28s 73c | 9g 28s 47c | volatile | 5 of 5 | 5 | +28% |
@@ -305,6 +306,8 @@
 | Dimensional Blade of the Tiger | 15219 | 5g 30s 98c | 2026-11-28 12:53 UTC | 5g 66s 0c | 5g 66s 0c | moving | 3 of 5 | 2 |  |
 | Dimensional Blade of the Whale | 15219 | 5g 44s 98c | 2026-11-28 12:53 UTC | 4g 99s 0c | 4g 99s 0c | steady | 3 of 5 | 1 |  |
 | Dimensional Blade of the Wolf | 15219 | 5g 70s 0c | 2026-11-27 | 5g 10s 0c |  | too new | 2 of 5 | 2 |  |
+| Divine Warblade | 15258 | 26g 35s 33c | 2026-11-27 | 26g 35s 33c |  | too new | 1 of 5 | 1 |  |
+| Divine Warblade of the Physician | 15258 | 26g 35s 33c | 2026-11-27 | 26g 35s 33c |  | too new | 1 of 5 | 1 |  |
 | Doombringer | 13053 | 7g 26s 0c | 2026-11-28 12:53 UTC | 9g 17s 27c | 8g 88s 97c | moving | 5 of 5 | 10 | -8% |
 | Doomforged Straightedge | 12535 | 23g 0s 99c | 2026-11-28 12:53 UTC | 22g 88s 49c | 22g 76s 0c | volatile | 5 of 5 | 8 | -24% |
 | Dragonmaw Shortsword | 753 | 2g 75s 0c | 2026-11-21 18:23 UTC | 2g 75s 0c |  | volatile | 2 of 5 | 1 |  |

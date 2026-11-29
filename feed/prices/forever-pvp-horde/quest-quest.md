@@ -27,6 +27,8 @@
 | Chillwind E'ko | 12434 | 22s 77c | 2026-11-28 12:53 UTC | 13s 22c | 13s 99c | volatile | 5 of 5 | 147 | -14% |
 | Codex of Defense | 18357 | 30g 0s 97c | 2026-11-28 10:37 UTC | 38g 74s 50c | 38g 49s 0c | volatile | 5 of 5 | 16 | +759% |
 | Cortello's Riddle | 4056 | 76s 0c | 2026-11-28 10:37 UTC | 64s 99c | 60s 99c | volatile | 5 of 5 | 5 | -68% |
+| Crest of Beckoning: Fire | 20416 | 180g 0s 0c | 2026-11-27 | 187g 49s 99c |  | too new | 1 of 5 | 1 |  |
+| Crest of Beckoning: Water | 20420 | 50g 1s 0c | 2026-11-28 10:37 UTC | 50g 1s 0c |  | volatile | 2 of 5 | 1 |  |
 | Cuergo's Treasure Map | 9254 | 1g 48s 98c | 2026-11-28 12:53 UTC | 1g 41s 99c | 1g 45s 0c | volatile | 5 of 5 | 23 | +161% |
 | Dark Iron Residue | 18945 | 1s 0c | 2026-11-28 12:53 UTC | 1s 0c | 1s 0c | steady | 5 of 5 | 31160 | +0% |
 | Decoded Tablet Transcription | 20405 | 1s 0c | 2026-11-24 16:00 UTC | 1s 0c |  | too new | 1 of 5 | 1 |  |
@@ -36,6 +38,7 @@
 | Decoded Twilight Text | 20676 | 1g 95s 98c | 2026-11-28 12:53 UTC | 5g 49s 93c | 3g 72s 95c | volatile | 4 of 5 | 10 |  |
 | Decoded Twilight Text | 20677 | 9g 95s 12c | 2026-11-28 12:53 UTC | 54s 53c | 54s 53c | volatile | 3 of 5 | 14 |  |
 | Decoded Twilight Text | 20678 | 88s 98c | 2026-11-28 12:53 UTC | 2g 53s 49c | 2g 98s 99c | volatile | 3 of 5 | 17 |  |
+| Decoded Twilight Text | 20679 | 44s 98c | 2026-11-28 10:37 UTC | 71s 98c |  | too new | 2 of 5 | 15 |  |
 | Dig Rat | 5051 | 1s 93c | 2026-11-28 12:53 UTC | 2s 59c | 2s 70c | moving | 5 of 5 | 297 | -16% |
 | Draco-Incarcinatrix 900 | 12284 | 77c | 2026-11-28 12:53 UTC | 2s 45c | 2s 0c | volatile | 5 of 5 | 25 | -94% |
 | Dran's Ripple Delivery | 8685 | 5s 0c | 2026-11-28 12:53 UTC | 95s 49c | 1g 20s 98c | volatile | 5 of 5 | 20 | +99% |
@@ -49,6 +52,7 @@
 | Enchanted Thorium Platemail | 18769 | 1g 0s 0c | 2026-11-28 12:53 UTC | 2g 48s 99c | 2g 0s 0c | volatile | 5 of 5 | 7 | -70% |
 | Enchanted Thorium Platemail | 18770 | 59s 99c | 2026-11-28 10:37 UTC | 74s 98c | 89s 98c | volatile | 5 of 5 | 13 | -81% |
 | Enchanted Thorium Platemail | 18771 | 61s 0c | 2026-11-28 12:53 UTC | 98s 50c | 99s 0c | volatile | 5 of 5 | 14 | -75% |
+| Encrypted Twilight Text | 20404 | 74s 30c | 2026-11-28 12:53 UTC | 74s 30c |  | moving | 2 of 5 | 868 |  |
 | Evil Bat Eye | 11404 | 21s 89c | 2026-11-28 12:53 UTC | 20s 94c | 20s 90c | steady | 5 of 5 | 466 | +0% |
 | Evoroot | 11242 | 1g 50s 0c | 2026-11-28 12:53 UTC | 1g 30s 0c | 1g 15s 10c | volatile | 4 of 5 | 18 | +17% |
 | Faded Photograph | 11108 | 1s 90c | 2026-11-28 12:53 UTC | 94c | 1s 0c | volatile | 5 of 5 | 80 | -6% |

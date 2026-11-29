@@ -9,6 +9,7 @@
 | "Mage-Eye" Blunderbuss | 3041 | 37s 77c | 2026-11-28 12:53 UTC | 37s 84c | 37s 77c | steady | 5 of 5 | 45 | +0% |
 | BKP "Sparrow" Smallbore | 3042 | 45s 74c | 2026-11-28 12:53 UTC | 45s 74c | 45s 74c | steady | 5 of 5 | 27 | +0% |
 | BKP 2700 "Enforcer" | 3024 | 1g 45s 0c | 2026-11-28 10:37 UTC | 1g 20s 99c | 1g 32s 99c | volatile | 4 of 5 | 3 | +40% |
+| BKP 42 "Ultra" | 3025 | 1g 99s 0c | 2026-11-27 | 1g 99s 0c |  | too new | 1 of 5 | 1 |  |
 | Burnside Rifle | 15324 | 5g 42s 85c | 2026-11-28 12:53 UTC | 4g 97s 27c | 5g 0s 55c | moving | 5 of 5 | 38 | +38% |
 | Burnside Rifle of Agility | 15324 | 4g 95s 95c | 2026-11-24 16:00 UTC | 4g 95s 95c | 4g 95s 95c | steady | 3 of 5 | 1 |  |
 | Burnside Rifle of Arcane Protection | 15324 | 5g 79s 91c | 2026-11-28 10:37 UTC | 5g 79s 91c |  | too new | 1 of 5 | 2 |  |

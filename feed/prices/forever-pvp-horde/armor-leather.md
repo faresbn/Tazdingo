@@ -1506,7 +1506,11 @@
 | Cracked Leather Gloves | 2125 | 89s 99c | 2026-11-28 10:37 UTC | 89s 99c | 89s 99c | volatile | 3 of 5 | 1 | -36% |
 | Cracked Leather Pants | 2126 | 99s 99c | 2026-11-28 10:37 UTC | 99s 99c |  | too new | 1 of 5 | 1 |  |
 | Cracked Leather Vest | 2127 | 99s 99c | 2026-11-27 | 99s 99c |  | too new | 1 of 5 | 1 |  |
+| Cuirboulli Belt | 2142 | 1g 49s 99c | 2026-11-27 | 1g 49s 99c |  | too new | 1 of 5 | 1 |  |
 | Cuirboulli Boots | 2143 | 7s 87c | 2026-11-28 10:37 UTC | 7s 88c | 7s 88c | moving | 5 of 5 | 8 | -2% |
+| Cuirboulli Bracers | 2144 | 1g 49s 99c | 2026-11-27 | 1g 49s 99c |  | too new | 1 of 5 | 1 |  |
+| Cuirboulli Gloves | 2145 | 1g 49s 99c | 2026-11-27 | 1g 49s 99c |  | too new | 1 of 5 | 1 |  |
+| Cuirboulli Pants | 2146 | 1g 49s 99c | 2026-11-27 | 1g 49s 99c |  | too new | 1 of 5 | 1 |  |
 | Cuirboulli Vest | 2141 | 1g 99s 0c | 2026-11-28 12:53 UTC | 1g 74s 49c |  | volatile | 2 of 5 | 1 |  |
 | Cured Leather Armor | 236 | 29s 99c | 2026-11-24 16:00 UTC | 70s 99c | 70s 99c | volatile | 3 of 5 | 6 | +689% |
 | Cured Leather Belt | 1849 | 77s 98c | 2026-11-24 16:00 UTC | 10s 49c |  | volatile | 2 of 5 | 2 | -44% |
@@ -6169,6 +6173,7 @@
 | Primal Wraps of the Owl | 15010 | 30s 0c | 2026-11-23 15:16 UTC | 30s 0c |  | too new | 1 of 5 | 1 |  |
 | Primal Wraps of the Tiger | 15010 | 1g 10s 0c | 2026-11-24 16:00 UTC | 1g 95s 0c | 1g 95s 0c | moving | 3 of 5 | 5 |  |
 | Primal Wraps of the Whale | 15010 | 29s 0c | 2026-11-28 10:37 UTC | 44s 50c |  | too new | 2 of 5 | 2 |  |
+| Primitive Kilt | 153 | 10s 0c | 2026-11-28 12:53 UTC | 77s 50c |  | too new | 1 of 5 | 2 |  |
 | Primitive Kilt | 6135 | 10g 0s 0c | 2026-11-28 10:37 UTC | 5g 74s 99c |  | too new | 2 of 5 | 1 |  |
 | Prospector's Boots | 14560 | 4s 87c | 2026-11-28 12:53 UTC | 4s 84c | 4s 84c | steady | 5 of 5 | 36 | +0% |
 | Prospector's Chestpiece | 14562 | 40s 0c | 2026-11-28 12:53 UTC | 42s 50c | 40s 0c | volatile | 5 of 5 | 25 | +97% |
@@ -8226,10 +8231,12 @@
 | Stormshroud Armor | 15056 | 59g 69s 64c | 2026-11-28 12:53 UTC | 70g 93s 50c | 70g 89s 0c | moving | 5 of 5 | 8 | -17% |
 | Stormshroud Gloves | 21278 | 118g 88s 0c | 2026-11-28 10:37 UTC | 142g 42s 50c | 145g 97s 0c | moving | 5 of 5 | 10 | -14% |
 | Stormshroud Shoulders | 15058 | 31g 50s 94c | 2026-11-28 12:53 UTC | 32g 91s 48c | 32g 87s 96c | moving | 5 of 5 | 17 | -32% |
+| Studded Boots | 2467 | 1g 99s 99c | 2026-11-27 | 1g 99s 99c |  | too new | 1 of 5 | 1 |  |
 | Studded Doublet | 2463 | 1g 49s 0c | 2026-11-25 | 1g 49s 0c |  | too new | 0 of 5 |  |  |
 | Studded Gloves | 2469 | 1g 28s 27c | 2026-11-28 10:37 UTC | 1g 29s 0c | 1g 28s 63c | volatile | 4 of 5 | 2 |  |
 | Studded Hat | 3890 | 79s 0c | 2026-11-24 16:00 UTC | 89s 0c |  | volatile | 2 of 5 | 3 |  |
 | Studded Leather Harness | 6524 | 80s 0c | 2026-11-28 10:37 UTC | 80s 0c |  | volatile | 2 of 5 | 3 |  |
+| Studded Pants | 2465 | 1g 99s 99c | 2026-11-27 | 1g 99s 99c |  | too new | 1 of 5 | 1 |  |
 | Sturdy Bearhide Legguards | 284843 | 1g 60s 99c | 2026-11-28 12:53 UTC | 1g 58s 48c | 1g 60s 99c | moving | 5 of 5 | 2 | -30% |
 | Superior Belt | 9801 | 9s 0c | 2026-11-28 12:53 UTC | 7s 48c | 7s 48c | moving | 5 of 5 | 42 | +4% |
 | Superior Belt of Agility | 9801 | 1g 10s 0c | 2026-11-28 12:53 UTC | 1g 4s 69c | 1g 4s 69c | steady | 4 of 5 | 3 |  |
@@ -8496,6 +8503,8 @@
 | Supreme Bracers of the Owl | 15436 | 2g 0s 0c | 2026-11-28 10:37 UTC | 2g 0s 0c |  | too new | 1 of 5 | 1 |  |
 | Supreme Bracers of the Prophet | 15436 | 1g 97s 99c | 2026-11-28 12:53 UTC | 1g 97s 99c |  | too new | 1 of 5 | 1 |  |
 | Supreme Bracers of the Tiger | 15436 | 11g 65s 0c | 2026-11-28 10:37 UTC | 9g 42s 50c |  | too new | 2 of 5 | 2 |  |
+| Supreme Breastplate | 15442 | 8g 12s 0c | 2026-11-27 | 8g 12s 0c |  | too new | 1 of 5 | 1 |  |
+| Supreme Breastplate of Power | 15442 | 8g 12s 0c | 2026-11-27 | 8g 12s 0c |  | too new | 1 of 5 | 1 |  |
 | Supreme Crown | 15439 | 12g 20s 0c | 2026-11-24 16:00 UTC | 7g 49s 50c | 9g 99s 0c | volatile | 3 of 5 | 1 | -6% |
 | Supreme Crown of Arcane Protection | 15439 | 3g 0s 0c | 2026-11-22 | 3g 0s 0c |  | too new | 1 of 5 | 1 |  |
 | Supreme Crown of the Bear | 15439 | 9g 99s 0c | 2026-11-27 | 9g 99s 0c |  | too new | 1 of 5 | 1 |  |

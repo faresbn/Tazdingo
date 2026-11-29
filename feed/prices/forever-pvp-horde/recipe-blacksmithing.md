@@ -16,6 +16,7 @@
 | Plans: Barbaric Iron Gloves | 7982 | 1g 95s 0c | 2026-11-28 12:53 UTC | 1g 75s 40c | 1g 95s 0c | volatile | 5 of 5 | 11 | -16% |
 | Plans: Barbaric Iron Helm | 7980 | 7g 9s 0c | 2026-11-28 12:53 UTC | 6g 74s 99c | 6g 50s 0c | moving | 5 of 5 | 5 | -4% |
 | Plans: Barbaric Iron Shoulders | 7978 | 2g 0s 0c | 2026-11-28 12:53 UTC | 1g 97s 98c | 1g 98s 96c | moving | 5 of 5 | 6 | +27% |
+| Plans: Blazing Rapier | 12825 | 18g 99s 13c | 2026-11-28 10:37 UTC | 18g 99s 63c |  | too new | 2 of 5 | 2 |  |
 | Plans: Blue Glittering Axe | 7992 | 21s 89c | 2026-11-28 12:53 UTC | 20s 94c | 19s 99c | steady | 5 of 5 | 66 | +5% |
 | Plans: Copper Chain Vest | 3609 | 77c | 2026-11-28 12:53 UTC | 70c | 65c | moving | 5 of 5 | 28 | -30% |
 | Plans: Corruption | 12830 | 1g 95s 0c | 2026-11-28 12:53 UTC | 97s 99c | 98s 0c | volatile | 5 of 5 | 11 | -37% |
@@ -28,6 +29,7 @@
 | Plans: Dawn's Edge | 12821 | 19g 0s 0c | 2026-11-28 10:37 UTC | 19g 99s 0c | 19g 99s 0c | steady | 3 of 5 | 1 |  |
 | Plans: Dazzling Mithril Rapier | 7993 | 26s 18c | 2026-11-28 12:53 UTC | 26s 45c | 26s 18c | moving | 5 of 5 | 30 | +6% |
 | Plans: Deadly Bronze Poniard | 2883 | 4s 50c | 2026-11-28 10:37 UTC | 4s 23c | 4s 50c | steady | 5 of 5 | 25 | +12% |
+| Plans: Enchanted Battlehammer | 12824 | 39g 0s 0c | 2026-11-28 12:53 UTC | 39g 47s 75c |  | too new | 2 of 5 | 3 |  |
 | Plans: Frost Tiger Blade | 3868 | 13s 44c | 2026-11-28 12:53 UTC | 12s 47c | 12s 47c | steady | 5 of 5 | 42 | +0% |
 | Plans: Frostguard | 12836 | 1g 99s 99c | 2026-11-28 12:53 UTC | 2g 2s 98c | 2g 0s 0c | steady | 5 of 5 | 10 | -8% |
 | Plans: Gemmed Copper Gauntlets | 3610 | 4s 49c | 2026-11-28 12:53 UTC | 2s 72c | 3s 45c | volatile | 5 of 5 | 32 | +123% |

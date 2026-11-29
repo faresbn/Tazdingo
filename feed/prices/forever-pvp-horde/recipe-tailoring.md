@@ -135,6 +135,7 @@
 | Pattern: Runecloth Pants | 14491 | 63s 51c | 2026-11-28 12:53 UTC | 72s 75c | 64s 54c | moving | 5 of 5 | 15 | -18% |
 | Pattern: Runecloth Shoulders | 14504 | 1g 66s 97c | 2026-11-28 12:53 UTC | 1g 24s 84c | 1g 29s 69c | moving | 5 of 5 | 55 | +8% |
 | Pattern: Runecloth Tunic | 14470 | 34s 90c | 2026-11-28 12:53 UTC | 34s 97c | 34s 95c | moving | 5 of 5 | 24 | +0% |
+| Pattern: Runed Stygian Belt | 20548 | 60g 88s 0c | 2026-11-28 12:53 UTC | 90g 0s 0c |  | moving | 2 of 5 | 6 |  |
 | Pattern: Runed Stygian Boots | 20547 | 45g 0s 0c | 2026-11-28 12:53 UTC | 95g 99s 0c | 95g 99s 0c | volatile | 3 of 5 | 1 |  |
 | Pattern: Runed Stygian Leggings | 20546 | 75g 0s 0c | 2026-11-28 12:53 UTC | 97g 77s 49c | 94g 55s 0c | volatile | 5 of 5 | 2 |  |
 | Pattern: Shadow Hood | 4351 | 1g 25s 20c | 2026-11-28 12:53 UTC | 73s 0c | 70s 0c | volatile | 5 of 5 | 8 | +31% |

@@ -45,6 +45,7 @@
 | Rabbit Crate (Snowshoe) | 8497 | 1g 30s 0c | 2026-11-28 10:37 UTC | 1g 14s 50c | 99s 0c | volatile | 5 of 5 | 4 | -36% |
 | Red Ground Squirrel Whistle | 280795 | 1g 10s 44c | 2026-11-28 12:53 UTC | 90s 0c | 1g 0s 0c | moving | 5 of 5 | 4 | +15% |
 | Tiny Azure Whelpling | 268503 | 7g 49s 0c | 2026-11-28 12:53 UTC | 10g 80s 61c | 10g 50s 11c | volatile | 5 of 5 | 13 | -16% |
+| Tiny Bronze Whelpling | 268502 | 9,000g 0s 0c | 2026-11-27 | 4,750g 19s 0c |  | too new | 1 of 5 | 1 |  |
 | Tiny Crimson Whelpling | 8499 | 19g 30s 98c | 2026-11-28 12:53 UTC | 12g 24s 98c | 11g 99s 0c | moving | 5 of 5 | 9 | -25% |
 | Tiny Emerald Whelpling | 8498 | 24g 50s 0c | 2026-11-28 12:53 UTC | 23g 75s 0c | 23g 0s 0c | volatile | 5 of 5 | 9 | +32% |
 | Tranquil Mechanical Yeti | 21277 | 59g 99s 99c | 2026-11-28 12:53 UTC | 79g 99s 99c |  | too new | 2 of 5 | 2 |  |
