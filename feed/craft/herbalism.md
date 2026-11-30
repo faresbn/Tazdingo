@@ -4,6 +4,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Greenhouse | 140 | 279964 | 1 | 41s 64c | 26s 7c | 15s 57c | Auctionator |
+| Greenhouse | 140 | 279964 | 1 | 40s 0c | 26s 83c | 13s 17c | Auctionator |
+| Seed Hybridizer | 300 | 279947 | 1 | 92s 63c | 85s 20c | 7s 43c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

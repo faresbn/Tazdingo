@@ -10,9 +10,9 @@
    "class": "Warlock",
    "race": "Orc",
    "faction": "Horde",
-   "level": 46,
-   "item_level": 43.6,
-   "recorded_at": "2026-11-29T18:28:57Z",
+   "level": 47,
+   "item_level": 42.6,
+   "recorded_at": "2026-11-29T20:53:26Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -90,15 +90,15 @@
     },
     {
      "slot": "Trinket",
-     "item": 11122,
-     "name": "Carrot on a Stick",
-     "item_level": 50
-    },
-    {
-     "slot": "Trinket",
      "item": 274641,
      "name": "Theka's Last Breath",
      "item_level": 47
+    },
+    {
+     "slot": "Trinket",
+     "item": 280766,
+     "name": "Satchel of Potions",
+     "item_level": 33
     },
     {
      "slot": "Back",
@@ -128,10 +128,10 @@
    "talents": {
     "points": {
      "Affliction": 31,
-     "Demonology": 6,
+     "Demonology": 9,
      "Destruction": 0
     },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAAAAPAMmZGjxMYugTA"
+    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAAAAPwgxMzYMmBzFcC"
    },
    "professions": [
     {
@@ -141,17 +141,17 @@
     },
     {
      "name": "Tailoring",
-     "skill": 215,
+     "skill": 225,
      "max": 300
     },
     {
      "name": "Cooking",
-     "skill": 242,
+     "skill": 279,
      "max": 300
     },
     {
      "name": "First Aid",
-     "skill": 261,
+     "skill": 277,
      "max": 300
     },
     {
@@ -170,37 +170,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 23,
-     "max": 230
+     "max": 235
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 226,
-     "max": 230
+     "skill": 227,
+     "max": 235
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 4,
-     "max": 230
+     "max": 235
     },
     {
      "name": "Swords",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 230
+     "max": 235
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 13,
-     "max": 230
+     "max": 235
     },
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 205,
-     "max": 230
+     "skill": 206,
+     "max": 235
     },
     {
      "name": "Cloth",
@@ -241,39 +241,33 @@
      "needed": 12000
     },
     {
-     "name": "The Defilers",
-     "standing": "Neutral",
-     "progress": 0,
-     "needed": 3000
-    },
-    {
      "name": "Booty Bay",
      "standing": "Friendly",
-     "progress": 1014,
+     "progress": 1346,
      "needed": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
-     "progress": 554,
+     "progress": 886,
      "needed": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
-     "progress": 1269,
+     "progress": 1934,
      "needed": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
-     "progress": 1656,
+     "progress": 1989,
      "needed": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
-     "progress": 1130,
+     "progress": 1463,
      "needed": 6000
     },
     {
@@ -295,6 +289,12 @@
      "needed": 6000
     },
     {
+     "name": "Cenarion Circle",
+     "standing": "Neutral",
+     "progress": 0,
+     "needed": 3000
+    },
+    {
      "name": "Durotar Supply and Logistics",
      "standing": "Neutral",
      "progress": 2250,
@@ -307,25 +307,37 @@
      "needed": 3000
     },
     {
-     "name": "Windshapers",
+     "name": "Gelkis Clan Centaur",
+     "standing": "Neutral",
+     "progress": 2040,
+     "needed": 3000
+    },
+    {
+     "name": "Magram Clan Centaur",
+     "standing": "Neutral",
+     "progress": 1800,
+     "needed": 3000
+    },
+    {
+     "name": "Shen'dralar",
      "standing": "Neutral",
      "progress": 0,
      "needed": 3000
     }
    ],
    "stats": {
-    "Health": 2433,
-    "Mana or energy": 3724,
-    "Strength": 51,
-    "Agility": 56,
-    "Stamina": 148,
-    "Intellect": 196,
-    "Spirit": 126,
-    "Armour": 840
+    "Health": 2538,
+    "Mana or energy": 4462,
+    "Strength": 45,
+    "Agility": 41,
+    "Stamina": 155,
+    "Intellect": 204,
+    "Spirit": 128,
+    "Armour": 579
    },
    "pvp": {
-    "Honourable kills": 33,
-    "Dishonourable kills": 0,
+    "Honourable kills": 0,
+    "Dishonourable kills": 74,
     "Honour points": 104,
     "Renown": 0
    },
@@ -342,7 +354,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-11-29T14:11:54Z",
+   "recorded_at": "2026-11-29T19:32:07Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -567,7 +579,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 20,
+    "Dishonourable kills": 14,
     "Honour points": 0,
     "Renown": 0
    },
