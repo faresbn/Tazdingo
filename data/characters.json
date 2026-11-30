@@ -12,7 +12,7 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-11-29T20:53:26Z",
+   "recorded_at": "2026-11-30T15:35:08Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -175,7 +175,7 @@
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 227,
+     "skill": 230,
      "max": 235
     },
     {
@@ -199,7 +199,7 @@
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 206,
+     "skill": 208,
      "max": 235
     },
     {
@@ -243,31 +243,31 @@
     {
      "name": "Booty Bay",
      "standing": "Friendly",
-     "progress": 1346,
+     "progress": 1446,
      "needed": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
-     "progress": 886,
+     "progress": 986,
      "needed": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
-     "progress": 1934,
+     "progress": 2134,
      "needed": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
-     "progress": 1989,
+     "progress": 2089,
      "needed": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
-     "progress": 1463,
+     "progress": 1563,
      "needed": 6000
     },
     {
@@ -287,12 +287,6 @@
      "standing": "Friendly",
      "progress": 261,
      "needed": 6000
-    },
-    {
-     "name": "Cenarion Circle",
-     "standing": "Neutral",
-     "progress": 0,
-     "needed": 3000
     },
     {
      "name": "Durotar Supply and Logistics",
@@ -317,28 +311,22 @@
      "standing": "Neutral",
      "progress": 1800,
      "needed": 3000
-    },
-    {
-     "name": "Shen'dralar",
-     "standing": "Neutral",
-     "progress": 0,
-     "needed": 3000
     }
    ],
    "stats": {
-    "Health": 2538,
-    "Mana or energy": 4462,
-    "Strength": 45,
-    "Agility": 41,
-    "Stamina": 155,
-    "Intellect": 204,
+    "Health": 2228,
+    "Mana or energy": 4341,
+    "Strength": 52,
+    "Agility": 49,
+    "Stamina": 154,
+    "Intellect": 197,
     "Spirit": 128,
-    "Armour": 579
+    "Armour": 858
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 74,
-    "Honour points": 104,
+    "Dishonourable kills": -1,
+    "Honour points": 115,
     "Renown": 0
    },
    "collected": {
@@ -354,7 +342,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-11-29T19:32:07Z",
+   "recorded_at": "2026-11-30T15:10:46Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -579,7 +567,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 14,
+    "Dishonourable kills": -12,
     "Honour points": 0,
     "Renown": 0
    },
@@ -1070,10 +1058,10 @@
    "race": "Windshaper Skyborne",
    "faction": "Horde",
    "level": 1,
-   "item_level": 0.1,
-   "recorded_at": "2026-11-05T18:35:54Z",
+   "item_level": 0.4,
+   "recorded_at": "2026-11-30T15:34:44Z",
    "recorded_on": "logout",
-   "build": "70790",
+   "build": "71139",
    "gear": [
     {
      "slot": "Shirt",
@@ -1082,16 +1070,22 @@
      "item_level": 1
     },
     {
+     "slot": "Chest",
+     "item": 1380,
+     "name": "Frayed Robe",
+     "item_level": 4
+    },
+    {
      "slot": "Legs",
-     "item": 271662,
-     "name": "Thendal Novice's Pants",
-     "item_level": 1
+     "item": 1366,
+     "name": "Ragged Leather Pants",
+     "item_level": 2
     },
     {
      "slot": "Feet",
-     "item": 271661,
-     "name": "Thendal Novice's Boots",
-     "item_level": 1
+     "item": 257281,
+     "name": "Fur-Lined Shoes",
+     "item_level": 5
     },
     {
      "slot": "Finger",
@@ -1100,9 +1094,21 @@
      "item_level": 1
     },
     {
+     "slot": "Back",
+     "item": 1372,
+     "name": "Ragged Cloak",
+     "item_level": 3
+    },
+    {
      "slot": "Main hand",
      "item": 280400,
      "name": "Worn Bludgeon",
+     "item_level": 2
+    },
+    {
+     "slot": "Off hand",
+     "item": 2210,
+     "name": "Battered Buckler",
      "item_level": 2
     }
    ],
@@ -1120,37 +1126,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 5
+     "max": 15
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 1,
-     "max": 5
+     "skill": 6,
+     "max": 15
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
-     "skill": 1,
-     "max": 5
+     "skill": 7,
+     "max": 15
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 5
+     "max": 15
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 5
+     "max": 15
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 5
+     "max": 15
     },
     {
      "name": "Cloth",
@@ -1217,29 +1223,29 @@
     {
      "name": "Windshapers",
      "standing": "Friendly",
-     "progress": 125,
+     "progress": 275,
      "needed": 6000
     }
    ],
    "stats": {
-    "Health": 57,
-    "Mana or energy": 75,
-    "Strength": 17,
-    "Agility": 23,
-    "Stamina": 21,
-    "Intellect": 20,
-    "Spirit": 25,
-    "Armour": 50
+    "Health": 91,
+    "Mana or energy": 118,
+    "Strength": 19,
+    "Agility": 24,
+    "Stamina": 23,
+    "Intellect": 22,
+    "Spirit": 27,
+    "Armour": 95
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -121,
+    "Dishonourable kills": -2,
     "Honour points": 0,
     "Renown": 0
    },
    "collected": {
-    "mounts": 2,
-    "pets": 4,
+    "mounts": 3,
+    "pets": 5,
     "titles": 0
    }
   }

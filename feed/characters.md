@@ -4,16 +4,16 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 9 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-11-29 20:53:26 UTC |
-| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-11-29 19:32:07 UTC |
+| Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 9 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-11-30 15:35:08 UTC |
+| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-11-30 15:10:46 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
-| Windshaper Skyborne Shaman | 1 | 0.1 | none | none | 2026-11-05 18:35:54 UTC |
+| Windshaper Skyborne Shaman | 1 | 0.4 | none | none | 2026-11-30 15:34:44 UTC |
 
 ## Orc Warlock
 
-Horde, level 47, item level 42.6; recorded 2026-11-29 20:53:26 UTC on logout, build 71139.
+Horde, level 47, item level 42.6; recorded 2026-11-30 15:35:08 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -47,11 +47,11 @@ Talents: Affliction 31, Demonology 9, Destruction 0. Loadout code: `CIdBa0K/6fjl
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
 | Daggers | Weapon Skills | 23 | 235 |
-| Defense | Weapon Skills | 227 | 235 |
+| Defense | Weapon Skills | 230 | 235 |
 | Staves | Weapon Skills | 4 | 235 |
 | Swords | Weapon Skills | 1 | 235 |
 | Unarmed | Weapon Skills | 13 | 235 |
-| Wands | Weapon Skills | 206 | 235 |
+| Wands | Weapon Skills | 208 | 235 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Language: Orcish | Languages | 300 | 300 |
 
@@ -61,26 +61,24 @@ Talents: Affliction 31, Demonology 9, Destruction 0. Loadout code: `CIdBa0K/6fjl
 | Orgrimmar | Honored | 4650/12000 |
 | Thunder Bluff | Honored | 458/12000 |
 | Undercity | Honored | 1270/12000 |
-| Booty Bay | Friendly | 1346/6000 |
-| Everlook | Friendly | 886/6000 |
-| Gadgetzan | Friendly | 1934/6000 |
-| Powderfuse | Friendly | 1989/6000 |
-| Ratchet | Friendly | 1463/6000 |
+| Booty Bay | Friendly | 1446/6000 |
+| Everlook | Friendly | 986/6000 |
+| Gadgetzan | Friendly | 2134/6000 |
+| Powderfuse | Friendly | 2089/6000 |
+| Ratchet | Friendly | 1563/6000 |
 | Argent Dawn | Neutral | 1250/3000 |
 | Bloodsail Buccaneers | Hated | 31875/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
-| Cenarion Circle | Neutral | 0/3000 |
 | Durotar Supply and Logistics | Neutral | 2250/3000 |
 | Earthen Ring | Neutral | 1800/3000 |
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
-| Shen'dralar | Neutral | 0/3000 |
 
-Stats: Health 2538, Mana or energy 4462, Strength 45, Agility 41, Stamina 155, Intellect 204, Spirit 128, Armour 579. PvP: Honourable kills 0, Dishonourable kills 74, Honour points 104, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 2228, Mana or energy 4341, Strength 52, Agility 49, Stamina 154, Intellect 197, Spirit 128, Armour 858. PvP: Honourable kills 0, Dishonourable kills -1, Honour points 115, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-11-29 19:32:07 UTC on logout, build 71139.
+Horde, level 12, item level 9; recorded 2026-11-30 15:10:46 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -126,7 +124,7 @@ Talents: Assassination 0, Combat 3, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 14, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -12, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
@@ -237,26 +235,29 @@ Stats: Health 68, Mana or energy 78, Strength 21, Agility 18, Stamina 23, Intell
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 1, item level 0.1; recorded 2026-11-05 18:35:54 UTC on logout, build 70790.
+Horde, level 1, item level 0.4; recorded 2026-11-30 15:34:44 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
 | Shirt | Thendal Novice's Shirt | 271663 | 1 |
-| Legs | Thendal Novice's Pants | 271662 | 1 |
-| Feet | Thendal Novice's Boots | 271661 | 1 |
+| Chest | Frayed Robe | 1380 | 4 |
+| Legs | Ragged Leather Pants | 1366 | 2 |
+| Feet | Fur-Lined Shoes | 257281 | 5 |
 | Finger | Ancient Heirloom | 264908 | 1 |
+| Back | Ragged Cloak | 1372 | 3 |
 | Main hand | Worn Bludgeon | 280400 | 2 |
+| Off hand | Battered Buckler | 2210 | 2 |
 
 Talents: Elemental Combat 0, Enhancement 0, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAAAAAA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Daggers | Weapon Skills | 1 | 5 |
-| Defense | Weapon Skills | 1 | 5 |
-| Maces | Weapon Skills | 1 | 5 |
-| Staves | Weapon Skills | 1 | 5 |
-| Two-Handed Maces | Weapon Skills | 1 | 5 |
-| Unarmed | Weapon Skills | 1 | 5 |
+| Daggers | Weapon Skills | 1 | 15 |
+| Defense | Weapon Skills | 6 | 15 |
+| Maces | Weapon Skills | 7 | 15 |
+| Staves | Weapon Skills | 1 | 15 |
+| Two-Handed Maces | Weapon Skills | 1 | 15 |
+| Unarmed | Weapon Skills | 1 | 15 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Leather | Armor Proficiencies | 1 | 1 |
 | Shield | Armor Proficiencies | 1 | 1 |
@@ -270,6 +271,6 @@ Talents: Elemental Combat 0, Enhancement 0, Restoration 0. Loadout code: `CEdBzT
 | Thunder Bluff | Friendly | 100/6000 |
 | Undercity | Neutral | 500/3000 |
 | Nightclaw Druids | Neutral | 0/3000 |
-| Windshapers | Friendly | 125/6000 |
+| Windshapers | Friendly | 275/6000 |
 
-Stats: Health 57, Mana or energy 75, Strength 17, Agility 23, Stamina 21, Intellect 20, Spirit 25, Armour 50. PvP: Honourable kills 0, Dishonourable kills -121, Honour points 0, Renown 0. Collected: mounts 2, pets 4, titles 0.
+Stats: Health 91, Mana or energy 118, Strength 19, Agility 24, Stamina 23, Intellect 22, Spirit 27, Armour 95. PvP: Honourable kills 0, Dishonourable kills -2, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
