@@ -8,14 +8,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Transmute: Earth to Water | 275 | 7080 | 1 | 4g 90s 98c | 3g 43s 0c | 1g 47s 98c | Auctionator |
 | Elixir of Shadow Power | 250 | 9264 | 1 | 1g 61s 99c | 70s 0c | 91s 99c | Auctionator |
 | Transmute: Elemental Fire | 300 | 7068 | 3 | 1g 63s 23c | 83s 98c | 79s 25c | Auctionator |
-| Elixir of Cunning | 275 | 250328 | 1 | 1g 34s 1c | 57s 0c | 77s 1c | Auctionator |
 | Elixir of Ferocity | 275 | 250350 | 1 | 1g 46s 44c | 70s 0c | 76s 44c | Auctionator |
 | Elixir of the Whale | 275 | 250348 | 1 | 1g 15s 0c | 47s 0c | 68s 0c | Auctionator |
 | Distilled Firewater | 250 | 246948 | 1 | 1g 40s 41c | 85s 80c | 54s 61c | Auctionator |
 | Elixir of the Grizzly | 300 | 250351 | 1 | 1g 27s 50c | 73s 19c | 54s 31c | Auctionator |
 | Ghost Dye | 245 | 9210 | 2 | 1g 29s 78c | 80s 0c | 49s 78c | Auctionator |
 | Mighty Rage Potion | 255 | 13442 | 1 | 1g 4s 40c | 55s 0c | 49s 40c | Auctionator |
-| Elixir of Nature Power | 285 | 250343 | 1 | 1g 10s 2c | 72s 72c | 37s 30c | Auctionator |
 | Alchemy Laboratory | 300 | 279990 | 1 | 3g 35s 97c | 3g 0s 70c | 35s 27c | Auctionator |
 | Major Mana Potion | 295 | 13444 | 1 | 88s 98c | 61s 68c | 27s 30c | Auctionator |
 | Elixir of Brute Force | 275 | 13453 | 1 | 1g 10s 0c | 90s 20c | 19s 80c | Auctionator |
@@ -40,8 +38,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Greater Spellblasting Potion | 185 | 250935 | 1 | 14s 0c | 10s 84c | 3s 16c | Auctionator |
 | Elixir of Lesser Spirit | 65 | 250345 | 1 | 7s 60c | 5s 0c | 2s 60c | Auctionator |
 | Cleric's Elixir | 145 | 250332 | 1 | 63s 91c | 61s 48c | 2s 43c | Auctionator |
-| Elixir of Minor Agility | 50 | 2457 | 1 | 12s 99c | 11s 0c | 1s 99c | Auctionator |
-| Elixir of Giant Growth | 90 | 6662 | 1 | 6s 75c | 4s 90c | 1s 85c | Auctionator |
 | Draught of Water Walking | 180 | 8827 | 1 | 11s 93c | 10s 10c | 1s 83c | Auctionator |
 | Minor Arcane Elixir | 1 | 247754 | 1 | 2s 42c | 60c | 1s 82c | Auctionator |
 | Elixir of Lesser Intellect | 95 | 250353 | 1 | 7s 37c | 5s 60c | 1s 77c | Auctionator |

@@ -8,29 +8,21 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mooncloth | 230 | 14342 | 1 | 68g 99s 99c | 1g 60s 0c | 67g 39s 99c | Auctionator |
 | Felcloth Bag | 0 | 21341 | 1 | 33g 99s 98c | 17g 91s 54c | 16g 8s 44c | Auctionator |
 | Cloak of Warding | 280 | 18413 | 1 | 65g 84s 95c | 56g 24s 88c | 9g 60s 7c | Auctionator |
-| Argent Boots | 255 | 19056 | 1 | 19g 97s 0c | 12g 70s 30c | 7g 26s 70c | Auctionator |
-| Mooncloth Reagent Bag | 255 | 254133 | 1 | 81g 0s 0c | 76g 17s 34c | 4g 82s 66c | Auctionator |
 | Cloudy Stormsewn Cowl | 175 | 277046 | 1 | 2g 94s 95c | 1g 0s 64c | 1g 94s 31c | Auctionator |
 | Loom | 300 | 279959 | 1 | 5g 29s 0c | 3g 85s 44c | 1g 43s 56c | Auctionator |
 | Earthenweave Boots | 225 | 254093 | 1 | 10g 30s 0c | 8g 95s 92c | 1g 34s 8c | Auctionator |
 | Big Bag of Enchantment | 255 | 22249 | 1 | 18g 98s 0c | 17g 71s 44c | 1g 26s 56c | Auctionator |
-| Azure Stormsewn Cuffs | 50 | 277035 | 1 | 97s 90c | 2s 37c | 95s 53c | Auctionator |
-| Ghostweave Vest | 225 | 14141 | 1 | 6g 69s 60c | 5g 74s 33c | 95s 27c | Auctionator |
 | Gilded Handwraps | 165 | 254021 | 1 | 6g 76s 97c | 5g 83s 72c | 93s 25c | Auctionator |
 | Cloudy Stormsewn Leggings | 60 | 277014 | 1 | 88s 1c | 3s 65c | 84s 36c | Auctionator |
 | Azure Stormsewn Leggings | 60 | 277038 | 1 | 72s 51c | 3s 65c | 68s 86c | Auctionator |
 | Shadoweave Robe | 195 | 10004 | 1 | 1g 70s 82c | 1g 5s 70c | 65s 12c | Auctionator |
 | Tuxedo Shirt | 200 | 10034 | 1 | 1g 90s 0c | 1g 27s 60c | 62s 40c | Auctionator |
 | Ghostweave Pants | 245 | 14144 | 1 | 5g 49s 99c | 4g 89s 44c | 60s 55c | Auctionator |
-| Azure Stormsewn Shoes | 55 | 277039 | 1 | 58s 91c | 3s 6c | 55s 85c | Auctionator |
 | Cloudy Stormsewn Shoes | 55 | 277015 | 1 | 57s 99c | 3s 6c | 54s 93c | Auctionator |
 | Cloudy Stormsewn Cuffs | 50 | 277011 | 1 | 53s 94c | 2s 37c | 51s 57c | Auctionator |
 | Silk Reagent Bag | 125 | 253973 | 1 | 4g 85s 0c | 4g 37s 76c | 47s 24c | Auctionator |
-| Invoker's Mantle | 150 | 215365 | 1 | 1g 0s 0c | 52s 92c | 47s 8c | Auctionator |
 | Shadoweave Mask | 200 | 10025 | 1 | 2g 10s 0c | 1g 63s 80c | 46s 20c | Auctionator |
 | Azure Stormsewn Cord | 50 | 277037 | 1 | 44s 0c | 2s 37c | 41s 63c | Auctionator |
-| Invoker's Cord | 150 | 215366 | 1 | 75s 0c | 34s 24c | 40s 76c | Auctionator |
-| Cloudy Stormsewn Cord | 50 | 277013 | 1 | 42s 87c | 2s 37c | 40s 50c | Auctionator |
 | Shadoweave Gloves | 205 | 10023 | 1 | 2g 39s 99c | 1g 99s 50c | 40s 49c | Auctionator |
 | Star Belt | 165 | 4329 | 1 | 1g 65s 95c | 1g 27s 95c | 38s 0c | Auctionator |
 | Crimson Silk Robe | 170 | 7063 | 1 | 3g 40s 0c | 3g 6s 8c | 33s 92c | Auctionator |
@@ -55,7 +47,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | White Bandit Mask | 180 | 10008 | 1 | 47s 0c | 42s 15c | 4s 85c | Auctionator |
 | Bolt of Runecloth | 210 | 14048 | 1 | 29s 98c | 25s 60c | 4s 38c | Auctionator |
 | Red Mageweave Bag | 210 | 10051 | 1 | 1g 54s 60c | 1g 50s 50c | 4s 10c | Auctionator |
-| Admiral's Hat | 200 | 10030 | 1 | 2g 89s 0c | 2g 85s 4c | 3s 96c | Auctionator |
 | Greater Adept's Robe | 90 | 6264 | 1 | 48s 75c | 45s 20c | 3s 55c | Auctionator |
 | Red Woolen Boots | 75 | 4313 | 1 | 40s 25c | 36s 86c | 3s 39c | Auctionator |
 | Cindercloth Robe | 205 | 10042 | 1 | 3g 20s 0c | 3g 17s 46c | 2s 54c | Auctionator |

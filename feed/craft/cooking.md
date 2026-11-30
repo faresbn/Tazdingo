@@ -17,18 +17,13 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mystery Stew | 175 | 12214 | 1 | 5s 89c | 4s 21c | 1s 68c | Auctionator |
 | Bear Bruscitti | 275 | 250070 | 1 | 11s 52c | 9s 84c | 1s 68c | Auctionator |
 | Crispy Lizard Tail | 100 | 5479 | 2 | 4s 0c | 2s 43c | 1s 57c | Auctionator |
-| Savory Turtle Stew | 275 | 250068 | 1 | 13s 77c | 12s 30c | 1s 47c | Auctionator |
 | Crocolisk Steak | 80 | 3662 | 1 | 2s 0c | 69c | 1s 31c | Auctionator |
-| Plain Ol' Paletusk | 185 | 274976 | 1 | 4s 65c | 3s 70c | 95c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 4s 30c | 3s 39c | 91c | Auctionator |
 | Journeyman Campfire | 90 | 279961 | 1 | 45s 79c | 45s 0c | 79c | Auctionator |
-| Lobster Stew | 275 | 13933 | 1 | 6s 85c | 6s 7c | 78c | Auctionator |
 | Slimy Smoothie | 100 | 249872 | 1 | 2s 50c | 1s 74c | 76c | Auctionator |
 | Jungle Stew | 175 | 12212 | 2 | 7s 84c | 7s 10c | 74c | Auctionator |
-| Bear Brisket | 175 | 250074 | 1 | 5s 18c | 4s 56c | 62c | Auctionator |
 | Crispy Bat Wing | 1 | 12224 | 1 | 1s 66c | 1s 8c | 58c | Auctionator |
 | Grilled Squid | 240 | 13928 | 1 | 4s 91c | 4s 37c | 54c | Auctionator |
-| Crocolisk Gumbo | 120 | 3664 | 1 | 2s 10c | 1s 59c | 51c | Auctionator |
 | Plated Armorfish | 225 | 286152 | 1 | 2s 83c | 2s 32c | 51c | Auctionator |
 | Basic Campfire | 1 | 279981 | 1 | 79c | 38c | 41c | Auctionator |
 | Raptor Rouladen | 225 | 250076 | 1 | 8s 83c | 8s 50c | 33c | Auctionator |

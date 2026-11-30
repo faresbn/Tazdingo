@@ -4,7 +4,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Lesser Eternal Wand | 245 | 249232 | 1 | 3g 0s 0c | 1g 79s 76c | 1g 20s 24c | Auctionator |
 | Dreambough Wand | 215 | 249234 | 1 | 2g 35s 98c | 1g 42s 88c | 93s 10c | Auctionator |
 | Twisted Nether Wand | 185 | 249144 | 1 | 1g 48s 95c | 1g 7s 16c | 41s 79c | Auctionator |
 | Arcane Salvager | 140 | 279985 | 1 | 69s 79c | 60s 25c | 9s 54c | Auctionator |
