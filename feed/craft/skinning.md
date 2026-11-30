@@ -4,6 +4,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Camp Chair | 0 | 279979 | 1 | 5s 0c | 4s 15c | 85c | Auctionator |
+| Camp Chair | 0 | 279979 | 1 | 4s 93c | 4s 21c | 72c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
