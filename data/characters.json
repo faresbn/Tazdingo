@@ -342,7 +342,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-01T10:59:26Z",
+   "recorded_at": "2026-12-01T15:43:10Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -567,7 +567,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -32,
+    "Dishonourable kills": 30,
     "Honour points": 0,
     "Renown": 0
    },
@@ -583,8 +583,8 @@
    "race": "Windshaper Skyborne",
    "faction": "Horde",
    "level": 9,
-   "item_level": 6.2,
-   "recorded_at": "2026-12-01T10:57:27Z",
+   "item_level": 7.5,
+   "recorded_at": "2026-12-01T14:34:36Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -614,9 +614,9 @@
     },
     {
      "slot": "Feet",
-     "item": 1367,
-     "name": "Ragged Leather Boots",
-     "item_level": 3
+     "item": 2309,
+     "name": "Embossed Leather Boots",
+     "item_level": 15
     },
     {
      "slot": "Wrist",
@@ -644,38 +644,44 @@
     },
     {
      "slot": "Main hand",
-     "item": 4564,
-     "name": "Spiked Club of the Gorilla",
-     "item_level": 13
+     "item": 6214,
+     "name": "Heavy Copper Maul",
+     "item_level": 16
+    },
+    {
+     "slot": "Ranged",
+     "item": 263412,
+     "name": "Totem of Charged Flames",
+     "item_level": 10
     }
    ],
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 2,
+     "Enhancement": 5,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAAuAAAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAAGAAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 50,
+     "skill": 78,
      "max": 150
     },
     {
      "name": "Skinning",
-     "skill": 75,
+     "skill": 91,
      "max": 150
     },
     {
      "name": "Cooking",
-     "skill": 13,
+     "skill": 30,
      "max": 75
     },
     {
      "name": "First Aid",
-     "skill": 20,
+     "skill": 32,
      "max": 75
     },
     {
@@ -689,37 +695,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 45
+     "max": 60
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 38,
-     "max": 45
+     "skill": 53,
+     "max": 60
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 45
+     "max": 60
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 45
+     "max": 60
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
-     "skill": 38,
-     "max": 45
+     "skill": 54,
+     "max": 60
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 45
+     "max": 60
     },
     {
      "name": "Cloth",
@@ -786,23 +792,23 @@
     {
      "name": "Windshapers",
      "standing": "Friendly",
-     "progress": 1195,
+     "progress": 2015,
      "needed": 6000
     }
    ],
    "stats": {
-    "Health": 213,
-    "Mana or energy": 331,
-    "Strength": 29,
-    "Agility": 28,
-    "Stamina": 30,
-    "Intellect": 30,
-    "Spirit": 34,
+    "Health": 314,
+    "Mana or energy": 391,
+    "Strength": 34,
+    "Agility": 29,
+    "Stamina": 38,
+    "Intellect": 31,
+    "Spirit": 37,
     "Armour": 341
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -8,
+    "Dishonourable kills": -11,
     "Honour points": 0,
     "Renown": 0
    },

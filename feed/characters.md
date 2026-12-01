@@ -5,8 +5,8 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
 | Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 9 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-01 08:17:14 UTC |
-| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-01 10:59:26 UTC |
-| Windshaper Skyborne Shaman | 9 | 6.2 | Enhancement 2 | Mining 50/150, Skinning 75/150, Cooking 13/75, First Aid 20/75, Fishing 1/75 | 2026-12-01 10:57:27 UTC |
+| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-01 15:43:10 UTC |
+| Windshaper Skyborne Shaman | 9 | 7.5 | Enhancement 5 | Mining 78/150, Skinning 91/150, Cooking 30/75, First Aid 32/75, Fishing 1/75 | 2026-12-01 14:34:36 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -78,7 +78,7 @@ Stats: Health 2228, Mana or energy 4341, Strength 52, Agility 49, Stamina 154, I
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-01 10:59:26 UTC on logout, build 71139.
+Horde, level 12, item level 9; recorded 2026-12-01 15:43:10 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -124,11 +124,11 @@ Talents: Assassination 0, Combat 3, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -32, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 30, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 9, item level 6.2; recorded 2026-12-01 10:57:27 UTC on logout, build 71139.
+Horde, level 9, item level 7.5; recorded 2026-12-01 14:34:36 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -136,28 +136,29 @@ Horde, level 9, item level 6.2; recorded 2026-12-01 10:57:27 UTC on logout, buil
 | Chest | White Leather Jerkin | 2311 | 13 |
 | Waist | Handstitched Leather Belt | 4237 | 10 |
 | Legs | Nomad Trousers of the Owl | 9756 | 14 |
-| Feet | Ragged Leather Boots | 1367 | 3 |
+| Feet | Embossed Leather Boots | 2309 | 15 |
 | Wrist | Light Leather Bracers | 7281 | 14 |
 | Hands | Embossed Leather Gloves | 4239 | 13 |
 | Finger | Ancient Heirloom | 264908 | 1 |
 | Back | Hunter's Simple Cloak | 257943 | 8 |
-| Main hand | Spiked Club of the Gorilla | 4564 | 13 |
+| Main hand | Heavy Copper Maul | 6214 | 16 |
+| Ranged | Totem of Charged Flames | 263412 | 10 |
 
-Talents: Elemental Combat 0, Enhancement 2, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAAuAAAAA`.
+Talents: Elemental Combat 0, Enhancement 5, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAAGAAAA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Mining | Profession | 50 | 150 |
-| Skinning | Profession | 75 | 150 |
-| Cooking | Profession | 13 | 75 |
-| First Aid | Profession | 20 | 75 |
+| Mining | Profession | 78 | 150 |
+| Skinning | Profession | 91 | 150 |
+| Cooking | Profession | 30 | 75 |
+| First Aid | Profession | 32 | 75 |
 | Fishing | Profession | 1 | 75 |
-| Daggers | Weapon Skills | 1 | 45 |
-| Defense | Weapon Skills | 38 | 45 |
-| Maces | Weapon Skills | 16 | 45 |
-| Staves | Weapon Skills | 1 | 45 |
-| Two-Handed Maces | Weapon Skills | 38 | 45 |
-| Unarmed | Weapon Skills | 1 | 45 |
+| Daggers | Weapon Skills | 1 | 60 |
+| Defense | Weapon Skills | 53 | 60 |
+| Maces | Weapon Skills | 16 | 60 |
+| Staves | Weapon Skills | 1 | 60 |
+| Two-Handed Maces | Weapon Skills | 54 | 60 |
+| Unarmed | Weapon Skills | 1 | 60 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Leather | Armor Proficiencies | 1 | 1 |
 | Shield | Armor Proficiencies | 1 | 1 |
@@ -171,9 +172,9 @@ Talents: Elemental Combat 0, Enhancement 2, Restoration 0. Loadout code: `CEdBzT
 | Thunder Bluff | Friendly | 100/6000 |
 | Undercity | Neutral | 500/3000 |
 | Nightclaw Druids | Neutral | 0/3000 |
-| Windshapers | Friendly | 1195/6000 |
+| Windshapers | Friendly | 2015/6000 |
 
-Stats: Health 213, Mana or energy 331, Strength 29, Agility 28, Stamina 30, Intellect 30, Spirit 34, Armour 341. PvP: Honourable kills 0, Dishonourable kills -8, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 314, Mana or energy 391, Strength 34, Agility 29, Stamina 38, Intellect 31, Spirit 37, Armour 341. PvP: Honourable kills 0, Dishonourable kills -11, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
