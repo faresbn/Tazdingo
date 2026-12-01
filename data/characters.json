@@ -12,7 +12,7 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-11-30T15:35:08Z",
+   "recorded_at": "2026-12-01T08:17:14Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -325,7 +325,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -1,
+    "Dishonourable kills": -20,
     "Honour points": 115,
     "Renown": 0
    },
@@ -342,7 +342,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-11-30T15:10:46Z",
+   "recorded_at": "2026-12-01T10:59:26Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -567,7 +567,242 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -12,
+    "Dishonourable kills": -32,
+    "Honour points": 0,
+    "Renown": 0
+   },
+   "collected": {
+    "mounts": 3,
+    "pets": 5,
+    "titles": 0
+   }
+  },
+  {
+   "label": "Windshaper Skyborne Shaman",
+   "class": "Shaman",
+   "race": "Windshaper Skyborne",
+   "faction": "Horde",
+   "level": 9,
+   "item_level": 6.2,
+   "recorded_at": "2026-12-01T10:57:27Z",
+   "recorded_on": "logout",
+   "build": "71139",
+   "gear": [
+    {
+     "slot": "Shirt",
+     "item": 271663,
+     "name": "Thendal Novice's Shirt",
+     "item_level": 1
+    },
+    {
+     "slot": "Chest",
+     "item": 2311,
+     "name": "White Leather Jerkin",
+     "item_level": 13
+    },
+    {
+     "slot": "Waist",
+     "item": 4237,
+     "name": "Handstitched Leather Belt",
+     "item_level": 10
+    },
+    {
+     "slot": "Legs",
+     "item": 9756,
+     "name": "Nomad Trousers of the Owl",
+     "item_level": 14
+    },
+    {
+     "slot": "Feet",
+     "item": 1367,
+     "name": "Ragged Leather Boots",
+     "item_level": 3
+    },
+    {
+     "slot": "Wrist",
+     "item": 7281,
+     "name": "Light Leather Bracers",
+     "item_level": 14
+    },
+    {
+     "slot": "Hands",
+     "item": 4239,
+     "name": "Embossed Leather Gloves",
+     "item_level": 13
+    },
+    {
+     "slot": "Finger",
+     "item": 264908,
+     "name": "Ancient Heirloom",
+     "item_level": 1
+    },
+    {
+     "slot": "Back",
+     "item": 257943,
+     "name": "Hunter's Simple Cloak",
+     "item_level": 8
+    },
+    {
+     "slot": "Main hand",
+     "item": 4564,
+     "name": "Spiked Club of the Gorilla",
+     "item_level": 13
+    }
+   ],
+   "talents": {
+    "points": {
+     "Elemental Combat": 0,
+     "Enhancement": 2,
+     "Restoration": 0
+    },
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAAuAAAAA"
+   },
+   "professions": [
+    {
+     "name": "Mining",
+     "skill": 50,
+     "max": 150
+    },
+    {
+     "name": "Skinning",
+     "skill": 75,
+     "max": 150
+    },
+    {
+     "name": "Cooking",
+     "skill": 13,
+     "max": 75
+    },
+    {
+     "name": "First Aid",
+     "skill": 20,
+     "max": 75
+    },
+    {
+     "name": "Fishing",
+     "skill": 1,
+     "max": 75
+    }
+   ],
+   "skills": [
+    {
+     "name": "Daggers",
+     "category": "Weapon Skills",
+     "skill": 1,
+     "max": 45
+    },
+    {
+     "name": "Defense",
+     "category": "Weapon Skills",
+     "skill": 38,
+     "max": 45
+    },
+    {
+     "name": "Maces",
+     "category": "Weapon Skills",
+     "skill": 16,
+     "max": 45
+    },
+    {
+     "name": "Staves",
+     "category": "Weapon Skills",
+     "skill": 1,
+     "max": 45
+    },
+    {
+     "name": "Two-Handed Maces",
+     "category": "Weapon Skills",
+     "skill": 38,
+     "max": 45
+    },
+    {
+     "name": "Unarmed",
+     "category": "Weapon Skills",
+     "skill": 1,
+     "max": 45
+    },
+    {
+     "name": "Cloth",
+     "category": "Armor Proficiencies",
+     "skill": 1,
+     "max": 1
+    },
+    {
+     "name": "Leather",
+     "category": "Armor Proficiencies",
+     "skill": 1,
+     "max": 1
+    },
+    {
+     "name": "Shield",
+     "category": "Armor Proficiencies",
+     "skill": 1,
+     "max": 1
+    },
+    {
+     "name": "Language: Darnassian",
+     "category": "Languages",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Language: Orcish",
+     "category": "Languages",
+     "skill": 300,
+     "max": 300
+    }
+   ],
+   "reputations": [
+    {
+     "name": "Darkspear Trolls",
+     "standing": "Neutral",
+     "progress": 2000,
+     "needed": 3000
+    },
+    {
+     "name": "Orgrimmar",
+     "standing": "Neutral",
+     "progress": 2000,
+     "needed": 3000
+    },
+    {
+     "name": "Thunder Bluff",
+     "standing": "Friendly",
+     "progress": 100,
+     "needed": 6000
+    },
+    {
+     "name": "Undercity",
+     "standing": "Neutral",
+     "progress": 500,
+     "needed": 3000
+    },
+    {
+     "name": "Nightclaw Druids",
+     "standing": "Neutral",
+     "progress": 0,
+     "needed": 3000
+    },
+    {
+     "name": "Windshapers",
+     "standing": "Friendly",
+     "progress": 1195,
+     "needed": 6000
+    }
+   ],
+   "stats": {
+    "Health": 213,
+    "Mana or energy": 331,
+    "Strength": 29,
+    "Agility": 28,
+    "Stamina": 30,
+    "Intellect": 30,
+    "Spirit": 34,
+    "Armour": 341
+   },
+   "pvp": {
+    "Honourable kills": 0,
+    "Dishonourable kills": -8,
     "Honour points": 0,
     "Renown": 0
    },
@@ -1049,203 +1284,6 @@
    "collected": {
     "mounts": 2,
     "pets": 4,
-    "titles": 0
-   }
-  },
-  {
-   "label": "Windshaper Skyborne Shaman",
-   "class": "Shaman",
-   "race": "Windshaper Skyborne",
-   "faction": "Horde",
-   "level": 1,
-   "item_level": 0.4,
-   "recorded_at": "2026-11-30T15:34:44Z",
-   "recorded_on": "logout",
-   "build": "71139",
-   "gear": [
-    {
-     "slot": "Shirt",
-     "item": 271663,
-     "name": "Thendal Novice's Shirt",
-     "item_level": 1
-    },
-    {
-     "slot": "Chest",
-     "item": 1380,
-     "name": "Frayed Robe",
-     "item_level": 4
-    },
-    {
-     "slot": "Legs",
-     "item": 1366,
-     "name": "Ragged Leather Pants",
-     "item_level": 2
-    },
-    {
-     "slot": "Feet",
-     "item": 257281,
-     "name": "Fur-Lined Shoes",
-     "item_level": 5
-    },
-    {
-     "slot": "Finger",
-     "item": 264908,
-     "name": "Ancient Heirloom",
-     "item_level": 1
-    },
-    {
-     "slot": "Back",
-     "item": 1372,
-     "name": "Ragged Cloak",
-     "item_level": 3
-    },
-    {
-     "slot": "Main hand",
-     "item": 280400,
-     "name": "Worn Bludgeon",
-     "item_level": 2
-    },
-    {
-     "slot": "Off hand",
-     "item": 2210,
-     "name": "Battered Buckler",
-     "item_level": 2
-    }
-   ],
-   "talents": {
-    "points": {
-     "Elemental Combat": 0,
-     "Enhancement": 0,
-     "Restoration": 0
-    },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAAAAAA"
-   },
-   "professions": [],
-   "skills": [
-    {
-     "name": "Daggers",
-     "category": "Weapon Skills",
-     "skill": 1,
-     "max": 15
-    },
-    {
-     "name": "Defense",
-     "category": "Weapon Skills",
-     "skill": 6,
-     "max": 15
-    },
-    {
-     "name": "Maces",
-     "category": "Weapon Skills",
-     "skill": 7,
-     "max": 15
-    },
-    {
-     "name": "Staves",
-     "category": "Weapon Skills",
-     "skill": 1,
-     "max": 15
-    },
-    {
-     "name": "Two-Handed Maces",
-     "category": "Weapon Skills",
-     "skill": 1,
-     "max": 15
-    },
-    {
-     "name": "Unarmed",
-     "category": "Weapon Skills",
-     "skill": 1,
-     "max": 15
-    },
-    {
-     "name": "Cloth",
-     "category": "Armor Proficiencies",
-     "skill": 1,
-     "max": 1
-    },
-    {
-     "name": "Leather",
-     "category": "Armor Proficiencies",
-     "skill": 1,
-     "max": 1
-    },
-    {
-     "name": "Shield",
-     "category": "Armor Proficiencies",
-     "skill": 1,
-     "max": 1
-    },
-    {
-     "name": "Language: Darnassian",
-     "category": "Languages",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "name": "Language: Orcish",
-     "category": "Languages",
-     "skill": 300,
-     "max": 300
-    }
-   ],
-   "reputations": [
-    {
-     "name": "Darkspear Trolls",
-     "standing": "Neutral",
-     "progress": 2000,
-     "needed": 3000
-    },
-    {
-     "name": "Orgrimmar",
-     "standing": "Neutral",
-     "progress": 2000,
-     "needed": 3000
-    },
-    {
-     "name": "Thunder Bluff",
-     "standing": "Friendly",
-     "progress": 100,
-     "needed": 6000
-    },
-    {
-     "name": "Undercity",
-     "standing": "Neutral",
-     "progress": 500,
-     "needed": 3000
-    },
-    {
-     "name": "Nightclaw Druids",
-     "standing": "Neutral",
-     "progress": 0,
-     "needed": 3000
-    },
-    {
-     "name": "Windshapers",
-     "standing": "Friendly",
-     "progress": 275,
-     "needed": 6000
-    }
-   ],
-   "stats": {
-    "Health": 91,
-    "Mana or energy": 118,
-    "Strength": 19,
-    "Agility": 24,
-    "Stamina": 23,
-    "Intellect": 22,
-    "Spirit": 27,
-    "Armour": 95
-   },
-   "pvp": {
-    "Honourable kills": 0,
-    "Dishonourable kills": -2,
-    "Honour points": 0,
-    "Renown": 0
-   },
-   "collected": {
-    "mounts": 3,
-    "pets": 5,
     "titles": 0
    }
   }
