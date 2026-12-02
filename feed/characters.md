@@ -4,16 +4,16 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 9 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-01 08:17:14 UTC |
-| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-01 15:43:10 UTC |
-| Windshaper Skyborne Shaman | 12 | 8.8 | Enhancement 9 | Mining 84/150, Skinning 94/150, Cooking 30/75, First Aid 73/150, Fishing 1/75 | 2026-12-01 20:05:33 UTC |
+| Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 9 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-02 03:45:46 UTC |
+| Windshaper Skyborne Shaman | 16 | 8.8 | Enhancement 10 | Mining 84/150, Skinning 94/150, Cooking 30/75, First Aid 73/150, Fishing 1/75 | 2026-12-02 03:58:02 UTC |
+| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-02 03:44:36 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
 
 ## Orc Warlock
 
-Horde, level 47, item level 42.6; recorded 2026-12-01 08:17:14 UTC on logout, build 71139.
+Horde, level 47, item level 42.6; recorded 2026-12-02 03:45:46 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -74,61 +74,11 @@ Talents: Affliction 31, Demonology 9, Destruction 0. Loadout code: `CIdBa0K/6fjl
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
 
-Stats: Health 2228, Mana or energy 4341, Strength 52, Agility 49, Stamina 154, Intellect 197, Spirit 128, Armour 858. PvP: Honourable kills 0, Dishonourable kills -20, Honour points 115, Renown 0. Collected: mounts 3, pets 5, titles 0.
-
-## Troll Rogue
-
-Horde, level 12, item level 9; recorded 2026-12-01 15:43:10 UTC on logout, build 71139.
-
-| Slot | Item | Item ID | Item level |
-|---|---|---|---|
-| Chest | Fine Leather Tunic | 4243 | 17 |
-| Waist | Fine Leather Belt | 4246 | 16 |
-| Legs | Hunting Pants | 2974 | 16 |
-| Feet | Bard's Boots of Stamina | 6557 | 16 |
-| Wrist | Puk's Friendship Bracelet | 281271 | 10 |
-| Hands | Lupine Handwraps of Stamina | 15016 | 16 |
-| Finger | Depleted Ritual Band | 281268 | 9 |
-| Back | Buckskin Cape | 1355 | 17 |
-| Main hand | Blade of Cunning | 7298 | 13 |
-| Off hand | Curved Dagger of the Monkey | 2632 | 14 |
-| Ranged | Crude Throwing Axe | 3111 | 3 |
-
-Talents: Assassination 0, Combat 3, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLTSibWa4K4+AAAAAwAAAAA`.
-
-| Skill | Kind | Skill level | Max |
-|---|---|---|---|
-| Alchemy | Profession | 63 | 150 |
-| Herbalism | Profession | 75 | 75 |
-| Cooking | Profession | 10 | 75 |
-| First Aid | Profession | 64 | 150 |
-| Axes | Weapon Skills | 1 | 60 |
-| Daggers | Weapon Skills | 54 | 60 |
-| Defense | Weapon Skills | 52 | 60 |
-| Thrown | Weapon Skills | 45 | 60 |
-| Unarmed | Weapon Skills | 1 | 60 |
-| Cloth | Armor Proficiencies | 1 | 1 |
-| Leather | Armor Proficiencies | 1 | 1 |
-| Language: Orcish | Languages | 300 | 300 |
-| Language: Troll | Languages | 300 | 300 |
-
-| Reputation | Standing | Progress |
-|---|---|---|
-| Darkspear Trolls | Friendly | 4485/6000 |
-| Orgrimmar | Friendly | 3910/6000 |
-| Thunder Bluff | Friendly | 150/6000 |
-| Undercity | Neutral | 550/3000 |
-| Booty Bay | Neutral | 525/3000 |
-| Everlook | Neutral | 525/3000 |
-| Gadgetzan | Neutral | 525/3000 |
-| Powderfuse | Neutral | 525/3000 |
-| Ratchet | Neutral | 650/3000 |
-
-Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 30, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 2898, Mana or energy 4341, Strength 52, Agility 49, Stamina 154, Intellect 197, Spirit 128, Armour 858. PvP: Honourable kills 0, Dishonourable kills 88, Honour points 115, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 12, item level 8.8; recorded 2026-12-01 20:05:33 UTC on logout, build 71139.
+Horde, level 16, item level 8.8; recorded 2026-12-02 03:58:02 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -144,7 +94,7 @@ Horde, level 12, item level 8.8; recorded 2026-12-01 20:05:33 UTC on logout, bui
 | Main hand | Axe of Orgrimmar | 15424 | 18 |
 | Ranged | Totem of Charged Flames | 263412 | 10 |
 
-Talents: Elemental Combat 0, Enhancement 9, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAgHwYAAAA`.
+Talents: Elemental Combat 0, Enhancement 10, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAgLwYAAAA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
@@ -178,7 +128,57 @@ Talents: Elemental Combat 0, Enhancement 9, Restoration 0. Loadout code: `CEdBzT
 | Nightclaw Druids | Neutral | 0/3000 |
 | Windshapers | Friendly | 2835/6000 |
 
-Stats: Health 722, Mana or energy 510, Strength 40, Agility 36, Stamina 46, Intellect 34, Spirit 49, Armour 380. PvP: Honourable kills 0, Dishonourable kills 35, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 852, Mana or energy 510, Strength 40, Agility 36, Stamina 46, Intellect 34, Spirit 49, Armour 380. PvP: Honourable kills 0, Dishonourable kills 64, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+
+## Troll Rogue
+
+Horde, level 12, item level 9; recorded 2026-12-02 03:44:36 UTC on logout, build 71139.
+
+| Slot | Item | Item ID | Item level |
+|---|---|---|---|
+| Chest | Fine Leather Tunic | 4243 | 17 |
+| Waist | Fine Leather Belt | 4246 | 16 |
+| Legs | Hunting Pants | 2974 | 16 |
+| Feet | Bard's Boots of Stamina | 6557 | 16 |
+| Wrist | Puk's Friendship Bracelet | 281271 | 10 |
+| Hands | Lupine Handwraps of Stamina | 15016 | 16 |
+| Finger | Depleted Ritual Band | 281268 | 9 |
+| Back | Buckskin Cape | 1355 | 17 |
+| Main hand | Blade of Cunning | 7298 | 13 |
+| Off hand | Curved Dagger of the Monkey | 2632 | 14 |
+| Ranged | Crude Throwing Axe | 3111 | 3 |
+
+Talents: Assassination 0, Combat 3, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLTSibWa4K4+AAAAAwAAAAA`.
+
+| Skill | Kind | Skill level | Max |
+|---|---|---|---|
+| Alchemy | Profession | 150 | 150 |
+| Herbalism | Profession | 75 | 75 |
+| Cooking | Profession | 10 | 75 |
+| First Aid | Profession | 64 | 150 |
+| Axes | Weapon Skills | 1 | 60 |
+| Daggers | Weapon Skills | 54 | 60 |
+| Defense | Weapon Skills | 52 | 60 |
+| Thrown | Weapon Skills | 45 | 60 |
+| Unarmed | Weapon Skills | 1 | 60 |
+| Cloth | Armor Proficiencies | 1 | 1 |
+| Leather | Armor Proficiencies | 1 | 1 |
+| Language: Orcish | Languages | 300 | 300 |
+| Language: Troll | Languages | 300 | 300 |
+
+| Reputation | Standing | Progress |
+|---|---|---|
+| Darkspear Trolls | Friendly | 4485/6000 |
+| Orgrimmar | Friendly | 3910/6000 |
+| Thunder Bluff | Friendly | 150/6000 |
+| Undercity | Neutral | 550/3000 |
+| Booty Bay | Neutral | 525/3000 |
+| Everlook | Neutral | 525/3000 |
+| Gadgetzan | Neutral | 525/3000 |
+| Powderfuse | Neutral | 525/3000 |
+| Ratchet | Neutral | 650/3000 |
+
+Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 56, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 

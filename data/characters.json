@@ -12,7 +12,7 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-12-01T08:17:14Z",
+   "recorded_at": "2026-12-02T03:45:46Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -314,7 +314,7 @@
     }
    ],
    "stats": {
-    "Health": 2228,
+    "Health": 2898,
     "Mana or energy": 4341,
     "Strength": 52,
     "Agility": 49,
@@ -325,250 +325,8 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -20,
+    "Dishonourable kills": 88,
     "Honour points": 115,
-    "Renown": 0
-   },
-   "collected": {
-    "mounts": 3,
-    "pets": 5,
-    "titles": 0
-   }
-  },
-  {
-   "label": "Troll Rogue",
-   "class": "Rogue",
-   "race": "Troll",
-   "faction": "Horde",
-   "level": 12,
-   "item_level": 9,
-   "recorded_at": "2026-12-01T15:43:10Z",
-   "recorded_on": "logout",
-   "build": "71139",
-   "gear": [
-    {
-     "slot": "Chest",
-     "item": 4243,
-     "name": "Fine Leather Tunic",
-     "item_level": 17
-    },
-    {
-     "slot": "Waist",
-     "item": 4246,
-     "name": "Fine Leather Belt",
-     "item_level": 16
-    },
-    {
-     "slot": "Legs",
-     "item": 2974,
-     "name": "Hunting Pants",
-     "item_level": 16
-    },
-    {
-     "slot": "Feet",
-     "item": 6557,
-     "name": "Bard's Boots of Stamina",
-     "item_level": 16
-    },
-    {
-     "slot": "Wrist",
-     "item": 281271,
-     "name": "Puk's Friendship Bracelet",
-     "item_level": 10
-    },
-    {
-     "slot": "Hands",
-     "item": 15016,
-     "name": "Lupine Handwraps of Stamina",
-     "item_level": 16
-    },
-    {
-     "slot": "Finger",
-     "item": 281268,
-     "name": "Depleted Ritual Band",
-     "item_level": 9
-    },
-    {
-     "slot": "Back",
-     "item": 1355,
-     "name": "Buckskin Cape",
-     "item_level": 17
-    },
-    {
-     "slot": "Main hand",
-     "item": 7298,
-     "name": "Blade of Cunning",
-     "item_level": 13
-    },
-    {
-     "slot": "Off hand",
-     "item": 2632,
-     "name": "Curved Dagger of the Monkey",
-     "item_level": 14
-    },
-    {
-     "slot": "Ranged",
-     "item": 3111,
-     "name": "Crude Throwing Axe",
-     "item_level": 3
-    }
-   ],
-   "talents": {
-    "points": {
-     "Assassination": 0,
-     "Combat": 3,
-     "Subtlety": 0
-    },
-    "loadout": "CAdBfBw6kaEYM3VLTSibWa4K4+AAAAAwAAAAA"
-   },
-   "professions": [
-    {
-     "name": "Alchemy",
-     "skill": 63,
-     "max": 150
-    },
-    {
-     "name": "Herbalism",
-     "skill": 75,
-     "max": 75
-    },
-    {
-     "name": "Cooking",
-     "skill": 10,
-     "max": 75
-    },
-    {
-     "name": "First Aid",
-     "skill": 64,
-     "max": 150
-    }
-   ],
-   "skills": [
-    {
-     "name": "Axes",
-     "category": "Weapon Skills",
-     "skill": 1,
-     "max": 60
-    },
-    {
-     "name": "Daggers",
-     "category": "Weapon Skills",
-     "skill": 54,
-     "max": 60
-    },
-    {
-     "name": "Defense",
-     "category": "Weapon Skills",
-     "skill": 52,
-     "max": 60
-    },
-    {
-     "name": "Thrown",
-     "category": "Weapon Skills",
-     "skill": 45,
-     "max": 60
-    },
-    {
-     "name": "Unarmed",
-     "category": "Weapon Skills",
-     "skill": 1,
-     "max": 60
-    },
-    {
-     "name": "Cloth",
-     "category": "Armor Proficiencies",
-     "skill": 1,
-     "max": 1
-    },
-    {
-     "name": "Leather",
-     "category": "Armor Proficiencies",
-     "skill": 1,
-     "max": 1
-    },
-    {
-     "name": "Language: Orcish",
-     "category": "Languages",
-     "skill": 300,
-     "max": 300
-    },
-    {
-     "name": "Language: Troll",
-     "category": "Languages",
-     "skill": 300,
-     "max": 300
-    }
-   ],
-   "reputations": [
-    {
-     "name": "Darkspear Trolls",
-     "standing": "Friendly",
-     "progress": 4485,
-     "needed": 6000
-    },
-    {
-     "name": "Orgrimmar",
-     "standing": "Friendly",
-     "progress": 3910,
-     "needed": 6000
-    },
-    {
-     "name": "Thunder Bluff",
-     "standing": "Friendly",
-     "progress": 150,
-     "needed": 6000
-    },
-    {
-     "name": "Undercity",
-     "standing": "Neutral",
-     "progress": 550,
-     "needed": 3000
-    },
-    {
-     "name": "Booty Bay",
-     "standing": "Neutral",
-     "progress": 525,
-     "needed": 3000
-    },
-    {
-     "name": "Everlook",
-     "standing": "Neutral",
-     "progress": 525,
-     "needed": 3000
-    },
-    {
-     "name": "Gadgetzan",
-     "standing": "Neutral",
-     "progress": 525,
-     "needed": 3000
-    },
-    {
-     "name": "Powderfuse",
-     "standing": "Neutral",
-     "progress": 525,
-     "needed": 3000
-    },
-    {
-     "name": "Ratchet",
-     "standing": "Neutral",
-     "progress": 650,
-     "needed": 3000
-    }
-   ],
-   "stats": {
-    "Health": 692,
-    "Mana or energy": 100,
-    "Strength": 30,
-    "Agility": 55,
-    "Stamina": 43,
-    "Intellect": 18,
-    "Spirit": 27,
-    "Armour": 418
-   },
-   "pvp": {
-    "Honourable kills": 0,
-    "Dishonourable kills": 30,
-    "Honour points": 0,
     "Renown": 0
    },
    "collected": {
@@ -582,9 +340,9 @@
    "class": "Shaman",
    "race": "Windshaper Skyborne",
    "faction": "Horde",
-   "level": 12,
+   "level": 16,
    "item_level": 8.8,
-   "recorded_at": "2026-12-01T20:05:33Z",
+   "recorded_at": "2026-12-02T03:58:02Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -658,10 +416,10 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 9,
+     "Enhancement": 10,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAgHwYAAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAgLwYAAAA"
    },
    "professions": [
     {
@@ -821,7 +579,7 @@
     }
    ],
    "stats": {
-    "Health": 722,
+    "Health": 852,
     "Mana or energy": 510,
     "Strength": 40,
     "Agility": 36,
@@ -832,7 +590,249 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 35,
+    "Dishonourable kills": 64,
+    "Honour points": 0,
+    "Renown": 0
+   },
+   "collected": {
+    "mounts": 3,
+    "pets": 5,
+    "titles": 0
+   }
+  },
+  {
+   "label": "Troll Rogue",
+   "class": "Rogue",
+   "race": "Troll",
+   "faction": "Horde",
+   "level": 12,
+   "item_level": 9,
+   "recorded_at": "2026-12-02T03:44:36Z",
+   "recorded_on": "logout",
+   "build": "71139",
+   "gear": [
+    {
+     "slot": "Chest",
+     "item": 4243,
+     "name": "Fine Leather Tunic",
+     "item_level": 17
+    },
+    {
+     "slot": "Waist",
+     "item": 4246,
+     "name": "Fine Leather Belt",
+     "item_level": 16
+    },
+    {
+     "slot": "Legs",
+     "item": 2974,
+     "name": "Hunting Pants",
+     "item_level": 16
+    },
+    {
+     "slot": "Feet",
+     "item": 6557,
+     "name": "Bard's Boots of Stamina",
+     "item_level": 16
+    },
+    {
+     "slot": "Wrist",
+     "item": 281271,
+     "name": "Puk's Friendship Bracelet",
+     "item_level": 10
+    },
+    {
+     "slot": "Hands",
+     "item": 15016,
+     "name": "Lupine Handwraps of Stamina",
+     "item_level": 16
+    },
+    {
+     "slot": "Finger",
+     "item": 281268,
+     "name": "Depleted Ritual Band",
+     "item_level": 9
+    },
+    {
+     "slot": "Back",
+     "item": 1355,
+     "name": "Buckskin Cape",
+     "item_level": 17
+    },
+    {
+     "slot": "Main hand",
+     "item": 7298,
+     "name": "Blade of Cunning",
+     "item_level": 13
+    },
+    {
+     "slot": "Off hand",
+     "item": 2632,
+     "name": "Curved Dagger of the Monkey",
+     "item_level": 14
+    },
+    {
+     "slot": "Ranged",
+     "item": 3111,
+     "name": "Crude Throwing Axe",
+     "item_level": 3
+    }
+   ],
+   "talents": {
+    "points": {
+     "Assassination": 0,
+     "Combat": 3,
+     "Subtlety": 0
+    },
+    "loadout": "CAdBfBw6kaEYM3VLTSibWa4K4+AAAAAwAAAAA"
+   },
+   "professions": [
+    {
+     "name": "Alchemy",
+     "skill": 150,
+     "max": 150
+    },
+    {
+     "name": "Herbalism",
+     "skill": 75,
+     "max": 75
+    },
+    {
+     "name": "Cooking",
+     "skill": 10,
+     "max": 75
+    },
+    {
+     "name": "First Aid",
+     "skill": 64,
+     "max": 150
+    }
+   ],
+   "skills": [
+    {
+     "name": "Axes",
+     "category": "Weapon Skills",
+     "skill": 1,
+     "max": 60
+    },
+    {
+     "name": "Daggers",
+     "category": "Weapon Skills",
+     "skill": 54,
+     "max": 60
+    },
+    {
+     "name": "Defense",
+     "category": "Weapon Skills",
+     "skill": 52,
+     "max": 60
+    },
+    {
+     "name": "Thrown",
+     "category": "Weapon Skills",
+     "skill": 45,
+     "max": 60
+    },
+    {
+     "name": "Unarmed",
+     "category": "Weapon Skills",
+     "skill": 1,
+     "max": 60
+    },
+    {
+     "name": "Cloth",
+     "category": "Armor Proficiencies",
+     "skill": 1,
+     "max": 1
+    },
+    {
+     "name": "Leather",
+     "category": "Armor Proficiencies",
+     "skill": 1,
+     "max": 1
+    },
+    {
+     "name": "Language: Orcish",
+     "category": "Languages",
+     "skill": 300,
+     "max": 300
+    },
+    {
+     "name": "Language: Troll",
+     "category": "Languages",
+     "skill": 300,
+     "max": 300
+    }
+   ],
+   "reputations": [
+    {
+     "name": "Darkspear Trolls",
+     "standing": "Friendly",
+     "progress": 4485,
+     "needed": 6000
+    },
+    {
+     "name": "Orgrimmar",
+     "standing": "Friendly",
+     "progress": 3910,
+     "needed": 6000
+    },
+    {
+     "name": "Thunder Bluff",
+     "standing": "Friendly",
+     "progress": 150,
+     "needed": 6000
+    },
+    {
+     "name": "Undercity",
+     "standing": "Neutral",
+     "progress": 550,
+     "needed": 3000
+    },
+    {
+     "name": "Booty Bay",
+     "standing": "Neutral",
+     "progress": 525,
+     "needed": 3000
+    },
+    {
+     "name": "Everlook",
+     "standing": "Neutral",
+     "progress": 525,
+     "needed": 3000
+    },
+    {
+     "name": "Gadgetzan",
+     "standing": "Neutral",
+     "progress": 525,
+     "needed": 3000
+    },
+    {
+     "name": "Powderfuse",
+     "standing": "Neutral",
+     "progress": 525,
+     "needed": 3000
+    },
+    {
+     "name": "Ratchet",
+     "standing": "Neutral",
+     "progress": 650,
+     "needed": 3000
+    }
+   ],
+   "stats": {
+    "Health": 807,
+    "Mana or energy": 100,
+    "Strength": 30,
+    "Agility": 55,
+    "Stamina": 43,
+    "Intellect": 18,
+    "Spirit": 27,
+    "Armour": 418
+   },
+   "pvp": {
+    "Honourable kills": 0,
+    "Dishonourable kills": 56,
     "Honour points": 0,
     "Renown": 0
    },
