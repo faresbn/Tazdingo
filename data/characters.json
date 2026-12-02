@@ -340,9 +340,9 @@
    "class": "Shaman",
    "race": "Windshaper Skyborne",
    "faction": "Horde",
-   "level": 16,
-   "item_level": 8.8,
-   "recorded_at": "2026-12-02T03:58:02Z",
+   "level": 18,
+   "item_level": 10.4,
+   "recorded_at": "2026-12-02T18:40:49Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -354,9 +354,9 @@
     },
     {
      "slot": "Chest",
-     "item": 2311,
-     "name": "White Leather Jerkin",
-     "item_level": 13
+     "item": 4244,
+     "name": "Hillman's Leather Vest",
+     "item_level": 20
     },
     {
      "slot": "Waist",
@@ -372,9 +372,9 @@
     },
     {
      "slot": "Feet",
-     "item": 2309,
-     "name": "Embossed Leather Boots",
-     "item_level": 15
+     "item": 4788,
+     "name": "Agile Boots",
+     "item_level": 20
     },
     {
      "slot": "Wrist",
@@ -396,9 +396,9 @@
     },
     {
      "slot": "Back",
-     "item": 257943,
-     "name": "Hunter's Simple Cloak",
-     "item_level": 8
+     "item": 15333,
+     "name": "Wrangler's Cloak of the Bear",
+     "item_level": 22
     },
     {
      "slot": "Main hand",
@@ -416,30 +416,30 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 10,
+     "Enhancement": 12,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAgLwYAAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAwFcBGDAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 84,
+     "skill": 93,
      "max": 150
     },
     {
      "name": "Skinning",
-     "skill": 94,
+     "skill": 110,
      "max": 150
     },
     {
      "name": "Cooking",
-     "skill": 30,
-     "max": 75
+     "skill": 53,
+     "max": 150
     },
     {
      "name": "First Aid",
-     "skill": 73,
+     "skill": 85,
      "max": 150
     },
     {
@@ -453,49 +453,49 @@
      "name": "Axes",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 80
+     "max": 90
     },
     {
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 80
+     "max": 90
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 66,
-     "max": 80
+     "skill": 83,
+     "max": 90
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 80
+     "max": 90
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 80
+     "max": 90
     },
     {
      "name": "Two-Handed Axes",
      "category": "Weapon Skills",
-     "skill": 1,
-     "max": 80
+     "skill": 84,
+     "max": 90
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
      "skill": 70,
-     "max": 80
+     "max": 90
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 80
+     "max": 90
     },
     {
      "name": "Cloth",
@@ -532,31 +532,31 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Neutral",
-     "progress": 2350,
+     "progress": 2697,
      "needed": 3000
     },
     {
      "name": "Orgrimmar",
-     "standing": "Neutral",
-     "progress": 2687,
-     "needed": 3000
+     "standing": "Friendly",
+     "progress": 35,
+     "needed": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
-     "progress": 637,
+     "progress": 985,
      "needed": 6000
     },
     {
      "name": "Undercity",
      "standing": "Neutral",
-     "progress": 1000,
+     "progress": 2715,
      "needed": 3000
     },
     {
      "name": "Argent Dawn",
      "standing": "Neutral",
-     "progress": 350,
+     "progress": 650,
      "needed": 3000
     },
     {
@@ -579,18 +579,18 @@
     }
    ],
    "stats": {
-    "Health": 852,
-    "Mana or energy": 510,
-    "Strength": 40,
-    "Agility": 36,
-    "Stamina": 46,
-    "Intellect": 34,
-    "Spirit": 49,
-    "Armour": 380
+    "Health": 989,
+    "Mana or energy": 748,
+    "Strength": 53,
+    "Agility": 53,
+    "Stamina": 74,
+    "Intellect": 47,
+    "Spirit": 56,
+    "Armour": 717
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 64,
+    "Dishonourable kills": 0,
     "Honour points": 0,
     "Renown": 0
    },
@@ -607,7 +607,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-02T03:44:36Z",
+   "recorded_at": "2026-12-02T13:30:18Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -681,10 +681,10 @@
    "talents": {
     "points": {
      "Assassination": 0,
-     "Combat": 3,
+     "Combat": 6,
      "Subtlety": 0
     },
-    "loadout": "CAdBfBw6kaEYM3VLTSibWa4K4+AAAAAwAAAAA"
+    "loadout": "CAdBfBw6kaEYM3VLTSibWa4K4OAAAAPAGAAAA"
    },
    "professions": [
     {
@@ -832,7 +832,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 56,
+    "Dishonourable kills": -115,
     "Honour points": 0,
     "Renown": 0
    },
