@@ -5,8 +5,8 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
 | Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 9 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-02 03:45:46 UTC |
-| Windshaper Skyborne Shaman | 16 | 8.8 | Enhancement 10 | Mining 84/150, Skinning 94/150, Cooking 30/75, First Aid 73/150, Fishing 1/75 | 2026-12-02 03:58:02 UTC |
-| Troll Rogue | 12 | 9 | Combat 3 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-02 03:44:36 UTC |
+| Windshaper Skyborne Shaman | 18 | 10.4 | Enhancement 12 | Mining 93/150, Skinning 110/150, Cooking 53/150, First Aid 85/150, Fishing 1/75 | 2026-12-02 18:40:49 UTC |
+| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-02 13:30:18 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -78,39 +78,39 @@ Stats: Health 2898, Mana or energy 4341, Strength 52, Agility 49, Stamina 154, I
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 16, item level 8.8; recorded 2026-12-02 03:58:02 UTC on logout, build 71139.
+Horde, level 18, item level 10.4; recorded 2026-12-02 18:40:49 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
 | Shirt | Thendal Novice's Shirt | 271663 | 1 |
-| Chest | White Leather Jerkin | 2311 | 13 |
+| Chest | Hillman's Leather Vest | 4244 | 20 |
 | Waist | Inscribed Leather Belt | 6379 | 17 |
 | Legs | Ceremonial Leather Loincloth | 3315 | 17 |
-| Feet | Embossed Leather Boots | 2309 | 15 |
+| Feet | Agile Boots | 4788 | 20 |
 | Wrist | Light Leather Bracers | 7281 | 14 |
 | Hands | Gloves of the Fang | 10413 | 19 |
 | Finger | Ancient Heirloom | 264908 | 1 |
-| Back | Hunter's Simple Cloak | 257943 | 8 |
+| Back | Wrangler's Cloak of the Bear | 15333 | 22 |
 | Main hand | Axe of Orgrimmar | 15424 | 18 |
 | Ranged | Totem of Charged Flames | 263412 | 10 |
 
-Talents: Elemental Combat 0, Enhancement 10, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAgLwYAAAA`.
+Talents: Elemental Combat 0, Enhancement 12, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAwFcBGDAAA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Mining | Profession | 84 | 150 |
-| Skinning | Profession | 94 | 150 |
-| Cooking | Profession | 30 | 75 |
-| First Aid | Profession | 73 | 150 |
+| Mining | Profession | 93 | 150 |
+| Skinning | Profession | 110 | 150 |
+| Cooking | Profession | 53 | 150 |
+| First Aid | Profession | 85 | 150 |
 | Fishing | Profession | 1 | 75 |
-| Axes | Weapon Skills | 1 | 80 |
-| Daggers | Weapon Skills | 1 | 80 |
-| Defense | Weapon Skills | 66 | 80 |
-| Maces | Weapon Skills | 16 | 80 |
-| Staves | Weapon Skills | 1 | 80 |
-| Two-Handed Axes | Weapon Skills | 1 | 80 |
-| Two-Handed Maces | Weapon Skills | 70 | 80 |
-| Unarmed | Weapon Skills | 1 | 80 |
+| Axes | Weapon Skills | 1 | 90 |
+| Daggers | Weapon Skills | 1 | 90 |
+| Defense | Weapon Skills | 83 | 90 |
+| Maces | Weapon Skills | 16 | 90 |
+| Staves | Weapon Skills | 1 | 90 |
+| Two-Handed Axes | Weapon Skills | 84 | 90 |
+| Two-Handed Maces | Weapon Skills | 70 | 90 |
+| Unarmed | Weapon Skills | 1 | 90 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Leather | Armor Proficiencies | 1 | 1 |
 | Shield | Armor Proficiencies | 1 | 1 |
@@ -119,20 +119,20 @@ Talents: Elemental Combat 0, Enhancement 10, Restoration 0. Loadout code: `CEdBz
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Neutral | 2350/3000 |
-| Orgrimmar | Neutral | 2687/3000 |
-| Thunder Bluff | Friendly | 637/6000 |
-| Undercity | Neutral | 1000/3000 |
-| Argent Dawn | Neutral | 350/3000 |
+| Darkspear Trolls | Neutral | 2697/3000 |
+| Orgrimmar | Friendly | 35/6000 |
+| Thunder Bluff | Friendly | 985/6000 |
+| Undercity | Neutral | 2715/3000 |
+| Argent Dawn | Neutral | 650/3000 |
 | Earthen Ring | Neutral | 600/3000 |
 | Nightclaw Druids | Neutral | 0/3000 |
 | Windshapers | Friendly | 2835/6000 |
 
-Stats: Health 852, Mana or energy 510, Strength 40, Agility 36, Stamina 46, Intellect 34, Spirit 49, Armour 380. PvP: Honourable kills 0, Dishonourable kills 64, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 989, Mana or energy 748, Strength 53, Agility 53, Stamina 74, Intellect 47, Spirit 56, Armour 717. PvP: Honourable kills 0, Dishonourable kills 0, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-02 03:44:36 UTC on logout, build 71139.
+Horde, level 12, item level 9; recorded 2026-12-02 13:30:18 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -148,7 +148,7 @@ Horde, level 12, item level 9; recorded 2026-12-02 03:44:36 UTC on logout, build
 | Off hand | Curved Dagger of the Monkey | 2632 | 14 |
 | Ranged | Crude Throwing Axe | 3111 | 3 |
 
-Talents: Assassination 0, Combat 3, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLTSibWa4K4+AAAAAwAAAAA`.
+Talents: Assassination 0, Combat 6, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLTSibWa4K4OAAAAPAGAAAA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
@@ -178,7 +178,7 @@ Talents: Assassination 0, Combat 3, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 56, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -115, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
