@@ -6,7 +6,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 |---|---|---|---|---|---|
 | Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 9 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-01 08:17:14 UTC |
 | Troll Rogue | 12 | 9 | Combat 3 | Alchemy 63/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-01 15:43:10 UTC |
-| Windshaper Skyborne Shaman | 9 | 7.5 | Enhancement 5 | Mining 78/150, Skinning 91/150, Cooking 30/75, First Aid 32/75, Fishing 1/75 | 2026-12-01 14:34:36 UTC |
+| Windshaper Skyborne Shaman | 12 | 8.8 | Enhancement 9 | Mining 84/150, Skinning 94/150, Cooking 30/75, First Aid 73/150, Fishing 1/75 | 2026-12-01 20:05:33 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -128,37 +128,39 @@ Stats: Health 692, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Inte
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 9, item level 7.5; recorded 2026-12-01 14:34:36 UTC on logout, build 71139.
+Horde, level 12, item level 8.8; recorded 2026-12-01 20:05:33 UTC on logout, build 71139.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
 | Shirt | Thendal Novice's Shirt | 271663 | 1 |
 | Chest | White Leather Jerkin | 2311 | 13 |
-| Waist | Handstitched Leather Belt | 4237 | 10 |
-| Legs | Nomad Trousers of the Owl | 9756 | 14 |
+| Waist | Inscribed Leather Belt | 6379 | 17 |
+| Legs | Ceremonial Leather Loincloth | 3315 | 17 |
 | Feet | Embossed Leather Boots | 2309 | 15 |
 | Wrist | Light Leather Bracers | 7281 | 14 |
-| Hands | Embossed Leather Gloves | 4239 | 13 |
+| Hands | Gloves of the Fang | 10413 | 19 |
 | Finger | Ancient Heirloom | 264908 | 1 |
 | Back | Hunter's Simple Cloak | 257943 | 8 |
-| Main hand | Heavy Copper Maul | 6214 | 16 |
+| Main hand | Axe of Orgrimmar | 15424 | 18 |
 | Ranged | Totem of Charged Flames | 263412 | 10 |
 
-Talents: Elemental Combat 0, Enhancement 5, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAAGAAAA`.
+Talents: Elemental Combat 0, Enhancement 9, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAAgHwYAAAA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Mining | Profession | 78 | 150 |
-| Skinning | Profession | 91 | 150 |
+| Mining | Profession | 84 | 150 |
+| Skinning | Profession | 94 | 150 |
 | Cooking | Profession | 30 | 75 |
-| First Aid | Profession | 32 | 75 |
+| First Aid | Profession | 73 | 150 |
 | Fishing | Profession | 1 | 75 |
-| Daggers | Weapon Skills | 1 | 60 |
-| Defense | Weapon Skills | 53 | 60 |
-| Maces | Weapon Skills | 16 | 60 |
-| Staves | Weapon Skills | 1 | 60 |
-| Two-Handed Maces | Weapon Skills | 54 | 60 |
-| Unarmed | Weapon Skills | 1 | 60 |
+| Axes | Weapon Skills | 1 | 80 |
+| Daggers | Weapon Skills | 1 | 80 |
+| Defense | Weapon Skills | 66 | 80 |
+| Maces | Weapon Skills | 16 | 80 |
+| Staves | Weapon Skills | 1 | 80 |
+| Two-Handed Axes | Weapon Skills | 1 | 80 |
+| Two-Handed Maces | Weapon Skills | 70 | 80 |
+| Unarmed | Weapon Skills | 1 | 80 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Leather | Armor Proficiencies | 1 | 1 |
 | Shield | Armor Proficiencies | 1 | 1 |
@@ -167,14 +169,16 @@ Talents: Elemental Combat 0, Enhancement 5, Restoration 0. Loadout code: `CEdBzT
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Neutral | 2000/3000 |
-| Orgrimmar | Neutral | 2000/3000 |
-| Thunder Bluff | Friendly | 100/6000 |
-| Undercity | Neutral | 500/3000 |
+| Darkspear Trolls | Neutral | 2350/3000 |
+| Orgrimmar | Neutral | 2687/3000 |
+| Thunder Bluff | Friendly | 637/6000 |
+| Undercity | Neutral | 1000/3000 |
+| Argent Dawn | Neutral | 350/3000 |
+| Earthen Ring | Neutral | 600/3000 |
 | Nightclaw Druids | Neutral | 0/3000 |
-| Windshapers | Friendly | 2015/6000 |
+| Windshapers | Friendly | 2835/6000 |
 
-Stats: Health 314, Mana or energy 391, Strength 34, Agility 29, Stamina 38, Intellect 31, Spirit 37, Armour 341. PvP: Honourable kills 0, Dishonourable kills -11, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 722, Mana or energy 510, Strength 40, Agility 36, Stamina 46, Intellect 34, Spirit 49, Armour 380. PvP: Honourable kills 0, Dishonourable kills 35, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
