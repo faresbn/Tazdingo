@@ -582,9 +582,9 @@
    "class": "Shaman",
    "race": "Windshaper Skyborne",
    "faction": "Horde",
-   "level": 9,
-   "item_level": 7.5,
-   "recorded_at": "2026-12-01T14:34:36Z",
+   "level": 12,
+   "item_level": 8.8,
+   "recorded_at": "2026-12-01T20:05:33Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -602,15 +602,15 @@
     },
     {
      "slot": "Waist",
-     "item": 4237,
-     "name": "Handstitched Leather Belt",
-     "item_level": 10
+     "item": 6379,
+     "name": "Inscribed Leather Belt",
+     "item_level": 17
     },
     {
      "slot": "Legs",
-     "item": 9756,
-     "name": "Nomad Trousers of the Owl",
-     "item_level": 14
+     "item": 3315,
+     "name": "Ceremonial Leather Loincloth",
+     "item_level": 17
     },
     {
      "slot": "Feet",
@@ -626,9 +626,9 @@
     },
     {
      "slot": "Hands",
-     "item": 4239,
-     "name": "Embossed Leather Gloves",
-     "item_level": 13
+     "item": 10413,
+     "name": "Gloves of the Fang",
+     "item_level": 19
     },
     {
      "slot": "Finger",
@@ -644,9 +644,9 @@
     },
     {
      "slot": "Main hand",
-     "item": 6214,
-     "name": "Heavy Copper Maul",
-     "item_level": 16
+     "item": 15424,
+     "name": "Axe of Orgrimmar",
+     "item_level": 18
     },
     {
      "slot": "Ranged",
@@ -658,20 +658,20 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 5,
+     "Enhancement": 9,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAAGAAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAgHwYAAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 78,
+     "skill": 84,
      "max": 150
     },
     {
      "name": "Skinning",
-     "skill": 91,
+     "skill": 94,
      "max": 150
     },
     {
@@ -681,8 +681,8 @@
     },
     {
      "name": "First Aid",
-     "skill": 32,
-     "max": 75
+     "skill": 73,
+     "max": 150
     },
     {
      "name": "Fishing",
@@ -692,40 +692,52 @@
    ],
    "skills": [
     {
+     "name": "Axes",
+     "category": "Weapon Skills",
+     "skill": 1,
+     "max": 80
+    },
+    {
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 60
+     "max": 80
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 53,
-     "max": 60
+     "skill": 66,
+     "max": 80
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 60
+     "max": 80
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 60
+     "max": 80
+    },
+    {
+     "name": "Two-Handed Axes",
+     "category": "Weapon Skills",
+     "skill": 1,
+     "max": 80
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
-     "skill": 54,
-     "max": 60
+     "skill": 70,
+     "max": 80
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 60
+     "max": 80
     },
     {
      "name": "Cloth",
@@ -762,25 +774,37 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Neutral",
-     "progress": 2000,
+     "progress": 2350,
      "needed": 3000
     },
     {
      "name": "Orgrimmar",
      "standing": "Neutral",
-     "progress": 2000,
+     "progress": 2687,
      "needed": 3000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
-     "progress": 100,
+     "progress": 637,
      "needed": 6000
     },
     {
      "name": "Undercity",
      "standing": "Neutral",
-     "progress": 500,
+     "progress": 1000,
+     "needed": 3000
+    },
+    {
+     "name": "Argent Dawn",
+     "standing": "Neutral",
+     "progress": 350,
+     "needed": 3000
+    },
+    {
+     "name": "Earthen Ring",
+     "standing": "Neutral",
+     "progress": 600,
      "needed": 3000
     },
     {
@@ -792,23 +816,23 @@
     {
      "name": "Windshapers",
      "standing": "Friendly",
-     "progress": 2015,
+     "progress": 2835,
      "needed": 6000
     }
    ],
    "stats": {
-    "Health": 314,
-    "Mana or energy": 391,
-    "Strength": 34,
-    "Agility": 29,
-    "Stamina": 38,
-    "Intellect": 31,
-    "Spirit": 37,
-    "Armour": 341
+    "Health": 722,
+    "Mana or energy": 510,
+    "Strength": 40,
+    "Agility": 36,
+    "Stamina": 46,
+    "Intellect": 34,
+    "Spirit": 49,
+    "Armour": 380
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -11,
+    "Dishonourable kills": 35,
     "Honour points": 0,
     "Renown": 0
    },
