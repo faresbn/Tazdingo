@@ -340,9 +340,9 @@
    "class": "Shaman",
    "race": "Windshaper Skyborne",
    "faction": "Horde",
-   "level": 18,
-   "item_level": 10.4,
-   "recorded_at": "2026-12-02T18:40:49Z",
+   "level": 20,
+   "item_level": 14.1,
+   "recorded_at": "2026-12-02T21:41:30Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -360,27 +360,27 @@
     },
     {
      "slot": "Waist",
-     "item": 6379,
-     "name": "Inscribed Leather Belt",
-     "item_level": 17
+     "item": 15329,
+     "name": "Wrangler's Belt of the Gorilla",
+     "item_level": 24
     },
     {
      "slot": "Legs",
-     "item": 3315,
-     "name": "Ceremonial Leather Loincloth",
-     "item_level": 17
+     "item": 6587,
+     "name": "Scouting Trousers of the Bear",
+     "item_level": 24
     },
     {
      "slot": "Feet",
-     "item": 4788,
-     "name": "Agile Boots",
-     "item_level": 20
+     "item": 3057,
+     "name": "Forest Leather Boots",
+     "item_level": 24
     },
     {
      "slot": "Wrist",
-     "item": 7281,
-     "name": "Light Leather Bracers",
-     "item_level": 14
+     "item": 271202,
+     "name": "Witherbite Bracers",
+     "item_level": 20
     },
     {
      "slot": "Hands",
@@ -395,6 +395,12 @@
      "item_level": 1
     },
     {
+     "slot": "Finger",
+     "item": 279867,
+     "name": "Slain Baron's Signet",
+     "item_level": 23
+    },
+    {
      "slot": "Back",
      "item": 15333,
      "name": "Wrangler's Cloak of the Bear",
@@ -402,9 +408,9 @@
     },
     {
      "slot": "Main hand",
-     "item": 15424,
-     "name": "Axe of Orgrimmar",
-     "item_level": 18
+     "item": 251533,
+     "name": "Forsaken Greataxe",
+     "item_level": 24
     },
     {
      "slot": "Ranged",
@@ -416,20 +422,20 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 12,
+     "Enhancement": 14,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAwFcBGDAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAYGGzFAAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 93,
+     "skill": 103,
      "max": 150
     },
     {
      "name": "Skinning",
-     "skill": 110,
+     "skill": 119,
      "max": 150
     },
     {
@@ -453,49 +459,49 @@
      "name": "Axes",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 90
+     "max": 100
     },
     {
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 90
+     "max": 100
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 83,
-     "max": 90
+     "skill": 91,
+     "max": 100
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 90
+     "max": 100
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 90
+     "max": 100
     },
     {
      "name": "Two-Handed Axes",
      "category": "Weapon Skills",
-     "skill": 84,
-     "max": 90
+     "skill": 95,
+     "max": 100
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
      "skill": 70,
-     "max": 90
+     "max": 100
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 90
+     "max": 100
     },
     {
      "name": "Cloth",
@@ -531,26 +537,56 @@
    "reputations": [
     {
      "name": "Darkspear Trolls",
-     "standing": "Neutral",
-     "progress": 2697,
-     "needed": 3000
+     "standing": "Friendly",
+     "progress": 58,
+     "needed": 6000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
-     "progress": 35,
+     "progress": 452,
      "needed": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
-     "progress": 985,
+     "progress": 1642,
      "needed": 6000
     },
     {
      "name": "Undercity",
+     "standing": "Friendly",
+     "progress": 732,
+     "needed": 6000
+    },
+    {
+     "name": "Booty Bay",
      "standing": "Neutral",
-     "progress": 2715,
+     "progress": 636,
+     "needed": 3000
+    },
+    {
+     "name": "Everlook",
+     "standing": "Neutral",
+     "progress": 636,
+     "needed": 3000
+    },
+    {
+     "name": "Gadgetzan",
+     "standing": "Neutral",
+     "progress": 636,
+     "needed": 3000
+    },
+    {
+     "name": "Powderfuse",
+     "standing": "Neutral",
+     "progress": 636,
+     "needed": 3000
+    },
+    {
+     "name": "Ratchet",
+     "standing": "Neutral",
+     "progress": 773,
      "needed": 3000
     },
     {
@@ -562,7 +598,7 @@
     {
      "name": "Earthen Ring",
      "standing": "Neutral",
-     "progress": 600,
+     "progress": 700,
      "needed": 3000
     },
     {
@@ -574,23 +610,23 @@
     {
      "name": "Windshapers",
      "standing": "Friendly",
-     "progress": 2835,
+     "progress": 2860,
      "needed": 6000
     }
    ],
    "stats": {
-    "Health": 989,
-    "Mana or energy": 748,
-    "Strength": 53,
-    "Agility": 53,
-    "Stamina": 74,
-    "Intellect": 47,
-    "Spirit": 56,
-    "Armour": 717
+    "Health": 1760,
+    "Mana or energy": 810,
+    "Strength": 69,
+    "Agility": 55,
+    "Stamina": 104,
+    "Intellect": 48,
+    "Spirit": 52,
+    "Armour": 561
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 0,
+    "Dishonourable kills": 65,
     "Honour points": 0,
     "Renown": 0
    },
@@ -607,7 +643,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-02T13:30:18Z",
+   "recorded_at": "2026-12-02T21:08:42Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -832,7 +868,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -115,
+    "Dishonourable kills": 85,
     "Honour points": 0,
     "Renown": 0
    },
