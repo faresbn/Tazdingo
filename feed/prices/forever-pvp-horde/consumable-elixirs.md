@@ -17,7 +17,7 @@
 | Draught of Greater Water Breathing | 18294 | 10s 99c | 2026-12-05 17:01 UTC | 9s 40c | 10s 39c | volatile | 12 of 12 | 576 | -10% |
 | Draught of Water Breathing | 5996 | 22s 73c | 2026-12-05 17:01 UTC | 9s 70c | 8s 88c | moving | 12 of 12 | 856 | +22% |
 | Draught of Water Walking | 8827 | 17s 49c | 2026-12-05 17:01 UTC | 17s 49c | 13s 34c | moving | 12 of 12 | 2630 | +51% |
-| Elixir of Agility | 8949 | 14s 89c | 2026-12-05 17:01 UTC | 14s 89c | 14s 39c | moving | 12 of 12 | 1535 | +32% |
+| Elixir of Agility | 8949 | 15s 20c | 2026-12-05 17:01 UTC | 14s 89c | 14s 39c | moving | 12 of 12 | 1535 | +32% |
 | Elixir of Brute Force | 13453 | 1g 50s 60c | 2026-12-05 17:01 UTC | 1g 50s 20c | 1g 39s 16c | moving | 12 of 12 | 333 | +32% |
 | Elixir of Cunning | 250328 | 2g 0s 98c | 2026-12-05 17:01 UTC | 2g 58s 90c | 1g 79s 0c | volatile | 12 of 12 | 284 | +94% |
 | Elixir of Defense | 8951 | 5s 97c | 2026-12-05 17:01 UTC | 3s 40c | 3s 24c | moving | 12 of 12 | 1130 | +10% |
@@ -25,7 +25,7 @@
 | Elixir of Fire Power | 6373 | 1s 5c | 2026-12-05 17:01 UTC | 1s 0c | 52c | volatile | 12 of 12 | 2364 | +163% |
 | Elixir of Fortitude | 250334 | 43s 38c | 2026-12-05 17:01 UTC | 46s 76c | 38s 96c | volatile | 12 of 12 | 602 | +45% |
 | Elixir of Giant Growth | 6662 | 8s 40c | 2026-12-05 17:01 UTC | 7s 49c | 7s 12c | moving | 12 of 12 | 1442 | +15% |
-| Elixir of Greater Agility | 9187 | 35s 0c | 2026-12-05 17:01 UTC | 37s 28c | 33s 5c | moving | 12 of 12 | 1532 | +60% |
+| Elixir of Greater Agility | 9187 | 35s 71c | 2026-12-05 17:01 UTC | 37s 28c | 33s 5c | moving | 12 of 12 | 1532 | +60% |
 | Elixir of Greater Defense | 13445 | 14s 73c | 2026-12-05 17:01 UTC | 14s 65c | 11s 24c | volatile | 12 of 12 | 1738 | +106% |
 | Elixir of Greater Fortitude | 250335 | 1g 47s 75c | 2026-12-05 17:01 UTC | 98s 53c | 90s 23c | moving | 12 of 12 | 716 | +32% |
 | Elixir of Greater Intellect | 9179 | 29s 94c | 2026-12-05 17:01 UTC | 16s 36c | 16s 16c | moving | 12 of 12 | 1244 | +31% |
@@ -33,7 +33,7 @@
 | Elixir of Greater Strength | 9206 | 79s 97c | 2026-12-05 17:01 UTC | 80s 80c | 65s 47c | moving | 12 of 12 | 1014 | +52% |
 | Elixir of Holy Power | 21546 | 69s 90c | 2026-12-05 17:01 UTC | 69s 90c | 58s 85c | moving | 12 of 12 | 622 | +45% |
 | Elixir of Intellect | 250354 | 20s 92c | 2026-12-05 17:01 UTC | 21s 99c | 20s 61c | moving | 12 of 12 | 194 | +24% |
-| Elixir of Lesser Agility | 3390 | 17s 50c | 2026-12-05 17:01 UTC | 18s 0c | 16s 56c | moving | 12 of 12 | 669 | +40% |
+| Elixir of Lesser Agility | 3390 | 19s 78c | 2026-12-05 17:01 UTC | 18s 0c | 16s 56c | moving | 12 of 12 | 669 | +40% |
 | Elixir of Lesser Defense | 3389 | 3s 0c | 2026-12-05 17:01 UTC | 3s 78c | 3s 94c | volatile | 12 of 12 | 1272 | -24% |
 | Elixir of Lesser Fortitude | 3825 | 12s 54c | 2026-12-05 17:01 UTC | 12s 44c | 10s 90c | moving | 12 of 12 | 1073 | +40% |
 | Elixir of Lesser Intellect | 250353 | 14s 99c | 2026-12-05 17:01 UTC | 11s 50c | 10s 99c | volatile | 12 of 12 | 300 | +56% |
