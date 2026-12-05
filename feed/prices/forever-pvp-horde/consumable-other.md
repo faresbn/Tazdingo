@@ -114,7 +114,7 @@
 | Craftsman's Writ: Limited Invulnerability Potion | 264122 | 38s 0c | 2026-12-05 17:01 UTC | 65s 99c | 76s 38c | volatile | 12 of 12 | 79 | -32% |
 | Craftsman's Writ: Mageweave Bag | 264104 | 45s 67c | 2026-12-05 17:01 UTC | 66s 2c | 66s 30c | volatile | 12 of 12 | 80 | -24% |
 | Craftsman's Writ: Major Rejuvenation Potion | 264123 | 29s 97c | 2026-12-05 17:01 UTC | 43s 99c | 46s 98c | volatile | 12 of 12 | 88 | -39% |
-| Craftsman's Writ: Mana Potion | 264062 | 1g 70s 80c | 2026-12-05 17:01 UTC | 1g 70s 80c | 1g 59s 88c | volatile | 12 of 12 | 66 | +20% |
+| Craftsman's Writ: Mana Potion | 264062 | 1g 70s 80c | 2026-12-05 17:01 UTC | 1g 69s 0c | 1g 58s 98c | volatile | 12 of 12 | 66 | +19% |
 | Craftsman's Writ: Masterwork Target Dummy | 264134 | 2c | 2026-12-05 17:01 UTC | 39c | 77c | volatile | 12 of 12 | 114 | -98% |
 | Craftsman's Writ: Mechanical Dragonling | 264080 | 3s 0c | 2026-12-05 17:01 UTC | 35c | 69c | volatile | 12 of 12 | 105 | -62% |
 | Craftsman's Writ: Mechanical Repair Kit | 264090 | 74s 88c | 2026-12-05 17:01 UTC | 74s 88c | 74s 50c | moving | 12 of 12 | 101 | +0% |

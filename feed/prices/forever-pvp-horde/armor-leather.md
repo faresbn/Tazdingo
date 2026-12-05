@@ -2339,7 +2339,7 @@
 | Emblazoned Bracers | 4049 | 17s 95c | 2026-12-05 17:01 UTC | 15s 10c | 14s 55c | moving | 12 of 12 | 22 | +9% |
 | Emblazoned Chestpiece | 6396 | 35s 99c | 2026-12-05 17:01 UTC | 33s 0c | 35s 0c | moving | 11 of 12 | 18 | -6% |
 | Emblazoned Gloves | 6397 | 17s 98c | 2026-12-05 17:01 UTC | 17s 98c | 16s 47c | volatile | 12 of 12 | 38 | +20% |
-| Emblazoned Hat | 4048 | 98s 0c | 2026-12-05 17:01 UTC | 99s 99c | 88s 99c | moving | 12 of 12 | 24 | +27% |
+| Emblazoned Hat | 4048 | 98s 70c | 2026-12-05 17:01 UTC | 99s 99c | 88s 99c | moving | 12 of 12 | 24 | +27% |
 | Emblazoned Leggings | 4050 | 23s 84c | 2026-12-05 17:01 UTC | 23s 90c | 23s 74c | steady | 12 of 12 | 22 | +1% |
 | Emblazoned Shoulders | 6399 | 17s 90c | 2026-12-05 17:01 UTC | 17s 90c | 17s 42c | steady | 12 of 12 | 22 | +8% |
 | Embossed Leather Boots | 2309 | 9s 59c | 2026-12-05 17:01 UTC | 11s 0c | 9s 45c | volatile | 12 of 12 | 61 | +49% |
@@ -3559,7 +3559,7 @@
 | Hillman's Leather Vest | 4244 | 10s 0c | 2026-12-05 17:01 UTC | 8s 40c | 8s 45c | steady | 12 of 12 | 38 | +3% |
 | Hillman's Shoulders | 4251 | 16s 25c | 2026-12-05 17:01 UTC | 13s 89c | 13s 20c | moving | 12 of 12 | 316 | +18% |
 | Hivethrasher's Claws | 275613 | 25g 77s 0c | 2026-12-05 17:01 UTC | 29g 83s 50c | 29g 83s 50c | moving | 6 of 12 | 1 |  |
-| Humbert's Helm | 4724 | 4g 78s 0c | 2026-12-05 17:01 UTC | 3g 98s 0c | 3g 74s 0c | moving | 12 of 12 | 18 | +32% |
+| Humbert's Helm | 4724 | 4g 80s 0c | 2026-12-05 17:01 UTC | 3g 98s 0c | 3g 74s 0c | moving | 12 of 12 | 18 | +32% |
 | Hunting Belt | 4690 | 1s 4c | 2026-12-05 17:01 UTC | 1s 26c | 1s 22c | volatile | 12 of 12 | 6 | -77% |
 | Hunting Boots | 2975 | 1s 99c | 2026-12-05 17:01 UTC | 4s 40c | 3s 80c | volatile | 11 of 12 | 7 | +120% |
 | Hunting Bracers | 3207 | 1s 49c | 2026-12-05 17:01 UTC | 3s 0c | 2s 65c | volatile | 12 of 12 | 10 | +0% |
@@ -4326,7 +4326,7 @@
 | Infiltrator Cap of Intellect (2) | 7413 | 76s 0c | 2026-12-05 17:01 UTC | 75s 0c | 75s 0c | volatile | 7 of 12 | 2 |  |
 | Infiltrator Cap of Magic | 7413 | 73s 99c | 2026-12-05 17:01 UTC | 89s 49c | 89s 49c | volatile | 8 of 12 | 2 | -62% |
 | Infiltrator Cap of Nature Protection | 7413 | 52s 98c | 2026-12-03 | 55s 69c | 55s 69c | moving | 3 of 12 | 2 |  |
-| Infiltrator Cap of Nature's Wrath | 7413 | 48s 99c | 2026-12-05 17:01 UTC | 1g 49s 0c | 1g 49s 0c | volatile | 9 of 12 | 1 | +7% |
+| Infiltrator Cap of Nature's Wrath | 7413 | 99s 95c | 2026-12-05 17:01 UTC | 1g 49s 0c | 1g 49s 0c | volatile | 9 of 12 | 1 | +7% |
 | Infiltrator Cap of Power | 7413 | 48s 99c | 2026-12-05 17:01 UTC | 3g 20s 70c | 3g 37s 0c | volatile | 9 of 12 | 2 | -27% |
 | Infiltrator Cap of Shadow Protection | 7413 | 79s 0c | 2026-12-05 17:01 UTC | 77s 0c |  | too new | 2 of 12 | 2 |  |
 | Infiltrator Cap of Spirit | 7413 | 2g 58s 84c | 2026-11-24 16:00 UTC | 89s 99c | 89s 99c | volatile | 3 of 12 | 1 |  |
@@ -4346,7 +4346,7 @@
 | Infiltrator Cap of the Hierophant | 7413 | 79s 0c | 2026-12-05 17:01 UTC | 79s 0c | 79s 0c | volatile | 3 of 12 | 2 |  |
 | Infiltrator Cap of the Knight | 7413 | 2g 2s 28c | 2026-11-23 15:51 UTC | 1g 65s 5c | 1g 86s 29c | moving | 7 of 12 | 2 | -27% |
 | Infiltrator Cap of the Monkey | 7413 | 6g 99s 99c | 2026-12-05 17:01 UTC | 5g 99s 99c | 5g 99s 99c | moving | 9 of 12 | 3 | -6% |
-| Infiltrator Cap of the Owl | 7413 | 1g 49s 69c | 2026-12-05 17:01 UTC | 88s 99c | 94s 49c | volatile | 10 of 12 | 2 | -11% |
+| Infiltrator Cap of the Owl | 7413 | 1g 49s 69c | 2026-12-05 17:01 UTC | 79s 98c | 84s 48c | volatile | 10 of 12 | 2 | -20% |
 | Infiltrator Cap of the Physician | 7413 | 2g 5s 0c | 2026-12-05 17:01 UTC | 1g 58s 56c | 1g 50s 50c | moving | 5 of 12 | 1 |  |
 | Infiltrator Cap of the Prophet | 7413 | 1g 20s 25c | 2026-12-05 17:01 UTC | 99s 99c | 1g 0s 0c | moving | 9 of 12 | 2 | +0% |
 | Infiltrator Cap of the Sorcerer | 7413 | 1g 20s 0c | 2026-12-05 17:01 UTC | 96s 91c | 1g 4s 66c | volatile | 9 of 12 | 2 | -35% |
@@ -8611,7 +8611,7 @@
 | Robust Helm of Spirit (2) | 15129 | 1g 36s 34c | 2026-12-04 | 70s 88c | 70s 88c | volatile | 3 of 12 | 1 |  |
 | Robust Helm of Stamina (2) | 15129 | 1g 18s 29c | 2026-12-05 17:01 UTC | 1g 18s 29c |  | too new | 1 of 12 | 1 |  |
 | Robust Helm of Strength | 15129 | 1g 18s 29c | 2026-12-05 17:01 UTC | 1g 18s 29c |  | too new | 2 of 12 | 1 |  |
-| Robust Helm of the Bandit | 15129 | 4g 0s 31c | 2026-12-05 17:01 UTC | 4g 70s 91c | 4g 99s 24c | volatile | 6 of 12 | 2 | -6% |
+| Robust Helm of the Bandit | 15129 | 4g 0s 31c | 2026-12-05 17:01 UTC | 3g 45s 76c | 4g 99s 24c | volatile | 6 of 12 | 2 | -31% |
 | Robust Helm of the Bear | 15129 | 3g 16s 0c | 2026-12-05 17:01 UTC | 4g 8s 0c | 4g 8s 0c | moving | 4 of 12 | 1 | -36% |
 | Robust Helm of the Boar | 15129 | 1g 18s 29c | 2026-12-05 17:01 UTC | 2g 19s 99c | 1g 69s 14c | moving | 4 of 12 | 1 |  |
 | Robust Helm of the Channeler | 15129 | 1g 18s 29c | 2026-12-05 17:01 UTC | 1g 23s 31c | 1g 9s 14c | moving | 6 of 12 | 1 | +23% |
