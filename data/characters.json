@@ -12,7 +12,7 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-12-04T08:18:18Z",
+   "recorded_at": "2026-12-04T17:49:44Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -325,7 +325,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 51,
+    "Dishonourable kills": -26,
     "Honour points": 115,
     "Renown": 0
    },
@@ -340,12 +340,24 @@
    "class": "Shaman",
    "race": "Windshaper Skyborne",
    "faction": "Horde",
-   "level": 21,
-   "item_level": 13.9,
-   "recorded_at": "2026-12-04T08:15:33Z",
+   "level": 25,
+   "item_level": 19.6,
+   "recorded_at": "2026-12-04T19:28:44Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
+    {
+     "slot": "Head",
+     "item": 279391,
+     "name": "Taurajo Headband",
+     "item_level": 23
+    },
+    {
+     "slot": "Shoulder",
+     "item": 270023,
+     "name": "Tanned Shoulderpads",
+     "item_level": 27
+    },
     {
      "slot": "Shirt",
      "item": 271663,
@@ -354,15 +366,15 @@
     },
     {
      "slot": "Chest",
-     "item": 4244,
-     "name": "Hillman's Leather Vest",
-     "item_level": 20
+     "item": 6584,
+     "name": "Scouting Tunic of the Gorilla",
+     "item_level": 25
     },
     {
      "slot": "Waist",
-     "item": 15329,
-     "name": "Wrangler's Belt of the Gorilla",
-     "item_level": 24
+     "item": 10403,
+     "name": "Blackened Defias Belt",
+     "item_level": 22
     },
     {
      "slot": "Legs",
@@ -390,27 +402,27 @@
     },
     {
      "slot": "Finger",
-     "item": 264908,
-     "name": "Ancient Heirloom",
-     "item_level": 1
+     "item": 11995,
+     "name": "Ivory Band of Strength",
+     "item_level": 28
     },
     {
      "slot": "Finger",
-     "item": 279867,
-     "name": "Slain Baron's Signet",
-     "item_level": 23
+     "item": 12054,
+     "name": "Demon Band",
+     "item_level": 24
     },
     {
      "slot": "Back",
-     "item": 15333,
-     "name": "Wrangler's Cloak of the Bear",
-     "item_level": 22
+     "item": 6314,
+     "name": "Wolfmaster Cape",
+     "item_level": 27
     },
     {
      "slot": "Main hand",
-     "item": 251533,
-     "name": "Forsaken Greataxe",
-     "item_level": 24
+     "item": 3191,
+     "name": "Arced War Axe",
+     "item_level": 26
     },
     {
      "slot": "Ranged",
@@ -422,30 +434,30 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 15,
+     "Enhancement": 21,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAAYGGzHAAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAA8ADuAzYGzHAAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 106,
+     "skill": 117,
      "max": 150
     },
     {
      "name": "Skinning",
-     "skill": 141,
-     "max": 150
+     "skill": 157,
+     "max": 225
     },
     {
      "name": "Cooking",
-     "skill": 53,
+     "skill": 78,
      "max": 150
     },
     {
      "name": "First Aid",
-     "skill": 85,
+     "skill": 133,
      "max": 150
     },
     {
@@ -459,49 +471,49 @@
      "name": "Axes",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 105
+     "max": 125
     },
     {
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 105
+     "max": 125
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 98,
-     "max": 105
+     "skill": 115,
+     "max": 125
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 105
+     "max": 125
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 105
+     "max": 125
     },
     {
      "name": "Two-Handed Axes",
      "category": "Weapon Skills",
-     "skill": 104,
-     "max": 105
+     "skill": 116,
+     "max": 125
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
      "skill": 70,
-     "max": 105
+     "max": 125
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 105
+     "max": 125
     },
     {
      "name": "Cloth",
@@ -538,55 +550,55 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
-     "progress": 58,
+     "progress": 655,
      "needed": 6000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
-     "progress": 452,
+     "progress": 1311,
      "needed": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
-     "progress": 1642,
+     "progress": 2808,
      "needed": 6000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
-     "progress": 732,
+     "progress": 1628,
      "needed": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
-     "progress": 836,
+     "progress": 886,
      "needed": 3000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
-     "progress": 836,
+     "progress": 886,
      "needed": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
-     "progress": 836,
+     "progress": 886,
      "needed": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
-     "progress": 836,
+     "progress": 886,
      "needed": 3000
     },
     {
      "name": "Ratchet",
      "standing": "Neutral",
-     "progress": 1173,
+     "progress": 1273,
      "needed": 3000
     },
     {
@@ -598,7 +610,7 @@
     {
      "name": "Earthen Ring",
      "standing": "Neutral",
-     "progress": 700,
+     "progress": 800,
      "needed": 3000
     },
     {
@@ -615,18 +627,18 @@
     }
    ],
    "stats": {
-    "Health": 1502,
-    "Mana or energy": 1000,
-    "Strength": 0,
-    "Agility": 0,
-    "Stamina": 0,
-    "Intellect": 0,
-    "Spirit": 0,
-    "Armour": 0
+    "Health": 1490,
+    "Mana or energy": 1215,
+    "Strength": 80,
+    "Agility": 59,
+    "Stamina": 82,
+    "Intellect": 66,
+    "Spirit": 52,
+    "Armour": 642
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 15,
+    "Dishonourable kills": 51,
     "Honour points": 0,
     "Renown": 0
    },
@@ -643,7 +655,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-04T08:16:52Z",
+   "recorded_at": "2026-12-04T19:12:35Z",
    "recorded_on": "logout",
    "build": "71139",
    "gear": [
@@ -868,7 +880,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 0,
+    "Dishonourable kills": 55,
     "Honour points": 0,
     "Renown": 0
    },
