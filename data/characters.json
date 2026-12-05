@@ -340,17 +340,17 @@
    "class": "Shaman",
    "race": "Windshaper Skyborne",
    "faction": "Horde",
-   "level": 25,
-   "item_level": 19.6,
-   "recorded_at": "2026-12-04T19:28:44Z",
+   "level": 26,
+   "item_level": 21.3,
+   "recorded_at": "2026-12-05T10:53:32Z",
    "recorded_on": "logout",
-   "build": "71139",
+   "build": "71309",
    "gear": [
     {
      "slot": "Head",
-     "item": 279391,
-     "name": "Taurajo Headband",
-     "item_level": 23
+     "item": 4048,
+     "name": "Emblazoned Hat",
+     "item_level": 31
     },
     {
      "slot": "Shoulder",
@@ -366,9 +366,9 @@
     },
     {
      "slot": "Chest",
-     "item": 6584,
-     "name": "Scouting Tunic of the Gorilla",
-     "item_level": 25
+     "item": 270043,
+     "name": "Dreamer's Chestguard",
+     "item_level": 32
     },
     {
      "slot": "Waist",
@@ -390,9 +390,9 @@
     },
     {
      "slot": "Wrist",
-     "item": 271202,
-     "name": "Witherbite Bracers",
-     "item_level": 20
+     "item": 270032,
+     "name": "Cultist's Armguards",
+     "item_level": 29
     },
     {
      "slot": "Hands",
@@ -402,15 +402,15 @@
     },
     {
      "slot": "Finger",
-     "item": 11995,
-     "name": "Ivory Band of Strength",
+     "item": 17694,
+     "name": "Band of the Fist",
      "item_level": 28
     },
     {
      "slot": "Finger",
-     "item": 12054,
-     "name": "Demon Band",
-     "item_level": 24
+     "item": 11995,
+     "name": "Ivory Band of Strength",
+     "item_level": 28
     },
     {
      "slot": "Back",
@@ -434,20 +434,20 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 21,
+     "Enhancement": 22,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAA8ADuAzYGzHAAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAMDuAzYGzHAAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 117,
+     "skill": 121,
      "max": 150
     },
     {
      "name": "Skinning",
-     "skill": 157,
+     "skill": 160,
      "max": 225
     },
     {
@@ -471,49 +471,49 @@
      "name": "Axes",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 125
+     "max": 130
     },
     {
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 125
+     "max": 130
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 115,
-     "max": 125
+     "skill": 121,
+     "max": 130
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 125
+     "max": 130
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 125
+     "max": 130
     },
     {
      "name": "Two-Handed Axes",
      "category": "Weapon Skills",
-     "skill": 116,
-     "max": 125
+     "skill": 125,
+     "max": 130
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
      "skill": 70,
-     "max": 125
+     "max": 130
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 125
+     "max": 130
     },
     {
      "name": "Cloth",
@@ -550,25 +550,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
-     "progress": 655,
+     "progress": 1473,
      "needed": 6000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
-     "progress": 1311,
+     "progress": 1867,
      "needed": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
-     "progress": 2808,
+     "progress": 3283,
      "needed": 6000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
-     "progress": 1628,
+     "progress": 1903,
      "needed": 6000
     },
     {
@@ -604,13 +604,13 @@
     {
      "name": "Argent Dawn",
      "standing": "Neutral",
-     "progress": 650,
+     "progress": 850,
      "needed": 3000
     },
     {
      "name": "Earthen Ring",
      "standing": "Neutral",
-     "progress": 800,
+     "progress": 1250,
      "needed": 3000
     },
     {
@@ -627,18 +627,18 @@
     }
    ],
    "stats": {
-    "Health": 1490,
-    "Mana or energy": 1215,
-    "Strength": 80,
-    "Agility": 59,
-    "Stamina": 82,
-    "Intellect": 66,
-    "Spirit": 52,
-    "Armour": 642
+    "Health": 1687,
+    "Mana or energy": 1440,
+    "Strength": 0,
+    "Agility": 0,
+    "Stamina": 0,
+    "Intellect": 0,
+    "Spirit": 0,
+    "Armour": 0
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 51,
+    "Dishonourable kills": 48,
     "Honour points": 0,
     "Renown": 0
    },
@@ -655,9 +655,9 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-04T19:12:35Z",
+   "recorded_at": "2026-12-05T10:12:33Z",
    "recorded_on": "logout",
-   "build": "71139",
+   "build": "71309",
    "gear": [
     {
      "slot": "Chest",
@@ -880,7 +880,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 55,
+    "Dishonourable kills": 26,
     "Honour points": 0,
     "Renown": 0
    },

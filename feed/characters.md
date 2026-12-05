@@ -5,8 +5,8 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
 | Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 10 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-04 17:49:44 UTC |
-| Windshaper Skyborne Shaman | 25 | 19.6 | Enhancement 21 | Mining 117/150, Skinning 157/225, Cooking 78/150, First Aid 133/150, Fishing 1/75 | 2026-12-04 19:28:44 UTC |
-| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-04 19:12:35 UTC |
+| Windshaper Skyborne Shaman | 26 | 21.3 | Enhancement 22 | Mining 121/150, Skinning 160/225, Cooking 78/150, First Aid 133/150, Fishing 1/75 | 2026-12-05 10:53:32 UTC |
+| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-05 10:12:33 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -78,42 +78,42 @@ Stats: Health 2898, Mana or energy 4341, Strength 52, Agility 49, Stamina 154, I
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 25, item level 19.6; recorded 2026-12-04 19:28:44 UTC on logout, build 71139.
+Horde, level 26, item level 21.3; recorded 2026-12-05 10:53:32 UTC on logout, build 71309.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
-| Head | Taurajo Headband | 279391 | 23 |
+| Head | Emblazoned Hat | 4048 | 31 |
 | Shoulder | Tanned Shoulderpads | 270023 | 27 |
 | Shirt | Thendal Novice's Shirt | 271663 | 1 |
-| Chest | Scouting Tunic of the Gorilla | 6584 | 25 |
+| Chest | Dreamer's Chestguard | 270043 | 32 |
 | Waist | Blackened Defias Belt | 10403 | 22 |
 | Legs | Scouting Trousers of the Bear | 6587 | 24 |
 | Feet | Footpads of the Fang | 10411 | 22 |
-| Wrist | Witherbite Bracers | 271202 | 20 |
+| Wrist | Cultist's Armguards | 270032 | 29 |
 | Hands | Gloves of the Fang | 10413 | 19 |
+| Finger | Band of the Fist | 17694 | 28 |
 | Finger | Ivory Band of Strength | 11995 | 28 |
-| Finger | Demon Band | 12054 | 24 |
 | Back | Wolfmaster Cape | 6314 | 27 |
 | Main hand | Arced War Axe | 3191 | 26 |
 | Ranged | Totem of Charged Flames | 263412 | 10 |
 
-Talents: Elemental Combat 0, Enhancement 21, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAA8ADuAzYGzHAAAA`.
+Talents: Elemental Combat 0, Enhancement 22, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAMDuAzYGzHAAAA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Mining | Profession | 117 | 150 |
-| Skinning | Profession | 157 | 225 |
+| Mining | Profession | 121 | 150 |
+| Skinning | Profession | 160 | 225 |
 | Cooking | Profession | 78 | 150 |
 | First Aid | Profession | 133 | 150 |
 | Fishing | Profession | 1 | 75 |
-| Axes | Weapon Skills | 1 | 125 |
-| Daggers | Weapon Skills | 1 | 125 |
-| Defense | Weapon Skills | 115 | 125 |
-| Maces | Weapon Skills | 16 | 125 |
-| Staves | Weapon Skills | 1 | 125 |
-| Two-Handed Axes | Weapon Skills | 116 | 125 |
-| Two-Handed Maces | Weapon Skills | 70 | 125 |
-| Unarmed | Weapon Skills | 1 | 125 |
+| Axes | Weapon Skills | 1 | 130 |
+| Daggers | Weapon Skills | 1 | 130 |
+| Defense | Weapon Skills | 121 | 130 |
+| Maces | Weapon Skills | 16 | 130 |
+| Staves | Weapon Skills | 1 | 130 |
+| Two-Handed Axes | Weapon Skills | 125 | 130 |
+| Two-Handed Maces | Weapon Skills | 70 | 130 |
+| Unarmed | Weapon Skills | 1 | 130 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Leather | Armor Proficiencies | 1 | 1 |
 | Shield | Armor Proficiencies | 1 | 1 |
@@ -122,25 +122,25 @@ Talents: Elemental Combat 0, Enhancement 21, Restoration 0. Loadout code: `CEdBz
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Friendly | 655/6000 |
-| Orgrimmar | Friendly | 1311/6000 |
-| Thunder Bluff | Friendly | 2808/6000 |
-| Undercity | Friendly | 1628/6000 |
+| Darkspear Trolls | Friendly | 1473/6000 |
+| Orgrimmar | Friendly | 1867/6000 |
+| Thunder Bluff | Friendly | 3283/6000 |
+| Undercity | Friendly | 1903/6000 |
 | Booty Bay | Neutral | 886/3000 |
 | Everlook | Neutral | 886/3000 |
 | Gadgetzan | Neutral | 886/3000 |
 | Powderfuse | Neutral | 886/3000 |
 | Ratchet | Neutral | 1273/3000 |
-| Argent Dawn | Neutral | 650/3000 |
-| Earthen Ring | Neutral | 800/3000 |
+| Argent Dawn | Neutral | 850/3000 |
+| Earthen Ring | Neutral | 1250/3000 |
 | Nightclaw Druids | Neutral | 0/3000 |
 | Windshapers | Friendly | 2860/6000 |
 
-Stats: Health 1490, Mana or energy 1215, Strength 80, Agility 59, Stamina 82, Intellect 66, Spirit 52, Armour 642. PvP: Honourable kills 0, Dishonourable kills 51, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 1687, Mana or energy 1440, Strength 0, Agility 0, Stamina 0, Intellect 0, Spirit 0, Armour 0. PvP: Honourable kills 0, Dishonourable kills 48, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-04 19:12:35 UTC on logout, build 71139.
+Horde, level 12, item level 9; recorded 2026-12-05 10:12:33 UTC on logout, build 71309.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -186,7 +186,7 @@ Talents: Assassination 0, Combat 6, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 55, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 26, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
