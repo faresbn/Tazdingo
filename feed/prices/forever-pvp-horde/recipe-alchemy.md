@@ -1,80 +1,80 @@
 # PvP Horde: Recipe: Alchemy
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-11-28 12:53 UTC. Uploads in the 30-day window: 11.
+- **Latest scan:** 2026-12-05 17:01 UTC. Uploads in the 30-day window: 12.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Blueprint: Alchemy Laboratory | 273112 | 26g 0s 0c | 2026-11-28 12:53 UTC | 36g 39s 93c | 30g 79s 87c | moving | 5 of 5 | 22 | -16% |
-| Blueprint: Fermenter | 273085 | 8g 67s 67c | 2026-11-28 12:53 UTC | 9g 49s 49c | 8g 99s 99c | volatile | 5 of 5 | 19 | +33% |
-| Recipe: Cleric's Elixir | 250368 | 11g 40s 95c | 2026-11-28 12:53 UTC | 4g 99s 50c | 5g 0s 0c | volatile | 5 of 5 | 17 | +116% |
-| Recipe: Draught of Dream Vision | 9297 | 2g 50s 0c | 2026-11-28 12:53 UTC | 2g 73s 99c | 2g 50s 0c | volatile | 5 of 5 | 19 | +90% |
-| Recipe: Draught of Water Walking | 288206 | 9g 30s 98c | 2026-11-28 12:53 UTC | 7g 60s 47c | 7g 99s 98c | moving | 5 of 5 | 24 | -5% |
-| Recipe: Elixir of Brute Force | 13481 | 33g 30s 29c | 2026-11-28 12:53 UTC | 31g 65s 14c | 30g 0s 0c | moving | 5 of 5 | 12 | +58% |
-| Recipe: Elixir of Detect Lesser Invisibility | 3832 | 11s 90c | 2026-11-28 12:53 UTC | 11s 45c | 11s 90c | volatile | 5 of 5 | 69 | +63% |
-| Recipe: Elixir of Fortitude | 250370 | 2g 48s 0c | 2026-11-28 12:53 UTC | 2g 30s 0c | 2g 39s 50c | volatile | 4 of 5 | 10 | +130% |
-| Recipe: Elixir of Giant Growth | 6663 | 40s 0c | 2026-11-28 10:37 UTC | 39s 0c | 40s 0c | volatile | 5 of 5 | 54 | +636% |
-| Recipe: Elixir of Giants | 9298 | 1g 34s 0c | 2026-11-28 12:53 UTC | 54s 45c | 44s 0c | volatile | 5 of 5 | 69 | +96% |
-| Recipe: Elixir of Holy Power | 21547 | 25s 50c | 2026-11-28 10:37 UTC | 26s 14c | 25s 50c | moving | 5 of 5 | 59 | +2% |
-| Recipe: Elixir of Intellect | 250389 | 67s 41c | 2026-11-28 12:53 UTC | 53s 55c | 67s 41c | volatile | 5 of 5 | 43 | +312% |
-| Recipe: Elixir of Lesser Agility | 3396 | 40s 0c | 2026-11-28 12:53 UTC | 25s 37c | 25s 74c | volatile | 5 of 5 | 21 | +77% |
-| Recipe: Elixir of Lesser Fortitude | 3830 | 7s 81c | 2026-11-28 12:53 UTC | 10s 5c | 12s 0c | volatile | 5 of 5 | 33 | +68% |
-| Recipe: Elixir of Minor Agility | 2553 | 23s 99c | 2026-11-28 12:53 UTC | 23s 61c | 24s 0c | volatile | 5 of 5 | 36 | +117% |
-| Recipe: Elixir of Minor Spirit | 250380 | 17s 0c | 2026-11-28 12:53 UTC | 12s 20c | 10s 0c | volatile | 5 of 5 | 32 | +52% |
-| Recipe: Elixir of Ogre's Strength | 6211 | 18s 0c | 2026-11-28 12:53 UTC | 15s 50c | 16s 25c | volatile | 4 of 5 | 65 | +74% |
-| Recipe: Elixir of Shadow Power | 9301 | 1g 2s 40c | 2026-11-28 12:53 UTC | 98s 96c | 1g 2s 40c | volatile | 5 of 5 | 45 | -16% |
-| Recipe: Elixir of Spirit | 250382 | 9s 99c | 2026-11-28 12:53 UTC | 10s 90c | 11s 80c | volatile | 5 of 5 | 33 | +122% |
-| Recipe: Elixir of Strength | 250385 | 15g 0s 23c | 2026-11-24 16:00 UTC | 15g 0s 23c | 15g 0s 23c | moving | 3 of 5 | 2 | -41% |
-| Recipe: Elixir of Superior Defense | 13478 | 1g 98s 6c | 2026-11-28 12:53 UTC | 1g 54s 18c | 1g 54s 65c | moving | 5 of 5 | 36 | -10% |
-| Recipe: Elixir of the Mongoose | 13491 | 99s 80c | 2026-11-28 12:53 UTC | 66s 40c | 74s 80c | volatile | 5 of 5 | 127 | -34% |
-| Recipe: Elixir of the Sages | 13479 | 12g 99s 89c | 2026-11-28 12:53 UTC | 8g 75s 49c | 8g 50s 99c | volatile | 5 of 5 | 26 | -53% |
-| Recipe: Flask of Chromatic Resistance | 13522 | 12g 98s 0c | 2026-11-28 10:37 UTC | 13g 73s 0c | 12g 98s 0c | volatile | 5 of 5 | 14 | -2% |
-| Recipe: Flask of Distilled Wisdom | 13520 | 39g 8s 97c | 2026-11-28 12:53 UTC | 34g 72s 0c | 34g 0s 0c | moving | 5 of 5 | 18 | -13% |
-| Recipe: Flask of Petrification | 13518 | 13g 0s 0c | 2026-11-28 12:53 UTC | 13g 0s 44c | 13g 0s 89c | volatile | 5 of 5 | 16 | -38% |
-| Recipe: Flask of Supreme Power | 13521 | 90g 0s 0c | 2026-11-28 12:53 UTC | 45g 50s 29c | 42g 99s 99c | moving | 5 of 5 | 27 | -21% |
-| Recipe: Flask of the Titans | 13519 | 110g 33s 33c | 2026-11-28 12:53 UTC | 63g 95s 0c | 60g 0s 0c | moving | 5 of 5 | 16 | -20% |
-| Recipe: Free Action Potion | 5642 | 26s 0c | 2026-11-28 12:53 UTC | 27s 42c | 28s 85c | moving | 5 of 5 | 67 | +11% |
-| Recipe: Gift of Arthas | 9296 | 2g 49s 99c | 2026-11-28 12:53 UTC | 1g 27s 0c | 65s 0c | volatile | 5 of 5 | 42 | +72% |
-| Recipe: Goblin Rocket Fuel | 10644 | 28s 0c | 2026-11-28 10:37 UTC | 30s 94c | 30s 99c | moving | 5 of 5 | 128 | -3% |
-| Recipe: Great Rage Potion | 5643 | 33s 87c | 2026-11-28 12:53 UTC | 34s 41c | 33s 87c | volatile | 5 of 5 | 81 | -9% |
-| Recipe: Greater Arcane Elixir | 13493 | 174g 99s 99c | 2026-11-28 12:53 UTC | 142g 39s 99c | 139g 0s 0c | moving | 5 of 5 | 14 | +10% |
-| Recipe: Greater Arcane Protection Potion | 13497 | 17g 45s 0c | 2026-11-28 12:53 UTC | 12g 23s 20c | 9g 99s 98c | volatile | 5 of 5 | 19 | +48% |
-| Recipe: Greater Fire Protection Potion | 13494 | 16g 78s 95c | 2026-11-28 12:53 UTC | 18g 39s 47c | 16g 78s 95c | moving | 5 of 5 | 29 | +43% |
-| Recipe: Greater Frost Protection Potion | 13495 | 9g 99s 0c | 2026-11-28 10:37 UTC | 10g 59s 48c | 10g 99s 98c | volatile | 5 of 5 | 15 | -12% |
-| Recipe: Greater Nature Protection Potion | 13496 | 31g 50s 28c | 2026-11-28 12:53 UTC | 23g 10s 0c | 21g 20s 0c | volatile | 5 of 5 | 17 | -45% |
-| Recipe: Greater Shadow Protection Potion | 13499 | 111g 91s 0c | 2026-11-28 12:53 UTC | 25g 99s 99c | 25g 99s 99c | moving | 5 of 5 | 17 | -31% |
-| Recipe: Greater Stoneshield Potion | 13490 | 1g 8s 89c | 2026-11-28 10:37 UTC | 1g 27s 94c | 1g 8s 89c | volatile | 5 of 5 | 48 | -43% |
-| Recipe: Invisibility Potion | 9295 | 50s 28c | 2026-11-28 12:53 UTC | 30s 63c | 29s 28c | moving | 5 of 5 | 26 | +18% |
-| Recipe: Lesser Frenzy Potion | 250983 | 44s 79c | 2026-11-28 12:53 UTC | 37s 50c | 35s 0c | volatile | 5 of 5 | 24 | +41% |
-| Recipe: Lesser Mender's Potion | 250989 | 79s 0c | 2026-11-28 12:53 UTC | 39s 40c | 38s 0c | volatile | 5 of 5 | 18 | +55% |
-| Recipe: Lesser Spellblasting Potion | 250977 | 56s 0c | 2026-11-28 12:53 UTC | 40s 0c | 40s 0c | moving | 5 of 5 | 14 | +25% |
-| Recipe: Lesser Stoneshield Potion | 4624 | 58s 3c | 2026-11-28 12:53 UTC | 41s 92c | 55s 99c | volatile | 5 of 5 | 48 | +223% |
-| Recipe: Limited Invulnerability Potion | 3395 | 11s 99c | 2026-11-28 12:53 UTC | 15s 48c | 11s 99c | volatile | 5 of 5 | 78 | +3% |
-| Recipe: Magic Resistance Potion | 9293 | 26s 0c | 2026-11-28 12:53 UTC | 15s 31c | 15s 63c | volatile | 5 of 5 | 69 | +10% |
-| Recipe: Mighty Rage Potion | 13476 | 2g 39s 0c | 2026-11-28 10:37 UTC | 2g 50s 0c | 2g 50s 0c | moving | 5 of 5 | 33 | -37% |
-| Recipe: Minor Cleric's Elixir | 250366 | 58s 77c | 2026-11-28 12:53 UTC | 52s 26c | 44s 55c | volatile | 5 of 5 | 11 | +34% |
-| Recipe: Minor Frenzy Potion | 250982 | 45s 92c | 2026-11-28 10:37 UTC | 82s 49c | 79s 99c | volatile | 5 of 5 | 8 | +136% |
-| Recipe: Minor Mageblood Elixir | 250375 | 2g 19s 50c | 2026-11-28 10:37 UTC | 2g 34s 75c | 2g 19s 50c | volatile | 5 of 5 | 4 | +24% |
-| Recipe: Minor Magic Resistance Potion | 3393 | 14s 0c | 2026-11-28 12:53 UTC | 13s 89c | 13s 99c | volatile | 5 of 5 | 44 | +128% |
-| Recipe: Minor Mender's Potion | 250988 | 1g 49s 0c | 2026-11-24 16:00 UTC | 1g 17s 0c | 1g 25s 0c | moving | 4 of 5 | 12 | +18% |
-| Recipe: Minor Spellblasting Potion | 250976 | 90s 0c | 2026-11-28 12:53 UTC | 84s 50c | 90s 0c | volatile | 5 of 5 | 15 | +80% |
-| Recipe: Philosopher's Stone | 9303 | 83s 31c | 2026-11-28 12:53 UTC | 93s 20c | 93s 9c | moving | 5 of 5 | 71 | -20% |
-| Recipe: Potion of Predatory Senses | 250363 | 9g 34s 99c | 2026-11-28 12:53 UTC | 9g 34s 99c | 7g 67s 49c | volatile | 4 of 5 | 8 | +59% |
-| Recipe: Rage Potion | 5640 | 23s 99c | 2026-11-28 10:37 UTC | 19s 32c | 19s 65c | volatile | 5 of 5 | 55 | +24% |
-| Recipe: Superior Frenzy Potion | 250986 | 8g 99s 99c | 2026-11-28 12:53 UTC | 1g 10s 48c | 1g 10s 0c | moving | 5 of 5 | 21 | +11% |
-| Recipe: Superior Mana Potion | 13477 | 1g 54s 30c | 2026-11-28 12:53 UTC | 1g 34s 40c | 1g 40s 0c | moving | 5 of 5 | 48 | -19% |
-| Recipe: Superior Mender's Potion | 250992 | 3g 75s 95c | 2026-11-28 12:53 UTC | 4g 4s 49c | 3g 9s 99c | volatile | 5 of 5 | 10 | +33% |
-| Recipe: Superior Spellblasting Potion | 250980 | 4g 50s 0c | 2026-11-28 10:37 UTC | 4g 91s 50c | 4g 99s 0c | volatile | 5 of 5 | 15 | -45% |
-| Recipe: Swiftness Potion | 2555 | 1g 60s 0c | 2026-11-28 12:53 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 5 of 5 | 32 | +27% |
-| Recipe: Transmute Arcanite | 12958 | 4g 81s 55c | 2026-11-28 12:53 UTC | 4g 85s 86c | 4g 81s 55c | moving | 5 of 5 | 46 | -12% |
-| Recipe: Transmute Earth to Life | 13489 | 6g 54s 22c | 2026-11-28 12:53 UTC | 7g 25s 0c | 7g 50s 0c | moving | 5 of 5 | 15 | -9% |
-| Recipe: Transmute Iron to Gold | 9304 | 1g 40s 87c | 2026-11-28 12:53 UTC | 90s 81c | 91s 33c | moving | 5 of 5 | 33 | -6% |
-| Recipe: Transmute Legionite | 284871 | 7g 90s 0c | 2026-11-28 12:53 UTC | 8g 87s 50c | 8g 55s 0c | volatile | 5 of 5 | 58 | +9% |
-| Recipe: Transmute Life to Earth | 13488 | 107g 57s 0c | 2026-11-28 12:53 UTC | 50g 42s 50c | 39g 90s 0c | volatile | 5 of 5 | 8 | +20% |
-| Recipe: Transmute Undeath to Water | 13486 | 129g 0s 0c | 2026-11-28 12:53 UTC | 95g 49s 49c | 90g 99s 0c | moving | 5 of 5 | 19 | -3% |
-| Recipe: Transmute Water to Undeath | 13487 | 248g 0s 0c | 2026-11-28 12:53 UTC | 7g 65s 49c | 8g 30s 98c | volatile | 5 of 5 | 7 | +23% |
-| Recipe: Troll's Blood Elixir | 3831 | 51s 59c | 2026-11-28 12:53 UTC | 45s 58c | 40s 17c | volatile | 5 of 5 | 14 | +204% |
-| Recipe: Wildvine Potion | 9294 | 19s 98c | 2026-11-28 12:53 UTC | 19s 94c | 19s 94c | steady | 5 of 5 | 86 | +0% |
+| Blueprint: Alchemy Laboratory | 273112 | 67g 0s 0c | 2026-12-05 17:01 UTC | 42g 99s 99c | 41g 98s 99c | volatile | 12 of 12 | 18 | +18% |
+| Blueprint: Fermenter | 273085 | 14g 50s 0c | 2026-12-05 17:01 UTC | 11g 99s 99c | 11g 69s 97c | volatile | 12 of 12 | 30 | +26% |
+| Recipe: Cleric's Elixir | 250368 | 18g 99s 0c | 2026-12-05 17:01 UTC | 9g 50s 0c | 8g 74s 50c | volatile | 12 of 12 | 4 | +90% |
+| Recipe: Draught of Dream Vision | 9297 | 14g 93s 0c | 2026-12-05 17:01 UTC | 4g 55s 99c | 3g 77s 99c | volatile | 12 of 12 | 16 | +66% |
+| Recipe: Draught of Water Walking | 288206 | 6g 25s 0c | 2026-12-05 17:01 UTC | 7g 20s 0c | 7g 27s 98c | moving | 12 of 12 | 26 | -5% |
+| Recipe: Elixir of Brute Force | 13481 | 40g 54s 0c | 2026-12-05 17:01 UTC | 33g 33s 31c | 33g 31s 80c | moving | 12 of 12 | 12 | +5% |
+| Recipe: Elixir of Detect Lesser Invisibility | 3832 | 9s 0c | 2026-12-05 17:01 UTC | 11s 0c | 11s 45c | volatile | 12 of 12 | 55 | -4% |
+| Recipe: Elixir of Fortitude | 250370 | 2g 40s 0c | 2026-12-05 17:01 UTC | 2g 99s 98c | 2g 49s 0c | volatile | 11 of 12 | 14 | +30% |
+| Recipe: Elixir of Giant Growth | 6663 | 19s 98c | 2026-12-05 17:01 UTC | 52s 80c | 46s 40c | volatile | 12 of 12 | 55 | +35% |
+| Recipe: Elixir of Giants | 9298 | 1g 0s 0c | 2026-12-05 17:01 UTC | 66s 50c | 55s 25c | volatile | 12 of 12 | 65 | +22% |
+| Recipe: Elixir of Holy Power | 21547 | 25s 44c | 2026-12-05 17:01 UTC | 26s 88c | 26s 44c | moving | 12 of 12 | 101 | +3% |
+| Recipe: Elixir of Intellect | 250389 | 2g 10s 0c | 2026-12-05 17:01 UTC | 49s 87c | 58s 64c | volatile | 12 of 12 | 30 | -7% |
+| Recipe: Elixir of Lesser Agility | 3396 | 40s 0c | 2026-12-05 17:01 UTC | 40s 0c | 33s 50c | volatile | 12 of 12 | 31 | +58% |
+| Recipe: Elixir of Lesser Fortitude | 3830 | 7s 0c | 2026-12-05 17:01 UTC | 7s 0c | 8s 95c | volatile | 12 of 12 | 57 | -30% |
+| Recipe: Elixir of Minor Agility | 2553 | 19s 0c | 2026-12-05 17:01 UTC | 19s 0c | 23s 61c | volatile | 12 of 12 | 36 | -20% |
+| Recipe: Elixir of Minor Spirit | 250380 | 11s 82c | 2026-12-05 17:01 UTC | 11s 95c | 11s 88c | volatile | 12 of 12 | 26 | -2% |
+| Recipe: Elixir of Ogre's Strength | 6211 | 20s 10c | 2026-12-05 17:01 UTC | 20s 10c | 20s 0c | moving | 11 of 12 | 54 | +30% |
+| Recipe: Elixir of Shadow Power | 9301 | 1g 30s 99c | 2026-12-05 17:01 UTC | 1g 18s 99c | 1g 8s 79c | moving | 12 of 12 | 44 | +20% |
+| Recipe: Elixir of Spirit | 250382 | 19s 0c | 2026-12-05 17:01 UTC | 19s 86c | 12s 98c | volatile | 12 of 12 | 27 | +82% |
+| Recipe: Elixir of Strength | 250385 | 59g 99s 0c | 2026-12-05 17:01 UTC | 56g 99s 49c | 15g 1s 0c | volatile | 5 of 12 | 2 | +280% |
+| Recipe: Elixir of Superior Defense | 13478 | 2g 10s 81c | 2026-12-05 17:01 UTC | 1g 49s 67c | 1g 54s 18c | moving | 12 of 12 | 44 | -3% |
+| Recipe: Elixir of the Mongoose | 13491 | 43s 88c | 2026-12-05 17:01 UTC | 51s 88c | 59s 0c | volatile | 12 of 12 | 132 | -22% |
+| Recipe: Elixir of the Sages | 13479 | 7g 0s 0c | 2026-12-05 17:01 UTC | 6g 98s 99c | 7g 75s 40c | volatile | 12 of 12 | 26 | -20% |
+| Recipe: Flask of Chromatic Resistance | 13522 | 12g 90s 75c | 2026-12-05 17:01 UTC | 10g 59s 42c | 11g 75s 8c | volatile | 12 of 12 | 26 | -23% |
+| Recipe: Flask of Distilled Wisdom | 13520 | 51g 99s 99c | 2026-12-05 17:01 UTC | 51g 99s 99c | 42g 29s 73c | moving | 12 of 12 | 20 | +50% |
+| Recipe: Flask of Petrification | 13518 | 12g 75s 0c | 2026-12-05 17:01 UTC | 19g 90s 99c | 18g 0s 0c | moving | 12 of 12 | 16 | +53% |
+| Recipe: Flask of Supreme Power | 13521 | 69g 99s 0c | 2026-12-05 17:01 UTC | 70g 88s 88c | 63g 38s 98c | moving | 12 of 12 | 28 | +56% |
+| Recipe: Flask of the Titans | 13519 | 72g 0s 0c | 2026-12-05 17:01 UTC | 86g 76s 0c | 77g 19s 49c | moving | 12 of 12 | 16 | +36% |
+| Recipe: Free Action Potion | 5642 | 24s 83c | 2026-12-05 17:01 UTC | 25s 93c | 27s 42c | moving | 12 of 12 | 76 | -5% |
+| Recipe: Gift of Arthas | 9296 | 10g 23s 98c | 2026-12-05 17:01 UTC | 95s 99c | 85s 9c | volatile | 12 of 12 | 43 | -24% |
+| Recipe: Goblin Rocket Fuel | 10644 | 36s 99c | 2026-12-05 17:01 UTC | 34s 90c | 32s 94c | volatile | 12 of 12 | 118 | +13% |
+| Recipe: Great Rage Potion | 5643 | 37s 30c | 2026-12-05 17:01 UTC | 49s 98c | 38s 58c | volatile | 12 of 12 | 80 | +45% |
+| Recipe: Greater Arcane Elixir | 13493 | 145g 89s 60c | 2026-12-05 17:01 UTC | 164g 99s 99c | 148g 22s 79c | moving | 12 of 12 | 14 | +16% |
+| Recipe: Greater Arcane Protection Potion | 13497 | 20g 0s 90c | 2026-12-05 17:01 UTC | 18g 39s 99c | 15g 19s 84c | volatile | 12 of 12 | 19 | +50% |
+| Recipe: Greater Fire Protection Potion | 13494 | 26g 26s 26c | 2026-12-05 17:01 UTC | 36g 50s 0c | 27g 98s 99c | volatile | 12 of 12 | 29 | +98% |
+| Recipe: Greater Frost Protection Potion | 13495 | 6g 0s 99c | 2026-12-05 17:01 UTC | 7g 50s 75c | 8g 24s 0c | moving | 12 of 12 | 24 | -29% |
+| Recipe: Greater Nature Protection Potion | 13496 | 18g 16s 0c | 2026-12-05 17:01 UTC | 18g 16s 0c | 19g 11s 3c | moving | 12 of 12 | 20 | -21% |
+| Recipe: Greater Shadow Protection Potion | 13499 | 8g 0s 54c | 2026-12-05 17:01 UTC | 6g 0s 0c | 13g 92s 75c | volatile | 12 of 12 | 34 | -77% |
+| Recipe: Greater Stoneshield Potion | 13490 | 1g 22s 99c | 2026-12-05 17:01 UTC | 3g 0s 0c | 1g 52s 0c | volatile | 12 of 12 | 62 | +134% |
+| Recipe: Invisibility Potion | 9295 | 29s 0c | 2026-12-05 17:01 UTC | 29s 0c | 29s 14c | volatile | 12 of 12 | 46 | -5% |
+| Recipe: Lesser Frenzy Potion | 250983 | 75s 0c | 2026-12-05 17:01 UTC | 75s 0c | 63s 52c | volatile | 12 of 12 | 15 | +100% |
+| Recipe: Lesser Mender's Potion | 250989 | 98s 0c | 2026-12-05 17:01 UTC | 68s 83c | 67s 67c | moving | 11 of 12 | 17 | +75% |
+| Recipe: Lesser Spellblasting Potion | 250977 | 50s 0c | 2026-12-05 17:01 UTC | 68s 0c | 54s 80c | volatile | 12 of 12 | 18 | +70% |
+| Recipe: Lesser Stoneshield Potion | 4624 | 49s 60c | 2026-12-05 17:01 UTC | 49s 60c | 52s 79c | volatile | 12 of 12 | 52 | +18% |
+| Recipe: Limited Invulnerability Potion | 3395 | 10s 0c | 2026-12-05 17:01 UTC | 29s 88c | 24s 44c | volatile | 12 of 12 | 93 | +93% |
+| Recipe: Magic Resistance Potion | 9293 | 18s 99c | 2026-12-05 17:01 UTC | 19s 75c | 19s 37c | moving | 12 of 12 | 64 | +29% |
+| Recipe: Mighty Rage Potion | 13476 | 2g 20s 0c | 2026-12-05 17:01 UTC | 3g 49s 99c | 2g 74s 99c | volatile | 12 of 12 | 38 | +40% |
+| Recipe: Minor Cleric's Elixir | 250366 | 70s 0c | 2026-12-05 17:01 UTC | 56s 77c | 55s 77c | moving | 12 of 12 | 11 | +9% |
+| Recipe: Minor Frenzy Potion | 250982 | 2g 0s 0c | 2026-12-05 17:01 UTC | 99s 98c | 99s 48c | moving | 12 of 12 | 10 | +21% |
+| Recipe: Minor Mageblood Elixir | 250375 | 3g 40s 0c | 2026-12-05 17:01 UTC | 3g 40s 0c | 2g 99s 49c | volatile | 12 of 12 | 9 | +45% |
+| Recipe: Minor Magic Resistance Potion | 3393 | 21s 0c | 2026-12-05 17:01 UTC | 20s 49c | 16s 90c | volatile | 12 of 12 | 44 | +48% |
+| Recipe: Minor Mender's Potion | 250988 | 1g 18s 0c | 2026-12-05 17:01 UTC | 1g 18s 0c | 1g 18s 0c | moving | 11 of 12 | 7 | -11% |
+| Recipe: Minor Spellblasting Potion | 250976 | 1g 9s 0c | 2026-12-05 17:01 UTC | 90s 0c | 90s 0c | moving | 12 of 12 | 14 | +7% |
+| Recipe: Philosopher's Stone | 9303 | 1g 70s 0c | 2026-12-05 17:01 UTC | 99s 98c | 94s 4c | moving | 12 of 12 | 84 | +7% |
+| Recipe: Potion of Predatory Senses | 250363 | 6g 96s 0c | 2026-12-05 17:01 UTC | 6g 98s 99c | 6g 98s 99c | volatile | 11 of 12 | 9 | -25% |
+| Recipe: Rage Potion | 5640 | 14s 80c | 2026-12-05 17:01 UTC | 18s 0c | 18s 27c | moving | 12 of 12 | 120 | -7% |
+| Recipe: Superior Frenzy Potion | 250986 | 2g 48s 99c | 2026-12-05 17:01 UTC | 3g 99s 0c | 1g 61s 99c | volatile | 12 of 12 | 21 | +261% |
+| Recipe: Superior Mana Potion | 13477 | 1g 59s 99c | 2026-12-05 17:01 UTC | 1g 36s 31c | 1g 38s 15c | steady | 12 of 12 | 46 | +1% |
+| Recipe: Superior Mender's Potion | 250992 | 6g 29s 99c | 2026-12-05 17:01 UTC | 4g 94s 97c | 4g 72s 81c | volatile | 12 of 12 | 12 | +22% |
+| Recipe: Superior Spellblasting Potion | 250980 | 4g 80s 0c | 2026-12-05 17:01 UTC | 4g 80s 0c | 4g 91s 50c | moving | 12 of 12 | 28 | -2% |
+| Recipe: Swiftness Potion | 2555 | 1g 8s 99c | 2026-12-05 17:01 UTC | 1g 10s 0c | 1g 9s 49c | moving | 12 of 12 | 38 | +10% |
+| Recipe: Transmute Arcanite | 12958 | 5g 49s 5c | 2026-12-05 17:01 UTC | 5g 0s 0c | 4g 99s 98c | steady | 12 of 12 | 49 | +3% |
+| Recipe: Transmute Earth to Life | 13489 | 14g 50s 99c | 2026-12-05 17:01 UTC | 10g 99s 99c | 9g 88s 0c | moving | 12 of 12 | 14 | +52% |
+| Recipe: Transmute Iron to Gold | 9304 | 99s 91c | 2026-12-05 17:01 UTC | 98s 90c | 94s 8c | moving | 12 of 12 | 56 | +9% |
+| Recipe: Transmute Legionite | 284871 | 6g 39s 98c | 2026-12-05 17:01 UTC | 9g 88s 98c | 9g 44s 49c | moving | 12 of 12 | 68 | +11% |
+| Recipe: Transmute Life to Earth | 13488 | 14g 49s 0c | 2026-12-05 17:01 UTC | 30g 0s 0c | 34g 14s 49c | volatile | 12 of 12 | 10 | -41% |
+| Recipe: Transmute Undeath to Water | 13486 | 195g 0s 0c | 2026-12-05 17:01 UTC | 165g 80s 0c | 145g 47s 0c | moving | 12 of 12 | 12 | +74% |
+| Recipe: Transmute Water to Undeath | 13487 | 8g 55s 96c | 2026-12-05 17:01 UTC | 10g 0s 0c | 9g 99s 99c | moving | 12 of 12 | 13 | +31% |
+| Recipe: Troll's Blood Elixir | 3831 | 60s 99c | 2026-12-05 17:01 UTC | 84s 90c | 81s 49c | volatile | 12 of 12 | 25 | +86% |
+| Recipe: Wildvine Potion | 9294 | 20s 0c | 2026-12-05 17:01 UTC | 20s 0c | 19s 95c | steady | 12 of 12 | 84 | +0% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

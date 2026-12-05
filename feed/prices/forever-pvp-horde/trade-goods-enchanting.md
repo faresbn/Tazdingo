@@ -1,45 +1,45 @@
 # PvP Horde: Trade Goods: Enchanting
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-11-28 12:53 UTC. Uploads in the 30-day window: 11.
+- **Latest scan:** 2026-12-05 17:01 UTC. Uploads in the 30-day window: 12.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Arcanite Rod | 16206 | 122g 87s 66c | 2026-11-28 12:53 UTC | 135g 77s 60c | 140g 19s 99c | moving | 5 of 5 | 20 | -22% |
-| Copper Rod | 6217 | 70c | 2026-11-28 12:53 UTC | 84c | 70c | moving | 5 of 5 | 119 | -16% |
-| Crude Wax Effigy | 247883 | 1s 50c | 2026-11-18 16:01 UTC | 1s 50c |  | too new | 0 of 5 |  |  |
-| Dream Dust | 11176 | 16s 75c | 2026-11-28 12:53 UTC | 17s 73c | 16s 99c | moving | 5 of 5 | 4988 | -25% |
-| Golden Rod | 11128 | 19s 94c | 2026-11-28 12:53 UTC | 19s 17c | 18s 49c | moving | 5 of 5 | 249 | +56% |
-| Greater Astral Essence | 11082 | 17s 65c | 2026-11-28 12:53 UTC | 16s 89c | 17s 24c | steady | 5 of 5 | 1365 | +2% |
-| Greater Eternal Essence | 16203 | 3g 77s 86c | 2026-11-28 12:53 UTC | 3g 37s 17c | 3g 42s 51c | moving | 5 of 5 | 1006 | +61% |
-| Greater Magic Essence | 10939 | 4s 96c | 2026-11-28 12:53 UTC | 5s 32c | 5s 16c | moving | 5 of 5 | 2363 | +30% |
-| Greater Mystic Essence | 11135 | 22s 14c | 2026-11-28 12:53 UTC | 22s 37c | 22s 25c | moving | 5 of 5 | 1237 | -10% |
-| Greater Nether Essence | 11175 | 1g 40s 73c | 2026-11-28 12:53 UTC | 1g 33s 16c | 1g 35s 69c | moving | 5 of 5 | 645 | +27% |
-| Hexed Pendant | 275724 | 1s 51c | 2026-11-28 12:53 UTC | 1s 75c | 1s 51c | volatile | 5 of 5 | 31 | -35% |
-| Illusion Dust | 16204 | 18s 25c | 2026-11-28 12:53 UTC | 16s 93c | 16s 85c | moving | 5 of 5 | 6541 | -35% |
-| Large Brilliant Shard | 14344 | 2g 90s 93c | 2026-11-28 12:53 UTC | 2g 91s 96c | 2g 90s 93c | steady | 5 of 5 | 1235 | -6% |
-| Large Glimmering Shard | 11084 | 50s 90c | 2026-11-28 12:53 UTC | 50s 93c | 50s 90c | moving | 5 of 5 | 1132 | +3% |
-| Large Glowing Shard | 11139 | 24s 89c | 2026-11-28 12:53 UTC | 25s 89c | 26s 89c | moving | 5 of 5 | 500 | -14% |
-| Large Radiant Shard | 11178 | 2g 14s 24c | 2026-11-28 10:37 UTC | 1g 97s 21c | 1g 98s 99c | moving | 5 of 5 | 679 | +16% |
-| Lesser Astral Essence | 10998 | 7s 55c | 2026-11-28 12:53 UTC | 6s 1c | 6s 6c | moving | 5 of 5 | 1771 | +5% |
-| Lesser Eternal Essence | 16202 | 1g 31s 21c | 2026-11-28 12:53 UTC | 1g 24s 49c | 1g 31s 21c | moving | 5 of 5 | 1399 | +60% |
-| Lesser Magic Essence | 10938 | 2s 19c | 2026-11-28 12:53 UTC | 2s 15c | 2s 19c | moving | 5 of 5 | 4997 | +43% |
-| Lesser Mana Oil | 20747 | 12s 0c | 2026-11-28 12:53 UTC | 10s 55c | 10s 56c | moving | 5 of 5 | 373 | -2% |
-| Lesser Mystic Essence | 11134 | 8s 55c | 2026-11-28 12:53 UTC | 7s 92c | 7s 96c | moving | 5 of 5 | 1156 | -12% |
-| Lesser Nether Essence | 11174 | 45s 64c | 2026-11-28 12:53 UTC | 45s 7c | 45s 17c | moving | 5 of 5 | 636 | +24% |
-| Lesser Wizard Oil | 20746 | 12s 69c | 2026-11-28 12:53 UTC | 10s 59c | 10s 64c | steady | 5 of 5 | 346 | -5% |
-| Luminous Residue | 247884 | 22c | 2026-11-28 12:53 UTC | 70c | 83c | volatile | 5 of 5 | 296 | -30% |
-| Mote of Magic | 247786 | 9c | 2026-11-28 12:53 UTC | 12c | 12c | volatile | 5 of 5 | 2719 | -8% |
-| Nexus Crystal | 20725 | 61g 80s 43c | 2026-11-28 12:53 UTC | 51g 94s 0c | 46g 88s 0c | moving | 5 of 5 | 36 | +15% |
-| Silver Rod | 6338 | 5s 30c | 2026-11-28 12:53 UTC | 6s 15c | 7s 0c | volatile | 5 of 5 | 558 | +59% |
-| Small Brilliant Shard | 14343 | 53s 82c | 2026-11-28 12:53 UTC | 58s 85c | 58s 91c | moving | 5 of 5 | 571 | -11% |
-| Small Glimmering Shard | 10978 | 6s 38c | 2026-11-28 12:53 UTC | 4s 89c | 4s 40c | moving | 5 of 5 | 1188 | +37% |
-| Small Glowing Shard | 11138 | 8s 48c | 2026-11-28 12:53 UTC | 8s 56c | 8s 42c | moving | 5 of 5 | 974 | -22% |
-| Small Radiant Shard | 11177 | 88s 87c | 2026-11-28 12:53 UTC | 86s 63c | 86s 41c | moving | 5 of 5 | 1276 | +26% |
-| Soul Dust | 11083 | 4s 57c | 2026-11-28 12:53 UTC | 4s 90c | 5s 0c | moving | 5 of 5 | 4796 | +18% |
-| Strange Dust | 10940 | 1s 27c | 2026-11-28 12:53 UTC | 1s 33c | 1s 40c | moving | 5 of 5 | 12611 | +13% |
-| Truesilver Rod | 11144 | 33s 67c | 2026-11-28 12:53 UTC | 32s 57c | 31s 99c | steady | 5 of 5 | 374 | +9% |
-| Vision Dust | 11137 | 7s 1c | 2026-11-28 12:53 UTC | 7s 77c | 8s 0c | moving | 5 of 5 | 7142 | -18% |
+| Arcanite Rod | 16206 | 124g 98s 33c | 2026-12-05 17:01 UTC | 122g 69s 41c | 123g 92s 99c | steady | 12 of 12 | 28 | -10% |
+| Copper Rod | 6217 | 2s 99c | 2026-12-05 17:01 UTC | 75c | 75c | volatile | 12 of 12 | 173 | -11% |
+| Crude Wax Effigy | 247883 | 1s 50c | 2026-11-18 16:01 UTC | 1s 50c |  | too new | 0 of 12 |  |  |
+| Dream Dust | 11176 | 16s 4c | 2026-12-05 17:01 UTC | 16s 54c | 16s 87c | steady | 12 of 12 | 6156 | -7% |
+| Golden Rod | 11128 | 29s 69c | 2026-12-05 17:01 UTC | 24s 14c | 19s 92c | volatile | 12 of 12 | 285 | +26% |
+| Greater Astral Essence | 11082 | 32s 22c | 2026-12-05 17:01 UTC | 21s 0c | 18s 36c | moving | 12 of 12 | 1773 | +24% |
+| Greater Eternal Essence | 16203 | 4g 5s 30c | 2026-12-05 17:01 UTC | 3g 80s 83c | 3g 75s 27c | steady | 12 of 12 | 1164 | +13% |
+| Greater Magic Essence | 10939 | 6s 48c | 2026-12-05 17:01 UTC | 5s 90c | 5s 69c | moving | 12 of 12 | 1888 | +11% |
+| Greater Mystic Essence | 11135 | 23s 79c | 2026-12-05 17:01 UTC | 22s 10c | 22s 17c | steady | 12 of 12 | 1138 | -1% |
+| Greater Nether Essence | 11175 | 1g 88s 85c | 2026-12-05 17:01 UTC | 1g 55s 89c | 1g 42s 36c | moving | 12 of 12 | 1093 | +17% |
+| Hexed Pendant | 275724 | 1s 82c | 2026-12-05 17:01 UTC | 1s 99c | 1s 90c | volatile | 12 of 12 | 58 | +14% |
+| Illusion Dust | 16204 | 10s 55c | 2026-12-05 17:01 UTC | 12s 40c | 13s 38c | moving | 12 of 12 | 7988 | -27% |
+| Large Brilliant Shard | 14344 | 2g 90s 43c | 2026-12-05 17:01 UTC | 2g 93s 0c | 2g 91s 96c | steady | 12 of 12 | 1540 | +0% |
+| Large Glimmering Shard | 11084 | 74s 48c | 2026-12-05 17:01 UTC | 65s 33c | 59s 0c | moving | 12 of 12 | 1440 | +28% |
+| Large Glowing Shard | 11139 | 41s 90c | 2026-12-05 17:01 UTC | 26s 80c | 26s 84c | moving | 12 of 12 | 682 | +4% |
+| Large Radiant Shard | 11178 | 1g 97s 54c | 2026-12-05 17:01 UTC | 2g 31s 99c | 2g 19s 94c | moving | 12 of 12 | 746 | +18% |
+| Lesser Astral Essence | 10998 | 10s 90c | 2026-12-05 17:01 UTC | 6s 58c | 6s 46c | moving | 12 of 12 | 2224 | +9% |
+| Lesser Eternal Essence | 16202 | 1g 43s 86c | 2026-12-05 17:01 UTC | 1g 27s 88c | 1g 28s 61c | steady | 12 of 12 | 1730 | +3% |
+| Lesser Magic Essence | 10938 | 2s 64c | 2026-12-05 17:01 UTC | 2s 14c | 2s 16c | moving | 12 of 12 | 6513 | +0% |
+| Lesser Mana Oil | 20747 | 12s 0c | 2026-12-05 17:01 UTC | 11s 98c | 11s 25c | steady | 12 of 12 | 428 | +14% |
+| Lesser Mystic Essence | 11134 | 9s 18c | 2026-12-05 17:01 UTC | 8s 0c | 7s 97c | steady | 12 of 12 | 1760 | +1% |
+| Lesser Nether Essence | 11174 | 75s 92c | 2026-12-05 17:01 UTC | 49s 99c | 47s 68c | moving | 12 of 12 | 1322 | +11% |
+| Lesser Wizard Oil | 20746 | 17s 58c | 2026-12-05 17:01 UTC | 11s 20c | 10s 98c | moving | 12 of 12 | 377 | +6% |
+| Luminous Residue | 247884 | 25c | 2026-12-05 17:01 UTC | 35c | 50c | volatile | 12 of 12 | 222 | -50% |
+| Mote of Magic | 247786 | 11c | 2026-12-05 17:01 UTC | 11c | 11c | volatile | 12 of 12 | 3336 | -8% |
+| Nexus Crystal | 20725 | 64g 21s 78c | 2026-12-05 17:01 UTC | 66g 49s 89c | 63g 64s 0c | moving | 12 of 12 | 46 | +28% |
+| Silver Rod | 6338 | 8s 0c | 2026-12-05 17:01 UTC | 6s 11c | 6s 55c | volatile | 12 of 12 | 460 | -1% |
+| Small Brilliant Shard | 14343 | 54s 34c | 2026-12-05 17:01 UTC | 56s 95c | 57s 86c | steady | 12 of 12 | 565 | -3% |
+| Small Glimmering Shard | 10978 | 4s 97c | 2026-12-05 17:01 UTC | 4s 97c | 4s 82c | moving | 12 of 12 | 1848 | +2% |
+| Small Glowing Shard | 11138 | 38s 95c | 2026-12-05 17:01 UTC | 9s 83c | 8s 95c | moving | 12 of 12 | 1015 | +15% |
+| Small Radiant Shard | 11177 | 1g 5s 23c | 2026-12-05 17:01 UTC | 94s 99c | 86s 86c | moving | 12 of 12 | 1590 | +10% |
+| Soul Dust | 11083 | 5s 48c | 2026-12-05 17:01 UTC | 4s 63c | 4s 65c | steady | 12 of 12 | 5902 | -6% |
+| Strange Dust | 10940 | 1s 75c | 2026-12-05 17:01 UTC | 1s 63c | 1s 59c | moving | 12 of 12 | 12986 | +23% |
+| Truesilver Rod | 11144 | 32s 98c | 2026-12-05 17:01 UTC | 37s 40c | 33s 99c | moving | 12 of 12 | 403 | +15% |
+| Vision Dust | 11137 | 7s 78c | 2026-12-05 17:01 UTC | 7s 44c | 7s 61c | steady | 12 of 12 | 8408 | -4% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
