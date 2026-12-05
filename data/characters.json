@@ -12,9 +12,9 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-12-04T17:49:44Z",
+   "recorded_at": "2026-12-05T16:35:45Z",
    "recorded_on": "logout",
-   "build": "71139",
+   "build": "71309",
    "gear": [
     {
      "slot": "Head",
@@ -314,7 +314,7 @@
     }
    ],
    "stats": {
-    "Health": 2898,
+    "Health": 3198,
     "Mana or energy": 4341,
     "Strength": 52,
     "Agility": 49,
@@ -325,7 +325,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -26,
+    "Dishonourable kills": -80,
     "Honour points": 115,
     "Renown": 0
    },
@@ -340,9 +340,9 @@
    "class": "Shaman",
    "race": "Windshaper Skyborne",
    "faction": "Horde",
-   "level": 26,
-   "item_level": 21.3,
-   "recorded_at": "2026-12-05T10:53:32Z",
+   "level": 28,
+   "item_level": 26.6,
+   "recorded_at": "2026-12-05T17:03:03Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -378,9 +378,9 @@
     },
     {
      "slot": "Legs",
-     "item": 6587,
-     "name": "Scouting Trousers of the Bear",
-     "item_level": 24
+     "item": 273022,
+     "name": "Supple Bellyskin Leggings",
+     "item_level": 31
     },
     {
      "slot": "Feet",
@@ -408,9 +408,21 @@
     },
     {
      "slot": "Finger",
-     "item": 11995,
-     "name": "Ivory Band of Strength",
-     "item_level": 28
+     "item": 6414,
+     "name": "Seal of Sylvanas",
+     "item_level": 29
+    },
+    {
+     "slot": "Trinket",
+     "item": 276895,
+     "name": "Transformative Cocoon",
+     "item_level": 30
+    },
+    {
+     "slot": "Trinket",
+     "item": 280766,
+     "name": "Satchel of Potions",
+     "item_level": 33
     },
     {
      "slot": "Back",
@@ -420,9 +432,9 @@
     },
     {
      "slot": "Main hand",
-     "item": 3191,
-     "name": "Arced War Axe",
-     "item_level": 26
+     "item": 271766,
+     "name": "Heavehammer",
+     "item_level": 33
     },
     {
      "slot": "Ranged",
@@ -434,20 +446,20 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 22,
+     "Enhancement": 24,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAMDuAzYGzHAAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAMzDwHYGzY+AAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 121,
-     "max": 150
+     "skill": 127,
+     "max": 225
     },
     {
      "name": "Skinning",
-     "skill": 160,
+     "skill": 169,
      "max": 225
     },
     {
@@ -471,49 +483,49 @@
      "name": "Axes",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 130
+     "max": 140
     },
     {
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 130
+     "max": 140
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 121,
-     "max": 130
+     "skill": 132,
+     "max": 140
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 130
+     "max": 140
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 130
+     "max": 140
     },
     {
      "name": "Two-Handed Axes",
      "category": "Weapon Skills",
-     "skill": 125,
-     "max": 130
+     "skill": 129,
+     "max": 140
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
-     "skill": 70,
-     "max": 130
+     "skill": 124,
+     "max": 140
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 130
+     "max": 140
     },
     {
      "name": "Cloth",
@@ -550,25 +562,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
-     "progress": 1473,
+     "progress": 1717,
      "needed": 6000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
-     "progress": 1867,
+     "progress": 2111,
      "needed": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
-     "progress": 3283,
+     "progress": 3808,
      "needed": 6000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
-     "progress": 1903,
+     "progress": 2072,
      "needed": 6000
     },
     {
@@ -610,7 +622,7 @@
     {
      "name": "Earthen Ring",
      "standing": "Neutral",
-     "progress": 1250,
+     "progress": 1700,
      "needed": 3000
     },
     {
@@ -627,18 +639,18 @@
     }
    ],
    "stats": {
-    "Health": 1687,
-    "Mana or energy": 1440,
-    "Strength": 0,
-    "Agility": 0,
-    "Stamina": 0,
-    "Intellect": 0,
-    "Spirit": 0,
-    "Armour": 0
+    "Health": 1874,
+    "Mana or energy": 1458,
+    "Strength": 73,
+    "Agility": 61,
+    "Stamina": 104,
+    "Intellect": 76,
+    "Spirit": 70,
+    "Armour": 801
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 48,
+    "Dishonourable kills": 0,
     "Honour points": 0,
     "Renown": 0
    },
@@ -655,7 +667,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-05T10:12:33Z",
+   "recorded_at": "2026-12-05T16:35:00Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -880,7 +892,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 26,
+    "Dishonourable kills": -32,
     "Honour points": 0,
     "Renown": 0
    },
