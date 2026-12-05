@@ -11,7 +11,7 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
-PARSER_VERSION = "1.2.0"
+PARSER_VERSION = "1.3.0"
 MAX_FILE = 32 * 1024 * 1024
 
 # Item keys Auctionator writes (Source/Utilities/DBKeyFromLink.lua): a plain item ID,
@@ -336,16 +336,35 @@ def load_market_extract(path: Path) -> dict:
     return data
 
 
-def decode_market(payload: bytes) -> dict:
-    """Decode one market's CBOR string into {item key: {m, a, h, l}}."""
-    if not isinstance(payload, bytes):
-        raise InvalidCapture("Expected a CBOR-encoded market string")
-    if payload[:1] == b"\x01":
-        raise InvalidCapture("Market uses Auctionator's older serialiser; scan it again in game to refresh it")
-    market = CBOR(payload).complete()
-    if not isinstance(market, dict):
-        raise InvalidCapture("Expected a market map")
-    market = string_keys(market)
+def market_parts(payload) -> list[bytes]:
+    """A market's CBOR strings, in order. Up to Auctionator 354 a market is one string; from 358 it's
+    {1: string, 2: string, ..., serialized: true}, about 10,000 records per part, which the game
+    merges back on login (Source/Variables/Main.lua: PartsSerialize, DeserializeParts). A part that
+    is itself such a table is unpacked the same way, as the game does."""
+    if isinstance(payload, bytes):
+        if payload[:1] == b"\x01":
+            raise InvalidCapture("Market uses Auctionator's older serialiser; scan it again in game to refresh it")
+        return [payload]
+    if isinstance(payload, dict) and payload.get(b"serialized") is True:
+        numbers = sorted(k for k in payload if k != b"serialized")
+        if not numbers or numbers != list(range(1, len(numbers) + 1)):
+            raise InvalidCapture("Market parts must be numbered 1, 2, 3...")
+        return [part for n in numbers for part in market_parts(payload[n])]
+    raise InvalidCapture("Expected a CBOR-encoded market string or Auctionator's numbered parts")
+
+
+def decode_market(payload) -> dict:
+    """Decode one market (one CBOR string, or numbered parts) into {item key: {m, a, h, l}}."""
+    parts = market_parts(payload)
+    market = {}
+    for part in parts:
+        decoded = CBOR(part).complete()
+        if not isinstance(decoded, dict):
+            raise InvalidCapture("Expected a market map")
+        for key, value in string_keys(decoded).items():
+            if key in market:
+                raise InvalidCapture(f"{key!r} appears in two parts of the market")
+            market[key] = value
     if market.pop("version", None) != 2:
         raise InvalidCapture("Only market version 2 is supported")
     numbered = market.pop("suffixes", None)
@@ -381,7 +400,7 @@ def decode_market(payload: bytes) -> dict:
                 normal[day] = value
             fields[field] = normal
         items[item_key] = fields
-    return {"payload_sha256":hashlib.sha256(payload).hexdigest(),"items":items}
+    return {"payload_sha256":hashlib.sha256(b"".join(parts)).hexdigest(),"items":items}
 
 
 def parse_capture(path: Path, markets=None) -> dict:
