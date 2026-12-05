@@ -69,7 +69,11 @@ def saved_variables(markets):
     """A SavedVariables file holding the given {market name: payload bytes}."""
     def lua_string(raw):
         return b'"' + b"".join(b"\\%03d" % c if c < 32 or c in (34,92) or c > 126 else bytes([c]) for c in raw) + b'"'
-    rows = b"".join(b'["' + name.encode() + b'"] = ' + lua_string(payload) + b",\n" for name,payload in markets.items())
+    def lua_value(payload):
+        if isinstance(payload, list):  # Auctionator 358's numbered parts, written as WoW writes them
+            return b"{\n" + b"".join(lua_value(part) + b", -- [%d]\n" % i for i, part in enumerate(payload, 1)) + b'["serialized"] = true,\n}'
+        return lua_string(payload)
+    rows = b"".join(b'["' + name.encode() + b'"] = ' + lua_value(payload) + b",\n" for name,payload in markets.items())
     return (b'AUCTIONATOR_PRICE_DATABASE = {\n["__dbversion"] = 8,\n' + rows + b'}\n'
             b'AUCTIONATOR_SAVEDVARS = {\n["TimeOfLastBrowseScan"] = 1792240585,\n}\n')
 
@@ -268,6 +272,21 @@ class CurrentAuctionatorFormat(unittest.TestCase):
     def test_numbers_are_names_only_in_a_marked_market(self):
         path = self.write({"Realm Horde": cbor({"version": 2, "gr:9807:7": self.record})})
         self.assertEqual(list(parse_capture(path)["markets"]["Realm Horde"]["items"]), ["gr:9807:7"])
+
+    def test_market_in_numbered_parts(self):
+        # Auctionator 358: {[1] = cbor, [2] = cbor, ..., serialized = true}; "version" sits in one part
+        whole = {"version": 2, "suffixes": True, "9807": self.record, "gr:9807:7": self.record, "2589": self.record}
+        one = parse_capture(self.write({"Realm Horde": cbor(whole)}))["markets"]["Realm Horde"]["items"]
+        parts = [cbor({"version": 2, "suffixes": True, "9807": self.record}), cbor({"gr:9807:7": self.record}),
+                 cbor({"2589": self.record})]
+        split = parse_capture(self.write({"Realm Horde": parts}))["markets"]["Realm Horde"]["items"]
+        self.assertEqual(split, one)
+        self.assertEqual(sorted(split), ["2589", "9807", "gr:9807:of the Bear"])
+
+    def test_a_record_in_two_parts_is_rejected(self):
+        parts = [cbor({"version": 2, "9807": self.record}), cbor({"9807": self.record})]
+        with self.assertRaisesRegex(InvalidCapture, "two parts"):
+            parse_capture(self.write({"Realm Horde": parts}))
 
     def test_unknown_suffixes_marker_rejected(self):
         path = self.write({"Realm Horde": cbor({"version": 2, "suffixes": 2, "9807": self.record})})
