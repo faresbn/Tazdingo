@@ -1398,7 +1398,7 @@
 | Infiltrator Buckler of the Whale | 7330 | 78s 0c | 2026-11-23 15:16 UTC | 39s 22c | 39s 24c | steady | 5 of 12 | 1 | -34% |
 | Infiltrator Buckler of the Wolf | 7330 | 60s 89c | 2026-12-06 12:49 UTC | 39s 24c | 39s 24c | steady | 9 of 12 | 1 | +0% |
 | Inscribed Buckler | 6380 | 6s 89c | 2026-12-06 12:49 UTC | 6s 90c | 6s 93c | moving | 12 of 12 | 20 | -2% |
-| Insignia Buckler | 4066 | 48s 27c | 2026-12-06 12:49 UTC | 48s 49c | 48s 47c | steady | 12 of 12 | 18 | +0% |
+| Insignia Buckler | 4066 | 48s 28c | 2026-12-06 12:49 UTC | 48s 49c | 48s 47c | steady | 12 of 12 | 20 | +0% |
 | Invading Marine's Shield | 284322 | 74s 0c | 2026-12-06 12:49 UTC | 86s 50c | 1g 36s 50c | volatile | 8 of 12 | 2 | -52% |
 | Ironhide Shield | 15648 | 2g 80s 60c | 2026-12-06 12:49 UTC | 3g 0s 0c | 3g 17s 0c | steady | 12 of 12 | 12 | -10% |
 | Ironhide Shield of Agility | 15648 | 4g 19s 0c | 2026-12-05 17:01 UTC | 4g 32s 0c | 4g 32s 0c | steady | 4 of 12 | 1 |  |
@@ -2047,7 +2047,7 @@
 | Raider's Shield of the Wolf | 9790 | 15s 0c | 2026-12-06 12:49 UTC | 16s 5c | 16s 5c | volatile | 8 of 12 | 1 | -36% |
 | Ravager's Shield | 14777 | 99s 0c | 2026-12-06 12:49 UTC | 97s 11c | 98s 77c | steady | 12 of 12 | 10 | -2% |
 | Rectangular Shield | 2217 | 6s 0c | 2026-12-06 12:49 UTC | 6s 47c | 7s 3c | moving | 12 of 12 | 18 | -11% |
-| Redbeard Crest | 12997 | 6g 79s 97c | 2026-12-06 12:49 UTC | 2g 0s 0c | 1g 85s 49c | moving | 12 of 12 | 29 | +56% |
+| Redbeard Crest | 12997 | 6g 79s 97c | 2026-12-06 12:49 UTC | 2g 0s 0c | 1g 85s 49c | moving | 12 of 12 | 31 | +56% |
 | Reflective Heater | 3816 | 21s 0c | 2026-12-06 12:49 UTC | 22s 0c | 21s 0c | steady | 12 of 12 | 16 | +5% |
 | Reinforced Buckler | 3817 | 15s 85c | 2026-12-06 12:49 UTC | 15s 87c | 15s 89c | steady | 12 of 12 | 10 | +0% |
 | Reinforced Targe | 17192 | 50s 0c | 2026-12-06 12:49 UTC | 1g 49s 49c | 1g 0s 0c | volatile | 7 of 12 | 2 |  |
@@ -2374,7 +2374,7 @@
 | Sentry's Shield of the Whale | 15530 | 34s 0c | 2026-11-23 15:16 UTC | 34s 0c |  | too new | 1 of 12 | 1 |  |
 | Sentry's Shield of the Wolf | 15530 | 1g 28s 0c | 2026-12-06 12:49 UTC | 1g 28s 0c | 1g 28s 0c | moving | 4 of 12 | 1 |  |
 | Shadowforge Shield | 282555 | 2g 39s 86c | 2026-12-06 12:49 UTC | 2g 40s 93c | 2g 40s 93c | moving | 12 of 12 | 3 | +0% |
-| Shield of Thorsen | 13079 | 1g 18s 0c | 2026-12-06 12:49 UTC | 1g 18s 0c | 1g 0s 0c | moving | 12 of 12 | 22 | +31% |
+| Shield of Thorsen | 13079 | 1g 18s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | moving | 12 of 12 | 24 | +11% |
 | Simple Buckler | 2216 | 5s 99c | 2026-12-06 12:49 UTC | 6s 50c | 6s 85c | moving | 12 of 12 | 16 | -7% |
 | Skullance Shield | 13081 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 15s 78c | 1g 26s 93c | volatile | 12 of 12 | 30 | -9% |
 | Skullflame Shield | 1168 | 525g 99s 99c | 2026-12-06 12:49 UTC | 559g 0s 0c | 527g 94s 99c | steady | 12 of 12 | 12 | +11% |
@@ -2675,7 +2675,7 @@
 | Trickster's Protector of the Whale | 15367 | 63s 0c | 2026-11-30 | 63s 0c |  | too new | 1 of 12 | 2 |  |
 | Trickster's Protector of the Wolf | 15367 | 88s 89c | 2026-12-06 12:49 UTC | 98s 0c | 98s 0c | moving | 6 of 12 | 1 | +17% |
 | Tyrant's Shield | 14842 | 1g 30s 0c | 2026-12-06 12:49 UTC | 1g 34s 0c | 1g 39s 99c | steady | 11 of 12 | 8 | -12% |
-| Unearthed Barrier | 286982 | 55g 0s 0c | 2026-12-06 12:49 UTC | 55g 0s 0c | 46g 0s 48c | volatile | 12 of 12 | 3 | +60% |
+| Unearthed Barrier | 286982 | 145g 0s 0c | 2026-12-06 12:49 UTC | 55g 0s 0c | 46g 0s 48c | volatile | 12 of 12 | 3 | +60% |
 | Valorous Shield | 8282 | 1g 66s 67c | 2026-12-06 12:49 UTC | 1g 67s 69c | 1g 72s 84c | steady | 12 of 12 | 10 | -11% |
 | Vanguard Shield | 15890 | 3g 50s 0c | 2026-12-06 12:49 UTC | 2g 78s 0c | 2g 89s 50c | moving | 12 of 12 | 8 | -16% |
 | Veteran Shield | 3651 | 20s 78c | 2026-12-06 12:49 UTC | 17s 0c | 17s 85c | volatile | 12 of 12 | 18 | +4% |

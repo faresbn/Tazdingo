@@ -22,7 +22,7 @@
 | Rune Thread | 14341 | 43s 19c | 2026-12-06 12:49 UTC | 43s 19c | 43s 47c | steady | 12 of 12 | 1768 | -2% |
 | Runecloth | 14047 | 1s 65c | 2026-12-06 12:49 UTC | 4s 86c | 4s 93c | moving | 12 of 12 | 21582 | -4% |
 | Shadow Silk | 10285 | 10s 0c | 2026-12-06 12:49 UTC | 10s 0c | 10s 0c | steady | 12 of 12 | 1224 | +0% |
-| Silk Cloth | 4306 | 1s 40c | 2026-12-06 12:49 UTC | 1s 90c | 1s 85c | moving | 12 of 12 | 21918 | +3% |
+| Silk Cloth | 4306 | 1s 95c | 2026-12-06 12:49 UTC | 1s 90c | 1s 85c | moving | 12 of 12 | 21918 | +3% |
 | Silken Thread | 4291 | 4s 33c | 2026-12-06 12:49 UTC | 4s 43c | 4s 43c | steady | 12 of 12 | 3144 | +0% |
 | Spider's Silk | 3182 | 14s 98c | 2026-12-06 12:49 UTC | 16s 19c | 15s 26c | moving | 12 of 12 | 764 | +6% |
 | Thick Spider's Silk | 4337 | 7s 49c | 2026-12-06 12:49 UTC | 7s 49c | 7s 49c | steady | 12 of 12 | 1412 | +0% |

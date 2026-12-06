@@ -11,7 +11,7 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/alerts.md`: deals under the usual price, below vendor price, investment watch, short supply and movers.
 - `feed/prices/forever-pvp-horde/armor-cloth.md`: Armor: Cloth, 15078 items.
 - `feed/prices/forever-pvp-horde/armor-idol.md`: Armor: Idol, 1 items.
-- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12121 items.
+- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12130 items.
 - `feed/prices/forever-pvp-horde/armor-libram.md`: Armor: Libram, 1 items.
 - `feed/prices/forever-pvp-horde/armor-mail.md`: Armor: Mail, 11013 items.
 - `feed/prices/forever-pvp-horde/armor-miscellaneous.md`: Armor: Miscellaneous, 4357 items.

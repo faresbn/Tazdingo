@@ -344,7 +344,7 @@
 | Band of Thorns | 5007 | 16s 99c | 2026-12-06 12:49 UTC | 17s 0c | 17s 0c | moving | 12 of 12 | 26 | -5% |
 | Barbed Thorn Necklace | 18289 | 2g 99s 0c | 2026-12-06 12:49 UTC | 3g 50s 93c | 3g 70s 49c | volatile | 12 of 12 | 20 | -32% |
 | Basalt Necklace | 12028 | 1g 0s 31c | 2026-12-06 12:49 UTC | 99s 0c | 99s 50c | moving | 12 of 12 | 46 | +1% |
-| Basalt Necklace of Agility | 12028 | 50s 0c | 2026-12-05 17:01 UTC | 3g 99s 0c | 3g 50s 99c | volatile | 9 of 12 | 2 | +22% |
+| Basalt Necklace of Agility | 12028 | 4g 41s 75c | 2026-12-06 12:49 UTC | 3g 70s 37c | 3g 75s 49c | volatile | 10 of 12 | 2 | -1% |
 | Basalt Necklace of Arcane Protection | 12028 | 3g 0s 0c | 2026-12-06 12:49 UTC | 1g 25s 49c | 1g 0s 99c | volatile | 7 of 12 | 2 |  |
 | Basalt Necklace of Concentration | 12028 | 1g 0s 32c | 2026-12-06 12:49 UTC | 1g 0s 32c | 1g 0s 16c | steady | 6 of 12 | 2 |  |
 | Basalt Necklace of Eluding | 12028 | 2g 0s 44c | 2026-12-06 12:49 UTC | 2g 0s 22c | 2g 0s 22c | moving | 8 of 12 | 2 | -15% |
@@ -352,9 +352,9 @@
 | Basalt Necklace of Frost Protection | 12028 | 1g 0s 99c | 2026-11-28 10:37 UTC | 1g 4s 99c | 1g 8s 99c | volatile | 8 of 12 | 1 | -69% |
 | Basalt Necklace of Intellect | 12028 | 97s 0c | 2026-11-23 15:16 UTC | 1g 23s 99c |  | too new | 1 of 12 | 1 |  |
 | Basalt Necklace of Intellect (2) | 12028 | 2g 42s 32c | 2026-12-06 12:49 UTC | 2g 34s 0c | 2g 35s 94c | moving | 10 of 12 | 2 | -2% |
-| Basalt Necklace of Nature Protection | 12028 | 1g 1s 0c | 2026-12-06 12:49 UTC | 1g 25s 49c | 1g 17s 99c | moving | 8 of 12 | 1 | +6% |
-| Basalt Necklace of Power | 12028 | 3g 99s 99c | 2026-12-06 12:49 UTC | 3g 99s 99c | 3g 99s 99c | moving | 5 of 12 | 1 |  |
-| Basalt Necklace of Regeneration | 12028 | 1g 69s 80c | 2026-12-06 12:49 UTC | 99s 0c | 1g 0s 44c | volatile | 9 of 12 | 2 | -32% |
+| Basalt Necklace of Nature Protection | 12028 | 1g 1s 0c | 2026-12-06 12:49 UTC | 1g 24s 99c | 1g 17s 99c | moving | 8 of 12 | 1 | +6% |
+| Basalt Necklace of Power | 12028 | 4g 0s 0c | 2026-12-06 12:49 UTC | 3g 99s 99c | 3g 99s 99c | moving | 5 of 12 | 1 |  |
+| Basalt Necklace of Regeneration | 12028 | 1g 69s 80c | 2026-12-06 12:49 UTC | 99s 0c | 99s 98c | steady | 9 of 12 | 2 | -32% |
 | Basalt Necklace of Shadow Protection | 12028 | 99s 44c | 2026-12-05 17:01 UTC | 1g 49s 98c | 1g 62s 61c | volatile | 8 of 12 | 2 | -42% |
 | Basalt Necklace of Spirit | 12028 | 2g 37s 0c | 2026-11-24 16:00 UTC | 1g 0s 0c |  | volatile | 2 of 12 | 3 |  |
 | Basalt Necklace of Spirit (2) | 12028 | 1g 0s 33c | 2026-12-06 12:49 UTC | 99s 55c | 1g 0s 0c | steady | 9 of 12 | 2 | -1% |
@@ -362,41 +362,41 @@
 | Basalt Necklace of Stamina (2) | 12028 | 1g 49s 0c | 2026-12-05 17:01 UTC | 1g 75s 80c | 1g 74s 40c | volatile | 8 of 12 | 1 | +12% |
 | Basalt Necklace of Strength | 12028 | 3g 22s 0c | 2026-12-05 17:01 UTC | 2g 99s 0c | 2g 99s 0c | moving | 11 of 12 | 3 | +0% |
 | Basalt Necklace of the Bandit | 12028 | 5g 0s 32c | 2026-12-06 12:49 UTC | 3g 67s 32c | 2g 87s 2c | moving | 9 of 12 | 2 | +53% |
-| Basalt Necklace of the Bear | 12028 | 3g 99s 0c | 2026-12-05 17:01 UTC | 3g 99s 0c | 3g 98s 99c | moving | 10 of 12 | 2 | +0% |
+| Basalt Necklace of the Bear | 12028 | 3g 98s 99c | 2026-12-06 12:49 UTC | 3g 98s 99c | 3g 98s 99c | moving | 11 of 12 | 2 | +0% |
 | Basalt Necklace of the Beast | 12028 | 3g 50s 0c | 2026-12-06 12:49 UTC | 2g 83s 42c | 2g 83s 42c | moving | 10 of 12 | 2 | +9% |
-| Basalt Necklace of the Boar | 12028 | 3g 2s 10c | 2026-12-05 17:01 UTC | 3g 41s 4c | 2g 95s 0c | volatile | 7 of 12 | 1 | +53% |
+| Basalt Necklace of the Boar | 12028 | 99s 98c | 2026-12-06 12:49 UTC | 2g 21s 54c | 2g 72s 49c | volatile | 8 of 12 | 1 | -19% |
 | Basalt Necklace of the Champion | 12028 | 3g 20s 0c | 2026-12-06 12:49 UTC | 2g 70s 57c | 2g 59s 0c | moving | 9 of 12 | 3 | +7% |
-| Basalt Necklace of the Channeler | 12028 | 2g 77s 3c | 2026-12-05 17:01 UTC | 2g 85s 50c | 2g 85s 50c | moving | 10 of 12 | 2 | -4% |
-| Basalt Necklace of the Defender | 12028 | 1g 0s 89c | 2026-11-28 10:37 UTC | 2g 99s 0c | 1g 97s 0c | volatile | 5 of 12 | 1 | +52% |
-| Basalt Necklace of the Eagle | 12028 | 1g 0s 31c | 2026-12-06 12:49 UTC | 2g 20s 49c | 2g 99s 99c | volatile | 9 of 12 | 2 | -45% |
-| Basalt Necklace of the Elder | 12028 | 5g 89s 99c | 2026-12-06 12:49 UTC | 4g 80s 73c | 3g 98s 0c | volatile | 11 of 12 | 2 | +77% |
+| Basalt Necklace of the Channeler | 12028 | 3g 10s 98c | 2026-12-06 12:49 UTC | 2g 97s 25c | 2g 96s 50c | moving | 11 of 12 | 2 | +27% |
+| Basalt Necklace of the Defender | 12028 | 4g 87s 3c | 2026-12-06 12:49 UTC | 3g 80s 0c | 2g 48s 0c | volatile | 6 of 12 | 1 | +98% |
+| Basalt Necklace of the Eagle | 12028 | 2g 49s 0c | 2026-12-06 12:49 UTC | 2g 20s 49c | 2g 99s 99c | volatile | 9 of 12 | 2 | -45% |
+| Basalt Necklace of the Elder | 12028 | 5g 89s 99c | 2026-12-06 12:49 UTC | 4g 11s 0c | 3g 98s 0c | volatile | 11 of 12 | 2 | +51% |
 | Basalt Necklace of the Falcon | 12028 | 2g 84s 97c | 2026-11-24 16:00 UTC | 2g 53s 48c | 2g 53s 48c | moving | 4 of 12 | 4 |  |
 | Basalt Necklace of the Gorilla | 12028 | 2g 12s 75c | 2026-12-06 12:49 UTC | 2g 99s 0c | 2g 98s 90c | volatile | 10 of 12 | 2 | +0% |
-| Basalt Necklace of the Hierophant | 12028 | 5g 99s 0c | 2026-12-06 12:49 UTC | 2g 98s 49c | 4g 48s 99c | volatile | 10 of 12 | 2 | -67% |
+| Basalt Necklace of the Hierophant | 12028 | 5g 99s 0c | 2026-12-06 12:49 UTC | 2g 98s 49c | 3g 48s 99c | volatile | 10 of 12 | 2 | -67% |
 | Basalt Necklace of the Knight | 12028 | 3g 90s 0c | 2026-12-05 17:01 UTC | 3g 49s 0c | 3g 48s 50c | moving | 10 of 12 | 2 | +22% |
 | Basalt Necklace of the Monkey | 12028 | 4g 87s 0c | 2026-12-05 17:01 UTC | 4g 42s 50c | 3g 98s 0c | moving | 3 of 12 | 1 | -11% |
 | Basalt Necklace of the Owl | 12028 | 3g 99s 0c | 2026-12-06 12:49 UTC | 2g 29s 99c | 2g 29s 99c | volatile | 11 of 12 | 2 | +1% |
 | Basalt Necklace of the Physician | 12028 | 2g 40s 99c | 2026-12-06 12:49 UTC | 2g 40s 99c | 2g 45s 49c | moving | 10 of 12 | 2 | -4% |
 | Basalt Necklace of the Prophet | 12028 | 2g 89s 0c | 2026-12-05 17:01 UTC | 2g 90s 99c | 2g 89s 0c | volatile | 7 of 12 | 1 | +16% |
-| Basalt Necklace of the Sorcerer | 12028 | 9g 97s 97c | 2026-12-06 12:49 UTC | 4g 99s 93c | 3g 98s 46c | volatile | 12 of 12 | 4 | +42% |
-| Basalt Necklace of the Tiger | 12028 | 5g 99s 99c | 2026-12-05 17:01 UTC | 4g 90s 41c | 4g 0s 0c | moving | 7 of 12 | 2 | +31% |
+| Basalt Necklace of the Sorcerer | 12028 | 9g 97s 98c | 2026-12-06 12:49 UTC | 4g 99s 93c | 3g 98s 46c | volatile | 12 of 12 | 4 | +42% |
+| Basalt Necklace of the Tiger | 12028 | 3g 84s 0c | 2026-12-06 12:49 UTC | 4g 36s 62c | 3g 96s 20c | moving | 8 of 12 | 2 | +17% |
 | Basalt Necklace of the Whale | 12028 | 1g 0s 33c | 2026-12-06 12:49 UTC | 1g 40s 99c | 1g 49s 99c | moving | 11 of 12 | 2 | -21% |
 | Basalt Necklace of the Wolf | 12028 | 2g 25s 0c | 2026-12-06 12:49 UTC | 2g 52s 0c | 2g 73s 50c | moving | 4 of 12 | 1 |  |
-| Basalt Ring | 11996 | 20s 0c | 2026-12-06 12:49 UTC | 20s 0c | 20s 0c | steady | 12 of 12 | 96 | +3% |
+| Basalt Ring | 11996 | 20s 0c | 2026-12-06 12:49 UTC | 20s 0c | 19s 99c | steady | 12 of 12 | 96 | +3% |
 | Basalt Ring of Agility | 11996 | 1g 10s 80c | 2026-12-06 12:49 UTC | 1g 60s 73c | 1g 60s 73c | moving | 11 of 12 | 4 | +2% |
 | Basalt Ring of Arcane Protection | 11996 | 59s 99c | 2026-12-06 12:49 UTC | 34s 49c | 23s 0c | volatile | 11 of 12 | 1 | +52% |
 | Basalt Ring of Concentration | 11996 | 1g 0s 0c | 2026-12-06 12:49 UTC | 66s 79c | 68s 39c | volatile | 12 of 12 | 2 | -5% |
 | Basalt Ring of Eluding | 11996 | 67s 0c | 2026-12-06 12:49 UTC | 67s 0c | 68s 50c | volatile | 12 of 12 | 6 | -21% |
 | Basalt Ring of Fire Protection | 11996 | 49s 98c | 2026-12-05 17:01 UTC | 21s 99c | 22s 50c | steady | 10 of 12 | 1 | -6% |
-| Basalt Ring of Frost Protection | 11996 | 49s 97c | 2026-12-06 12:49 UTC | 47s 95c | 49s 97c | volatile | 11 of 12 | 2 | -61% |
+| Basalt Ring of Frost Protection | 11996 | 49s 97c | 2026-12-06 12:49 UTC | 47s 95c | 47s 95c | volatile | 11 of 12 | 2 | -61% |
 | Basalt Ring of Intellect | 11996 | 91s 99c | 2026-11-24 16:00 UTC | 91s 99c |  | volatile | 2 of 12 | 4 |  |
 | Basalt Ring of Intellect (2) | 11996 | 72s 79c | 2026-12-06 12:49 UTC | 72s 79c | 76s 84c | volatile | 8 of 12 | 2 | -26% |
 | Basalt Ring of Nature Protection | 11996 | 20s 0c | 2026-12-06 12:49 UTC | 20s 95c | 23s 0c | volatile | 9 of 12 | 2 | -49% |
 | Basalt Ring of Power | 11996 | 1g 95s 0c | 2026-12-06 12:49 UTC | 1g 18s 0c | 1g 18s 0c | moving | 11 of 12 | 3 | +8% |
 | Basalt Ring of Regeneration | 11996 | 1g 6s 1c | 2026-12-06 12:49 UTC | 47s 44c | 46s 94c | volatile | 9 of 12 | 2 | +54% |
-| Basalt Ring of Shadow Protection | 11996 | 20s 0c | 2026-12-06 12:49 UTC | 20s 0c | 20s 95c | steady | 10 of 12 | 1 | -12% |
+| Basalt Ring of Shadow Protection | 11996 | 20s 0c | 2026-12-06 12:49 UTC | 20s 0c | 20s 95c | steady | 10 of 12 | 2 | -12% |
 | Basalt Ring of Spirit | 11996 | 21s 22c | 2026-11-24 16:00 UTC | 21s 1c |  | too new | 1 of 12 | 2 |  |
-| Basalt Ring of Spirit (2) | 11996 | 21s 0c | 2026-12-05 17:01 UTC | 40s 97c | 60s 43c | volatile | 8 of 12 | 4 |  |
+| Basalt Ring of Spirit (2) | 11996 | 19s 99c | 2026-12-06 12:49 UTC | 22s 0c | 40s 97c | volatile | 9 of 12 | 4 | -72% |
 | Basalt Ring of Stamina | 11996 | 23s 0c | 2026-11-24 16:00 UTC | 44s 80c |  | volatile | 2 of 12 | 4 |  |
 | Basalt Ring of Stamina (2) | 11996 | 20s 0c | 2026-12-06 12:49 UTC | 46s 2c | 59s 0c | volatile | 9 of 12 | 4 | -26% |
 | Basalt Ring of Strength | 11996 | 60s 0c | 2026-12-06 12:49 UTC | 84s 33c | 88s 48c | volatile | 12 of 12 | 6 | -6% |
@@ -419,7 +419,7 @@
 | Basalt Ring of the Prophet | 11996 | 2g 46s 0c | 2026-12-06 12:49 UTC | 1g 19s 98c | 1g 31s 0c | volatile | 12 of 12 | 4 | -51% |
 | Basalt Ring of the Sorcerer | 11996 | 4g 99s 0c | 2026-12-05 17:01 UTC | 3g 37s 94c | 3g 50s 0c | moving | 9 of 12 | 2 | +23% |
 | Basalt Ring of the Tiger | 11996 | 1g 58s 0c | 2026-12-06 12:49 UTC | 1g 67s 50c | 1g 98s 0c | volatile | 11 of 12 | 3 | -22% |
-| Basalt Ring of the Whale | 11996 | 47s 99c | 2026-12-05 17:01 UTC | 39s 99c | 39s 99c | volatile | 11 of 12 | 4 | +3% |
+| Basalt Ring of the Whale | 11996 | 20s 0c | 2026-12-06 12:49 UTC | 39s 99c | 39s 49c | volatile | 12 of 12 | 4 | +3% |
 | Basalt Ring of the Wolf | 11996 | 1g 50s 0c | 2026-12-06 12:49 UTC | 1g 10s 0c | 1g 10s 0c | moving | 11 of 12 | 3 | +6% |
 | Basilisk Bone | 13030 | 2g 78s 99c | 2026-12-06 12:49 UTC | 1g 69s 0c | 1g 41s 50c | moving | 12 of 12 | 8 | +22% |
 | Beacon of Hope | 9393 | 6g 66s 66c | 2026-12-06 12:49 UTC | 9g 0s 0c | 9g 0s 0c | moving | 12 of 12 | 8 | +0% |
@@ -609,28 +609,28 @@
 | Carnelian Loop of the Whale | 11972 | 98s 95c | 2026-12-06 12:49 UTC | 75s 48c | 84s 99c | moving | 12 of 12 | 2 | -15% |
 | Carnelian Loop of the Wolf | 11972 | 46s 95c | 2026-12-05 17:01 UTC | 1g 0s 0c | 1g 0s 23c | volatile | 10 of 12 | 2 | -50% |
 | Cerulean Ring | 11985 | 27s 0c | 2026-12-06 12:49 UTC | 21s 95c | 23s 99c | moving | 12 of 12 | 58 | -9% |
-| Cerulean Ring of Agility | 11985 | 1g 11s 0c | 2026-12-06 12:49 UTC | 2g 0s 0c | 2g 49s 0c | volatile | 11 of 12 | 2 | -20% |
-| Cerulean Ring of Arcane Protection | 11985 | 48s 98c | 2026-12-05 17:01 UTC | 48s 98c | 44s 49c | moving | 6 of 12 | 2 | +29% |
+| Cerulean Ring of Agility | 11985 | 1g 26s 0c | 2026-12-06 12:49 UTC | 2g 0s 0c | 2g 49s 0c | volatile | 11 of 12 | 2 | -20% |
+| Cerulean Ring of Arcane Protection | 11985 | 27s 0c | 2026-12-06 12:49 UTC | 48s 98c | 40s 0c | moving | 7 of 12 | 2 | +81% |
 | Cerulean Ring of Concentration | 11985 | 1g 77s 0c | 2026-12-06 12:49 UTC | 28s 86c | 28s 0c | volatile | 11 of 12 | 3 | +3% |
 | Cerulean Ring of Eluding | 11985 | 27s 0c | 2026-12-06 12:49 UTC | 82s 47c | 65s 10c | volatile | 11 of 12 | 2 | +83% |
-| Cerulean Ring of Fire Protection | 11985 | 40s 77c | 2026-12-05 17:01 UTC | 21s 95c | 23s 0c | moving | 11 of 12 | 2 | -21% |
+| Cerulean Ring of Fire Protection | 11985 | 27s 0c | 2026-12-06 12:49 UTC | 21s 95c | 25s 0c | moving | 12 of 12 | 2 | -21% |
 | Cerulean Ring of Frost Protection | 11985 | 50s 0c | 2026-12-06 12:49 UTC | 45s 28c | 45s 26c | moving | 10 of 12 | 2 | +29% |
 | Cerulean Ring of Intellect | 11985 | 1g 21s 0c | 2026-11-23 15:16 UTC | 1g 21s 0c |  | too new | 1 of 12 | 5 |  |
 | Cerulean Ring of Intellect (2) | 11985 | 3g 0s 0c | 2026-12-06 12:49 UTC | 1g 39s 0c | 1g 19s 0c | volatile | 6 of 12 | 2 |  |
 | Cerulean Ring of Nature Protection | 11985 | 28s 0c | 2026-12-06 12:49 UTC | 35s 77c | 35s 77c | volatile | 9 of 12 | 1 | +32% |
 | Cerulean Ring of Power | 11985 | 1g 45s 77c | 2026-12-05 17:01 UTC | 1g 37s 44c | 1g 47s 38c | moving | 10 of 12 | 2 | -36% |
 | Cerulean Ring of Regeneration | 11985 | 84s 98c | 2026-12-06 12:49 UTC | 98s 85c | 67s 64c | volatile | 12 of 12 | 2 | +256% |
-| Cerulean Ring of Shadow Protection | 11985 | 1g 0s 0c | 2026-12-05 17:01 UTC | 21s 95c | 29s 1c | moving | 8 of 12 | 2 | -33% |
+| Cerulean Ring of Shadow Protection | 11985 | 50s 0c | 2026-12-06 12:49 UTC | 21s 95c | 29s 12c | moving | 9 of 12 | 2 | -26% |
 | Cerulean Ring of Spirit | 11985 | 23s 0c | 2026-11-23 15:16 UTC | 30s 50c |  | too new | 1 of 12 | 2 |  |
-| Cerulean Ring of Spirit (2) | 11985 | 84s 99c | 2026-12-06 12:49 UTC | 40s 77c | 34s 38c | volatile | 8 of 12 | 2 |  |
+| Cerulean Ring of Spirit (2) | 11985 | 84s 99c | 2026-12-06 12:49 UTC | 28s 0c | 27s 50c | volatile | 8 of 12 | 2 |  |
 | Cerulean Ring of Stamina | 11985 | 23s 0c | 2026-11-24 16:00 UTC | 29s 75c |  | too new | 1 of 12 | 3 |  |
 | Cerulean Ring of Stamina (2) | 11985 | 1g 50s 85c | 2026-12-06 12:49 UTC | 60s 85c | 79s 90c | volatile | 9 of 12 | 3 | -64% |
-| Cerulean Ring of Strength | 11985 | 1g 38s 0c | 2026-12-05 17:01 UTC | 2g 32s 0c | 1g 79s 97c | volatile | 10 of 12 | 2 | +107% |
-| Cerulean Ring of the Bandit | 11985 | 2g 0s 0c | 2026-12-05 17:01 UTC | 1g 99s 84c | 1g 99s 84c | volatile | 11 of 12 | 4 | -33% |
+| Cerulean Ring of Strength | 11985 | 2g 80s 0c | 2026-12-06 12:49 UTC | 2g 32s 0c | 2g 21s 95c | volatile | 11 of 12 | 2 | +82% |
+| Cerulean Ring of the Bandit | 11985 | 4g 0s 0c | 2026-12-06 12:49 UTC | 1g 99s 84c | 1g 99s 91c | volatile | 12 of 12 | 4 | +0% |
 | Cerulean Ring of the Bear | 11985 | 1g 9s 46c | 2026-12-06 12:49 UTC | 1g 20s 95c | 1g 20s 47c | moving | 10 of 12 | 3 | +1% |
-| Cerulean Ring of the Beast | 11985 | 90s 0c | 2026-12-06 12:49 UTC | 1g 18s 64c | 1g 36s 29c | moving | 11 of 12 | 3 | -22% |
-| Cerulean Ring of the Boar | 11985 | 79s 99c | 2026-12-05 17:01 UTC | 1g 10s 84c | 1g 10s 92c | volatile | 8 of 12 | 3 |  |
-| Cerulean Ring of the Champion | 11985 | 2g 49s 99c | 2026-12-06 12:49 UTC | 1g 99s 99c | 2g 49s 99c | moving | 11 of 12 | 1 | -20% |
+| Cerulean Ring of the Beast | 11985 | 1g 34s 0c | 2026-12-06 12:49 UTC | 1g 18s 64c | 1g 36s 29c | moving | 11 of 12 | 3 | -22% |
+| Cerulean Ring of the Boar | 11985 | 4g 57s 28c | 2026-12-06 12:49 UTC | 1g 21s 0c | 1g 11s 0c | volatile | 9 of 12 | 3 | +75% |
+| Cerulean Ring of the Champion | 11985 | 2g 49s 99c | 2026-12-06 12:49 UTC | 1g 52s 51c | 1g 99s 98c | volatile | 11 of 12 | 2 | -39% |
 | Cerulean Ring of the Channeler | 11985 | 1g 23s 77c | 2026-12-06 12:49 UTC | 1g 37s 13c | 1g 37s 13c | moving | 9 of 12 | 3 | +3% |
 | Cerulean Ring of the Defender | 11985 | 2g 58s 22c | 2026-12-06 12:49 UTC | 1g 55s 66c | 1g 59s 66c | volatile | 10 of 12 | 1 | -61% |
 | Cerulean Ring of the Eagle | 11985 | 1g 25s 0c | 2026-12-05 17:01 UTC | 1g 11s 95c | 1g 18s 47c | moving | 8 of 12 | 2 | -9% |
@@ -639,26 +639,26 @@
 | Cerulean Ring of the Gorilla | 11985 | 90s 0c | 2026-12-06 12:49 UTC | 1g 17s 89c | 1g 17s 89c | volatile | 10 of 12 | 2 | -18% |
 | Cerulean Ring of the Hierophant | 11985 | 3g 0s 77c | 2026-12-05 17:01 UTC | 1g 0s 0c | 1g 5s 38c | volatile | 10 of 12 | 2 | -47% |
 | Cerulean Ring of the Knight | 11985 | 1g 20s 0c | 2026-12-06 12:49 UTC | 2g 92s 34c | 2g 27s 80c | volatile | 11 of 12 | 2 | +95% |
-| Cerulean Ring of the Monkey | 11985 | 1g 27s 3c | 2026-12-05 17:01 UTC | 1g 63s 50c | 1g 75s 64c | volatile | 8 of 12 | 2 | -38% |
-| Cerulean Ring of the Owl | 11985 | 87s 3c | 2026-12-05 17:01 UTC | 87s 3c | 89s 97c | volatile | 11 of 12 | 3 | -4% |
+| Cerulean Ring of the Monkey | 11985 | 1g 20s 65c | 2026-12-06 12:49 UTC | 1g 28s 52c | 1g 54s 28c | moving | 9 of 12 | 2 | -35% |
+| Cerulean Ring of the Owl | 11985 | 89s 69c | 2026-12-06 12:49 UTC | 89s 69c | 89s 97c | volatile | 12 of 12 | 2 | +0% |
 | Cerulean Ring of the Physician | 11985 | 1g 98s 99c | 2026-12-06 12:49 UTC | 1g 99s 99c | 1g 99s 99c | moving | 10 of 12 | 3 | +10% |
 | Cerulean Ring of the Prophet | 11985 | 2g 30s 0c | 2026-12-06 12:49 UTC | 2g 40s 0c | 2g 40s 0c | moving | 9 of 12 | 2 | +2% |
 | Cerulean Ring of the Sorcerer | 11985 | 2g 27s 0c | 2026-12-06 12:49 UTC | 2g 24s 42c | 2g 22s 42c | steady | 6 of 12 | 1 | +9% |
 | Cerulean Ring of the Tiger | 11985 | 1g 98s 97c | 2026-12-06 12:49 UTC | 1g 98s 99c | 1g 98s 97c | moving | 11 of 12 | 1 | +9% |
 | Cerulean Ring of the Whale | 11985 | 27s 0c | 2026-12-06 12:49 UTC | 45s 50c | 42s 80c | volatile | 10 of 12 | 2 | +13% |
 | Cerulean Ring of the Wolf | 11985 | 80s 0c | 2026-12-06 12:49 UTC | 1g 99s 80c | 1g 59s 90c | volatile | 10 of 12 | 2 | +66% |
-| Cerulean Talisman | 12019 | 95s 0c | 2026-12-06 12:49 UTC | 95s 0c | 95s 20c | steady | 12 of 12 | 40 | -4% |
+| Cerulean Talisman | 12019 | 95s 0c | 2026-12-06 12:49 UTC | 94s 90c | 95s 15c | steady | 12 of 12 | 41 | -4% |
 | Cerulean Talisman of Agility | 12019 | 3g 96s 99c | 2026-12-06 12:49 UTC | 3g 84s 22c | 3g 67s 11c | moving | 8 of 12 | 2 | +10% |
 | Cerulean Talisman of Arcane Protection | 12019 | 1g 80s 98c | 2026-12-06 12:49 UTC | 1g 20s 0c | 1g 4s 77c | moving | 7 of 12 | 1 | +26% |
-| Cerulean Talisman of Concentration | 12019 | 2g 37s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 20s 0c | volatile | 9 of 12 | 2 | -47% |
+| Cerulean Talisman of Concentration | 12019 | 2g 37s 0c | 2026-12-06 12:49 UTC | 99s 99c | 1g 0s 0c | moving | 9 of 12 | 2 | -47% |
 | Cerulean Talisman of Eluding | 12019 | 1g 50s 0c | 2026-12-05 17:01 UTC | 2g 0s 0c | 2g 9s 99c | volatile | 9 of 12 | 2 | -11% |
 | Cerulean Talisman of Fire Protection | 12019 | 1g 29s 99c | 2026-12-06 12:49 UTC | 1g 29s 99c | 1g 29s 99c | moving | 9 of 12 | 1 | -9% |
 | Cerulean Talisman of Frost Protection | 12019 | 1g 10s 40c | 2026-12-06 12:49 UTC | 1g 6s 40c | 1g 10s 40c | steady | 9 of 12 | 1 | -5% |
 | Cerulean Talisman of Intellect | 12019 | 2g 99s 0c | 2026-11-24 16:00 UTC | 2g 44s 0c |  | too new | 2 of 12 | 3 |  |
-| Cerulean Talisman of Intellect (2) | 12019 | 2g 45s 0c | 2026-12-06 12:49 UTC | 2g 0s 50c | 2g 0s 50c | moving | 8 of 12 | 3 | +0% |
+| Cerulean Talisman of Intellect (2) | 12019 | 2g 45s 0c | 2026-12-06 12:49 UTC | 2g 0s 50c | 2g 0s 50c | moving | 8 of 12 | 4 | +0% |
 | Cerulean Talisman of Nature Protection | 12019 | 1g 0s 0c | 2026-12-05 17:01 UTC | 99s 0c | 99s 0c | steady | 6 of 12 | 1 | +0% |
 | Cerulean Talisman of Power | 12019 | 2g 5s 5c | 2026-12-05 17:01 UTC | 5g 6s 40c | 5g 6s 40c | volatile | 7 of 12 | 1 |  |
-| Cerulean Talisman of Regeneration | 12019 | 99s 0c | 2026-12-06 12:49 UTC | 99s 0c | 99s 99c | moving | 7 of 12 | 2 | -11% |
+| Cerulean Talisman of Regeneration | 12019 | 1g 10s 40c | 2026-12-06 12:49 UTC | 99s 0c | 99s 99c | moving | 7 of 12 | 2 | -11% |
 | Cerulean Talisman of Shadow Protection | 12019 | 1g 0s 0c | 2026-11-28 10:37 UTC | 1g 0s 20c | 1g 0s 0c | moving | 7 of 12 | 1 | +0% |
 | Cerulean Talisman of Spirit | 12019 | 95s 0c | 2026-11-24 16:00 UTC | 1g 0s 0c |  | steady | 2 of 12 | 2 |  |
 | Cerulean Talisman of Spirit (2) | 12019 | 95s 0c | 2026-12-06 12:49 UTC | 99s 0c | 99s 49c | steady | 10 of 12 | 2 | -1% |
@@ -672,18 +672,18 @@
 | Cerulean Talisman of the Champion | 12019 | 3g 87s 3c | 2026-12-05 17:01 UTC | 3g 87s 3c | 1g 99s 0c | volatile | 5 of 12 | 2 |  |
 | Cerulean Talisman of the Channeler | 12019 | 2g 77s 3c | 2026-12-05 17:01 UTC | 2g 85s 80c | 2g 81s 41c | moving | 8 of 12 | 2 | +27% |
 | Cerulean Talisman of the Defender | 12019 | 2g 39s 0c | 2026-12-06 12:49 UTC | 3g 10s 0c | 3g 33s 18c | volatile | 9 of 12 | 1 | -22% |
-| Cerulean Talisman of the Eagle | 12019 | 3g 0s 0c | 2026-12-05 17:01 UTC | 5g 0s 0c | 2g 66s 50c | volatile | 6 of 12 | 2 | +213% |
+| Cerulean Talisman of the Eagle | 12019 | 89s 0c | 2026-12-06 12:49 UTC | 4g 0s 0c | 2g 33s 0c | volatile | 7 of 12 | 2 | +150% |
 | Cerulean Talisman of the Elder | 12019 | 2g 95s 0c | 2026-12-06 12:49 UTC | 3g 98s 0c | 3g 99s 0c | moving | 9 of 12 | 1 | +0% |
-| Cerulean Talisman of the Falcon | 12019 | 2g 99s 1c | 2026-11-28 10:37 UTC | 2g 99s 1c | 2g 99s 1c | moving | 5 of 12 | 1 | +0% |
+| Cerulean Talisman of the Falcon | 12019 | 4g 44s 3c | 2026-12-06 12:49 UTC | 2g 99s 1c | 2g 99s 1c | moving | 6 of 12 | 2 | +0% |
 | Cerulean Talisman of the Gorilla | 12019 | 3g 50s 0c | 2026-11-28 12:53 UTC | 2g 19s 22c | 1g 50s 0c | volatile | 5 of 12 | 2 |  |
-| Cerulean Talisman of the Hierophant | 12019 | 1g 88s 96c | 2026-12-05 17:01 UTC | 1g 88s 96c | 1g 88s 96c | volatile | 7 of 12 | 1 | -37% |
+| Cerulean Talisman of the Hierophant | 12019 | 5g 6s 40c | 2026-12-06 12:49 UTC | 2g 13s 48c | 2g 13s 48c | volatile | 8 of 12 | 1 | +0% |
 | Cerulean Talisman of the Knight | 12019 | 3g 87s 3c | 2026-12-05 17:01 UTC | 3g 99s 99c | 3g 91s 0c | moving | 5 of 12 | 1 | +16% |
-| Cerulean Talisman of the Monkey | 12019 | 3g 99s 55c | 2026-11-24 16:00 UTC | 3g 89s 99c | 3g 99s 49c | moving | 7 of 12 | 2 | +13% |
+| Cerulean Talisman of the Monkey | 12019 | 3g 15s 0c | 2026-12-06 12:49 UTC | 3g 89s 99c | 3g 89s 74c | moving | 8 of 12 | 2 | +4% |
 | Cerulean Talisman of the Owl | 12019 | 2g 0s 0c | 2026-12-06 12:49 UTC | 1g 49s 88c | 1g 82s 50c | moving | 6 of 12 | 1 | -25% |
 | Cerulean Talisman of the Physician | 12019 | 3g 33s 3c | 2026-12-05 17:01 UTC | 3g 33s 3c | 2g 94s 47c | moving | 8 of 12 | 2 | +40% |
 | Cerulean Talisman of the Prophet | 12019 | 1g 95s 0c | 2026-12-05 17:01 UTC | 4g 71s 50c | 3g 0s 0c | volatile | 9 of 12 | 2 | +89% |
 | Cerulean Talisman of the Sorcerer | 12019 | 9g 0s 0c | 2026-12-06 12:49 UTC | 8g 72s 45c | 4g 97s 3c | volatile | 11 of 12 | 3 | +119% |
-| Cerulean Talisman of the Tiger | 12019 | 5g 6s 40c | 2026-12-05 17:01 UTC | 4g 24s 98c | 4g 24s 98c | moving | 9 of 12 | 2 | +7% |
+| Cerulean Talisman of the Tiger | 12019 | 3g 90s 0c | 2026-12-06 12:49 UTC | 4g 24s 98c | 4g 11s 99c | moving | 10 of 12 | 2 | +7% |
 | Cerulean Talisman of the Whale | 12019 | 1g 44s 0c | 2026-12-06 12:49 UTC | 1g 72s 0c | 1g 79s 44c | volatile | 10 of 12 | 2 | -25% |
 | Cerulean Talisman of the Wolf | 12019 | 2g 25s 0c | 2026-12-06 12:49 UTC | 4g 0s 0c | 4g 99s 99c | volatile | 9 of 12 | 1 | -21% |
 | Chrome Ring | 11983 | 50s 0c | 2026-12-06 12:49 UTC | 22s 69c | 22s 9c | moving | 12 of 12 | 64 | +10% |
@@ -1126,41 +1126,41 @@
 | Duskwoven Branch of the Whale | 15936 | 99s 75c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 99c | volatile | 8 of 12 | 1 | -1% |
 | Duskwoven Branch of the Wolf | 15936 | 1g 42s 99c | 2026-12-04 | 1g 21s 55c | 1g 0s 11c | steady | 3 of 12 | 1 | +8% |
 | Eidolon Talisman | 18340 | 2g 95s 93c | 2026-12-06 12:49 UTC | 3g 99s 99c | 3g 38s 93c | moving | 12 of 12 | 20 | +27% |
-| Elder's Amber Stave | 7609 | 44s 99c | 2026-12-06 12:49 UTC | 45s 39c | 43s 24c | steady | 12 of 12 | 28 | +7% |
+| Elder's Amber Stave | 7609 | 44s 99c | 2026-12-06 12:49 UTC | 45s 39c | 43s 24c | steady | 12 of 12 | 30 | +7% |
 | Elder's Amber Stave of Agility | 7609 | 99s 0c | 2026-12-06 12:49 UTC | 99s 0c |  | too new | 2 of 12 | 2 |  |
 | Elder's Amber Stave of Arcane Protection | 7609 | 48s 48c | 2026-12-01 | 45s 24c |  | steady | 2 of 12 | 2 |  |
 | Elder's Amber Stave of Arcane Wrath | 7609 | 42s 0c | 2026-12-03 | 42s 0c |  | too new | 1 of 12 | 1 |  |
 | Elder's Amber Stave of Fiery Wrath | 7609 | 60s 45c | 2026-12-05 17:01 UTC | 60s 45c | 60s 45c | volatile | 8 of 12 | 1 |  |
-| Elder's Amber Stave of Fire Protection | 7609 | 4g 0s 0c | 2026-11-28 10:37 UTC | 99s 0c | 99s 50c | volatile | 8 of 12 | 1 | -55% |
+| Elder's Amber Stave of Fire Protection | 7609 | 5g 5s 20c | 2026-12-06 12:49 UTC | 99s 50c | 1g 0s 0c | volatile | 9 of 12 | 1 | -75% |
 | Elder's Amber Stave of Frost Protection | 7609 | 42s 46c | 2026-11-28 10:37 UTC | 42s 47c | 42s 47c | steady | 4 of 12 | 1 |  |
 | Elder's Amber Stave of Frozen Wrath | 7609 | 4g 65s 99c | 2026-12-04 | 5g 48s 48c | 5g 48s 48c | volatile | 3 of 12 | 1 |  |
 | Elder's Amber Stave of Healing | 7609 | 6g 45s 0c | 2026-12-06 12:49 UTC | 7g 11s 0c | 7g 11s 0c | volatile | 8 of 12 | 1 | +11% |
-| Elder's Amber Stave of Holy Wrath | 7609 | 45s 0c | 2026-12-06 12:49 UTC | 58s 0c | 45s 21c | moving | 8 of 12 | 2 | +37% |
+| Elder's Amber Stave of Holy Wrath | 7609 | 45s 0c | 2026-12-06 12:49 UTC | 58s 0c | 44s 71c | moving | 8 of 12 | 2 | +37% |
 | Elder's Amber Stave of Intellect | 7609 | 1g 0s 0c | 2026-11-24 16:00 UTC | 1g 0s 0c |  | volatile | 2 of 12 | 3 |  |
 | Elder's Amber Stave of Intellect (2) | 7609 | 1g 98s 0c | 2026-12-06 12:49 UTC | 90s 98c | 1g 32s 61c | volatile | 10 of 12 | 3 | -55% |
 | Elder's Amber Stave of Magic | 7609 | 2g 42s 10c | 2026-11-28 10:37 UTC | 2g 42s 10c |  | too new | 1 of 12 | 1 |  |
 | Elder's Amber Stave of Nature Protection | 7609 | 42s 49c | 2026-11-24 16:00 UTC | 44s 0c | 43s 24c | steady | 6 of 12 | 1 |  |
 | Elder's Amber Stave of Nature's Wrath | 7609 | 42s 47c | 2026-11-28 10:37 UTC | 42s 48c |  | too new | 2 of 12 | 2 |  |
-| Elder's Amber Stave of Power | 7609 | 80s 0c | 2026-12-05 17:01 UTC | 47s 72c | 47s 72c | volatile | 6 of 12 | 2 |  |
-| Elder's Amber Stave of Shadow Protection | 7609 | 42s 49c | 2026-11-24 16:00 UTC | 60s 45c | 42s 74c | steady | 4 of 12 | 1 |  |
+| Elder's Amber Stave of Power | 7609 | 44s 0c | 2026-12-06 12:49 UTC | 47s 72c | 47s 0c | volatile | 7 of 12 | 1 |  |
+| Elder's Amber Stave of Shadow Protection | 7609 | 44s 0c | 2026-12-06 12:49 UTC | 52s 22c | 42s 99c | steady | 5 of 12 | 1 | +23% |
 | Elder's Amber Stave of Shadow Wrath | 7609 | 9g 0s 43c | 2026-12-06 12:49 UTC | 9g 49s 71c | 9g 49s 71c | moving | 6 of 12 | 1 |  |
 | Elder's Amber Stave of Spirit | 7609 | 2g 0s 0c | 2026-11-23 15:51 UTC | 1g 21s 49c |  | too new | 1 of 12 | 1 |  |
-| Elder's Amber Stave of Spirit (2) | 7609 | 99s 0c | 2026-12-05 17:01 UTC | 54s 24c | 54s 24c | moving | 6 of 12 | 2 |  |
+| Elder's Amber Stave of Spirit (2) | 7609 | 67s 0c | 2026-12-06 12:49 UTC | 60s 0c | 60s 0c | moving | 7 of 12 | 1 |  |
 | Elder's Amber Stave of Stamina | 7609 | 49s 49c | 2026-11-24 16:00 UTC | 46s 24c |  | too new | 1 of 12 | 1 |  |
-| Elder's Amber Stave of Stamina (2) | 7609 | 45s 43c | 2026-12-05 17:01 UTC | 4g 42s 0c | 4g 42s 0c | volatile | 7 of 12 | 1 |  |
+| Elder's Amber Stave of Stamina (2) | 7609 | 44s 0c | 2026-12-06 12:49 UTC | 95s 0c | 2g 68s 50c | volatile | 8 of 12 | 1 |  |
 | Elder's Amber Stave of Strength | 7609 | 45s 0c | 2026-12-06 12:49 UTC | 45s 21c | 44s 0c | steady | 11 of 12 | 1 | +6% |
 | Elder's Amber Stave of the Bear | 7609 | 1g 0s 0c | 2026-12-06 12:49 UTC | 47s 74c | 47s 98c | moving | 10 of 12 | 1 | -2% |
 | Elder's Amber Stave of the Boar | 7609 | 42s 44c | 2026-11-28 12:53 UTC | 44s 20c | 42s 49c | steady | 7 of 12 | 1 | +4% |
 | Elder's Amber Stave of the Channeler | 7609 | 3g 95s 0c | 2026-12-06 12:49 UTC | 80s 23c | 94s 74c | volatile | 10 of 12 | 4 | -15% |
-| Elder's Amber Stave of the Eagle | 7609 | 4g 99s 0c | 2026-12-05 17:01 UTC | 89s 45c | 89s 45c | moving | 5 of 12 | 1 |  |
-| Elder's Amber Stave of the Elder | 7609 | 45s 0c | 2026-12-06 12:49 UTC | 1g 16s 98c | 1g 16s 98c | moving | 11 of 12 | 3 | -7% |
+| Elder's Amber Stave of the Eagle | 7609 | 3g 99s 0c | 2026-12-06 12:49 UTC | 2g 44s 22c | 94s 46c | volatile | 6 of 12 | 1 | +245% |
+| Elder's Amber Stave of the Elder | 7609 | 2g 0s 0c | 2026-12-06 12:49 UTC | 1g 16s 98c | 1g 16s 98c | moving | 11 of 12 | 3 | -7% |
 | Elder's Amber Stave of the Falcon | 7609 | 60s 0c | 2026-12-06 12:49 UTC | 1g 4s 71c | 60s 43c | volatile | 5 of 12 | 2 |  |
 | Elder's Amber Stave of the Gorilla | 7609 | 45s 0c | 2026-12-06 12:49 UTC | 47s 0c | 47s 74c | volatile | 10 of 12 | 1 | -53% |
 | Elder's Amber Stave of the Hierophant | 7609 | 79s 90c | 2026-12-05 17:01 UTC | 89s 45c | 99s 0c | volatile | 9 of 12 | 2 | -11% |
 | Elder's Amber Stave of the Monkey | 7609 | 45s 39c | 2026-12-05 17:01 UTC | 44s 69c | 44s 0c | steady | 5 of 12 | 1 |  |
-| Elder's Amber Stave of the Owl | 7609 | 45s 43c | 2026-12-05 17:01 UTC | 48s 45c | 60s 47c | volatile | 11 of 12 | 1 | -62% |
+| Elder's Amber Stave of the Owl | 7609 | 65s 99c | 2026-12-06 12:49 UTC | 60s 47c | 63s 23c | volatile | 12 of 12 | 1 | -52% |
 | Elder's Amber Stave of the Physician | 7609 | 2g 99s 95c | 2026-12-06 12:49 UTC | 1g 33s 99c | 1g 33s 99c | moving | 7 of 12 | 2 | +27% |
-| Elder's Amber Stave of the Prophet | 7609 | 45s 43c | 2026-12-05 17:01 UTC | 1g 46s 0c | 1g 46s 0c | moving | 4 of 12 | 2 |  |
+| Elder's Amber Stave of the Prophet | 7609 | 45s 43c | 2026-12-06 12:49 UTC | 97s 71c | 1g 42s 0c | moving | 5 of 12 | 1 |  |
 | Elder's Amber Stave of the Sorcerer | 7609 | 44s 99c | 2026-12-06 12:49 UTC | 1g 0s 23c | 1g 0s 23c | volatile | 10 of 12 | 3 | -9% |
 | Elder's Amber Stave of the Tiger | 7609 | 45s 0c | 2026-12-06 12:49 UTC | 48s 48c | 59s 49c | moving | 9 of 12 | 1 | -19% |
 | Elder's Amber Stave of the Whale | 7609 | 67s 0c | 2026-12-05 17:01 UTC | 67s 0c | 55s 0c | moving | 7 of 12 | 1 | +58% |
@@ -1436,7 +1436,7 @@
 | Geomancer's Rod of the Tiger | 15978 | 68s 99c | 2026-12-05 17:01 UTC | 98s 99c | 1g 14s 0c | moving | 6 of 12 | 1 | +0% |
 | Geomancer's Rod of the Whale | 15978 | 69s 50c | 2026-11-28 12:53 UTC | 69s 50c | 69s 50c | steady | 3 of 12 | 1 |  |
 | Geomancer's Rod of the Wolf | 15978 | 99s 0c | 2026-12-06 12:49 UTC | 5g 0s 0c | 5g 0s 0c | volatile | 5 of 12 | 1 |  |
-| Glowing Green Talisman | 5002 | 93s 99c | 2026-12-06 12:49 UTC | 83s 0c | 83s 50c | moving | 12 of 12 | 15 | +6% |
+| Glowing Green Talisman | 5002 | 93s 99c | 2026-12-06 12:49 UTC | 83s 0c | 83s 50c | moving | 12 of 12 | 16 | +6% |
 | Gnawed Bone | 282654 | 35s 0c | 2026-11-11 | 35s 0c |  | too new | 0 of 12 |  |  |
 | Gnomish Cloaking Device | 4397 | 3g 39s 50c | 2026-12-06 12:49 UTC | 2g 22s 95c | 2g 11s 77c | moving | 12 of 12 | 20 | +4% |
 | Gnomish Net-o-Matic Projector | 10720 | 2g 85s 78c | 2026-12-06 12:49 UTC | 1g 50s 0c | 1g 50s 34c | moving | 12 of 12 | 36 | -5% |
@@ -1596,39 +1596,39 @@
 | Greenstone Circle of the Whale | 11997 | 64s 70c | 2026-12-06 12:49 UTC | 64s 76c | 64s 76c | steady | 8 of 12 | 2 | +0% |
 | Greenstone Circle of the Wolf | 11997 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 99s 77c | volatile | 11 of 12 | 4 | +20% |
 | Greenstone Talisman | 12029 | 1g 0s 0c | 2026-12-06 12:49 UTC | 89s 0c | 88s 0c | moving | 12 of 12 | 50 | +0% |
-| Greenstone Talisman of Agility | 12029 | 6g 0s 0c | 2026-12-05 17:01 UTC | 4g 44s 97c | 2g 94s 97c | volatile | 6 of 12 | 1 | +48% |
-| Greenstone Talisman of Arcane Protection | 12029 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 96s 99c | steady | 7 of 12 | 1 | +7% |
+| Greenstone Talisman of Agility | 12029 | 4g 99s 50c | 2026-12-06 12:49 UTC | 5g 49s 75c | 2g 99s 99c | volatile | 7 of 12 | 1 | +90% |
+| Greenstone Talisman of Arcane Protection | 12029 | 1g 0s 0c | 2026-12-06 12:49 UTC | 99s 95c | 96s 99c | steady | 7 of 12 | 1 | +7% |
 | Greenstone Talisman of Concentration | 12029 | 2g 33s 19c | 2026-12-05 17:01 UTC | 85s 49c | 87s 49c | steady | 8 of 12 | 2 | -5% |
 | Greenstone Talisman of Eluding | 12029 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 42s 49c | 1g 47s 0c | moving | 9 of 12 | 2 | -3% |
 | Greenstone Talisman of Fire Protection | 12029 | 93s 0c | 2026-11-24 16:00 UTC | 89s 99c | 96s 50c | moving | 8 of 12 | 2 | -10% |
-| Greenstone Talisman of Frost Protection | 12029 | 89s 0c | 2026-12-05 17:01 UTC | 94s 50c | 95s 93c | moving | 7 of 12 | 2 | -12% |
+| Greenstone Talisman of Frost Protection | 12029 | 1g 84s 99c | 2026-12-06 12:49 UTC | 1g 0s 0c | 97s 96c | moving | 8 of 12 | 2 | +11% |
 | Greenstone Talisman of Intellect | 12029 | 2g 70s 0c | 2026-11-24 16:00 UTC | 2g 20s 95c |  | steady | 2 of 12 | 2 |  |
 | Greenstone Talisman of Intellect (2) | 12029 | 1g 0s 0c | 2026-12-05 17:01 UTC | 1g 43s 0c | 1g 44s 0c | moving | 6 of 12 | 2 |  |
 | Greenstone Talisman of Nature Protection | 12029 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | moving | 11 of 12 | 1 | -27% |
-| Greenstone Talisman of Power | 12029 | 2g 98s 0c | 2026-12-06 12:49 UTC | 3g 99s 99c | 2g 79s 25c | volatile | 10 of 12 | 2 | +54% |
+| Greenstone Talisman of Power | 12029 | 2g 98s 98c | 2026-12-06 12:49 UTC | 3g 99s 99c | 2g 79s 25c | volatile | 10 of 12 | 2 | +54% |
 | Greenstone Talisman of Regeneration | 12029 | 1g 35s 0c | 2026-12-05 17:01 UTC | 1g 32s 48c | 1g 25s 49c | moving | 10 of 12 | 2 | +26% |
-| Greenstone Talisman of Shadow Protection | 12029 | 2g 0s 0c | 2026-12-06 12:49 UTC | 1g 37s 60c | 1g 18s 80c | moving | 10 of 12 | 1 | +39% |
+| Greenstone Talisman of Shadow Protection | 12029 | 2g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 10 of 12 | 1 | +1% |
 | Greenstone Talisman of Spirit | 12029 | 1g 15s 0c | 2026-11-23 15:16 UTC | 1g 2s 50c |  | too new | 1 of 12 | 1 |  |
 | Greenstone Talisman of Spirit (2) | 12029 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 95s 0c | moving | 10 of 12 | 2 | +19% |
 | Greenstone Talisman of Stamina | 12029 | 3g 79s 0c | 2026-11-24 16:00 UTC | 1g 99s 0c |  | volatile | 2 of 12 | 2 |  |
-| Greenstone Talisman of Stamina (2) | 12029 | 1g 10s 0c | 2026-12-06 12:49 UTC | 1g 38s 60c | 1g 38s 60c | moving | 7 of 12 | 2 | -17% |
+| Greenstone Talisman of Stamina (2) | 12029 | 2g 4s 20c | 2026-12-06 12:49 UTC | 1g 38s 60c | 1g 38s 60c | moving | 7 of 12 | 2 | -17% |
 | Greenstone Talisman of Strength | 12029 | 2g 64s 0c | 2026-12-06 12:49 UTC | 2g 71s 96c | 2g 68s 9c | moving | 12 of 12 | 3 | +15% |
 | Greenstone Talisman of the Bandit | 12029 | 5g 87s 50c | 2026-12-06 12:49 UTC | 2g 99s 89c | 2g 91s 0c | moving | 12 of 12 | 4 | +5% |
 | Greenstone Talisman of the Bear | 12029 | 2g 45s 20c | 2026-12-06 12:49 UTC | 2g 40s 0c | 2g 57s 60c | moving | 12 of 12 | 3 | -17% |
 | Greenstone Talisman of the Beast | 12029 | 10g 45s 45c | 2026-12-06 12:49 UTC | 2g 21s 0c | 2g 46s 45c | moving | 12 of 12 | 2 | -15% |
-| Greenstone Talisman of the Boar | 12029 | 90s 0c | 2026-12-06 12:49 UTC | 2g 15s 96c | 2g 13s 46c | volatile | 8 of 12 | 2 | +40% |
-| Greenstone Talisman of the Champion | 12029 | 4g 46s 0c | 2026-12-06 12:49 UTC | 3g 25s 0c | 2g 96s 98c | moving | 11 of 12 | 3 | +12% |
+| Greenstone Talisman of the Boar | 12029 | 2g 64s 0c | 2026-12-06 12:49 UTC | 2g 15s 96c | 2g 13s 46c | volatile | 8 of 12 | 2 | +40% |
+| Greenstone Talisman of the Champion | 12029 | 6g 47s 40c | 2026-12-06 12:49 UTC | 3g 25s 0c | 2g 96s 98c | moving | 11 of 12 | 3 | +12% |
 | Greenstone Talisman of the Channeler | 12029 | 2g 25s 0c | 2026-11-28 12:53 UTC | 2g 59s 99c | 2g 75s 0c | moving | 8 of 12 | 2 | -18% |
 | Greenstone Talisman of the Defender | 12029 | 1g 97s 99c | 2026-11-24 16:00 UTC | 1g 99s 0c | 1g 99s 0c | moving | 5 of 12 | 1 | -5% |
 | Greenstone Talisman of the Eagle | 12029 | 2g 20s 0c | 2026-12-05 17:01 UTC | 2g 20s 0c | 1g 98s 99c | moving | 9 of 12 | 2 | +22% |
 | Greenstone Talisman of the Elder | 12029 | 3g 50s 0c | 2026-12-06 12:49 UTC | 3g 74s 99c | 3g 35s 0c | moving | 9 of 12 | 2 | +27% |
-| Greenstone Talisman of the Falcon | 12029 | 2g 50s 89c | 2026-12-06 12:49 UTC | 1g 94s 49c | 1g 98s 99c | moving | 10 of 12 | 2 | -13% |
+| Greenstone Talisman of the Falcon | 12029 | 2g 50s 89c | 2026-12-06 12:49 UTC | 1g 82s 56c | 1g 93s 50c | moving | 10 of 12 | 2 | -18% |
 | Greenstone Talisman of the Gorilla | 12029 | 2g 25s 0c | 2026-11-28 12:53 UTC | 2g 25s 0c | 2g 40s 93c | moving | 8 of 12 | 4 | -17% |
 | Greenstone Talisman of the Hierophant | 12029 | 1g 65s 0c | 2026-12-05 17:01 UTC | 1g 84s 0c | 1g 79s 49c | moving | 8 of 12 | 1 | +11% |
 | Greenstone Talisman of the Knight | 12029 | 2g 99s 99c | 2026-12-06 12:49 UTC | 2g 45s 49c | 2g 36s 9c | moving | 9 of 12 | 3 | +4% |
 | Greenstone Talisman of the Monkey | 12029 | 4g 46s 0c | 2026-12-06 12:49 UTC | 4g 46s 0c | 2g 49s 49c | volatile | 8 of 12 | 2 | +94% |
 | Greenstone Talisman of the Owl | 12029 | 1g 33s 0c | 2026-12-06 12:49 UTC | 1g 97s 0c | 1g 98s 49c | volatile | 10 of 12 | 2 | -21% |
-| Greenstone Talisman of the Physician | 12029 | 4g 85s 50c | 2026-12-05 17:01 UTC | 2g 42s 99c | 2g 31s 75c | moving | 11 of 12 | 3 | +19% |
+| Greenstone Talisman of the Physician | 12029 | 4g 97s 3c | 2026-12-06 12:49 UTC | 2g 42s 99c | 2g 37s 37c | moving | 12 of 12 | 3 | +19% |
 | Greenstone Talisman of the Prophet | 12029 | 1g 35s 0c | 2026-12-05 17:01 UTC | 2g 52s 25c | 2g 60s 0c | moving | 6 of 12 | 1 | -10% |
 | Greenstone Talisman of the Sorcerer | 12029 | 4g 99s 99c | 2026-12-06 12:49 UTC | 3g 99s 0c | 3g 98s 0c | moving | 9 of 12 | 2 | +23% |
 | Greenstone Talisman of the Tiger | 12029 | 3g 99s 99c | 2026-12-06 12:49 UTC | 3g 38s 0c | 3g 49s 86c | moving | 11 of 12 | 3 | -3% |
@@ -2786,7 +2786,7 @@
 | Orange Mageweave Shirt | 10056 | 15s 99c | 2026-12-06 12:49 UTC | 15s 0c | 15s 0c | steady | 12 of 12 | 73 | +0% |
 | Orange Martial Shirt | 10052 | 1g 24s 92c | 2026-12-06 12:49 UTC | 1g 19s 95c | 1g 18s 22c | moving | 12 of 12 | 79 | +19% |
 | Orb of Deception | 1973 | 13g 0s 0c | 2026-12-06 12:49 UTC | 14g 50s 95c | 15g 97s 50c | volatile | 12 of 12 | 23 | -29% |
-| Orb of Mistmantle | 13031 | 1g 7s 80c | 2026-12-06 12:49 UTC | 99s 0c | 99s 94c | volatile | 12 of 12 | 19 | +7% |
+| Orb of Mistmantle | 13031 | 1g 7s 80c | 2026-12-06 12:49 UTC | 99s 0c | 99s 55c | volatile | 12 of 12 | 19 | +7% |
 | Orb of Power | 4838 | 48s 0c | 2026-12-06 12:49 UTC | 65s 0c | 52s 80c | volatile | 12 of 12 | 8 | +51% |
 | Pagan Rod | 15974 | 18s 88c | 2026-12-06 12:49 UTC | 19s 0c | 19s 0c | moving | 12 of 12 | 22 | +6% |
 | Pagan Rod of Agility | 15974 | 5g 0s 0c | 2026-12-06 12:49 UTC | 48s 0c | 47s 50c | moving | 4 of 12 | 2 |  |
@@ -2864,7 +2864,7 @@
 | Petrified Band | 18343 | 3g 5s 0c | 2026-12-06 12:49 UTC | 3g 28s 8c | 3g 29s 17c | moving | 11 of 12 | 6 | -15% |
 | Piccolo of the Flaming Fire | 13379 | 2g 79s 94c | 2026-12-06 12:49 UTC | 2g 96s 66c | 2g 99s 43c | steady | 12 of 12 | 28 | -1% |
 | Pink Mageweave Shirt | 10055 | 88s 0c | 2026-12-06 12:49 UTC | 99s 0c | 88s 0c | volatile | 11 of 12 | 18 | +22% |
-| Plains Ring | 2039 | 16g 99s 96c | 2026-12-06 12:49 UTC | 4g 80s 0c | 4g 50s 0c | volatile | 12 of 12 | 7 | +17% |
+| Plains Ring | 2039 | 16g 99s 96c | 2026-12-06 12:49 UTC | 4g 80s 0c | 4g 50s 0c | moving | 12 of 12 | 7 | +17% |
 | Prairie Ring | 12007 | 37s 0c | 2026-12-06 12:49 UTC | 37s 0c | 34s 39c | moving | 12 of 12 | 33 | +35% |
 | Prairie Ring of Agility | 12007 | 1g 98s 0c | 2026-12-06 12:49 UTC | 1g 98s 0c | 1g 98s 0c | volatile | 7 of 12 | 1 | +12% |
 | Prairie Ring of Arcane Protection | 12007 | 39s 0c | 2026-12-06 12:49 UTC | 39s 0c | 39s 0c | moving | 9 of 12 | 2 | -16% |
@@ -3124,8 +3124,8 @@
 | Resplendent Orb of the Whale | 15988 | 9g 99s 0c | 2026-12-05 17:01 UTC | 4g 0s 0c | 5g 99s 99c | moving | 4 of 12 | 1 |  |
 | Resplendent Orb of the Wolf | 15988 | 5g 99s 0c | 2026-12-06 12:49 UTC | 5g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Rich Purple Silk Shirt | 4335 | 95s 94c | 2026-12-06 12:49 UTC | 95s 94c | 83s 30c | moving | 12 of 12 | 28 | +20% |
-| Ring of Defense | 12985 | 50s 80c | 2026-12-06 12:49 UTC | 64s 81c | 59s 36c | volatile | 12 of 12 | 18 | +42% |
-| Ring of Precision | 1491 | 5g 99s 99c | 2026-12-06 12:49 UTC | 9g 40s 49c | 8g 24s 99c | moving | 12 of 12 | 7 | +40% |
+| Ring of Defense | 12985 | 91s 0c | 2026-12-06 12:49 UTC | 64s 81c | 59s 36c | volatile | 12 of 12 | 18 | +42% |
+| Ring of Precision | 1491 | 7g 40s 45c | 2026-12-06 12:49 UTC | 9g 40s 49c | 8g 24s 99c | moving | 12 of 12 | 7 | +40% |
 | Ring of Saviors | 1447 | 12g 99s 99c | 2026-12-06 12:49 UTC | 14g 99s 99c | 14g 62s 99c | moving | 12 of 12 | 19 | +19% |
 | Ring of the Heavens | 12056 | 1g 81s 79c | 2026-12-06 12:49 UTC | 1g 78s 99c | 1g 79s 44c | steady | 12 of 12 | 40 | -1% |
 | Ring of the Moon | 12052 | 1g 9s 0c | 2026-12-06 12:49 UTC | 79s 0c | 78s 0c | moving | 12 of 12 | 16 | +5% |
@@ -3157,7 +3157,7 @@
 | Ritual Stein of the Tiger | 15972 | 15s 99c | 2026-12-06 12:49 UTC | 11s 99c | 13s 50c | volatile | 10 of 12 | 1 | -55% |
 | Ritual Stein of the Whale | 15972 | 11s 99c | 2026-12-05 17:01 UTC | 11s 84c | 11s 84c | steady | 4 of 12 | 2 | -7% |
 | Ritual Stein of the Wolf | 15972 | 11s 99c | 2026-12-05 17:01 UTC | 11s 94c | 12s 20c | moving | 5 of 12 | 2 | -20% |
-| River Pride Choker | 13087 | 4g 69s 99c | 2026-12-06 12:49 UTC | 4g 69s 99c | 4g 34s 49c | moving | 12 of 12 | 18 | +19% |
+| River Pride Choker | 13087 | 4g 79s 0c | 2026-12-06 12:49 UTC | 4g 69s 99c | 4g 34s 49c | moving | 12 of 12 | 18 | +19% |
 | Rod of Molten Fire | 2565 | 40s 0c | 2026-12-06 12:49 UTC | 40s 0c | 39s 75c | moving | 12 of 12 | 22 | +5% |
 | Royal Scepter | 9914 | 99s 0c | 2026-12-06 12:49 UTC | 95s 0c | 90s 45c | steady | 12 of 12 | 14 | +8% |
 | Royal Scepter of Agility | 9914 | 1g 20s 0c | 2026-12-06 12:49 UTC | 1g 85s 85c | 1g 52s 92c | volatile | 6 of 12 | 1 |  |
@@ -3522,25 +3522,25 @@
 | Sorcerer Sphere of the Tiger | 9882 | 67s 0c | 2026-12-06 12:49 UTC | 67s 0c | 68s 50c | steady | 4 of 12 | 2 |  |
 | Sorcerer Sphere of the Whale | 9882 | 64s 0c | 2026-11-23 15:51 UTC | 70s 0c | 69s 22c | steady | 4 of 12 | 2 |  |
 | Sorcerer Sphere of the Wolf | 9882 | 68s 0c | 2026-12-05 17:01 UTC | 68s 50c |  | too new | 2 of 12 | 1 |  |
-| Spectral Necklace | 12047 | 1g 8s 90c | 2026-12-06 12:49 UTC | 1g 20s 0c | 1g 15s 26c | moving | 12 of 12 | 30 | +17% |
+| Spectral Necklace | 12047 | 1g 89s 98c | 2026-12-06 12:49 UTC | 1g 20s 0c | 1g 15s 26c | moving | 12 of 12 | 30 | +17% |
 | Spectral Necklace of Agility | 12047 | 8g 99s 98c | 2026-11-24 16:00 UTC | 8g 99s 0c | 8g 99s 98c | moving | 5 of 12 | 1 | +0% |
 | Spectral Necklace of Arcane Protection | 12047 | 5g 99s 52c | 2026-12-05 17:01 UTC | 3g 57s 25c |  | too new | 2 of 12 | 1 |  |
-| Spectral Necklace of Concentration | 12047 | 1g 88s 84c | 2026-12-06 12:49 UTC | 1g 88s 84c | 1g 88s 84c | moving | 9 of 12 | 1 | +0% |
-| Spectral Necklace of Eluding | 12047 | 4g 9s 0c | 2026-11-28 10:37 UTC | 3g 14s 0c | 3g 23s 0c | moving | 5 of 12 | 1 |  |
+| Spectral Necklace of Concentration | 12047 | 1g 89s 99c | 2026-12-06 12:49 UTC | 1g 88s 84c | 1g 88s 84c | moving | 9 of 12 | 2 | +0% |
+| Spectral Necklace of Eluding | 12047 | 1g 89s 98c | 2026-12-06 12:49 UTC | 2g 67s 50c | 3g 14s 0c | moving | 6 of 12 | 1 | -67% |
 | Spectral Necklace of Fire Protection | 12047 | 1g 1s 0c | 2026-11-28 12:53 UTC | 1g 1s 0c | 1g 28s 49c | moving | 4 of 12 | 2 | -43% |
 | Spectral Necklace of Frost Protection | 12047 | 1g 20s 0c | 2026-12-05 17:01 UTC | 2g 0s 0c | 2g 0s 0c | moving | 5 of 12 | 1 |  |
 | Spectral Necklace of Intellect | 12047 | 1g 99s 99c | 2026-11-22 | 1g 99s 99c |  | too new | 0 of 12 |  |  |
 | Spectral Necklace of Intellect (2) | 12047 | 2g 99s 0c | 2026-12-05 17:01 UTC | 5g 70s 99c | 4g 34s 99c | volatile | 4 of 12 | 1 |  |
 | Spectral Necklace of Nature Protection | 12047 | 2g 5s 0c | 2026-12-06 12:49 UTC | 1g 37s 48c | 2g 5s 0c | moving | 7 of 12 | 1 | -33% |
 | Spectral Necklace of Power | 12047 | 6g 99s 0c | 2026-12-05 17:01 UTC | 4g 99s 0c | 4g 99s 0c | moving | 3 of 12 | 1 |  |
-| Spectral Necklace of Regeneration | 12047 | 5g 70s 99c | 2026-12-06 12:49 UTC | 5g 70s 99c | 2g 30s 98c | volatile | 8 of 12 | 1 | +147% |
-| Spectral Necklace of Shadow Protection | 12047 | 1g 8s 90c | 2026-12-06 12:49 UTC | 3g 95s 67c | 3g 95s 67c | moving | 4 of 12 | 1 |  |
+| Spectral Necklace of Regeneration | 12047 | 5g 70s 99c | 2026-12-06 12:49 UTC | 5g 0s 99c | 2g 30s 98c | volatile | 8 of 12 | 1 | +117% |
+| Spectral Necklace of Shadow Protection | 12047 | 1g 90s 0c | 2026-12-06 12:49 UTC | 3g 95s 67c | 3g 95s 67c | moving | 4 of 12 | 1 |  |
 | Spectral Necklace of Spirit | 12047 | 1g 98s 0c | 2026-11-24 16:00 UTC | 1g 87s 88c |  | too new | 2 of 12 | 2 |  |
 | Spectral Necklace of Spirit (2) | 12047 | 1g 10s 0c | 2026-12-06 12:49 UTC | 1g 20s 0c | 1g 15s 26c | moving | 10 of 12 | 2 | +19% |
 | Spectral Necklace of Stamina | 12047 | 2g 50s 0c | 2026-11-24 16:00 UTC | 2g 50s 0c |  | too new | 1 of 12 | 2 |  |
 | Spectral Necklace of Stamina (2) | 12047 | 4g 70s 99c | 2026-11-28 12:53 UTC | 3g 10s 49c | 3g 10s 49c | volatile | 6 of 12 | 2 |  |
 | Spectral Necklace of Strength | 12047 | 3g 50s 0c | 2026-11-28 12:53 UTC | 3g 17s 50c | 3g 99s 0c | moving | 7 of 12 | 1 | -25% |
-| Spectral Necklace of the Bandit | 12047 | 5g 33s 33c | 2026-11-23 15:16 UTC | 6g 4s 76c | 5g 16s 66c | volatile | 8 of 12 | 2 | +13% |
+| Spectral Necklace of the Bandit | 12047 | 8g 0s 0c | 2026-12-06 12:49 UTC | 7g 23s 96c | 5g 33s 33c | volatile | 9 of 12 | 1 | +45% |
 | Spectral Necklace of the Bear | 12047 | 8g 50s 99c | 2026-12-05 17:01 UTC | 4g 37s 45c | 4g 24s 95c | volatile | 8 of 12 | 2 | -3% |
 | Spectral Necklace of the Beast | 12047 | 6g 99s 0c | 2026-12-05 17:01 UTC | 5g 38s 77c | 4g 99s 0c | volatile | 7 of 12 | 1 | +8% |
 | Spectral Necklace of the Boar | 12047 | 4g 87s 41c | 2026-12-06 12:49 UTC | 3g 93s 45c | 2g 99s 49c | volatile | 5 of 12 | 1 |  |
@@ -3548,16 +3548,16 @@
 | Spectral Necklace of the Channeler | 12047 | 1g 8s 90c | 2026-12-06 12:49 UTC | 3g 87s 1c | 5g 68s 49c | volatile | 6 of 12 | 1 | -48% |
 | Spectral Necklace of the Defender | 12047 | 5g 8s 90c | 2026-12-06 12:49 UTC | 3g 25s 60c | 3g 74s 0c | volatile | 7 of 12 | 1 | -13% |
 | Spectral Necklace of the Eagle | 12047 | 3g 59s 0c | 2026-12-05 17:01 UTC | 3g 59s 0c | 3g 99s 67c | volatile | 9 of 12 | 1 | -40% |
-| Spectral Necklace of the Elder | 12047 | 7g 93s 99c | 2026-12-06 12:49 UTC | 5g 99s 52c | 6g 96s 75c | moving | 10 of 12 | 2 | -37% |
-| Spectral Necklace of the Falcon | 12047 | 6g 10s 0c | 2026-12-06 12:49 UTC | 8g 5s 52c | 6g 99s 99c | volatile | 7 of 12 | 2 | +174% |
-| Spectral Necklace of the Gorilla | 12047 | 7g 87s 3c | 2026-12-06 12:49 UTC | 7g 87s 3c | 4g 93s 66c | volatile | 8 of 12 | 3 | +61% |
+| Spectral Necklace of the Elder | 12047 | 7g 93s 99c | 2026-12-06 12:49 UTC | 5g 99s 52c | 6g 25s 20c | moving | 10 of 12 | 2 | -37% |
+| Spectral Necklace of the Falcon | 12047 | 8g 5s 52c | 2026-12-06 12:49 UTC | 8g 5s 52c | 6g 99s 99c | volatile | 7 of 12 | 2 | +174% |
+| Spectral Necklace of the Gorilla | 12047 | 7g 87s 3c | 2026-12-06 12:49 UTC | 7g 87s 1c | 4g 93s 66c | volatile | 8 of 12 | 3 | +61% |
 | Spectral Necklace of the Hierophant | 12047 | 4g 50s 0c | 2026-12-06 12:49 UTC | 4g 50s 99c | 4g 50s 99c | moving | 11 of 12 | 3 | +37% |
 | Spectral Necklace of the Knight | 12047 | 7g 35s 99c | 2026-12-06 12:49 UTC | 6g 47s 3c | 4g 99s 99c | moving | 7 of 12 | 2 | +44% |
 | Spectral Necklace of the Monkey | 12047 | 8g 99s 99c | 2026-12-05 17:01 UTC | 6g 49s 99c | 4g 99s 99c | volatile | 3 of 12 | 1 |  |
 | Spectral Necklace of the Owl | 12047 | 3g 10s 0c | 2026-12-06 12:49 UTC | 3g 10s 0c | 3g 54s 99c | volatile | 8 of 12 | 1 |  |
 | Spectral Necklace of the Physician | 12047 | 2g 98s 99c | 2026-12-06 12:49 UTC | 2g 98s 99c | 3g 98s 99c | moving | 4 of 12 | 2 |  |
 | Spectral Necklace of the Prophet | 12047 | 2g 50s 99c | 2026-12-05 17:01 UTC | 4g 40s 87c | 4g 40s 87c | volatile | 7 of 12 | 1 | -12% |
-| Spectral Necklace of the Sorcerer | 12047 | 8g 50s 0c | 2026-12-06 12:49 UTC | 8g 50s 0c | 8g 99s 98c | volatile | 9 of 12 | 3 | -24% |
+| Spectral Necklace of the Sorcerer | 12047 | 8g 50s 0c | 2026-12-06 12:49 UTC | 8g 45s 3c | 8g 99s 98c | volatile | 9 of 12 | 3 | -25% |
 | Spectral Necklace of the Tiger | 12047 | 10g 0s 0c | 2026-12-05 17:01 UTC | 6g 50s 0c | 6g 0s 1c | moving | 7 of 12 | 1 | +9% |
 | Spectral Necklace of the Whale | 12047 | 3g 21s 0c | 2026-12-06 12:49 UTC | 2g 88s 0c | 2g 0s 0c | volatile | 11 of 12 | 1 | +85% |
 | Spectral Necklace of the Wolf | 12047 | 2g 60s 0c | 2026-12-06 12:49 UTC | 2g 74s 60c |  | too new | 2 of 12 | 1 |  |
@@ -3571,9 +3571,9 @@
 | Spinel Ring of Frost Protection | 11970 | 17s 95c | 2026-12-06 12:49 UTC | 22s 0c | 21s 50c | volatile | 10 of 12 | 2 | +10% |
 | Spinel Ring of Intellect | 11970 | 95s 0c | 2026-11-24 16:00 UTC | 95s 0c |  | moving | 2 of 12 | 2 |  |
 | Spinel Ring of Intellect (2) | 11970 | 79s 0c | 2026-12-06 12:49 UTC | 77s 3c | 78s 1c | volatile | 10 of 12 | 3 | -14% |
-| Spinel Ring of Nature Protection | 11970 | 18s 98c | 2026-12-06 12:49 UTC | 22s 0c | 22s 0c | steady | 9 of 12 | 2 | +10% |
+| Spinel Ring of Nature Protection | 11970 | 18s 98c | 2026-12-06 12:49 UTC | 22s 0c | 22s 0c | moving | 9 of 12 | 2 | +10% |
 | Spinel Ring of Power | 11970 | 88s 0c | 2026-12-06 12:49 UTC | 1g 8s 51c | 1g 15s 0c | volatile | 11 of 12 | 3 | -45% |
-| Spinel Ring of Regeneration | 11970 | 20s 99c | 2026-12-05 17:01 UTC | 25s 50c | 40s 0c | volatile | 9 of 12 | 1 | -43% |
+| Spinel Ring of Regeneration | 11970 | 17s 95c | 2026-12-06 12:49 UTC | 22s 50c | 34s 0c | volatile | 10 of 12 | 1 | -50% |
 | Spinel Ring of Shadow Protection | 11970 | 24s 0c | 2026-11-24 16:00 UTC | 21s 90c | 24s 0c | moving | 5 of 12 | 2 | -9% |
 | Spinel Ring of Spirit | 11970 | 1g 18s 0c | 2026-11-24 16:00 UTC | 1g 18s 0c |  | too new | 2 of 12 | 2 |  |
 | Spinel Ring of Spirit (2) | 11970 | 20s 99c | 2026-12-06 12:49 UTC | 22s 0c | 22s 0c | volatile | 10 of 12 | 2 | -45% |
@@ -3849,7 +3849,7 @@
 | Thallium Hoop of the Wolf | 11986 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 12 of 12 | 3 | -29% |
 | The 1 Ring | 8350 | 10g 0s 0c | 2026-12-06 12:49 UTC | 8g 0s 0c | 6g 87s 50c | volatile | 12 of 12 | 18 | +39% |
 | The Lion Horn of Stormwind | 14557 | 597g 0s 0c | 2026-12-06 12:49 UTC | 581g 0s 0c | 564g 0s 0c | steady | 11 of 12 | 3 | +6% |
-| The Queen's Jewel | 13094 | 1g 49s 98c | 2026-12-06 12:49 UTC | 1g 5s 0c | 1g 5s 25c | volatile | 12 of 12 | 17 | -18% |
+| The Queen's Jewel | 13094 | 1g 49s 98c | 2026-12-06 12:49 UTC | 1g 5s 0c | 1g 5s 25c | volatile | 12 of 12 | 18 | -18% |
 | Thendal Apprentice's Shirt | 271655 | 6g 0s 0c | 2026-12-06 12:49 UTC | 6g 0s 0c | 6g 0s 0c | moving | 12 of 12 | 1 | -20% |
 | Thendal Novice's Shirt | 271663 | 1g 19s 59c | 2026-12-06 12:49 UTC | 99s 0c | 87s 47c | volatile | 12 of 12 | 6 | +96% |
 | Thendal Survivalist's Shirt | 271668 | 14s 0c | 2026-12-06 12:49 UTC | 10s 0c | 20s 49c | volatile | 12 of 12 | 10 | -57% |
@@ -3890,7 +3890,7 @@
 | Thistlefur Branch of the Wolf | 15976 | 42s 0c | 2026-12-04 | 43s 50c |  | too new | 2 of 12 | 2 |  |
 | Thug Shirt | 2105 | 38s 33c | 2026-12-06 12:49 UTC | 44s 90c | 44s 94c | volatile | 12 of 12 | 10 | +7% |
 | Thug Shirt | 6136 | 1g 98s 0c | 2026-12-06 12:49 UTC | 2g 90s 0c | 2g 70s 49c | volatile | 12 of 12 | 3 | +29% |
-| Thunderbrow Ring | 13097 | 5g 95s 0c | 2026-12-06 12:49 UTC | 5g 55s 0c | 4g 78s 0c | moving | 12 of 12 | 12 | +30% |
+| Thunderbrow Ring | 13097 | 6g 50s 0c | 2026-12-06 12:49 UTC | 5g 55s 0c | 4g 78s 0c | moving | 12 of 12 | 12 | +30% |
 | Topaz Ring | 11975 | 93s 99c | 2026-12-06 12:49 UTC | 92s 99c | 91s 54c | steady | 12 of 12 | 80 | +4% |
 | Topaz Ring of Agility | 11975 | 2g 59s 0c | 2026-12-06 12:49 UTC | 3g 85s 99c | 3g 86s 50c | volatile | 10 of 12 | 4 | -52% |
 | Topaz Ring of Arcane Protection | 11975 | 1g 85s 99c | 2026-12-05 17:01 UTC | 94s 98c | 94s 98c | volatile | 7 of 12 | 1 | -51% |
@@ -3935,38 +3935,38 @@
 | Tundra Necklace of Agility | 12039 | 4g 47s 0c | 2026-12-05 17:01 UTC | 4g 0s 0c | 4g 0s 0c | moving | 9 of 12 | 1 | -9% |
 | Tundra Necklace of Arcane Protection | 12039 | 1g 10s 0c | 2026-11-28 10:37 UTC | 1g 6s 50c | 1g 8s 0c | steady | 9 of 12 | 1 | -3% |
 | Tundra Necklace of Concentration | 12039 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 50c | volatile | 8 of 12 | 2 | -50% |
-| Tundra Necklace of Eluding | 12039 | 3g 33s 0c | 2026-12-06 12:49 UTC | 3g 45s 0c | 3g 36s 50c | volatile | 10 of 12 | 2 | +39% |
-| Tundra Necklace of Fire Protection | 12039 | 1g 1s 0c | 2026-12-05 17:01 UTC | 1g 0s 0c | 1g 0s 0c | moving | 10 of 12 | 1 | +11% |
+| Tundra Necklace of Eluding | 12039 | 4g 87s 0c | 2026-12-06 12:49 UTC | 3g 45s 0c | 3g 36s 50c | volatile | 10 of 12 | 2 | +39% |
+| Tundra Necklace of Fire Protection | 12039 | 1g 0s 21c | 2026-12-06 12:49 UTC | 1g 0s 21c | 1g 0s 0c | moving | 11 of 12 | 1 | +11% |
 | Tundra Necklace of Frost Protection | 12039 | 1g 45s 0c | 2026-12-05 17:01 UTC | 1g 4s 0c | 1g 24s 50c | moving | 8 of 12 | 1 | -66% |
 | Tundra Necklace of Intellect | 12039 | 1g 99s 0c | 2026-11-24 16:00 UTC | 1g 88s 30c |  | too new | 2 of 12 | 2 |  |
-| Tundra Necklace of Intellect (2) | 12039 | 5g 6s 88c | 2026-12-06 12:49 UTC | 1g 49s 93c | 1g 50s 0c | moving | 7 of 12 | 2 | +0% |
-| Tundra Necklace of Nature Protection | 12039 | 69s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | moving | 7 of 12 | 1 | +1% |
+| Tundra Necklace of Intellect (2) | 12039 | 5g 6s 88c | 2026-12-06 12:49 UTC | 1g 44s 93c | 1g 49s 86c | steady | 7 of 12 | 2 | -3% |
+| Tundra Necklace of Nature Protection | 12039 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | moving | 7 of 12 | 1 | +1% |
 | Tundra Necklace of Power | 12039 | 2g 89s 83c | 2026-12-05 17:01 UTC | 3g 22s 46c | 3g 22s 46c | steady | 8 of 12 | 4 | -8% |
-| Tundra Necklace of Regeneration | 12039 | 3g 0s 0c | 2026-12-06 12:49 UTC | 1g 9s 0c | 1g 9s 0c | moving | 8 of 12 | 2 | +0% |
+| Tundra Necklace of Regeneration | 12039 | 3g 0s 0c | 2026-12-06 12:49 UTC | 1g 9s 0c | 1g 9s 0c | steady | 8 of 12 | 2 | +0% |
 | Tundra Necklace of Shadow Protection | 12039 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | steady | 5 of 12 | 1 | -13% |
 | Tundra Necklace of Spirit | 12039 | 90s 0c | 2026-11-24 16:00 UTC | 90s 0c |  | volatile | 2 of 12 | 3 |  |
 | Tundra Necklace of Spirit (2) | 12039 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | steady | 9 of 12 | 2 | -8% |
 | Tundra Necklace of Stamina | 12039 | 1g 40s 0c | 2026-11-23 15:51 UTC | 1g 44s 99c |  | too new | 1 of 12 | 3 |  |
 | Tundra Necklace of Stamina (2) | 12039 | 2g 49s 0c | 2026-11-28 12:53 UTC | 2g 35s 99c | 2g 35s 99c | moving | 5 of 12 | 1 |  |
-| Tundra Necklace of Strength | 12039 | 3g 0s 0c | 2026-12-06 12:49 UTC | 2g 56s 0c | 2g 92s 99c | moving | 12 of 12 | 2 | -17% |
-| Tundra Necklace of the Bandit | 12039 | 3g 99s 0c | 2026-12-06 12:49 UTC | 2g 99s 99c | 2g 89s 98c | volatile | 11 of 12 | 5 | +11% |
+| Tundra Necklace of Strength | 12039 | 3g 95s 0c | 2026-12-06 12:49 UTC | 2g 56s 0c | 2g 92s 99c | moving | 12 of 12 | 2 | -17% |
+| Tundra Necklace of the Bandit | 12039 | 3g 99s 0c | 2026-12-06 12:49 UTC | 2g 99s 0c | 2g 89s 98c | moving | 11 of 12 | 5 | +11% |
 | Tundra Necklace of the Bear | 12039 | 3g 98s 0c | 2026-12-05 17:01 UTC | 2g 81s 0c | 3g 75s 49c | moving | 10 of 12 | 2 | -25% |
-| Tundra Necklace of the Beast | 12039 | 2g 88s 99c | 2026-12-05 17:01 UTC | 2g 88s 99c | 2g 88s 99c | moving | 9 of 12 | 3 | +0% |
+| Tundra Necklace of the Beast | 12039 | 2g 45s 0c | 2026-12-06 12:49 UTC | 2g 88s 49c | 2g 88s 93c | moving | 10 of 12 | 2 | -2% |
 | Tundra Necklace of the Boar | 12039 | 90s 0c | 2026-12-02 | 1g 44s 84c |  | too new | 2 of 12 | 1 |  |
 | Tundra Necklace of the Champion | 12039 | 1g 25s 0c | 2026-12-06 12:49 UTC | 2g 98s 74c | 2g 98s 99c | moving | 9 of 12 | 1 | +0% |
 | Tundra Necklace of the Channeler | 12039 | 2g 49s 50c | 2026-12-05 17:01 UTC | 2g 77s 87c | 2g 98s 99c | moving | 7 of 12 | 2 | -22% |
 | Tundra Necklace of the Defender | 12039 | 2g 76s 0c | 2026-12-05 17:01 UTC | 2g 76s 0c | 2g 76s 0c | moving | 6 of 12 | 1 | -5% |
 | Tundra Necklace of the Eagle | 12039 | 4g 87s 0c | 2026-12-05 17:01 UTC | 2g 88s 0c | 2g 63s 30c | volatile | 9 of 12 | 1 | +43% |
 | Tundra Necklace of the Elder | 12039 | 3g 44s 86c | 2026-12-05 17:01 UTC | 3g 22s 43c | 3g 44s 86c | moving | 9 of 12 | 2 | -4% |
-| Tundra Necklace of the Falcon | 12039 | 2g 99s 99c | 2026-11-28 12:53 UTC | 3g 69s 0c | 2g 78s 99c | volatile | 8 of 12 | 2 | +85% |
+| Tundra Necklace of the Falcon | 12039 | 2g 79s 0c | 2026-12-06 12:49 UTC | 4g 59s 0c | 2g 79s 0c | volatile | 9 of 12 | 1 | +92% |
 | Tundra Necklace of the Gorilla | 12039 | 3g 98s 94c | 2026-11-28 12:53 UTC | 2g 79s 99c | 3g 12s 49c | volatile | 10 of 12 | 2 | -25% |
 | Tundra Necklace of the Hierophant | 12039 | 4g 69s 88c | 2026-12-06 12:49 UTC | 1g 99s 99c | 1g 99s 99c | volatile | 11 of 12 | 2 | +27% |
 | Tundra Necklace of the Knight | 12039 | 3g 48s 21c | 2026-12-05 17:01 UTC | 3g 48s 21c | 2g 98s 99c | moving | 9 of 12 | 2 | +16% |
-| Tundra Necklace of the Monkey | 12039 | 5g 25s 98c | 2026-12-06 12:49 UTC | 4g 45s 0c | 4g 45s 0c | moving | 8 of 12 | 3 | +11% |
+| Tundra Necklace of the Monkey | 12039 | 6g 25s 98c | 2026-12-06 12:49 UTC | 4g 45s 0c | 4g 45s 0c | moving | 8 of 12 | 3 | +11% |
 | Tundra Necklace of the Owl | 12039 | 2g 22s 0c | 2026-12-05 17:01 UTC | 2g 22s 0c | 1g 99s 99c | volatile | 8 of 12 | 2 | +52% |
-| Tundra Necklace of the Physician | 12039 | 88s 0c | 2026-12-05 17:01 UTC | 2g 46s 94c | 2g 36s 0c | volatile | 10 of 12 | 1 | +5% |
-| Tundra Necklace of the Prophet | 12039 | 2g 0s 99c | 2026-12-06 12:49 UTC | 4g 66s 0c | 3g 83s 0c | volatile | 10 of 12 | 1 | +56% |
-| Tundra Necklace of the Sorcerer | 12039 | 4g 24s 28c | 2026-12-06 12:49 UTC | 4g 24s 28c | 4g 22s 13c | volatile | 12 of 12 | 2 | +41% |
+| Tundra Necklace of the Physician | 12039 | 11g 99s 99c | 2026-12-06 12:49 UTC | 2g 46s 94c | 2g 55s 0c | volatile | 11 of 12 | 1 | -3% |
+| Tundra Necklace of the Prophet | 12039 | 4g 99s 99c | 2026-12-06 12:49 UTC | 4g 66s 0c | 3g 83s 0c | volatile | 10 of 12 | 1 | +56% |
+| Tundra Necklace of the Sorcerer | 12039 | 4g 80s 0c | 2026-12-06 12:49 UTC | 4g 24s 28c | 4g 22s 13c | volatile | 12 of 12 | 2 | +41% |
 | Tundra Necklace of the Tiger | 12039 | 3g 56s 12c | 2026-12-05 17:01 UTC | 5g 2s 0c | 4g 5s 0c | moving | 5 of 12 | 2 | +39% |
 | Tundra Necklace of the Whale | 12039 | 5g 6s 88c | 2026-12-06 12:49 UTC | 5g 6s 88c | 1g 69s 99c | volatile | 12 of 12 | 2 | +365% |
 | Tundra Necklace of the Wolf | 12039 | 2g 55s 55c | 2026-12-06 12:49 UTC | 2g 53s 44c | 2g 53s 44c | volatile | 4 of 12 | 2 |  |

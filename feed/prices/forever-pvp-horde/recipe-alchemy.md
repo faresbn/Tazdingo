@@ -18,9 +18,9 @@
 | Recipe: Elixir of Giants | 9298 | 1g 97s 97c | 2026-12-06 12:49 UTC | 1g 0s 0c | 83s 25c | volatile | 12 of 12 | 74 | +84% |
 | Recipe: Elixir of Holy Power | 21547 | 1g 14s 50c | 2026-12-06 12:49 UTC | 26s 88c | 27s 25c | volatile | 12 of 12 | 116 | -4% |
 | Recipe: Elixir of Intellect | 250389 | 74s 0c | 2026-12-06 12:49 UTC | 74s 0c | 70s 70c | volatile | 12 of 12 | 30 | +38% |
-| Recipe: Elixir of Lesser Agility | 3396 | 48s 0c | 2026-12-06 12:49 UTC | 45s 45c | 40s 0c | volatile | 12 of 12 | 24 | +79% |
+| Recipe: Elixir of Lesser Agility | 3396 | 2g 40s 44c | 2026-12-06 12:49 UTC | 45s 45c | 40s 0c | volatile | 12 of 12 | 24 | +79% |
 | Recipe: Elixir of Lesser Fortitude | 3830 | 6s 53c | 2026-12-06 12:49 UTC | 7s 0c | 8s 95c | volatile | 12 of 12 | 62 | -30% |
-| Recipe: Elixir of Minor Agility | 2553 | 20s 50c | 2026-12-06 12:49 UTC | 20s 50c | 23s 61c | volatile | 12 of 12 | 36 | -13% |
+| Recipe: Elixir of Minor Agility | 2553 | 20s 50c | 2026-12-06 12:49 UTC | 20s 49c | 23s 61c | volatile | 12 of 12 | 36 | -13% |
 | Recipe: Elixir of Minor Spirit | 250380 | 75s 0c | 2026-12-06 12:49 UTC | 14s 88c | 13s 17c | volatile | 12 of 12 | 26 | +22% |
 | Recipe: Elixir of Ogre's Strength | 6211 | 82s 12c | 2026-12-06 12:49 UTC | 20s 54c | 20s 10c | volatile | 11 of 12 | 52 | +21% |
 | Recipe: Elixir of Shadow Power | 9301 | 1g 39s 98c | 2026-12-06 12:49 UTC | 1g 18s 99c | 1g 13s 49c | moving | 12 of 12 | 44 | +20% |

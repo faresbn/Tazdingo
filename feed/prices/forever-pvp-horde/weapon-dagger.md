@@ -78,7 +78,7 @@
 | Bloodstrike Dagger of the Whale | 15247 | 29g 99s 0c | 2026-12-06 12:49 UTC | 11g 50s 5c | 11g 50s 5c | volatile | 3 of 12 | 1 |  |
 | Bold Dirk | 250616 | 12g 0s 0c | 2026-12-06 12:49 UTC | 9g 98s 0c | 12g 0s 0c | volatile | 11 of 12 | 8 | -63% |
 | Brackclaw | 2235 | 50s 0c | 2026-11-29 | 50s 0c |  | too new | 1 of 12 | 1 |  |
-| Broad Bladed Knife | 12247 | 3g 80s 0c | 2026-12-06 12:49 UTC | 3g 80s 0c | 3g 80s 0c | moving | 9 of 12 | 2 | +27% |
+| Broad Bladed Knife | 12247 | 3g 80s 0c | 2026-12-06 12:49 UTC | 3g 80s 0c | 3g 80s 0c | moving | 9 of 12 | 3 | +27% |
 | Carving Knife | 2140 | 11s 37c | 2026-12-06 12:49 UTC | 10s 0c | 10s 50c | moving | 12 of 12 | 88 | -9% |
 | Carving Knife of Agility | 2140 | 99s 99c | 2026-12-05 17:01 UTC | 79s 0c | 94s 0c | volatile | 11 of 12 | 3 | -17% |
 | Carving Knife of Arcane Protection | 2140 | 29s 0c | 2026-12-05 17:01 UTC | 23s 0c | 24s 0c | volatile | 6 of 12 | 2 | -21% |
@@ -304,39 +304,39 @@
 | Gutwrencher | 5616 | 20g 41s 0c | 2026-12-06 12:49 UTC | 33g 91s 0c | 24g 99s 0c | moving | 9 of 12 | 2 | +70% |
 | Heartseeker | 12783 | 525g 0s 0c | 2026-12-06 12:49 UTC | 520g 0s 0c |  | too new | 2 of 12 | 2 |  |
 | Hollowfang Blade | 2020 | 1g 55s 0c | 2026-11-28 10:37 UTC | 1g 72s 0c | 1g 72s 0c | volatile | 6 of 12 | 2 |  |
-| Honed Stiletto | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 44s 17c | 44s 18c | moving | 12 of 12 | 58 | +0% |
-| Honed Stiletto of Agility | 15242 | 1g 69s 69c | 2026-12-06 12:49 UTC | 2g 50s 0c | 2g 9s 84c | volatile | 12 of 12 | 3 | +64% |
+| Honed Stiletto | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 44s 17c | 44s 18c | moving | 12 of 12 | 59 | +0% |
+| Honed Stiletto of Agility | 15242 | 1g 69s 69c | 2026-12-06 12:49 UTC | 2g 50s 0c | 2g 9s 50c | volatile | 12 of 12 | 3 | +64% |
 | Honed Stiletto of Arcane Protection | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 44s 18c | 44s 19c | steady | 8 of 12 | 2 | +0% |
 | Honed Stiletto of Defense | 15242 | 75s 0c | 2026-11-24 16:00 UTC | 44s 74c | 44s 98c | moving | 7 of 12 | 2 | -40% |
-| Honed Stiletto of Fire Protection | 15242 | 5g 31s 12c | 2026-12-05 17:01 UTC | 47s 7c | 47s 7c | steady | 4 of 12 | 2 |  |
-| Honed Stiletto of Frost Protection | 15242 | 80s 0c | 2026-12-06 12:49 UTC | 44s 87c | 44s 87c | volatile | 8 of 12 | 2 | -10% |
+| Honed Stiletto of Fire Protection | 15242 | 5g 0s 0c | 2026-12-06 12:49 UTC | 49s 17c | 49s 17c | volatile | 5 of 12 | 2 |  |
+| Honed Stiletto of Frost Protection | 15242 | 80s 0c | 2026-12-06 12:49 UTC | 44s 52c | 44s 58c | steady | 8 of 12 | 3 | -10% |
 | Honed Stiletto of Healing | 15242 | 87s 77c | 2026-12-06 12:49 UTC | 98s 89c | 1g 26s 43c | volatile | 12 of 12 | 3 | -42% |
-| Honed Stiletto of Holy Wrath | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 44s 73c | 44s 73c | volatile | 11 of 12 | 2 | +1% |
+| Honed Stiletto of Holy Wrath | 15242 | 60s 14c | 2026-12-06 12:49 UTC | 44s 73c | 44s 73c | volatile | 11 of 12 | 2 | +1% |
 | Honed Stiletto of Intellect | 15242 | 44s 19c | 2026-11-23 15:16 UTC | 44s 19c |  | too new | 1 of 12 | 1 |  |
 | Honed Stiletto of Intellect (2) | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 44s 87c | 44s 87c | volatile | 10 of 12 | 2 | -27% |
-| Honed Stiletto of Magic | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 72s 8c | 1g 49s 0c | volatile | 9 of 12 | 3 | -59% |
+| Honed Stiletto of Magic | 15242 | 1g 15s 14c | 2026-12-06 12:49 UTC | 72s 8c | 1g 49s 0c | volatile | 9 of 12 | 3 | -59% |
 | Honed Stiletto of Nature Protection | 15242 | 44s 86c | 2026-12-05 17:01 UTC | 77s 77c | 65s 40c | moving | 8 of 12 | 2 | +76% |
-| Honed Stiletto of Power | 15242 | 1g 0s 10c | 2026-12-06 12:49 UTC | 75s 0c | 1g 5s 5c | volatile | 12 of 12 | 2 | -41% |
-| Honed Stiletto of Shadow Protection | 15242 | 49s 0c | 2026-12-05 17:01 UTC | 44s 87c | 44s 87c | steady | 11 of 12 | 2 | +2% |
+| Honed Stiletto of Power | 15242 | 1g 0s 10c | 2026-12-06 12:49 UTC | 75s 0c | 1g 5s 4c | volatile | 12 of 12 | 2 | -41% |
+| Honed Stiletto of Shadow Protection | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 44s 87c | 44s 80c | steady | 12 of 12 | 2 | +1% |
 | Honed Stiletto of Spirit | 15242 | 44s 18c | 2026-11-24 16:00 UTC | 44s 19c |  | steady | 2 of 12 | 2 |  |
 | Honed Stiletto of Spirit (2) | 15242 | 44s 22c | 2026-12-05 17:01 UTC | 44s 75c | 44s 29c | steady | 7 of 12 | 3 | +1% |
 | Honed Stiletto of Stamina | 15242 | 44s 18c | 2026-11-24 16:00 UTC | 44s 20c |  | volatile | 2 of 12 | 4 |  |
 | Honed Stiletto of Stamina (2) | 15242 | 60s 14c | 2026-12-05 17:01 UTC | 55s 16c | 49s 68c | moving | 8 of 12 | 1 | +25% |
 | Honed Stiletto of Strength | 15242 | 2g 19s 14c | 2026-12-06 12:49 UTC | 1g 0s 0c | 85s 0c | volatile | 10 of 12 | 4 | +43% |
-| Honed Stiletto of the Bandit | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 44s 19c | 86s 6c | moving | 11 of 12 | 6 | -54% |
+| Honed Stiletto of the Bandit | 15242 | 77s 99c | 2026-12-06 12:49 UTC | 44s 19c | 86s 6c | moving | 11 of 12 | 6 | -54% |
 | Honed Stiletto of the Bear | 15242 | 1g 0s 69c | 2026-12-06 12:49 UTC | 47s 18c | 50s 17c | volatile | 7 of 12 | 1 | -7% |
 | Honed Stiletto of the Boar | 15242 | 49s 0c | 2026-12-05 17:01 UTC | 48s 99c | 45s 15c | moving | 9 of 12 | 2 | +10% |
 | Honed Stiletto of the Champion | 15242 | 1g 80s 98c | 2026-12-05 17:01 UTC | 1g 20s 0c | 1g 10s 0c | volatile | 10 of 12 | 2 | +66% |
-| Honed Stiletto of the Channeler | 15242 | 60s 15c | 2026-12-06 12:49 UTC | 48s 99c | 48s 99c | moving | 11 of 12 | 3 | -25% |
+| Honed Stiletto of the Channeler | 15242 | 88s 15c | 2026-12-06 12:49 UTC | 48s 99c | 48s 99c | moving | 11 of 12 | 3 | -25% |
 | Honed Stiletto of the Eagle | 15242 | 44s 15c | 2026-12-06 12:49 UTC | 44s 19c | 44s 46c | volatile | 12 of 12 | 1 | -1% |
 | Honed Stiletto of the Elder | 15242 | 1g 10s 0c | 2026-12-06 12:49 UTC | 1g 10s 0c | 1g 12s 58c | volatile | 12 of 12 | 4 | -12% |
-| Honed Stiletto of the Falcon | 15242 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 98s 0c | 1g 79s 0c | volatile | 7 of 12 | 3 | +346% |
+| Honed Stiletto of the Falcon | 15242 | 1g 35s 0c | 2026-12-06 12:49 UTC | 1g 98s 0c | 1g 79s 0c | volatile | 7 of 12 | 3 | +346% |
 | Honed Stiletto of the Gorilla | 15242 | 44s 22c | 2026-12-06 12:49 UTC | 46s 95c | 44s 29c | steady | 9 of 12 | 1 | +6% |
-| Honed Stiletto of the Hierophant | 15242 | 1g 60s 0c | 2026-12-06 12:49 UTC | 90s 0c | 89s 30c | volatile | 11 of 12 | 3 | +17% |
-| Honed Stiletto of the Monkey | 15242 | 1g 5s 0c | 2026-12-06 12:49 UTC | 1g 48s 14c | 1g 48s 56c | volatile | 10 of 12 | 3 | -24% |
+| Honed Stiletto of the Hierophant | 15242 | 1g 60s 0c | 2026-12-06 12:49 UTC | 60s 0c | 77s 0c | moving | 11 of 12 | 3 | -22% |
+| Honed Stiletto of the Monkey | 15242 | 1g 10s 15c | 2026-12-06 12:49 UTC | 1g 48s 14c | 1g 48s 56c | volatile | 10 of 12 | 3 | -24% |
 | Honed Stiletto of the Owl | 15242 | 44s 15c | 2026-12-06 12:49 UTC | 44s 17c | 44s 18c | steady | 10 of 12 | 2 | -1% |
-| Honed Stiletto of the Physician | 15242 | 44s 14c | 2026-12-06 12:49 UTC | 44s 99c | 44s 64c | volatile | 10 of 12 | 2 | +2% |
-| Honed Stiletto of the Prophet | 15242 | 1g 35s 15c | 2026-12-06 12:49 UTC | 1g 35s 77c | 1g 17s 16c | volatile | 10 of 12 | 2 | +204% |
+| Honed Stiletto of the Physician | 15242 | 1g 10s 20c | 2026-12-06 12:49 UTC | 44s 99c | 44s 64c | volatile | 10 of 12 | 2 | +2% |
+| Honed Stiletto of the Prophet | 15242 | 1g 35s 15c | 2026-12-06 12:49 UTC | 1g 35s 27c | 1g 16s 66c | volatile | 10 of 12 | 2 | +202% |
 | Honed Stiletto of the Sorcerer | 15242 | 44s 20c | 2026-12-05 17:01 UTC | 46s 86c | 90s 9c | volatile | 9 of 12 | 2 | -51% |
 | Honed Stiletto of the Tiger | 15242 | 1g 32s 0c | 2026-11-28 12:53 UTC | 1g 33s 50c | 1g 33s 0c | moving | 7 of 12 | 4 | +6% |
 | Honed Stiletto of the Whale | 15242 | 45s 50c | 2026-12-05 17:01 UTC | 44s 87c | 45s 1c | steady | 10 of 12 | 2 | +1% |

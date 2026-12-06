@@ -66,9 +66,9 @@
 | Pattern: Fine Leather Boots | 2406 | 12s 0c | 2026-12-06 12:49 UTC | 12s 0c | 11s 9c | volatile | 12 of 12 | 26 | +47% |
 | Pattern: Fine Leather Gloves | 2408 | 7s 58c | 2026-12-06 12:49 UTC | 6s 36c | 6s 93c | volatile | 12 of 12 | 24 | -18% |
 | Pattern: Fine Leather Pants | 5972 | 4s 25c | 2026-12-06 12:49 UTC | 4s 59c | 4s 51c | volatile | 12 of 12 | 26 | -3% |
-| Pattern: Forceful Heavy Armor Kit | 252812 | 70s 53c | 2026-12-06 12:49 UTC | 20s 0c | 23s 29c | volatile | 12 of 12 | 66 | -25% |
-| Pattern: Forceful Medium Armor Kit | 252784 | 7s 49c | 2026-12-06 12:49 UTC | 7s 49c | 7s 34c | volatile | 12 of 12 | 57 | -12% |
-| Pattern: Forceful Rugged Armor Kit | 252942 | 92s 98c | 2026-12-06 12:49 UTC | 90s 0c | 84s 50c | moving | 12 of 12 | 77 | +23% |
+| Pattern: Forceful Heavy Armor Kit | 252812 | 70s 53c | 2026-12-06 12:49 UTC | 20s 0c | 23s 29c | volatile | 12 of 12 | 71 | -25% |
+| Pattern: Forceful Medium Armor Kit | 252784 | 7s 49c | 2026-12-06 12:49 UTC | 7s 45c | 7s 32c | volatile | 12 of 12 | 57 | -13% |
+| Pattern: Forceful Rugged Armor Kit | 252942 | 92s 98c | 2026-12-06 12:49 UTC | 88s 0c | 83s 50c | moving | 12 of 12 | 77 | +20% |
 | Pattern: Frostsaber Gloves | 15761 | 62s 53c | 2026-12-06 12:49 UTC | 62s 49c | 62s 53c | steady | 12 of 12 | 28 | +0% |
 | Pattern: Frostsaber Leggings | 15747 | 49s 88c | 2026-12-06 12:49 UTC | 49s 97c | 49s 98c | steady | 12 of 12 | 60 | +0% |
 | Pattern: Frostsaber Tunic | 15779 | 1g 49s 97c | 2026-12-06 12:49 UTC | 1g 49s 99c | 1g 50s 0c | steady | 12 of 12 | 20 | +0% |
@@ -111,7 +111,7 @@
 | Pattern: Moonglow Boots | 252764 | 1g 88s 0c | 2026-12-06 12:49 UTC | 2g 49s 66c | 1g 90s 50c | volatile | 12 of 12 | 8 | +99% |
 | Pattern: Moonglow Vest | 6710 | 9g 99s 0c | 2026-12-06 12:49 UTC | 8g 0s 0c | 8g 0s 0c | moving | 12 of 12 | 4 | +4% |
 | Pattern: Murloc Scale Shoes | 252763 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 24s 99c | 1g 40s 80c | volatile | 11 of 12 | 7 | -32% |
-| Pattern: Mystic Heavy Armor Kit | 252811 | 27s 48c | 2026-12-06 12:49 UTC | 29s 80c | 27s 73c | volatile | 12 of 12 | 36 | +11% |
+| Pattern: Mystic Heavy Armor Kit | 252811 | 27s 48c | 2026-12-06 12:49 UTC | 29s 80c | 26s 92c | volatile | 12 of 12 | 36 | +11% |
 | Pattern: Mystic Medium Armor Kit | 252783 | 5s 90c | 2026-12-06 12:49 UTC | 5s 40c | 5s 65c | volatile | 12 of 12 | 90 | -9% |
 | Pattern: Nightscape Cloak | 8388 | 2g 44s 37c | 2026-12-06 12:49 UTC | 4g 18s 0c | 4g 19s 0c | volatile | 12 of 12 | 11 | +25% |
 | Pattern: Pilferer's Gloves | 7363 | 15s 23c | 2026-12-06 12:49 UTC | 9s 39c | 10s 3c | volatile | 12 of 12 | 33 | -7% |
