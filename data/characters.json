@@ -342,7 +342,7 @@
    "faction": "Horde",
    "level": 28,
    "item_level": 26.6,
-   "recorded_at": "2026-12-05T17:03:03Z",
+   "recorded_at": "2026-12-05T20:27:04Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -446,20 +446,20 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 24,
+     "Enhancement": 25,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAMzDwHYGzY+AAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAMzwHYGzY+AAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 127,
+     "skill": 141,
      "max": 225
     },
     {
      "name": "Skinning",
-     "skill": 169,
+     "skill": 173,
      "max": 225
     },
     {
@@ -469,7 +469,7 @@
     },
     {
      "name": "First Aid",
-     "skill": 133,
+     "skill": 139,
      "max": 150
     },
     {
@@ -483,49 +483,49 @@
      "name": "Axes",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 140
+     "max": 145
     },
     {
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 140
+     "max": 145
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 132,
-     "max": 140
+     "skill": 138,
+     "max": 145
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 140
+     "max": 145
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 140
+     "max": 145
     },
     {
      "name": "Two-Handed Axes",
      "category": "Weapon Skills",
      "skill": 129,
-     "max": 140
+     "max": 145
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
-     "skill": 124,
-     "max": 140
+     "skill": 137,
+     "max": 145
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
-     "skill": 1,
-     "max": 140
+     "skill": 6,
+     "max": 145
     },
     {
      "name": "Cloth",
@@ -562,25 +562,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
-     "progress": 1717,
+     "progress": 1961,
      "needed": 6000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
-     "progress": 2111,
+     "progress": 2355,
      "needed": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
-     "progress": 3808,
+     "progress": 4783,
      "needed": 6000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
-     "progress": 2072,
+     "progress": 2316,
      "needed": 6000
     },
     {
@@ -639,18 +639,18 @@
     }
    ],
    "stats": {
-    "Health": 1874,
-    "Mana or energy": 1458,
-    "Strength": 73,
-    "Agility": 61,
-    "Stamina": 104,
-    "Intellect": 76,
-    "Spirit": 70,
-    "Armour": 801
+    "Health": 2059,
+    "Mana or energy": 1626,
+    "Strength": 99,
+    "Agility": 83,
+    "Stamina": 115,
+    "Intellect": 85,
+    "Spirit": 79,
+    "Armour": 845
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 0,
+    "Dishonourable kills": -72,
     "Honour points": 0,
     "Renown": 0
    },
