@@ -6,16 +6,16 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Acrobatic Staff | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 80s 89c | 80s 87c | steady | 12 of 12 | 74 | +0% |
+| Acrobatic Staff | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 80s 85c | 80s 85c | steady | 12 of 12 | 74 | +0% |
 | Acrobatic Staff of Agility | 3185 | 2g 70s 99c | 2026-12-06 12:49 UTC | 1g 80s 50c | 1g 50s 90c | volatile | 11 of 12 | 2 | +20% |
 | Acrobatic Staff of Arcane Protection | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 81s 37c | 81s 39c | volatile | 10 of 12 | 2 | +0% |
 | Acrobatic Staff of Defense | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 80s 89c | 80s 89c | steady | 9 of 12 | 2 | +0% |
 | Acrobatic Staff of Fire Protection | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 90s 49c | 90s 0c | steady | 9 of 12 | 2 | +1% |
 | Acrobatic Staff of Frost Protection | 3185 | 80s 99c | 2026-11-28 12:53 UTC | 80s 99c | 80s 99c | steady | 3 of 12 | 1 | +0% |
 | Acrobatic Staff of Healing | 3185 | 1g 50s 0c | 2026-12-06 12:49 UTC | 1g 18s 12c | 1g 61s 99c | moving | 11 of 12 | 3 | -30% |
-| Acrobatic Staff of Holy Wrath | 3185 | 99s 79c | 2026-12-05 17:01 UTC | 80s 89c | 80s 89c | steady | 10 of 12 | 2 | +0% |
+| Acrobatic Staff of Holy Wrath | 3185 | 80s 87c | 2026-12-06 12:49 UTC | 80s 89c | 80s 89c | steady | 11 of 12 | 2 | +0% |
 | Acrobatic Staff of Intellect | 3185 | 80s 89c | 2026-11-24 16:00 UTC | 80s 89c |  | too new | 1 of 12 | 3 |  |
-| Acrobatic Staff of Intellect (2) | 3185 | 80s 89c | 2026-12-05 17:01 UTC | 80s 84c | 80s 93c | moving | 8 of 12 | 1 | -47% |
+| Acrobatic Staff of Intellect (2) | 3185 | 2g 0s 0c | 2026-12-06 12:49 UTC | 80s 93c | 80s 97c | moving | 9 of 12 | 1 | -40% |
 | Acrobatic Staff of Magic | 3185 | 3g 0s 0c | 2026-12-06 12:49 UTC | 2g 70s 0c | 2g 0s 0c | volatile | 9 of 12 | 3 | +62% |
 | Acrobatic Staff of Nature Protection | 3185 | 1g 30s 89c | 2026-12-06 12:49 UTC | 88s 37c | 89s 0c | steady | 9 of 12 | 2 | -6% |
 | Acrobatic Staff of Power | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 80s 98c | 1g 15s 49c | volatile | 10 of 12 | 3 | -46% |
@@ -23,24 +23,24 @@
 | Acrobatic Staff of Spirit | 3185 | 80s 89c | 2026-11-24 16:00 UTC | 80s 89c |  | steady | 2 of 12 | 2 |  |
 | Acrobatic Staff of Spirit (2) | 3185 | 80s 99c | 2026-11-28 10:37 UTC | 80s 99c | 80s 99c | volatile | 7 of 12 | 3 | -65% |
 | Acrobatic Staff of Stamina | 3185 | 1g 40s 89c | 2026-11-24 16:00 UTC | 90s 0c |  | moving | 2 of 12 | 2 |  |
-| Acrobatic Staff of Stamina (2) | 3185 | 1g 70s 0c | 2026-12-06 12:49 UTC | 99s 99c | 90s 49c | steady | 8 of 12 | 2 | +10% |
+| Acrobatic Staff of Stamina (2) | 3185 | 1g 70s 0c | 2026-12-06 12:49 UTC | 80s 96c | 80s 97c | steady | 8 of 12 | 2 | -11% |
 | Acrobatic Staff of Strength | 3185 | 80s 89c | 2026-12-05 17:01 UTC | 80s 98c | 90s 39c | steady | 10 of 12 | 3 | -10% |
-| Acrobatic Staff of the Bandit | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 80s 98c | 99s 99c | moving | 11 of 12 | 4 | -19% |
+| Acrobatic Staff of the Bandit | 3185 | 9g 70s 56c | 2026-12-06 12:49 UTC | 80s 98c | 99s 99c | moving | 11 of 12 | 4 | -19% |
 | Acrobatic Staff of the Bear | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 1g 80s 84c | 1g 40s 0c | moving | 9 of 12 | 3 | +90% |
 | Acrobatic Staff of the Beast | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 80s 98c | 80s 99c | volatile | 11 of 12 | 4 | -9% |
 | Acrobatic Staff of the Boar | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 80s 90c | 80s 89c | steady | 12 of 12 | 2 | +0% |
-| Acrobatic Staff of the Channeler | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 1g 15s 0c | 80s 97c | volatile | 12 of 12 | 2 | +42% |
-| Acrobatic Staff of the Eagle | 3185 | 2g 80s 96c | 2026-12-06 12:49 UTC | 81s 0c | 81s 0c | steady | 9 of 12 | 1 | -9% |
-| Acrobatic Staff of the Elder | 3185 | 1g 75s 88c | 2026-12-06 12:49 UTC | 1g 20s 75c | 1g 62s 31c | moving | 12 of 12 | 5 | -39% |
+| Acrobatic Staff of the Channeler | 3185 | 1g 9s 25c | 2026-12-06 12:49 UTC | 1g 15s 0c | 80s 97c | volatile | 12 of 12 | 2 | +42% |
+| Acrobatic Staff of the Eagle | 3185 | 2g 80s 96c | 2026-12-06 12:49 UTC | 81s 0c | 81s 0c | steady | 9 of 12 | 2 | -9% |
+| Acrobatic Staff of the Elder | 3185 | 1g 75s 88c | 2026-12-06 12:49 UTC | 1g 20s 75c | 1g 61s 81c | moving | 12 of 12 | 5 | -39% |
 | Acrobatic Staff of the Falcon | 3185 | 2g 10s 54c | 2026-12-06 12:49 UTC | 2g 10s 54c | 2g 0s 0c | moving | 11 of 12 | 2 | +113% |
 | Acrobatic Staff of the Gorilla | 3185 | 1g 50s 76c | 2026-12-06 12:49 UTC | 1g 0s 0c | 99s 97c | moving | 12 of 12 | 4 | +16% |
 | Acrobatic Staff of the Hierophant | 3185 | 1g 39s 55c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 37s 67c | moving | 12 of 12 | 2 | -32% |
 | Acrobatic Staff of the Monkey | 3185 | 1g 33s 0c | 2026-12-06 12:49 UTC | 1g 48s 0c | 1g 55s 51c | volatile | 12 of 12 | 4 | -15% |
-| Acrobatic Staff of the Owl | 3185 | 2g 80s 89c | 2026-12-06 12:49 UTC | 80s 97c | 80s 97c | moving | 11 of 12 | 4 | -10% |
+| Acrobatic Staff of the Owl | 3185 | 2g 80s 89c | 2026-12-06 12:49 UTC | 80s 89c | 80s 89c | steady | 11 of 12 | 4 | -10% |
 | Acrobatic Staff of the Physician | 3185 | 89s 89c | 2026-12-06 12:49 UTC | 1g 10s 79c | 1g 5s 89c | moving | 12 of 12 | 2 | +17% |
 | Acrobatic Staff of the Prophet | 3185 | 1g 50s 0c | 2026-12-06 12:49 UTC | 1g 50s 0c | 1g 50s 0c | volatile | 11 of 12 | 3 | +0% |
 | Acrobatic Staff of the Sorcerer | 3185 | 1g 80s 89c | 2026-12-05 17:01 UTC | 1g 90s 38c | 1g 33s 73c | volatile | 9 of 12 | 4 | +44% |
-| Acrobatic Staff of the Tiger | 3185 | 1g 24s 75c | 2026-12-05 17:01 UTC | 1g 25s 74c | 1g 27s 87c | volatile | 10 of 12 | 4 | -31% |
+| Acrobatic Staff of the Tiger | 3185 | 80s 87c | 2026-12-06 12:49 UTC | 1g 24s 75c | 1g 25s 74c | volatile | 11 of 12 | 4 | -31% |
 | Acrobatic Staff of the Whale | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 80s 89c | 80s 93c | steady | 10 of 12 | 2 | -5% |
 | Acrobatic Staff of the Wolf | 3185 | 80s 89c | 2026-12-06 12:49 UTC | 1g 30s 99c | 80s 98c | volatile | 10 of 12 | 4 | +62% |
 | Battle Staff | 2527 | 1g 79s 0c | 2026-12-06 12:49 UTC | 1g 90s 0c | 1g 90s 0c | moving | 7 of 12 | 2 | +27% |
@@ -136,10 +136,10 @@
 | Frostbitten Staff | 284704 | 1g 10s 0c | 2026-12-06 12:49 UTC | 1g 10s 0c | 1g 50s 0c | volatile | 7 of 12 | 1 | -27% |
 | Frostmane Staff | 2257 | 9g 99s 99c | 2026-11-27 | 9g 99s 99c |  | too new | 1 of 12 | 1 |  |
 | Glowing Brightwood Staff | 812 | 178g 99s 90c | 2026-12-06 12:49 UTC | 150g 0s 0c | 149g 50s 50c | moving | 12 of 12 | 12 | +7% |
-| Gnarled Ash Staff | 791 | 2g 73s 0c | 2026-12-06 12:49 UTC | 1g 30s 0c | 1g 13s 50c | volatile | 12 of 12 | 10 | +23% |
+| Gnarled Ash Staff | 791 | 2g 73s 0c | 2026-12-06 12:49 UTC | 1g 30s 0c | 1g 13s 50c | volatile | 12 of 12 | 11 | +23% |
 | Gnarled Hermit's Staff | 1539 | 22s 87c | 2026-12-06 12:49 UTC | 22s 87c | 22s 29c | moving | 12 of 12 | 12 | +12% |
 | Gnarled Staff | 2030 | 84s 99c | 2026-12-06 12:49 UTC | 75s 0c | 75s 0c | volatile | 11 of 12 | 2 | +25% |
-| Gnoll Shaman's Staff | 282721 | 29s 0c | 2026-12-06 12:49 UTC | 29s 0c | 29s 0c | moving | 12 of 12 | 17 | +10% |
+| Gnoll Shaman's Staff | 282721 | 29s 0c | 2026-12-06 12:49 UTC | 29s 0c | 28s 95c | moving | 12 of 12 | 17 | +10% |
 | Handcrafted Staff | 3661 | 1g 5s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 10 of 12 | 4 | -75% |
 | Heavy War Staff | 4024 | 1g 0s 0c | 2026-12-06 12:49 UTC | 98s 20c | 98s 22c | steady | 12 of 12 | 8 | +0% |
 | Long Bo Staff | 767 | 45s 0c | 2026-12-06 12:49 UTC | 2s 88c | 2s 88c | volatile | 11 of 12 | 16 | -28% |

@@ -82,7 +82,7 @@
 | Goldenbark Apple | 4539 | 50c | 2026-12-06 12:49 UTC | 50c | 50c | steady | 12 of 12 | 190 | +0% |
 | Goldthorn Tea | 10841 | 3s 12c | 2026-12-06 12:49 UTC | 2s 23c | 2s 7c | volatile | 12 of 12 | 1536 | +36% |
 | Gooey Spider Cake | 3666 | 1s 98c | 2026-12-06 12:49 UTC | 1s 63c | 1s 79c | moving | 11 of 12 | 443 | -26% |
-| Goretusk Liver Pie | 724 | 44s 44c | 2026-12-06 12:49 UTC | 44s 44c | 44s 44c | volatile | 3 of 12 | 557 |  |
+| Goretusk Liver Pie | 724 | 44s 44c | 2026-12-06 12:49 UTC | 43s 44c | 43s 44c | volatile | 3 of 12 | 557 |  |
 | Green Tea Leaf | 1401 | 80c | 2026-12-06 12:49 UTC | 99c | 1s 0c | steady | 12 of 12 | 44 | -1% |
 | Grilled King Crawler Legs | 9681 | 7s 0c | 2026-12-06 12:49 UTC | 1s 4c | 1s 0c | volatile | 12 of 12 | 146 | +6% |
 | Grilled Squid | 13928 | 5s 18c | 2026-12-06 12:49 UTC | 5s 33c | 5s 20c | moving | 12 of 12 | 6958 | +8% |

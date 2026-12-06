@@ -25,7 +25,7 @@
 | Gold Ore | 2776 | 14s 29c | 2026-12-06 12:49 UTC | 14s 29c | 12s 96c | moving | 12 of 12 | 2885 | +26% |
 | Guardian Stone | 12809 | 3g 22s 13c | 2026-12-06 12:49 UTC | 2g 65s 76c | 2g 71s 3c | moving | 12 of 12 | 393 | -7% |
 | Heavy Grinding Stone | 3486 | 8s 79c | 2026-12-06 12:49 UTC | 8s 79c | 9s 14c | steady | 12 of 12 | 1650 | -9% |
-| Heavy Stone | 2838 | 2s 70c | 2026-12-06 12:49 UTC | 2s 97c | 2s 98c | steady | 12 of 12 | 5284 | -3% |
+| Heavy Stone | 2838 | 2s 89c | 2026-12-06 12:49 UTC | 2s 97c | 2s 98c | steady | 12 of 12 | 5284 | -3% |
 | Heavy Thorium Bar | 251291 | 33s 32c | 2026-12-06 12:49 UTC | 26s 99c | 26s 40c | moving | 12 of 12 | 2552 | +3% |
 | Heavy Thorium Ore | 248815 | 24s 0c | 2026-12-06 12:49 UTC | 21s 99c | 21s 44c | moving | 12 of 12 | 3094 | +6% |
 | Iron Bar | 3575 | 4s 19c | 2026-12-06 12:49 UTC | 3s 90c | 3s 57c | moving | 12 of 12 | 10592 | +17% |

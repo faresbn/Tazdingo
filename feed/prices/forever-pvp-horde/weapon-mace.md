@@ -294,7 +294,7 @@
 | Changuk Smasher | 17055 | 27g 0s 0c | 2026-12-06 12:49 UTC | 43g 99s 50c | 27g 16s 25c | volatile | 10 of 12 | 1 | +193% |
 | Clout Mace | 13820 | 1g 20s 95c | 2026-12-06 12:49 UTC | 1g 21s 0c | 1g 21s 40c | steady | 12 of 12 | 6 | -1% |
 | Club | 2130 | 14s 77c | 2026-12-06 12:49 UTC | 14s 93c | 14s 98c | moving | 12 of 12 | 18 | -25% |
-| Cobalt Crusher | 7730 | 7g 81s 0c | 2026-12-06 12:49 UTC | 5g 77s 77c | 5g 63s 88c | volatile | 12 of 12 | 12 | +1% |
+| Cobalt Crusher | 7730 | 7g 81s 0c | 2026-12-06 12:49 UTC | 5g 77s 77c | 5g 63s 88c | volatile | 12 of 12 | 13 | +1% |
 | Combat Tuning Wrench | 282550 | 2g 50s 0c | 2026-12-06 12:49 UTC | 2g 88s 0c | 2g 88s 50c | moving | 12 of 12 | 4 | -17% |
 | Conk Hammer | 3208 | 2g 68s 98c | 2026-12-06 12:49 UTC | 2g 68s 98c | 2g 54s 62c | steady | 12 of 12 | 44 | +6% |
 | Conk Hammer of Agility | 3208 | 2g 68s 99c | 2026-12-05 17:01 UTC | 3g 0s 0c | 4g 27s 50c | volatile | 10 of 12 | 3 | -50% |
@@ -385,7 +385,7 @@
 | Diamond-Tip Bludgeon of the Tiger | 15227 | 2g 70s 0c | 2026-12-06 12:49 UTC | 2g 84s 95c | 2g 84s 95c | moving | 9 of 12 | 2 | -1% |
 | Diamond-Tip Bludgeon of the Whale | 15227 | 2g 80s 0c | 2026-12-06 12:49 UTC | 2g 45s 33c | 2g 33s 38c | moving | 8 of 12 | 1 | +12% |
 | Diamond-Tip Bludgeon of the Wolf | 15227 | 2g 69s 0c | 2026-12-06 12:49 UTC | 2g 45s 33c | 2g 44s 16c | moving | 10 of 12 | 2 | +7% |
-| Dreamslayer | 7752 | 2g 88s 90c | 2026-12-06 12:49 UTC | 3g 30s 89c | 2g 32s 45c | volatile | 12 of 12 | 10 | +66% |
+| Dreamslayer | 7752 | 3g 0s 0c | 2026-12-06 12:49 UTC | 3g 30s 89c | 2g 32s 45c | volatile | 12 of 12 | 10 | +66% |
 | Driftwood Club | 1394 | 8g 0s 0c | 2026-12-06 12:49 UTC | 7g 98s 99c | 7g 99s 49c | volatile | 10 of 12 | 4 | -20% |
 | Ebony Boneclub | 10571 | 5g 43s 71c | 2026-12-06 12:49 UTC | 3g 60s 0c | 2g 77s 97c | volatile | 11 of 12 | 8 | +30% |
 | Enchanted Battlehammer | 12776 | 21g 5s 22c | 2026-12-06 12:49 UTC | 23g 30s 4c | 27g 92s 0c | moving | 12 of 12 | 13 | -20% |
@@ -639,7 +639,7 @@
 | Leaden Mace | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 89c | 50s 88c | steady | 12 of 12 | 61 | +0% |
 | Leaden Mace of Agility | 865 | 50s 99c | 2026-12-05 17:01 UTC | 52s 39c | 52s 39c | moving | 10 of 12 | 2 | -21% |
 | Leaden Mace of Arcane Protection | 865 | 50s 99c | 2026-12-05 17:01 UTC | 53s 66c | 52s 32c | steady | 8 of 12 | 2 | +5% |
-| Leaden Mace of Defense | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 98c | 51s 69c | volatile | 10 of 12 | 2 | -3% |
+| Leaden Mace of Defense | 865 | 50s 97c | 2026-12-06 12:49 UTC | 50s 98c | 51s 69c | volatile | 10 of 12 | 2 | -3% |
 | Leaden Mace of Fire Protection | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 90c | 50s 90c | steady | 11 of 12 | 2 | -16% |
 | Leaden Mace of Frost Protection | 865 | 50s 99c | 2026-12-06 12:49 UTC | 50s 99c | 50s 99c | steady | 7 of 12 | 1 | +0% |
 | Leaden Mace of Healing | 865 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 39s 0c | 1g 36s 50c | volatile | 12 of 12 | 3 | +167% |
@@ -651,31 +651,31 @@
 | Leaden Mace of Power | 865 | 6g 11s 52c | 2026-12-06 12:49 UTC | 55s 99c | 53s 49c | volatile | 12 of 12 | 2 | +10% |
 | Leaden Mace of Shadow Protection | 865 | 51s 67c | 2026-12-05 17:01 UTC | 52s 0c | 51s 83c | steady | 6 of 12 | 1 | +2% |
 | Leaden Mace of Spirit | 865 | 50s 88c | 2026-11-23 15:51 UTC | 50s 88c |  | too new | 1 of 12 | 2 |  |
-| Leaden Mace of Spirit (2) | 865 | 1g 50s 84c | 2026-12-06 12:49 UTC | 50s 99c | 50s 98c | steady | 10 of 12 | 1 | +0% |
+| Leaden Mace of Spirit (2) | 865 | 1g 50s 84c | 2026-12-06 12:49 UTC | 50s 90c | 50s 93c | steady | 10 of 12 | 1 | +0% |
 | Leaden Mace of Stamina | 865 | 50s 89c | 2026-11-24 16:00 UTC | 50s 89c |  | volatile | 2 of 12 | 2 |  |
 | Leaden Mace of Stamina (2) | 865 | 50s 96c | 2026-12-06 12:49 UTC | 50s 98c | 50s 97c | steady | 8 of 12 | 2 | +0% |
 | Leaden Mace of Strength | 865 | 50s 84c | 2026-12-06 12:49 UTC | 51s 29c | 51s 69c | steady | 11 of 12 | 2 | -14% |
-| Leaden Mace of the Bandit | 865 | 78s 7c | 2026-12-06 12:49 UTC | 51s 29c | 51s 60c | moving | 11 of 12 | 5 | -14% |
-| Leaden Mace of the Bear | 865 | 51s 69c | 2026-12-05 17:01 UTC | 51s 69c | 50s 99c | steady | 11 of 12 | 2 | +2% |
+| Leaden Mace of the Bandit | 865 | 78s 7c | 2026-12-06 12:49 UTC | 50s 92c | 50s 99c | steady | 11 of 12 | 5 | -15% |
+| Leaden Mace of the Bear | 865 | 1g 0s 0c | 2026-12-06 12:49 UTC | 51s 69c | 51s 34c | steady | 12 of 12 | 2 | +2% |
 | Leaden Mace of the Beast | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 98c | 54s 40c | volatile | 12 of 12 | 4 | -49% |
 | Leaden Mace of the Boar | 865 | 2g 3s 0c | 2026-12-06 12:49 UTC | 52s 32c | 50s 90c | steady | 11 of 12 | 2 | +3% |
 | Leaden Mace of the Champion | 865 | 2g 3s 0c | 2026-12-06 12:49 UTC | 53s 91c | 50s 93c | volatile | 10 of 12 | 2 | +6% |
-| Leaden Mace of the Channeler | 865 | 50s 84c | 2026-12-06 12:49 UTC | 1g 10s 0c | 1g 0s 0c | moving | 11 of 12 | 1 | +90% |
+| Leaden Mace of the Channeler | 865 | 1g 89s 0c | 2026-12-06 12:49 UTC | 1g 10s 0c | 1g 0s 0c | moving | 11 of 12 | 1 | +90% |
 | Leaden Mace of the Defender | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 84c | 50s 89c | steady | 8 of 12 | 2 | +0% |
 | Leaden Mace of the Eagle | 865 | 50s 98c | 2026-12-06 12:49 UTC | 50s 99c | 50s 97c | moving | 12 of 12 | 2 | +0% |
-| Leaden Mace of the Elder | 865 | 99s 99c | 2026-12-05 17:01 UTC | 94s 49c | 94s 49c | volatile | 6 of 12 | 2 |  |
+| Leaden Mace of the Elder | 865 | 50s 84c | 2026-12-06 12:49 UTC | 89s 0c | 89s 0c | volatile | 7 of 12 | 2 |  |
 | Leaden Mace of the Falcon | 865 | 50s 97c | 2026-12-06 12:49 UTC | 50s 97c | 50s 97c | steady | 8 of 12 | 2 | -2% |
 | Leaden Mace of the Gorilla | 865 | 50s 98c | 2026-12-06 12:49 UTC | 50s 98c | 50s 93c | steady | 12 of 12 | 2 | +0% |
-| Leaden Mace of the Hierophant | 865 | 50s 84c | 2026-12-06 12:49 UTC | 70s 39c | 78s 79c | moving | 10 of 12 | 2 | -11% |
-| Leaden Mace of the Monkey | 865 | 50s 96c | 2026-12-06 12:49 UTC | 50s 96c | 50s 96c | moving | 11 of 12 | 3 | +0% |
+| Leaden Mace of the Hierophant | 865 | 1g 30s 1c | 2026-12-06 12:49 UTC | 70s 39c | 78s 79c | moving | 10 of 12 | 2 | -11% |
+| Leaden Mace of the Monkey | 865 | 50s 96c | 2026-12-06 12:49 UTC | 50s 90c | 50s 90c | moving | 11 of 12 | 3 | +0% |
 | Leaden Mace of the Owl | 865 | 55s 40c | 2026-12-05 17:01 UTC | 55s 40c | 50s 89c | steady | 11 of 12 | 2 | +9% |
 | Leaden Mace of the Physician | 865 | 50s 85c | 2026-12-06 12:49 UTC | 56s 0c | 54s 19c | volatile | 12 of 12 | 3 | +7% |
 | Leaden Mace of the Prophet | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 97c | 50s 97c | volatile | 11 of 12 | 2 | +0% |
 | Leaden Mace of the Sorcerer | 865 | 4g 0s 49c | 2026-12-06 12:49 UTC | 1g 98s 96c | 1g 49s 47c | volatile | 8 of 12 | 2 | +181% |
-| Leaden Mace of the Tiger | 865 | 50s 98c | 2026-12-06 12:49 UTC | 50s 98c | 50s 97c | steady | 10 of 12 | 2 | +0% |
+| Leaden Mace of the Tiger | 865 | 50s 98c | 2026-12-06 12:49 UTC | 50s 91c | 50s 93c | steady | 10 of 12 | 2 | +0% |
 | Leaden Mace of the Whale | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 96c | 50s 92c | steady | 10 of 12 | 1 | +0% |
 | Leaden Mace of the Wolf | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 84c | 50s 92c | steady | 10 of 12 | 2 | +0% |
-| Looming Gavel | 13048 | 2g 98s 99c | 2026-12-06 12:49 UTC | 1g 0s 98c | 1g 0s 49c | volatile | 12 of 12 | 20 | +1% |
+| Looming Gavel | 13048 | 2g 98s 99c | 2026-12-06 12:49 UTC | 1g 0s 98c | 1g 0s 49c | volatile | 12 of 12 | 23 | +1% |
 | Mace | 852 | 99s 0c | 2026-12-06 12:49 UTC | 59s 0c | 59s 0c | volatile | 9 of 12 | 3 | -6% |
 | Mass of McGowan | 13006 | 33g 99s 98c | 2026-12-06 12:49 UTC | 36g 59s 99c | 40g 0s 43c | moving | 12 of 12 | 9 | -9% |
 | Masterwork Stormhammer | 12794 | 68g 99s 94c | 2026-12-06 12:49 UTC | 89g 65s 56c | 90g 21s 0c | moving | 12 of 12 | 8 | -6% |
@@ -907,17 +907,17 @@
 | Sequoia Branch of the Tiger | 15261 | 2g 35s 79c | 2026-12-05 17:01 UTC | 2g 4s 0c | 1g 62s 50c | moving | 6 of 12 | 1 | +50% |
 | Sequoia Branch of the Whale | 15261 | 1g 35s 15c | 2026-12-06 12:49 UTC | 1g 35s 54c | 1g 35s 45c | steady | 10 of 12 | 2 | +0% |
 | Sequoia Branch of the Wolf | 15261 | 1g 35s 15c | 2026-12-06 12:49 UTC | 1g 35s 37c | 1g 35s 33c | steady | 10 of 12 | 4 | +0% |
-| Sequoia Hammer | 15225 | 59s 20c | 2026-12-06 12:49 UTC | 59s 49c | 59s 58c | steady | 12 of 12 | 65 | +0% |
+| Sequoia Hammer | 15225 | 59s 40c | 2026-12-06 12:49 UTC | 59s 49c | 59s 58c | steady | 12 of 12 | 65 | +0% |
 | Sequoia Hammer of Agility | 15225 | 59s 48c | 2026-12-06 12:49 UTC | 59s 80c | 59s 86c | steady | 12 of 12 | 2 | +0% |
-| Sequoia Hammer of Arcane Protection | 15225 | 59s 40c | 2026-12-06 12:49 UTC | 59s 63c | 59s 93c | steady | 11 of 12 | 2 | -1% |
+| Sequoia Hammer of Arcane Protection | 15225 | 59s 49c | 2026-12-06 12:49 UTC | 59s 63c | 59s 93c | steady | 11 of 12 | 2 | -1% |
 | Sequoia Hammer of Defense | 15225 | 59s 70c | 2026-11-24 16:00 UTC | 59s 99c | 59s 97c | steady | 7 of 12 | 2 | +0% |
 | Sequoia Hammer of Fire Protection | 15225 | 59s 90c | 2026-12-05 17:01 UTC | 59s 95c | 59s 78c | steady | 9 of 12 | 2 | +1% |
 | Sequoia Hammer of Frost Protection | 15225 | 59s 48c | 2026-12-06 12:49 UTC | 59s 90c | 59s 84c | steady | 10 of 12 | 2 | +0% |
 | Sequoia Hammer of Healing | 15225 | 1g 0s 0c | 2026-12-06 12:49 UTC | 99s 99c | 99s 99c | moving | 11 of 12 | 3 | +6% |
 | Sequoia Hammer of Holy Wrath | 15225 | 59s 96c | 2026-12-05 17:01 UTC | 59s 72c | 59s 79c | steady | 8 of 12 | 2 | +0% |
 | Sequoia Hammer of Intellect | 15225 | 59s 69c | 2026-11-24 16:00 UTC | 59s 90c |  | steady | 2 of 12 | 2 |  |
-| Sequoia Hammer of Intellect (2) | 15225 | 59s 90c | 2026-12-06 12:49 UTC | 59s 90c | 59s 85c | steady | 10 of 12 | 2 | +1% |
-| Sequoia Hammer of Magic | 15225 | 59s 40c | 2026-12-06 12:49 UTC | 99s 50c | 99s 50c | moving | 9 of 12 | 2 | +0% |
+| Sequoia Hammer of Intellect (2) | 15225 | 59s 90c | 2026-12-06 12:49 UTC | 59s 80c | 59s 70c | steady | 10 of 12 | 2 | +1% |
+| Sequoia Hammer of Magic | 15225 | 99s 99c | 2026-12-06 12:49 UTC | 99s 50c | 99s 50c | moving | 9 of 12 | 2 | +0% |
 | Sequoia Hammer of Nature Protection | 15225 | 59s 50c | 2026-12-06 12:49 UTC | 59s 72c | 59s 90c | steady | 9 of 12 | 1 | +0% |
 | Sequoia Hammer of Power | 15225 | 59s 40c | 2026-12-06 12:49 UTC | 80s 58c | 69s 99c | moving | 9 of 12 | 2 | +24% |
 | Sequoia Hammer of Shadow Protection | 15225 | 59s 48c | 2026-12-06 12:49 UTC | 59s 65c | 59s 65c | steady | 11 of 12 | 2 | +0% |
@@ -932,16 +932,16 @@
 | Sequoia Hammer of the Boar | 15225 | 59s 48c | 2026-12-06 12:49 UTC | 59s 49c | 59s 49c | steady | 9 of 12 | 2 | +0% |
 | Sequoia Hammer of the Champion | 15225 | 59s 75c | 2026-12-06 12:49 UTC | 59s 62c | 59s 62c | steady | 10 of 12 | 2 | -8% |
 | Sequoia Hammer of the Channeler | 15225 | 74s 0c | 2026-11-28 12:53 UTC | 59s 96c | 66s 98c | steady | 6 of 12 | 2 | -20% |
-| Sequoia Hammer of the Defender | 15225 | 59s 96c | 2026-12-05 17:01 UTC | 59s 96c | 59s 90c | steady | 9 of 12 | 2 | +0% |
+| Sequoia Hammer of the Defender | 15225 | 59s 40c | 2026-12-06 12:49 UTC | 59s 88c | 59s 85c | steady | 10 of 12 | 2 | +0% |
 | Sequoia Hammer of the Eagle | 15225 | 59s 48c | 2026-12-06 12:49 UTC | 59s 55c | 59s 85c | moving | 12 of 12 | 2 | -1% |
-| Sequoia Hammer of the Elder | 15225 | 59s 90c | 2026-12-05 17:01 UTC | 59s 90c | 59s 97c | moving | 11 of 12 | 2 | -28% |
+| Sequoia Hammer of the Elder | 15225 | 1g 20s 0c | 2026-12-06 12:49 UTC | 59s 90c | 59s 98c | moving | 12 of 12 | 2 | -22% |
 | Sequoia Hammer of the Falcon | 15225 | 59s 49c | 2026-12-06 12:49 UTC | 59s 90c | 59s 90c | steady | 11 of 12 | 2 | -1% |
 | Sequoia Hammer of the Gorilla | 15225 | 59s 48c | 2026-12-06 12:49 UTC | 59s 96c | 59s 70c | steady | 11 of 12 | 3 | +1% |
 | Sequoia Hammer of the Hierophant | 15225 | 59s 48c | 2026-12-06 12:49 UTC | 59s 55c | 59s 88c | moving | 11 of 12 | 1 | -1% |
 | Sequoia Hammer of the Monkey | 15225 | 59s 48c | 2026-12-06 12:49 UTC | 70s 22c | 65s 0c | volatile | 11 of 12 | 2 | +13% |
 | Sequoia Hammer of the Owl | 15225 | 59s 50c | 2026-12-06 12:49 UTC | 59s 55c | 59s 79c | steady | 10 of 12 | 2 | -1% |
 | Sequoia Hammer of the Physician | 15225 | 70s 0c | 2026-12-06 12:49 UTC | 78s 98c | 87s 96c | volatile | 11 of 12 | 2 | -12% |
-| Sequoia Hammer of the Prophet | 15225 | 59s 20c | 2026-12-06 12:49 UTC | 59s 90c | 65s 19c | moving | 12 of 12 | 2 | -15% |
+| Sequoia Hammer of the Prophet | 15225 | 59s 40c | 2026-12-06 12:49 UTC | 59s 90c | 65s 19c | moving | 12 of 12 | 2 | -15% |
 | Sequoia Hammer of the Sorcerer | 15225 | 1g 21s 0c | 2026-12-06 12:49 UTC | 1g 30s 0c | 1g 44s 69c | volatile | 12 of 12 | 2 | -18% |
 | Sequoia Hammer of the Tiger | 15225 | 59s 90c | 2026-12-06 12:49 UTC | 59s 90c | 59s 90c | volatile | 12 of 12 | 3 | +0% |
 | Sequoia Hammer of the Whale | 15225 | 2g 0s 0c | 2026-12-06 12:49 UTC | 1g 59s 96c | 1g 9s 74c | volatile | 12 of 12 | 2 | +168% |
@@ -1054,7 +1054,7 @@
 | Smashing Star of the Tiger | 15228 | 25g 50s 0c | 2026-12-06 12:49 UTC | 4g 0s 0c | 4g 25s 0c | volatile | 11 of 12 | 3 | -16% |
 | Smashing Star of the Whale | 15228 | 4g 97s 99c | 2026-12-06 12:49 UTC | 3g 90s 50c | 2g 98s 49c | moving | 8 of 12 | 2 | +31% |
 | Smashing Star of the Wolf | 15228 | 2g 89s 98c | 2026-12-06 12:49 UTC | 2g 89s 98c | 2g 89s 98c | steady | 9 of 12 | 1 | +0% |
-| Solid Iron Maul | 3851 | 1g 25s 99c | 2026-12-06 12:49 UTC | 1g 39s 98c | 1g 36s 73c | moving | 12 of 12 | 26 | +2% |
+| Solid Iron Maul | 3851 | 1g 79s 99c | 2026-12-06 12:49 UTC | 1g 39s 98c | 1g 36s 73c | moving | 12 of 12 | 26 | +2% |
 | Southsea Lamp | 9359 | 2g 7s 0c | 2026-12-06 12:49 UTC | 2g 0s 0c | 2g 5s 0c | steady | 12 of 12 | 16 | -2% |
 | Spiked Club | 4564 | 9s 99c | 2026-12-06 12:49 UTC | 6s 60c | 6s 79c | moving | 12 of 12 | 96 | -5% |
 | Spiked Club of Agility | 4564 | 10s 0c | 2026-12-06 12:49 UTC | 29s 95c | 49s 0c | volatile | 12 of 12 | 6 | -41% |

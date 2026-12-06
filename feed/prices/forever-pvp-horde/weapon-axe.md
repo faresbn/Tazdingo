@@ -6,7 +6,7 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Ancient Cleaver | 286983 | 18g 0s 0c | 2026-12-06 12:49 UTC | 19g 0s 0c | 18g 16s 99c | moving | 12 of 12 | 5 | +34% |
+| Ancient Cleaver | 286983 | 18g 0s 0c | 2026-12-06 12:49 UTC | 19g 0s 0c | 17g 91s 99c | moving | 12 of 12 | 5 | +34% |
 | Ancient Mattock | 287045 | 15g 23s 0c | 2026-12-06 12:49 UTC | 16g 30s 79c | 20g 0s 0c | volatile | 11 of 12 | 5 | -36% |
 | Annihilator | 12798 | 500g 0s 0c | 2026-12-04 | 500g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Axe of Rin'ji | 13014 | 4g 89s 0c | 2026-12-06 12:49 UTC | 5g 39s 99c | 5g 49s 89c | moving | 12 of 12 | 24 | -7% |
@@ -112,7 +112,7 @@
 | Beaten Battle Axe | 1417 | 1s 17c | 2026-12-06 12:49 UTC | 1s 20c | 1s 20c | volatile | 12 of 12 | 12 | -18% |
 | Black Metal War Axe | 2015 | 67s 0c | 2026-12-05 17:01 UTC | 2g 17s 0c | 99s 0c | volatile | 3 of 12 | 1 |  |
 | Blackrock Champion's Axe | 1455 | 55s 0c | 2026-12-05 17:01 UTC | 55s 0c |  | steady | 2 of 12 | 1 |  |
-| Bloodspiller | 7753 | 1g 99s 0c | 2026-12-05 17:01 UTC | 2g 30s 0c | 1g 99s 0c | moving | 11 of 12 | 13 | +16% |
+| Bloodspiller | 7753 | 6g 74s 91c | 2026-12-06 12:49 UTC | 2g 30s 0c | 2g 14s 50c | moving | 12 of 12 | 12 | +12% |
 | Blue Glittering Axe | 7942 | 2g 84s 0c | 2026-12-06 12:49 UTC | 2g 70s 0c | 2g 77s 0c | moving | 12 of 12 | 60 | -8% |
 | Blurred Axe | 4824 | 1g 32s 17c | 2026-12-05 17:01 UTC | 1g 78s 17c | 1g 79s 7c | moving | 10 of 12 | 3 | -29% |
 | Boahn's Fang | 5423 | 25g 0s 0c | 2026-12-06 12:49 UTC | 25g 0s 0c |  | too new | 2 of 12 | 2 |  |
@@ -124,9 +124,9 @@
 | Brutal War Axe | 3210 | 56s 25c | 2026-12-06 12:49 UTC | 56s 28c | 56s 19c | steady | 12 of 12 | 62 | +0% |
 | Brutal War Axe of Agility | 3210 | 2g 29s 99c | 2026-12-05 17:01 UTC | 2g 64s 33c | 2g 98s 67c | volatile | 9 of 12 | 3 | -41% |
 | Brutal War Axe of Arcane Protection | 3210 | 56s 29c | 2026-12-05 17:01 UTC | 56s 73c | 56s 73c | steady | 9 of 12 | 1 | +1% |
-| Brutal War Axe of Fire Protection | 3210 | 56s 29c | 2026-12-05 17:01 UTC | 56s 50c | 56s 29c | steady | 8 of 12 | 2 | +0% |
+| Brutal War Axe of Fire Protection | 3210 | 56s 25c | 2026-12-06 12:49 UTC | 56s 50c | 56s 29c | steady | 9 of 12 | 2 | +1% |
 | Brutal War Axe of Frost Protection | 3210 | 56s 28c | 2026-12-06 12:49 UTC | 56s 61c | 56s 29c | steady | 10 of 12 | 1 | +1% |
-| Brutal War Axe of Healing | 3210 | 56s 25c | 2026-12-06 12:49 UTC | 56s 79c | 56s 79c | volatile | 12 of 12 | 2 | -19% |
+| Brutal War Axe of Healing | 3210 | 56s 28c | 2026-12-06 12:49 UTC | 56s 79c | 56s 79c | volatile | 12 of 12 | 2 | -19% |
 | Brutal War Axe of Holy Wrath | 3210 | 56s 28c | 2026-12-05 17:01 UTC | 56s 75c | 56s 62c | steady | 6 of 12 | 3 | -2% |
 | Brutal War Axe of Intellect | 3210 | 56s 20c | 2026-11-24 16:00 UTC | 56s 20c |  | volatile | 2 of 12 | 2 |  |
 | Brutal War Axe of Intellect (2) | 3210 | 56s 29c | 2026-12-05 17:01 UTC | 56s 75c | 56s 52c | steady | 8 of 12 | 2 | +1% |
@@ -150,9 +150,9 @@
 | Brutal War Axe of the Gorilla | 3210 | 1g 49s 0c | 2026-12-05 17:01 UTC | 1g 39s 39c | 1g 31s 51c | moving | 8 of 12 | 2 | +148% |
 | Brutal War Axe of the Hierophant | 3210 | 1g 56s 28c | 2026-12-06 12:49 UTC | 66s 99c | 56s 67c | volatile | 12 of 12 | 2 | +19% |
 | Brutal War Axe of the Knight | 3210 | 6g 75s 12c | 2026-12-06 12:49 UTC | 60s 0c | 58s 14c | steady | 10 of 12 | 3 | +7% |
-| Brutal War Axe of the Monkey | 3210 | 3g 50s 0c | 2026-12-06 12:49 UTC | 2g 70s 0c | 1g 99s 99c | volatile | 9 of 12 | 2 | +296% |
-| Brutal War Axe of the Owl | 3210 | 56s 28c | 2026-12-05 17:01 UTC | 56s 73c | 56s 34c | steady | 10 of 12 | 2 | +1% |
-| Brutal War Axe of the Physician | 3210 | 1g 0s 0c | 2026-12-06 12:49 UTC | 62s 89c | 58s 39c | steady | 10 of 12 | 2 | +8% |
+| Brutal War Axe of the Monkey | 3210 | 3g 56s 0c | 2026-12-06 12:49 UTC | 2g 70s 0c | 1g 99s 99c | volatile | 9 of 12 | 2 | +296% |
+| Brutal War Axe of the Owl | 3210 | 56s 25c | 2026-12-06 12:49 UTC | 56s 73c | 56s 29c | steady | 11 of 12 | 2 | +1% |
+| Brutal War Axe of the Physician | 3210 | 1g 0s 0c | 2026-12-06 12:49 UTC | 56s 64c | 56s 64c | steady | 10 of 12 | 2 | -2% |
 | Brutal War Axe of the Prophet | 3210 | 56s 25c | 2026-12-06 12:49 UTC | 56s 73c | 56s 50c | steady | 11 of 12 | 2 | +1% |
 | Brutal War Axe of the Sorcerer | 3210 | 1g 56s 9c | 2026-12-05 17:01 UTC | 1g 54s 9c | 56s 20c | volatile | 8 of 12 | 1 | +174% |
 | Brutal War Axe of the Tiger | 3210 | 1g 10s 28c | 2026-12-06 12:49 UTC | 1g 10s 10c | 1g 0s 0c | moving | 9 of 12 | 3 | +18% |
@@ -160,7 +160,7 @@
 | Brutal War Axe of the Wolf | 3210 | 56s 20c | 2026-11-28 12:53 UTC | 67s 0c | 78s 34c | moving | 10 of 12 | 2 | -16% |
 | Brutish Riverpaw Axe | 826 | 1g 11s 0c | 2026-11-24 16:00 UTC | 1g 11s 0c |  | moving | 1 of 12 | 1 |  |
 | Bullova | 2523 | 2g 1s 0c | 2026-12-06 12:49 UTC | 2g 1s 0c | 2g 1s 0c | moving | 7 of 12 | 1 |  |
-| Burning War Axe | 2299 | 5g 40s 0c | 2026-12-06 12:49 UTC | 4g 37s 0c | 3g 17s 48c | volatile | 12 of 12 | 18 | +84% |
+| Burning War Axe | 2299 | 5g 40s 0c | 2026-12-06 12:49 UTC | 4g 14s 99c | 3g 17s 48c | moving | 12 of 12 | 20 | +75% |
 | Callous Axe | 4825 | 1g 0s 0c | 2026-12-06 12:49 UTC | 1g 29s 50c | 1g 71s 52c | volatile | 10 of 12 | 2 | -24% |
 | Centaur Raider's Axe | 284321 | 2g 49s 99c | 2026-12-06 12:49 UTC | 1g 74s 99c | 1g 99s 0c | moving | 9 of 12 | 2 | -13% |
 | Charged Mithril Battleaxe | 250612 | 14g 0s 0c | 2026-11-28 12:53 UTC | 12g 50s 0c | 10g 0s 0c | volatile | 7 of 12 | 4 | +39% |
@@ -682,7 +682,7 @@
 | Grunt Axe of the Wolf | 4568 | 55s 55c | 2026-12-06 12:49 UTC | 45s 0c | 34s 0c | volatile | 12 of 12 | 3 | +56% |
 | Guillotine Axe | 2807 | 5g 50s 99c | 2026-12-06 12:49 UTC | 3g 31s 66c | 3g 32s 49c | volatile | 12 of 12 | 13 | +16% |
 | Hacking Cleaver | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 61s 0c | 61s 3c | steady | 12 of 12 | 68 | +0% |
-| Hacking Cleaver of Agility | 15232 | 99s 90c | 2026-12-05 17:01 UTC | 80s 92c | 99s 90c | volatile | 7 of 12 | 3 | -29% |
+| Hacking Cleaver of Agility | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 80s 92c | 80s 92c | volatile | 8 of 12 | 2 | -29% |
 | Hacking Cleaver of Arcane Protection | 15232 | 61s 19c | 2026-12-06 12:49 UTC | 61s 9c | 61s 19c | steady | 7 of 12 | 1 | -1% |
 | Hacking Cleaver of Defense | 15232 | 90s 0c | 2026-12-06 12:49 UTC | 90s 0c | 90s 0c | moving | 10 of 12 | 2 | +12% |
 | Hacking Cleaver of Fire Protection | 15232 | 61s 20c | 2026-12-06 12:49 UTC | 61s 20c | 61s 66c | steady | 8 of 12 | 2 | -1% |
@@ -691,19 +691,19 @@
 | Hacking Cleaver of Holy Wrath | 15232 | 1g 0s 0c | 2026-12-05 17:01 UTC | 95s 54c | 89s 99c | moving | 9 of 12 | 3 | +56% |
 | Hacking Cleaver of Intellect | 15232 | 61s 4c | 2026-11-24 16:00 UTC | 95s 98c |  | moving | 2 of 12 | 4 |  |
 | Hacking Cleaver of Intellect (2) | 15232 | 61s 0c | 2026-12-06 12:49 UTC | 61s 5c | 61s 10c | steady | 9 of 12 | 2 | -13% |
-| Hacking Cleaver of Magic | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 61s 95c | 61s 64c | volatile | 10 of 12 | 2 | +1% |
+| Hacking Cleaver of Magic | 15232 | 85s 0c | 2026-12-06 12:49 UTC | 61s 95c | 61s 64c | volatile | 10 of 12 | 2 | +1% |
 | Hacking Cleaver of Nature Protection | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 61s 10c | 61s 33c | steady | 11 of 12 | 3 | -34% |
 | Hacking Cleaver of Power | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 62s 60c | 80s 0c | moving | 11 of 12 | 3 | -31% |
 | Hacking Cleaver of Shadow Protection | 15232 | 61s 20c | 2026-12-06 12:49 UTC | 61s 10c | 61s 10c | steady | 9 of 12 | 1 | -1% |
 | Hacking Cleaver of Spirit | 15232 | 10g 0s 0c | 2026-11-24 16:00 UTC | 61s 7c |  | volatile | 2 of 12 | 2 |  |
 | Hacking Cleaver of Spirit (2) | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 63s 47c | 62s 0c | steady | 9 of 12 | 2 | +2% |
 | Hacking Cleaver of Stamina | 15232 | 1g 60s 10c | 2026-11-24 16:00 UTC | 1g 60s 10c |  | moving | 2 of 12 | 2 |  |
-| Hacking Cleaver of Stamina (2) | 15232 | 61s 49c | 2026-12-06 12:49 UTC | 61s 49c | 61s 29c | steady | 10 of 12 | 2 | +1% |
-| Hacking Cleaver of Strength | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 61s 33c | 61s 21c | steady | 10 of 12 | 2 | +0% |
+| Hacking Cleaver of Stamina (2) | 15232 | 61s 49c | 2026-12-06 12:49 UTC | 61s 10c | 61s 6c | steady | 10 of 12 | 2 | +0% |
+| Hacking Cleaver of Strength | 15232 | 97s 90c | 2026-12-06 12:49 UTC | 61s 33c | 61s 21c | steady | 10 of 12 | 2 | +0% |
 | Hacking Cleaver of the Bandit | 15232 | 61s 0c | 2026-12-06 12:49 UTC | 61s 30c | 61s 18c | steady | 12 of 12 | 5 | +0% |
 | Hacking Cleaver of the Bear | 15232 | 1g 6s 49c | 2026-12-06 12:49 UTC | 97s 0c | 75s 25c | moving | 12 of 12 | 3 | +59% |
-| Hacking Cleaver of the Beast | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 61s 50c | 62s 0c | moving | 12 of 12 | 4 | -1% |
-| Hacking Cleaver of the Boar | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 61s 0c | 61s 6c | steady | 11 of 12 | 2 | -5% |
+| Hacking Cleaver of the Beast | 15232 | 1g 33s 49c | 2026-12-06 12:49 UTC | 61s 50c | 62s 0c | moving | 12 of 12 | 4 | -1% |
+| Hacking Cleaver of the Boar | 15232 | 1g 0s 0c | 2026-12-06 12:49 UTC | 61s 0c | 61s 6c | steady | 11 of 12 | 2 | -5% |
 | Hacking Cleaver of the Champion | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 61s 10c | 61s 8c | steady | 10 of 12 | 3 | +0% |
 | Hacking Cleaver of the Channeler | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 1g 50s 0c | 1g 52s 50c | moving | 8 of 12 | 2 |  |
 | Hacking Cleaver of the Defender | 15232 | 61s 0c | 2026-12-05 17:01 UTC | 61s 10c | 61s 4c | steady | 11 of 12 | 2 | +0% |
@@ -715,7 +715,7 @@
 | Hacking Cleaver of the Monkey | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 62s 69c | 66s 34c | moving | 10 of 12 | 2 | -14% |
 | Hacking Cleaver of the Owl | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 61s 5c | 61s 10c | steady | 11 of 12 | 2 | -2% |
 | Hacking Cleaver of the Physician | 15232 | 61s 20c | 2026-12-06 12:49 UTC | 61s 20c | 61s 35c | steady | 8 of 12 | 2 | -1% |
-| Hacking Cleaver of the Prophet | 15232 | 60s 95c | 2026-12-06 12:49 UTC | 71s 30c | 61s 83c | volatile | 10 of 12 | 2 | +17% |
+| Hacking Cleaver of the Prophet | 15232 | 61s 20c | 2026-12-06 12:49 UTC | 71s 30c | 61s 83c | volatile | 10 of 12 | 2 | +17% |
 | Hacking Cleaver of the Sorcerer | 15232 | 1g 50s 0c | 2026-12-05 17:01 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 6 of 12 | 1 | +0% |
 | Hacking Cleaver of the Tiger | 15232 | 1g 60s 0c | 2026-12-06 12:49 UTC | 1g 48s 0c | 62s 0c | volatile | 11 of 12 | 2 | +141% |
 | Hacking Cleaver of the Whale | 15232 | 61s 0c | 2026-12-06 12:49 UTC | 62s 17c | 61s 85c | steady | 9 of 12 | 3 | +2% |
@@ -728,19 +728,19 @@
 | Heavy Mithril Axe | 7941 | 1g 50s 0c | 2026-12-06 12:49 UTC | 1g 56s 86c | 1g 58s 98c | moving | 12 of 12 | 60 | -10% |
 | Hefty War Axe | 3779 | 28s 60c | 2026-12-06 12:49 UTC | 28s 67c | 28s 71c | steady | 12 of 12 | 21 | +0% |
 | Hellslayer Battle Axe | 13017 | 2g 50s 0c | 2026-12-06 12:49 UTC | 2g 99s 0c | 2g 92s 44c | moving | 12 of 12 | 16 | +6% |
-| Hillborne Axe | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 90c | 65s 86c | steady | 12 of 12 | 58 | +0% |
+| Hillborne Axe | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 90c | 65s 86c | steady | 12 of 12 | 60 | +0% |
 | Hillborne Axe of Agility | 2080 | 1g 50s 0c | 2026-12-06 12:49 UTC | 90s 32c | 90s 32c | moving | 8 of 12 | 2 | -4% |
 | Hillborne Axe of Arcane Protection | 2080 | 70s 0c | 2026-12-06 12:49 UTC | 66s 85c | 70s 0c | steady | 11 of 12 | 1 | -4% |
 | Hillborne Axe of Defense | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 77s 42c | 66s 85c | volatile | 10 of 12 | 2 | +18% |
 | Hillborne Axe of Fire Protection | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 95c | 65s 90c | moving | 11 of 12 | 1 | +0% |
 | Hillborne Axe of Frost Protection | 2080 | 65s 81c | 2026-11-28 12:53 UTC | 70s 32c | 66s 62c | steady | 8 of 12 | 1 | +7% |
-| Hillborne Axe of Healing | 2080 | 1g 52s 18c | 2026-12-06 12:49 UTC | 1g 52s 18c | 1g 10s 59c | volatile | 10 of 12 | 3 | +121% |
+| Hillborne Axe of Healing | 2080 | 1g 52s 18c | 2026-12-06 12:49 UTC | 65s 98c | 67s 49c | volatile | 10 of 12 | 3 | -4% |
 | Hillborne Axe of Holy Wrath | 2080 | 65s 85c | 2026-12-05 17:01 UTC | 65s 85c | 65s 86c | steady | 8 of 12 | 1 | +0% |
 | Hillborne Axe of Intellect | 2080 | 65s 86c | 2026-11-24 16:00 UTC | 68s 0c |  | steady | 2 of 12 | 2 |  |
-| Hillborne Axe of Intellect (2) | 2080 | 65s 85c | 2026-12-05 17:01 UTC | 70s 75c | 78s 27c | moving | 6 of 12 | 2 |  |
+| Hillborne Axe of Intellect (2) | 2080 | 65s 87c | 2026-12-06 12:49 UTC | 66s 83c | 70s 75c | moving | 7 of 12 | 1 | -22% |
 | Hillborne Axe of Magic | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 98c | 65s 88c | steady | 12 of 12 | 2 | +0% |
 | Hillborne Axe of Nature Protection | 2080 | 90s 0c | 2026-11-28 12:53 UTC | 81s 99c | 85s 43c | moving | 8 of 12 | 2 | -12% |
-| Hillborne Axe of Power | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 66s 85c | 88s 0c | moving | 11 of 12 | 2 | -32% |
+| Hillborne Axe of Power | 2080 | 4g 0s 0c | 2026-12-06 12:49 UTC | 66s 85c | 88s 0c | moving | 11 of 12 | 2 | -32% |
 | Hillborne Axe of Shadow Protection | 2080 | 7g 90s 80c | 2026-12-06 12:49 UTC | 75s 90c | 70s 50c | moving | 10 of 12 | 2 | +15% |
 | Hillborne Axe of Spirit | 2080 | 65s 87c | 2026-11-23 15:16 UTC | 65s 93c |  | too new | 1 of 12 | 4 |  |
 | Hillborne Axe of Spirit (2) | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 90c | 65s 90c | steady | 9 of 12 | 1 | +0% |
@@ -749,18 +749,18 @@
 | Hillborne Axe of Strength | 2080 | 98s 90c | 2026-12-06 12:49 UTC | 66s 62c | 66s 40c | moving | 11 of 12 | 2 | +1% |
 | Hillborne Axe of the Bandit | 2080 | 65s 90c | 2026-12-05 17:01 UTC | 66s 0c | 65s 87c | steady | 11 of 12 | 6 | +0% |
 | Hillborne Axe of the Bear | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 66s 0c | 65s 90c | steady | 12 of 12 | 2 | +0% |
-| Hillborne Axe of the Beast | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 98c | 65s 90c | moving | 11 of 12 | 4 | +0% |
-| Hillborne Axe of the Boar | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 90c | 65s 89c | steady | 12 of 12 | 2 | +0% |
+| Hillborne Axe of the Beast | 2080 | 99s 90c | 2026-12-06 12:49 UTC | 65s 98c | 65s 90c | moving | 11 of 12 | 4 | +0% |
+| Hillborne Axe of the Boar | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 90c | 65s 87c | steady | 12 of 12 | 2 | +0% |
 | Hillborne Axe of the Champion | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 66s 85c | 65s 98c | moving | 11 of 12 | 2 | +1% |
 | Hillborne Axe of the Channeler | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 77s 92c | 67s 85c | moving | 7 of 12 | 1 | +18% |
-| Hillborne Axe of the Defender | 2080 | 1g 85s 0c | 2026-12-06 12:49 UTC | 67s 29c | 65s 90c | steady | 11 of 12 | 2 | +2% |
+| Hillborne Axe of the Defender | 2080 | 1g 85s 0c | 2026-12-06 12:49 UTC | 65s 95c | 65s 90c | steady | 11 of 12 | 3 | +0% |
 | Hillborne Axe of the Eagle | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 90c | 65s 90c | steady | 12 of 12 | 2 | +0% |
-| Hillborne Axe of the Elder | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 1g 67s 67c | 1g 67s 67c | volatile | 9 of 12 | 2 | -14% |
+| Hillborne Axe of the Elder | 2080 | 1g 58s 74c | 2026-12-06 12:49 UTC | 1g 67s 67c | 1g 67s 67c | volatile | 9 of 12 | 2 | -14% |
 | Hillborne Axe of the Falcon | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 98c | 65s 89c | steady | 8 of 12 | 2 | +0% |
 | Hillborne Axe of the Gorilla | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 90c | 65s 90c | steady | 12 of 12 | 2 | +0% |
 | Hillborne Axe of the Hierophant | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 67s 85c | 66s 91c | volatile | 12 of 12 | 2 | +3% |
 | Hillborne Axe of the Monkey | 2080 | 1g 0s 0c | 2026-12-05 17:01 UTC | 66s 85c | 82s 85c | moving | 10 of 12 | 4 | -19% |
-| Hillborne Axe of the Owl | 2080 | 65s 90c | 2026-12-05 17:01 UTC | 65s 90c | 65s 90c | steady | 9 of 12 | 1 | +0% |
+| Hillborne Axe of the Owl | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 65s 90c | 65s 90c | steady | 10 of 12 | 1 | +0% |
 | Hillborne Axe of the Physician | 2080 | 65s 90c | 2026-12-06 12:49 UTC | 1g 4s 49c | 1g 0s 0c | volatile | 9 of 12 | 2 | +4% |
 | Hillborne Axe of the Prophet | 2080 | 1g 70s 0c | 2026-12-06 12:49 UTC | 67s 98c | 66s 0c | volatile | 11 of 12 | 1 | +3% |
 | Hillborne Axe of the Sorcerer | 2080 | 99s 89c | 2026-12-05 17:01 UTC | 1g 74s 94c | 1g 74s 94c | volatile | 6 of 12 | 2 |  |
@@ -809,7 +809,7 @@
 | Massive Iron Axe | 3855 | 2g 28s 72c | 2026-12-06 12:49 UTC | 2g 0s 0c | 1g 99s 87c | steady | 12 of 12 | 71 | +6% |
 | Meat Cleaver | 1827 | 12s 80c | 2026-12-06 12:49 UTC | 12s 90c | 12s 89c | steady | 12 of 12 | 14 | +0% |
 | Merciless Axe | 12249 | 1g 99s 30c | 2026-12-06 12:49 UTC | 1g 99s 30c | 2g 60s 48c | moving | 12 of 12 | 4 | -23% |
-| Midnight Axe | 12250 | 2g 99s 0c | 2026-12-05 17:01 UTC | 2g 49s 50c | 2g 0s 0c | volatile | 10 of 12 | 2 | +25% |
+| Midnight Axe | 12250 | 2g 99s 0c | 2026-12-06 12:49 UTC | 2g 99s 0c | 2g 0s 0c | volatile | 11 of 12 | 2 | +50% |
 | Mo'grosh Can Opener | 2823 | 2g 19s 0c | 2026-12-06 12:49 UTC | 2g 19s 0c | 2g 19s 0c | moving | 3 of 12 | 1 |  |
 | Monstrous War Axe | 1640 | 1g 56s 0c | 2026-12-06 12:49 UTC | 1g 56s 90c | 1g 56s 95c | steady | 12 of 12 | 64 | +0% |
 | Monstrous War Axe of Agility | 1640 | 4g 56s 49c | 2026-12-06 12:49 UTC | 3g 18s 0c | 3g 18s 0c | volatile | 10 of 12 | 3 | +0% |
@@ -1079,18 +1079,18 @@
 | Shovelphlange's Mining Axe | 9378 | 21g 70s 0c | 2026-11-23 15:16 UTC | 24g 85s 67c |  | too new | 2 of 12 | 2 |  |
 | Sickle Axe | 1602 | 15g 14s 99c | 2026-12-06 12:49 UTC | 15g 15s 15c | 14g 88s 0c | moving | 12 of 12 | 4 | +8% |
 | Splintering Battle Axe | 4020 | 1g 12s 0c | 2026-12-06 12:49 UTC | 1g 12s 0c | 1g 12s 0c | steady | 12 of 12 | 6 | +0% |
-| Splitting Hatchet | 15231 | 50s 0c | 2026-12-06 12:49 UTC | 50s 30c | 50s 26c | steady | 12 of 12 | 60 | +0% |
-| Splitting Hatchet of Agility | 15231 | 50s 35c | 2026-12-05 17:01 UTC | 99s 0c | 99s 50c | moving | 6 of 12 | 2 |  |
+| Splitting Hatchet | 15231 | 50s 29c | 2026-12-06 12:49 UTC | 50s 30c | 50s 26c | steady | 12 of 12 | 60 | +0% |
+| Splitting Hatchet of Agility | 15231 | 2g 50s 0c | 2026-12-06 12:49 UTC | 1g 10s 49c | 1g 0s 0c | volatile | 7 of 12 | 2 | +17% |
 | Splitting Hatchet of Arcane Protection | 15231 | 50s 33c | 2026-12-06 12:49 UTC | 50s 33c | 50s 33c | moving | 7 of 12 | 1 | -23% |
 | Splitting Hatchet of Defense | 15231 | 50s 37c | 2026-12-05 17:01 UTC | 50s 33c | 50s 42c | moving | 10 of 12 | 2 | -33% |
 | Splitting Hatchet of Fire Protection | 15231 | 50s 30c | 2026-12-06 12:49 UTC | 50s 30c | 50s 30c | steady | 7 of 12 | 2 |  |
 | Splitting Hatchet of Frost Protection | 15231 | 50s 34c | 2026-12-05 17:01 UTC | 50s 36c | 50s 49c | steady | 8 of 12 | 2 | -8% |
-| Splitting Hatchet of Healing | 15231 | 1g 25s 30c | 2026-12-06 12:49 UTC | 50s 41c | 50s 42c | volatile | 8 of 12 | 2 | +0% |
+| Splitting Hatchet of Healing | 15231 | 1g 25s 30c | 2026-12-06 12:49 UTC | 50s 39c | 50s 40c | steady | 8 of 12 | 2 | +0% |
 | Splitting Hatchet of Holy Wrath | 15231 | 1g 55s 19c | 2026-12-06 12:49 UTC | 57s 89c | 50s 29c | moving | 8 of 12 | 2 | +15% |
 | Splitting Hatchet of Intellect | 15231 | 50s 28c | 2026-11-23 15:16 UTC | 50s 29c |  | too new | 1 of 12 | 1 |  |
 | Splitting Hatchet of Intellect (2) | 15231 | 50s 34c | 2026-12-05 17:01 UTC | 50s 41c | 50s 29c | steady | 8 of 12 | 2 | +0% |
 | Splitting Hatchet of Magic | 15231 | 50s 35c | 2026-12-05 17:01 UTC | 50s 42c | 50s 32c | steady | 8 of 12 | 3 | +0% |
-| Splitting Hatchet of Nature Protection | 15231 | 50s 0c | 2026-12-06 12:49 UTC | 50s 38c | 50s 33c | steady | 10 of 12 | 2 | +0% |
+| Splitting Hatchet of Nature Protection | 15231 | 99s 39c | 2026-12-06 12:49 UTC | 50s 38c | 50s 33c | steady | 10 of 12 | 2 | +0% |
 | Splitting Hatchet of Power | 15231 | 1g 50s 0c | 2026-12-06 12:49 UTC | 1g 10s 30c | 1g 5s 25c | volatile | 10 of 12 | 2 | +22% |
 | Splitting Hatchet of Shadow Protection | 15231 | 50s 30c | 2026-12-06 12:49 UTC | 50s 37c | 50s 39c | moving | 9 of 12 | 1 | -28% |
 | Splitting Hatchet of Spirit | 15231 | 50s 28c | 2026-11-23 15:16 UTC | 50s 28c |  | too new | 1 of 12 | 1 |  |
@@ -1098,9 +1098,9 @@
 | Splitting Hatchet of Stamina | 15231 | 50s 25c | 2026-11-24 16:00 UTC | 50s 28c |  | steady | 2 of 12 | 2 |  |
 | Splitting Hatchet of Stamina (2) | 15231 | 50s 35c | 2026-12-06 12:49 UTC | 50s 35c | 50s 37c | volatile | 10 of 12 | 2 | -44% |
 | Splitting Hatchet of Strength | 15231 | 1g 19s 33c | 2026-12-06 12:49 UTC | 75s 60c | 76s 60c | volatile | 10 of 12 | 4 | -22% |
-| Splitting Hatchet of the Bandit | 15231 | 50s 30c | 2026-12-06 12:49 UTC | 50s 30c | 50s 29c | steady | 12 of 12 | 8 | +0% |
+| Splitting Hatchet of the Bandit | 15231 | 1g 50s 37c | 2026-12-06 12:49 UTC | 50s 30c | 50s 29c | steady | 12 of 12 | 8 | +0% |
 | Splitting Hatchet of the Bear | 15231 | 50s 38c | 2026-12-05 17:01 UTC | 50s 39c | 50s 41c | moving | 10 of 12 | 2 | -4% |
-| Splitting Hatchet of the Beast | 15231 | 1g 11s 39c | 2026-12-05 17:01 UTC | 50s 39c | 50s 39c | moving | 11 of 12 | 4 | +0% |
+| Splitting Hatchet of the Beast | 15231 | 90s 39c | 2026-12-06 12:49 UTC | 50s 39c | 50s 41c | volatile | 12 of 12 | 4 | +0% |
 | Splitting Hatchet of the Boar | 15231 | 50s 30c | 2026-12-06 12:49 UTC | 50s 37c | 50s 35c | steady | 11 of 12 | 2 | +0% |
 | Splitting Hatchet of the Champion | 15231 | 50s 30c | 2026-12-06 12:49 UTC | 50s 39c | 50s 49c | volatile | 9 of 12 | 2 | -46% |
 | Splitting Hatchet of the Channeler | 15231 | 50s 37c | 2026-12-05 17:01 UTC | 50s 37c | 50s 29c | steady | 6 of 12 | 1 | +0% |
@@ -1108,16 +1108,16 @@
 | Splitting Hatchet of the Eagle | 15231 | 50s 39c | 2026-12-05 17:01 UTC | 50s 43c | 50s 39c | steady | 10 of 12 | 2 | +0% |
 | Splitting Hatchet of the Elder | 15231 | 50s 22c | 2026-11-28 12:53 UTC | 65s 9c | 65s 9c | moving | 4 of 12 | 1 |  |
 | Splitting Hatchet of the Falcon | 15231 | 50s 37c | 2026-12-06 12:49 UTC | 50s 37c | 50s 37c | steady | 11 of 12 | 2 | +0% |
-| Splitting Hatchet of the Gorilla | 15231 | 50s 33c | 2026-12-06 12:49 UTC | 50s 35c | 50s 33c | steady | 9 of 12 | 2 | +0% |
-| Splitting Hatchet of the Hierophant | 15231 | 60s 41c | 2026-12-06 12:49 UTC | 50s 39c | 50s 58c | volatile | 10 of 12 | 2 | -33% |
-| Splitting Hatchet of the Monkey | 15231 | 1g 0s 0c | 2026-12-05 17:01 UTC | 99s 7c | 99s 7c | volatile | 10 of 12 | 2 | +35% |
-| Splitting Hatchet of the Owl | 15231 | 95s 35c | 2026-12-06 12:49 UTC | 50s 39c | 50s 39c | moving | 10 of 12 | 2 | -41% |
+| Splitting Hatchet of the Gorilla | 15231 | 50s 33c | 2026-12-06 12:49 UTC | 50s 33c | 50s 30c | steady | 9 of 12 | 2 | +0% |
+| Splitting Hatchet of the Hierophant | 15231 | 60s 41c | 2026-12-06 12:49 UTC | 50s 30c | 50s 39c | volatile | 10 of 12 | 2 | -33% |
+| Splitting Hatchet of the Monkey | 15231 | 98s 14c | 2026-12-06 12:49 UTC | 99s 7c | 98s 14c | volatile | 11 of 12 | 2 | +32% |
+| Splitting Hatchet of the Owl | 15231 | 95s 35c | 2026-12-06 12:49 UTC | 50s 35c | 50s 37c | steady | 10 of 12 | 2 | -41% |
 | Splitting Hatchet of the Physician | 15231 | 50s 33c | 2026-12-06 12:49 UTC | 50s 49c | 50s 49c | volatile | 10 of 12 | 2 | -44% |
 | Splitting Hatchet of the Prophet | 15231 | 76s 15c | 2026-12-06 12:49 UTC | 50s 35c | 50s 55c | moving | 10 of 12 | 1 | -5% |
 | Splitting Hatchet of the Sorcerer | 15231 | 50s 35c | 2026-12-05 17:01 UTC | 50s 37c | 50s 37c | steady | 4 of 12 | 1 | +0% |
 | Splitting Hatchet of the Tiger | 15231 | 1g 29s 0c | 2026-12-06 12:49 UTC | 1g 25s 39c | 1g 16s 69c | volatile | 12 of 12 | 4 | +149% |
-| Splitting Hatchet of the Whale | 15231 | 50s 30c | 2026-12-06 12:49 UTC | 50s 30c | 50s 29c | steady | 10 of 12 | 2 | +0% |
-| Splitting Hatchet of the Wolf | 15231 | 50s 34c | 2026-12-05 17:01 UTC | 50s 39c | 80s 0c | volatile | 11 of 12 | 1 | -49% |
+| Splitting Hatchet of the Whale | 15231 | 50s 30c | 2026-12-06 12:49 UTC | 50s 29c | 50s 28c | steady | 10 of 12 | 2 | +0% |
+| Splitting Hatchet of the Wolf | 15231 | 80s 49c | 2026-12-06 12:49 UTC | 50s 39c | 80s 24c | moving | 12 of 12 | 1 | -49% |
 | Stalvan's Reaper | 934 | 2g 89s 0c | 2026-12-06 12:49 UTC | 2g 89s 0c | 2g 22s 0c | volatile | 12 of 12 | 26 | +48% |
 | Steelclaw Reaver | 7761 | 4g 0s 98c | 2026-12-06 12:49 UTC | 4g 99s 99c | 4g 60s 49c | moving | 12 of 12 | 11 | +14% |
 | Stone War Axe | 1828 | 16s 10c | 2026-12-06 12:49 UTC | 16s 10c | 16s 11c | steady | 12 of 12 | 15 | -2% |

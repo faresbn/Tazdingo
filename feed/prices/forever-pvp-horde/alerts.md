@@ -10,7 +10,7 @@ Everything below is an estimate from listings, recorded at the time shown; none 
 
 At least 20% under the usual price. Exceptional ones are at least 30% under and far outside the item's normal spread; they come first. Confidence says how much history stands behind it; low-confidence ones are left out.
 
-The strongest 30 of 5601.
+The strongest 30 of 5629.
 
 | Item | ID | Latest | Usual | Under usual | Exceptional | Confidence | Recorded at |
 |---|---|---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Rare or better items and recipes only, at least 1 silver a unit: buying these an
 
 Steady or moving items, listed most days, recorded at or under their cheaper days. The margin is an estimate after the 5% Auction House cut.
 
-The strongest 30 of 1066.
+The strongest 30 of 1041.
 
 | Item | ID | Latest | Usual | Estimated margin a unit | Steadiness | Recorded at |
 |---|---|---|---|---|---|---|
@@ -67,12 +67,10 @@ The strongest 30 of 1066.
 | Elegant Bracers of Shadow Wrath | 10213 | 50g 79s 96c | 74g 80s 49c | 20g 26s 50c | moving | 2026-12-06 12:49 UTC |
 | Masterwork Stormhammer | 12794 | 68g 99s 94c | 90g 21s 0c | 16g 70s 1c | moving | 2026-12-06 12:49 UTC |
 | Red Dragonscale Leggings | 252603 | 98g 0s 0c | 123g 98s 40c | 19g 78s 48c | moving | 2026-12-06 12:49 UTC |
-| Stormshroud Gloves | 21278 | 102g 99s 99c | 125g 38s 0c | 16g 11s 11c | moving | 2026-12-06 12:49 UTC |
 | Black Dragonscale Breastplate | 15050 | 62g 99s 94c | 81g 48s 86c | 14g 41s 47c | moving | 2026-12-06 12:49 UTC |
 | Plans: Persuader | 22390 | 27g 99s 99c | 44g 48s 95c | 14g 26s 51c | moving | 2026-12-06 12:49 UTC |
 | EZ and SAF Field Transporter: Mt. Hyjal | 260821 | 75g 99s 90c | 97g 37s 47c | 16g 50s 69c | moving | 2026-12-06 12:49 UTC |
 | Elegant Leggings of Shadow Wrath | 10217 | 108g 80s 0c | 130g 32s 71c | 15g 1s 7c | moving | 2026-12-06 12:49 UTC |
-| Adventurer's Bandana of the Tiger | 10261 | 11g 85s 94c | 28g 6s 56c | 14g 80s 29c | moving | 2026-12-06 12:49 UTC |
 | Black Dragonscale Shoulders | 15051 | 64g 95s 97c | 79g 99s 97c | 11g 4s 0c | moving | 2026-12-06 12:49 UTC |
 | Pattern: Hide of the Wild | 18518 | 170g 0s 0c | 189g 48s 99c | 10g 1s 54c | moving | 2026-12-06 12:49 UTC |
 | Dark Iron Rifle | 16004 | 21g 99s 98c | 34g 25s 76c | 10g 54s 49c | moving | 2026-12-06 12:49 UTC |
@@ -86,17 +84,19 @@ The strongest 30 of 1066.
 | Pet Bombling | 11825 | 15g 45s 23c | 25g 0s 0c | 8g 29s 77c | moving | 2026-12-06 12:49 UTC |
 | Elegant Mantle of Magic | 10210 | 5g 5s 0c | 12g 41s 0c | 6g 73s 95c | moving | 2026-12-06 12:49 UTC |
 | Plans: Stronghold Gauntlets | 12720 | 19g 50s 0c | 26g 93s 74c | 6g 9s 5c | moving | 2026-12-06 12:49 UTC |
+| Adventurer's Bandana of the Tiger | 10261 | 19g 85s 94c | 28g 6s 56c | 6g 80s 29c | moving | 2026-12-06 12:49 UTC |
 | Enchanted Battlehammer | 12776 | 21g 5s 22c | 27g 92s 0c | 5g 47s 18c | moving | 2026-12-06 12:49 UTC |
 | Stratholme Militia Shoulderguard | 18742 | 82g 56s 97c | 92g 31s 0c | 5g 12s 48c | moving | 2026-12-06 12:49 UTC |
 | Freezing Band | 942 | 19g 98s 50c | 25g 97s 50c | 4g 69s 12c | moving | 2026-12-06 12:49 UTC |
 | Pattern: Living Crown | 252891 | 10g 90s 0c | 16g 20s 45c | 4g 49s 42c | moving | 2026-12-06 12:49 UTC |
 | Bonecaster's Gloves of Frozen Wrath | 14302 | 3g 71s 0c | 8g 98s 78c | 4g 82s 84c | moving | 2026-12-06 12:49 UTC |
+| Stormshroud Gloves | 21278 | 114g 76s 94c | 125g 38s 0c | 4g 34s 16c | moving | 2026-12-06 12:49 UTC |
 
 ## Short supply
 
 At least 20% over usual with at most half the units usually listed, on the last full day.
 
-The strongest 30 of 883.
+The strongest 30 of 917.
 
 | Item | ID | Latest | Usual | Units vs usual | Recorded at |
 |---|---|---|---|---|---|
@@ -108,7 +108,7 @@ The strongest 30 of 883.
 | War Torn Bands | 15482 | 29s 99c | 1s 18c | 14% | 2026-12-06 12:49 UTC |
 | Nomad Cloak | 9754 | 7s 0c | 2s 5c | 15% | 2026-12-06 12:49 UTC |
 | Bandit Shoulders | 10405 | 33s 0c | 24s 48c | 17% | 2026-12-06 12:49 UTC |
-| Conjurer's Shoes of the Owl | 9845 | 2g 99s 0c | 48s 0c | 17% | 2026-12-06 12:49 UTC |
+| Conjurer's Shoes of the Owl | 9845 | 2g 99s 0c | 30s 0c | 17% | 2026-12-06 12:49 UTC |
 | Dwarven Hatchet of Arcane Protection | 2073 | 70s 46c | 20s 0c | 17% | 2026-12-06 12:49 UTC |
 | Feral Cord of the Monkey | 15308 | 1g 30s 0c | 1g 2s 66c | 17% | 2026-12-06 12:49 UTC |
 | Lupine Handwraps of the Bear | 15016 | 1g 19s 90c | 52s 94c | 17% | 2026-12-06 12:49 UTC |
@@ -135,7 +135,7 @@ The strongest 30 of 883.
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 7406.
+The strongest 30 of 7613.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|
@@ -160,21 +160,21 @@ The strongest 30 of 7406.
 | Kodo Horn Fragment | 4780 | 70s 0c | +6900% | 2026-12-06 12:49 UTC |
 | Training Sword of the Whale | 8178 | 2g 99s 99c | +6566% | 2026-12-06 12:49 UTC |
 | Crimson Lotus | 6986 | 33s 0c | +6500% | 2026-12-06 12:49 UTC |
+| Infiltrator Pants of the Falcon | 7414 | 20g 0s 0c | +6193% | 2026-12-06 12:49 UTC |
 | Cadet Leggings of Magic | 9763 | 5g 0s 0c | +6150% | 2026-12-06 12:49 UTC |
 | Scouting Belt of Arcane Wrath | 6581 | 5g 18s 99c | +5699% | 2026-12-06 12:49 UTC |
+| Pathfinder Gloves of the Falcon | 15343 | 10g 0s 0c | +5311% | 2026-12-06 12:49 UTC |
 | Bristlebark Gloves | 14572 | 4g 90s 99c | +5295% | 2026-12-06 12:49 UTC |
 | Ivycloth Cloak of Fire Protection | 9794 | 4g 50s 80c | +5279% | 2026-12-06 12:49 UTC |
 | Cadet Leggings of the Boar | 9763 | 4g 50s 0c | +5200% | 2026-12-06 12:49 UTC |
 | Frayed Belt | 3363 | 50s 0c | +4900% | 2026-12-06 12:49 UTC |
 | Ironhide Pauldrons of Fire Protection | 15647 | 95g 0s 0c | +4650% | 2026-12-06 12:49 UTC |
-| Sage's Cloth of the Eagle | 6609 | 10g 0s 0c | +4288% | 2026-12-06 12:49 UTC |
-| Ceremonial Cloak | 4692 | 30s 22c | +4280% | 2026-12-06 12:49 UTC |
 
 ## Falling since the last full day
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 7010.
+The strongest 30 of 7036.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|

@@ -36,9 +36,9 @@
 | Light Silithid Carapace | 20500 | 20s 0c | 2026-12-06 12:49 UTC | 20s 0c | 20s 9c | moving | 12 of 12 | 232 | -9% |
 | Long Tail Feather | 5116 | 3s 1c | 2026-12-06 12:49 UTC | 3s 2c | 3s 1c | steady | 12 of 12 | 1196 | +0% |
 | Medium Hide | 4232 | 11s 49c | 2026-12-06 12:49 UTC | 8s 54c | 8s 8c | moving | 12 of 12 | 1693 | +13% |
-| Medium Leather | 2319 | 2s 0c | 2026-12-06 12:49 UTC | 1s 99c | 1s 96c | moving | 12 of 12 | 11678 | +12% |
+| Medium Leather | 2319 | 2s 0c | 2026-12-06 12:49 UTC | 1s 98c | 1s 93c | moving | 12 of 12 | 11678 | +12% |
 | Perfect Deviate Scale | 6471 | 19s 56c | 2026-12-06 12:49 UTC | 16s 44c | 14s 89c | moving | 11 of 12 | 426 | +14% |
-| Pristine Hide | 249428 | 2s 90c | 2026-12-06 12:49 UTC | 2s 67c | 2s 63c | steady | 12 of 12 | 3731 | +4% |
+| Pristine Hide | 249428 | 3s 12c | 2026-12-06 12:49 UTC | 2s 67c | 2s 63c | steady | 12 of 12 | 3731 | +4% |
 | Pristine Leather | 249427 | 3s 12c | 2026-12-06 12:49 UTC | 2s 97c | 3s 0c | moving | 12 of 12 | 2921 | -3% |
 | Pristine Scale | 249429 | 33s 24c | 2026-12-06 12:49 UTC | 20s 75c | 21s 37c | volatile | 12 of 12 | 3004 | -1% |
 | Raptor Hide | 4461 | 2s 3c | 2026-12-06 12:49 UTC | 2s 8c | 2s 8c | steady | 12 of 12 | 2294 | +0% |

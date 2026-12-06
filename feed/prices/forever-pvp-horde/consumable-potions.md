@@ -48,7 +48,7 @@
 | Major Mender's Potion | 250949 | 2g 29s 58c | 2026-12-06 12:49 UTC | 2g 0s 0c | 1g 68s 0c | moving | 12 of 12 | 201 | +51% |
 | Major Rejuvenation Potion | 18253 | 1g 73s 99c | 2026-12-06 12:49 UTC | 1g 60s 39c | 1g 50s 0c | moving | 12 of 12 | 107 | +14% |
 | Major Spellblasting Potion | 250937 | 1g 90s 0c | 2026-12-06 12:49 UTC | 1g 80s 83c | 1g 59s 23c | moving | 12 of 12 | 1064 | +49% |
-| Mana Potion | 3827 | 2s 0c | 2026-12-06 12:49 UTC | 1s 94c | 1s 78c | moving | 12 of 12 | 1590 | +29% |
+| Mana Potion | 3827 | 2s 78c | 2026-12-06 12:49 UTC | 1s 94c | 1s 78c | moving | 12 of 12 | 1590 | +29% |
 | Mender's Potion | 250946 | 78s 85c | 2026-12-06 12:49 UTC | 27s 16c | 27s 12c | volatile | 12 of 12 | 107 | +59% |
 | Mighty Rage Potion | 13442 | 1g 77s 31c | 2026-12-06 12:49 UTC | 1g 70s 49c | 1g 35s 83c | moving | 12 of 12 | 631 | +63% |
 | Minor Discolored Healing Potion | 4596 | 3s 0c | 2026-12-06 12:49 UTC | 48c | 48c | volatile | 12 of 12 | 58 | +92% |
