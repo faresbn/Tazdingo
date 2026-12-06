@@ -4,17 +4,18 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Molten Foundry | 300 | 279952 | 1 | 1g 23s 91c | 1g 6s 19c | 17s 72c | Auctionator |
-| Smelt Heavy Thorium | 0 | 251291 | 1 | 26s 48c | 20s 96c | 5s 52c | Auctionator |
-| Smelt Truesilver | 230 | 6037 | 1 | 18s 11c | 15s 95c | 2s 16c | Auctionator |
-| Smelt Thorium | 250 | 12359 | 1 | 15s 98c | 14s 10c | 1s 88c | Auctionator |
-| Smelt Mithril | 175 | 3860 | 1 | 10s 90c | 9s 44c | 1s 46c | Auctionator |
-| Smelt Bronze | 65 | 2841 | 2 | 5s 58c | 4s 89c | 69c | Auctionator |
-| Smelt Gold | 155 | 3577 | 1 | 13s 69c | 13s 5c | 64c | Auctionator |
-| Smelt Iron | 125 | 3575 | 1 | 3s 65c | 3s 13c | 52c | Auctionator |
-| Smelt Steel | 165 | 3859 | 1 | 9s 0c | 8s 65c | 35c | Auctionator |
-| Smelt Copper | 1 | 2840 | 1 | 2s 83c | 2s 57c | 26c | Auctionator |
+| Smelt Dark Iron | 0 | 11371 | 1 | 2g 65s 68c | 2g 23s 92c | 41s 76c | Auctionator |
+| Molten Foundry | 300 | 279952 | 1 | 1g 23s 91c | 1g 7s 47c | 16s 44c | Auctionator |
+| Smelt Heavy Thorium | 0 | 251291 | 1 | 26s 48c | 21s 89c | 4s 59c | Auctionator |
+| Smelt Thorium | 250 | 12359 | 1 | 15s 98c | 14s 0c | 1s 98c | Auctionator |
+| Smelt Truesilver | 230 | 6037 | 1 | 18s 99c | 17s 9c | 1s 90c | Auctionator |
+| Smelt Mithril | 175 | 3860 | 1 | 10s 90c | 9s 14c | 1s 76c | Auctionator |
+| Smelt Bronze | 65 | 2841 | 2 | 5s 86c | 5s 2c | 84c | Auctionator |
+| Smelt Gold | 155 | 3577 | 1 | 13s 69c | 12s 99c | 70c | Auctionator |
+| Smelt Iron | 125 | 3575 | 1 | 3s 70c | 3s 19c | 51c | Auctionator |
+| Smelt Steel | 165 | 3859 | 1 | 9s 20c | 8s 70c | 50c | Auctionator |
+| Smelt Copper | 1 | 2840 | 1 | 2s 84c | 2s 55c | 29c | Auctionator |
+| Smelt Tin | 50 | 3576 | 1 | 2s 18c | 1s 97c | 21c | Auctionator |
 | Lodestone | 0 | 279960 | 1 | 3s 11c | 2s 91c | 20c | Auctionator |
-| Smelt Tin | 50 | 3576 | 1 | 2s 6c | 1s 92c | 14c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

@@ -5,7 +5,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
 | Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 10 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-05 16:35:45 UTC |
-| Windshaper Skyborne Shaman | 28 | 26.6 | Enhancement 24 | Mining 127/225, Skinning 169/225, Cooking 78/150, First Aid 133/150, Fishing 1/75 | 2026-12-05 17:03:03 UTC |
+| Windshaper Skyborne Shaman | 28 | 26.6 | Enhancement 25 | Mining 141/225, Skinning 173/225, Cooking 78/150, First Aid 139/150, Fishing 1/75 | 2026-12-05 20:27:04 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-05 16:35:00 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
@@ -78,7 +78,7 @@ Stats: Health 3198, Mana or energy 4341, Strength 52, Agility 49, Stamina 154, I
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 28, item level 26.6; recorded 2026-12-05 17:03:03 UTC on logout, build 71309.
+Horde, level 28, item level 26.6; recorded 2026-12-05 20:27:04 UTC on logout, build 71309.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -99,23 +99,23 @@ Horde, level 28, item level 26.6; recorded 2026-12-05 17:03:03 UTC on logout, bu
 | Main hand | Heavehammer | 271766 | 33 |
 | Ranged | Totem of Charged Flames | 263412 | 10 |
 
-Talents: Elemental Combat 0, Enhancement 24, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAMzDwHYGzY+AAAA`.
+Talents: Elemental Combat 0, Enhancement 25, Restoration 0. Loadout code: `CEdBzT2eoXLGqEykspPS/k8VfDAAMzwHYGzY+AAAA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Mining | Profession | 127 | 225 |
-| Skinning | Profession | 169 | 225 |
+| Mining | Profession | 141 | 225 |
+| Skinning | Profession | 173 | 225 |
 | Cooking | Profession | 78 | 150 |
-| First Aid | Profession | 133 | 150 |
+| First Aid | Profession | 139 | 150 |
 | Fishing | Profession | 1 | 75 |
-| Axes | Weapon Skills | 1 | 140 |
-| Daggers | Weapon Skills | 1 | 140 |
-| Defense | Weapon Skills | 132 | 140 |
-| Maces | Weapon Skills | 16 | 140 |
-| Staves | Weapon Skills | 1 | 140 |
-| Two-Handed Axes | Weapon Skills | 129 | 140 |
-| Two-Handed Maces | Weapon Skills | 124 | 140 |
-| Unarmed | Weapon Skills | 1 | 140 |
+| Axes | Weapon Skills | 1 | 145 |
+| Daggers | Weapon Skills | 1 | 145 |
+| Defense | Weapon Skills | 138 | 145 |
+| Maces | Weapon Skills | 16 | 145 |
+| Staves | Weapon Skills | 1 | 145 |
+| Two-Handed Axes | Weapon Skills | 129 | 145 |
+| Two-Handed Maces | Weapon Skills | 137 | 145 |
+| Unarmed | Weapon Skills | 6 | 145 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Leather | Armor Proficiencies | 1 | 1 |
 | Shield | Armor Proficiencies | 1 | 1 |
@@ -124,10 +124,10 @@ Talents: Elemental Combat 0, Enhancement 24, Restoration 0. Loadout code: `CEdBz
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Friendly | 1717/6000 |
-| Orgrimmar | Friendly | 2111/6000 |
-| Thunder Bluff | Friendly | 3808/6000 |
-| Undercity | Friendly | 2072/6000 |
+| Darkspear Trolls | Friendly | 1961/6000 |
+| Orgrimmar | Friendly | 2355/6000 |
+| Thunder Bluff | Friendly | 4783/6000 |
+| Undercity | Friendly | 2316/6000 |
 | Booty Bay | Neutral | 886/3000 |
 | Everlook | Neutral | 886/3000 |
 | Gadgetzan | Neutral | 886/3000 |
@@ -138,7 +138,7 @@ Talents: Elemental Combat 0, Enhancement 24, Restoration 0. Loadout code: `CEdBz
 | Nightclaw Druids | Neutral | 0/3000 |
 | Windshapers | Friendly | 2860/6000 |
 
-Stats: Health 1874, Mana or energy 1458, Strength 73, Agility 61, Stamina 104, Intellect 76, Spirit 70, Armour 801. PvP: Honourable kills 0, Dishonourable kills 0, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 2059, Mana or energy 1626, Strength 99, Agility 83, Stamina 115, Intellect 85, Spirit 79, Armour 845. PvP: Honourable kills 0, Dishonourable kills -72, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Troll Rogue
 
