@@ -4,15 +4,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Belt of the Archmage | 295 | 18405 | 1 | 755g 55s 55c | 668g 18s 22c | 87g 37s 33c | Auctionator |
 | Mooncloth | 230 | 14342 | 1 | 69g 88s 99c | 1g 60s 0c | 68g 28s 99c | Auctionator |
-| Gloves of Spell Mastery | 295 | 14146 | 1 | 650g 12s 0c | 582g 66s 68c | 67g 45s 32c | Auctionator |
+| Mooncloth Shoulders | 275 | 14139 | 1 | 389g 0s 0c | 351g 36s 45c | 37g 63s 55c | Auctionator |
 | Felcloth Bag | 0 | 21341 | 1 | 36g 97s 0c | 19g 17s 30c | 17g 79s 70c | Auctionator |
 | Cloak of Warding | 280 | 18413 | 1 | 66g 40s 75c | 52g 2s 64c | 14g 38s 11c | Auctionator |
-| Mooncloth Reagent Bag | 255 | 254133 | 1 | 84g 55s 97c | 75g 90s 79c | 8g 65s 18c | Auctionator |
 | Robe of Winter Night | 245 | 14136 | 1 | 49g 88s 0c | 42g 8s 28c | 7g 79s 72c | Auctionator |
 | Inferno Gloves | 280 | 18408 | 1 | 19g 97s 0c | 16g 47s 84c | 3g 49s 16c | Auctionator |
-| Runed Stygian Boots | 285 | 20537 | 1 | 24g 99s 0c | 21g 95s 20c | 3g 3s 80c | Auctionator |
 | Argent Boots | 255 | 19056 | 1 | 14g 97s 99c | 11g 97s 28c | 3g 0s 71c | Auctionator |
 | Bright Yellow Shirt | 110 | 4332 | 1 | 2g 60s 0c | 14s 76c | 2g 45s 24c | Auctionator |
 | Ghostweave Vest | 225 | 14141 | 1 | 7g 38s 97c | 6g 14s 19c | 1g 24s 78c | Auctionator |
@@ -21,7 +18,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Earthen Silk Belt | 160 | 7061 | 1 | 3g 64s 59c | 2g 79s 74c | 84s 85c | Auctionator |
 | Azure Stormsewn Cuffs | 50 | 277035 | 1 | 70s 49c | 2s 67c | 67s 82c | Auctionator |
 | Cloudy Stormsewn Cuffs | 50 | 277011 | 1 | 69s 97c | 2s 67c | 67s 30c | Auctionator |
-| Gilded Handwraps | 165 | 254021 | 1 | 7g 0s 93c | 6g 45s 88c | 55s 5c | Auctionator |
 | Loom | 300 | 279959 | 1 | 4g 33s 83c | 3g 79s 49c | 54s 34c | Auctionator |
 | Cloudy Stormsewn Vest | 60 | 277010 | 1 | 55s 0c | 4s 15c | 50s 85c | Auctionator |
 | Azure Stormsewn Leggings | 60 | 277038 | 1 | 50s 79c | 4s 15c | 46s 64c | Auctionator |
