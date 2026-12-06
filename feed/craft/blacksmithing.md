@@ -5,13 +5,10 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
 | Sageblade | 300 | 22383 | 1 | 747g 99s 95c | 648g 51s 68c | 99g 48s 27c | Auctionator |
-| Stalwart Helm | 300 | 250599 | 1 | 540g 0s 0c | 475g 99s 44c | 64g 0s 56c | Auctionator |
 | Lionheart Helm | 300 | 12640 | 1 | 566g 0s 0c | 510g 91s 36c | 55g 8s 64c | Auctionator |
-| Masterwork Stormhammer | 300 | 12794 | 1 | 89g 99s 96c | 47g 37s 40c | 42g 62s 56c | Auctionator |
 | Arcanite Rod | 250 | 16206 | 1 | 122g 69s 41c | 111g 21s 68c | 11g 47s 73c | Auctionator |
 | Darkrune Gauntlets | 300 | 20549 | 1 | 24g 98s 99c | 19g 9s 72c | 5g 89s 27c | Auctionator |
 | Blessed Plate Helm | 275 | 250593 | 1 | 18g 99s 97c | 14g 26s 0c | 4g 73s 97c | Auctionator |
-| Dark Iron Pulverizer | 240 | 11608 | 1 | 55g 44s 0c | 50g 98s 20c | 4g 45s 80c | Auctionator |
 | Blazing Rapier | 255 | 12777 | 1 | 20g 99s 99c | 16g 68s 4c | 4g 31s 95c | Auctionator |
 | Whitesoul Helm | 290 | 12633 | 1 | 13g 98s 88c | 10g 7s 22c | 3g 91s 66c | Auctionator |
 | Blessed Plate Chest | 280 | 250594 | 1 | 17g 50s 0c | 15g 21s 88c | 2g 28s 12c | Auctionator |
@@ -32,13 +29,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Truesilver Gauntlets | 220 | 7938 | 1 | 4g 30s 99c | 3g 74s 18c | 56s 81c | Auctionator |
 | Cloudy Skyforged Legguards | 60 | 276996 | 1 | 69s 69c | 23s 72c | 45s 97c | Auctionator |
 | Hard Gold Gauntlet | 175 | 250538 | 1 | 1g 90s 55c | 1g 44s 92c | 45s 63c | Auctionator |
-| Cloudy Skyforged Chainmail | 60 | 276992 | 1 | 68s 89c | 23s 72c | 45s 17c | Auctionator |
+| Brass Knuckles | 80 | 250602 | 1 | 70s 0c | 29s 50c | 40s 50c | Auctionator |
 | Ornate Mithril Gloves | 195 | 7927 | 1 | 1g 99s 97c | 1g 61s 28c | 38s 69c | Auctionator |
 | Azure Skyforged Wristguards | 50 | 277017 | 1 | 49s 94c | 14s 20c | 35s 74c | Auctionator |
 | Moonsteel Broadsword | 155 | 3853 | 1 | 2g 2s 50c | 1g 67s 50c | 35s 0c | Auctionator |
 | Solid Iron Maul | 130 | 3851 | 1 | 1g 46s 85c | 1g 11s 86c | 34s 99c | Auctionator |
 | Steel Weapon Chain | 165 | 6041 | 1 | 1g 48s 99c | 1g 14s 60c | 34s 39c | Auctionator |
-| Dawn's Edge | 250 | 12774 | 1 | 29g 98s 99c | 29g 64s 80c | 34s 19c | Auctionator |
 | Cloudy Skyforged Chain | 50 | 276995 | 1 | 49s 90c | 17s 4c | 32s 86c | Auctionator |
 | Azure Skyforged Chain | 50 | 277019 | 1 | 48s 85c | 17s 4c | 31s 81c | Auctionator |
 | Cloudy Skyforged Gauntlets | 55 | 276994 | 1 | 49s 95c | 19s 88c | 30s 7c | Auctionator |
@@ -51,7 +47,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Ornate Mithril Breastplate | 0 | 7935 | 1 | 4g 0s 0c | 3g 75s 72c | 24s 28c | Auctionator |
 | Mithril Claws | 195 | 250609 | 1 | 1g 50s 0c | 1g 26s 8c | 23s 92c | Auctionator |
 | Ornate Mithril Helm | 0 | 7937 | 1 | 2g 56s 0c | 2g 33s 87c | 22s 13c | Auctionator |
-| Orcish War Leggings | 205 | 7929 | 1 | 2g 0s 0c | 1g 80s 80c | 19s 20c | Auctionator |
 | Wicked Mithril Blade | 200 | 7943 | 1 | 2g 78s 98c | 2g 60s 95c | 18s 3c | Auctionator |
 | Iridescent Hammer | 115 | 5541 | 1 | 85s 94c | 68s 14c | 17s 80c | Auctionator |
 | Azure Skyforged Legguards | 60 | 277020 | 1 | 40s 94c | 23s 72c | 17s 22c | Auctionator |
@@ -71,7 +66,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Copper Chain Vest | 30 | 3471 | 1 | 28s 0c | 22s 99c | 5s 1c | Auctionator |
 | Dense Grinding Stone | 230 | 12644 | 1 | 21s 68c | 17s 16c | 4s 52c | Auctionator |
 | Golden Rod | 130 | 11128 | 1 | 24s 14c | 19s 79c | 4s 35c | Auctionator |
-| Blue Glittering Axe | 195 | 7942 | 1 | 2g 70s 0c | 2g 65s 79c | 4s 21c | Auctionator |
 | Big Bronze Knife | 100 | 3848 | 1 | 28s 97c | 25s 15c | 3s 82c | Auctionator |
 | Thick War Axe | 70 | 3489 | 1 | 46s 89c | 43s 54c | 3s 35c | Auctionator |
 | Mithril Claymore | 195 | 250610 | 1 | 3g 0s 0c | 2g 97s 32c | 2s 68c | Auctionator |

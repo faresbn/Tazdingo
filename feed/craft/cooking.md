@@ -20,7 +20,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Tasty Lion Steak | 150 | 3728 | 1 | 5s 97c | 4s 54c | 1s 43c | Auctionator |
 | Prehistoric Pulled Raptor | 275 | 250075 | 1 | 17s 39c | 16s 9c | 1s 30c | Auctionator |
 | Flank au Poivre | 275 | 250069 | 1 | 14s 64c | 13s 50c | 1s 14c | Auctionator |
-| Clam Linguine | 275 | 250081 | 1 | 9s 65c | 8s 59c | 1s 6c | Auctionator |
 | Bat Hachee | 275 | 250067 | 1 | 7s 70c | 6s 71c | 99c | Auctionator |
 | Iron Oven | 300 | 279982 | 1 | 28s 51c | 27s 65c | 86c | Auctionator |
 | Crispy Bat Wing | 1 | 12224 | 1 | 2s 8c | 1s 27c | 81c | Auctionator |

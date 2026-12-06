@@ -2,7 +2,7 @@
  "source": {
   "credit": "Data from ForeverDB.net (https://foreverdb.net)",
   "file": "Data/SearchNames.lua",
-  "data_version": "2026-12-06.40fda151",
+  "data_version": "2026-12-06.df6a4b41",
   "client_build": "1.60.1.71309",
   "sha256": "412a76a00d1ee572e25bc9f552da21d16f4349d5d617bca00bf2b1855f4b6a6b",
   "fetched_on": "2026-12-06"
@@ -769,6 +769,7 @@
   "2516": "Light Shot",
   "2519": "Heavy Shot",
   "2520": "Broadsword",
+  "2522": "Crescent Axe",
   "2523": "Bullova",
   "2526": "Main Gauche",
   "2527": "Battle Staff",
@@ -5193,6 +5194,7 @@
   "14809": "Warstrike Sabatons",
   "14810": "Warstrike Armsplints",
   "14811": "Warstrike Chestguard",
+  "14812": "Warstrike Buckler",
   "14813": "Warstrike Cape",
   "14814": "Warstrike Helmet",
   "14815": "Warstrike Gauntlets",
@@ -8185,6 +8187,7 @@
   "281600": "Wail of Death",
   "281661": "Well-Worn Pitchfork",
   "281666": "Robes of the Blind Cultist",
+  "281676": "Rog'mar Trainee Shoulderpads",
   "281750": "Murloc Oracle's Dagger",
   "281891": "Fishscale Hauberk",
   "281896": "Surveyor's Gloves",

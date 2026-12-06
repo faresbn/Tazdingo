@@ -4,11 +4,13 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Pet Bombling | 205 | 11825 | 1 | 25g 0s 0c | 2g 9s 44c | 22g 90s 56c | Auctionator |
 | SAF-T Disposable Parachute | 250 | 260810 | 1 | 7g 48s 0c | 1g 43s 90c | 6g 4s 10c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 41g 49s 59c | 37g 78s 99c | 3g 70s 60c | Auctionator |
 | Spellpower Goggles Xtreme Plus | 270 | 15999 | 1 | 7g 36s 0c | 3g 85s 6c | 3g 50s 94c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 15g 55s 97c | 12g 64s 60c | 2g 91s 37c | Auctionator |
 | Dimensional Ripper - Everlook | 0 | 18984 | 1 | 11g 0s 70c | 8g 49s 16c | 2g 51s 54c | Auctionator |
+| Dark Iron Rifle | 275 | 16004 | 1 | 34g 25s 76c | 31g 92s 32c | 2g 33s 44c | Auctionator |
 | EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 15g 90s 76c | 13g 66s 84c | 2g 23s 92c | Auctionator |
 | Compact Critter Carrier | 225 | 260807 | 1 | 8g 1s 1c | 6g 3s 87c | 1g 97s 14c | Auctionator |
 | Alarm-O-Bot | 265 | 18645 | 1 | 5g 0s 0c | 3g 41s 17c | 1g 58s 83c | Auctionator |
