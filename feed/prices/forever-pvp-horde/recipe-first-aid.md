@@ -10,7 +10,7 @@
 | Blueprint: Toxin Study | 273105 | 8g 99s 91c | 2026-12-07 13:15 UTC | 3g 0s 0c | 3g 15s 77c | moving | 12 of 12 | 25 | -12% |
 | Expert First Aid - Under Wraps | 16084 | 99s 98c | 2026-12-07 13:15 UTC | 99s 90c | 98s 49c | steady | 12 of 12 | 174 | +5% |
 | Manual: Clever Poultice | 255724 | 4g 26s 77c | 2026-12-07 13:15 UTC | 2g 15s 0c | 2g 71s 0c | moving | 12 of 12 | 16 | -28% |
-| Manual: Greater Healing Potion | 255723 | 3s 99c | 2026-12-07 13:15 UTC | 3s 99c | 3s 99c | steady | 12 of 12 | 132 | +0% |
+| Manual: Greater Healing Potion | 255723 | 3s 99c | 2026-12-07 13:15 UTC | 3s 98c | 3s 99c | steady | 12 of 12 | 132 | +0% |
 | Manual: Heavy Silk Bandage | 16112 | 28s 77c | 2026-12-07 13:15 UTC | 28s 93c | 28s 38c | steady | 12 of 12 | 226 | +5% |
 | Manual: Leather Tourniquet | 255726 | 1g 22s 0c | 2026-12-07 13:15 UTC | 1g 22s 0c | 1g 48s 49c | volatile | 12 of 12 | 24 | -31% |
 | Manual: Mageweave Bandage | 16113 | 56s 97c | 2026-12-07 13:15 UTC | 51s 50c | 51s 72c | steady | 12 of 12 | 162 | -3% |

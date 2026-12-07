@@ -20,7 +20,7 @@
 | Greater Fire Protection Potion | 13457 | 1g 54s 71c | 2026-12-07 13:15 UTC | 1g 55s 77c | 1g 45s 97c | moving | 12 of 12 | 1470 | +35% |
 | Greater Frenzy Potion | 250941 | 1g 15s 98c | 2026-12-07 13:15 UTC | 80s 0c | 71s 23c | volatile | 12 of 12 | 126 | +31% |
 | Greater Frost Protection Potion | 13456 | 75s 19c | 2026-12-07 13:15 UTC | 76s 88c | 73s 83c | moving | 12 of 12 | 516 | +80% |
-| Greater Healing Potion | 1710 | 2s 54c | 2026-12-07 13:15 UTC | 2s 89c | 2s 97c | moving | 12 of 12 | 1264 | -13% |
+| Greater Healing Potion | 1710 | 2s 62c | 2026-12-07 13:15 UTC | 2s 89c | 2s 97c | moving | 12 of 12 | 1264 | -13% |
 | Greater Mana Potion | 6149 | 4s 13c | 2026-12-07 13:15 UTC | 5s 1c | 4s 93c | moving | 12 of 12 | 2450 | +16% |
 | Greater Mender's Potion | 250947 | 1s 16c | 2026-12-07 13:15 UTC | 1s 13c | 71c | volatile | 12 of 12 | 3068 | +77% |
 | Greater Nature Protection Potion | 13458 | 1g 39s 69c | 2026-12-07 13:15 UTC | 1g 39s 69c | 1g 12s 91c | moving | 12 of 12 | 936 | +55% |

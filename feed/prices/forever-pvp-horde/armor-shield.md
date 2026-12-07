@@ -72,10 +72,10 @@
 | Archer's Buckler of the Gorilla | 9858 | 49s 0c | 2026-11-28 12:53 UTC | 50s 0c | 49s 50c | moving | 8 of 12 | 1 | -12% |
 | Archer's Buckler of the Hierophant | 9858 | 48s 84c | 2026-12-07 13:15 UTC | 55s 0c | 51s 92c | steady | 6 of 12 | 1 |  |
 | Archer's Buckler of the Monkey | 9858 | 50s 0c | 2026-12-05 17:01 UTC | 58s 50c | 50s 0c | volatile | 7 of 12 | 1 | -82% |
-| Archer's Buckler of the Owl | 9858 | 70s 82c | 2026-12-07 13:15 UTC | 59s 83c | 59s 83c | moving | 6 of 12 | 1 | +0% |
-| Archer's Buckler of the Physician | 9858 | 48s 74c | 2026-12-05 17:01 UTC | 48s 80c | 48s 89c | steady | 9 of 12 | 2 | +0% |
+| Archer's Buckler of the Owl | 9858 | 70s 83c | 2026-12-07 13:15 UTC | 59s 83c | 59s 83c | moving | 6 of 12 | 1 | +0% |
+| Archer's Buckler of the Physician | 9858 | 48s 83c | 2026-12-07 13:15 UTC | 48s 81c | 48s 86c | steady | 10 of 12 | 2 | -2% |
 | Archer's Buckler of the Prophet | 9858 | 48s 84c | 2026-12-07 13:15 UTC | 87s 0c | 87s 0c | volatile | 8 of 12 | 2 | -35% |
-| Archer's Buckler of the Sorcerer | 9858 | 1g 26s 32c | 2026-12-06 12:49 UTC | 1g 26s 32c | 1g 26s 32c | moving | 5 of 12 | 1 | +28% |
+| Archer's Buckler of the Sorcerer | 9858 | 1g 38s 82c | 2026-12-07 13:15 UTC | 1g 32s 57c | 1g 32s 57c | moving | 6 of 12 | 1 | +34% |
 | Archer's Buckler of the Tiger | 9858 | 80s 74c | 2026-12-06 12:49 UTC | 48s 82c | 48s 84c | steady | 9 of 12 | 1 | +0% |
 | Archer's Buckler of the Whale | 9858 | 48s 84c | 2026-12-07 13:15 UTC | 48s 82c | 48s 83c | steady | 10 of 12 | 2 | -2% |
 | Archer's Buckler of the Wolf | 9858 | 49s 54c | 2026-12-06 12:49 UTC | 48s 82c | 48s 82c | steady | 9 of 12 | 1 | +0% |
@@ -966,7 +966,7 @@
 | Fortified Shield of the Whale | 9816 | 22s 5c | 2026-12-06 | 30s 35c | 30s 35c | moving | 6 of 12 | 1 | +1% |
 | Fortified Shield of the Wolf | 9816 | 40s 0c | 2026-12-06 12:49 UTC | 40s 0c | 40s 0c | moving | 5 of 12 | 1 | +0% |
 | Garrett Family Crest | 13083 | 9g 99s 99c | 2026-12-07 13:15 UTC | 10g 0s 0c | 9g 99s 99c | moving | 11 of 12 | 12 | +33% |
-| Ghostwalker Buckler | 15145 | 49s 50c | 2026-12-07 13:15 UTC | 49s 55c | 49s 55c | steady | 12 of 12 | 13 | -1% |
+| Ghostwalker Buckler | 15145 | 1g 80s 49c | 2026-12-07 13:15 UTC | 49s 55c | 49s 55c | steady | 12 of 12 | 13 | -1% |
 | Ghostwalker Buckler of Agility | 15145 | 60s 0c | 2026-11-28 10:37 UTC | 49s 99c | 49s 99c | steady | 3 of 12 | 1 |  |
 | Ghostwalker Buckler of Arcane Protection | 15145 | 75s 0c | 2026-12-04 | 75s 0c |  | too new | 1 of 12 | 1 |  |
 | Ghostwalker Buckler of Defense | 15145 | 49s 50c | 2026-11-24 16:00 UTC | 70s 0c | 70s 0c | moving | 3 of 12 | 1 | +34% |
@@ -996,7 +996,7 @@
 | Ghostwalker Buckler of the Hierophant | 15145 | 49s 50c | 2026-12-07 13:15 UTC | 49s 52c | 49s 80c | steady | 8 of 12 | 1 | -10% |
 | Ghostwalker Buckler of the Monkey | 15145 | 60s 0c | 2026-12-05 17:01 UTC | 60s 0c |  | too new | 1 of 12 | 1 |  |
 | Ghostwalker Buckler of the Owl | 15145 | 1g 80s 49c | 2026-12-07 13:15 UTC | 1g 24s 90c | 1g 49s 80c | volatile | 5 of 12 | 1 |  |
-| Ghostwalker Buckler of the Physician | 15145 | 1g 99s 90c | 2026-12-04 | 1g 24s 84c |  | volatile | 2 of 12 | 1 |  |
+| Ghostwalker Buckler of the Physician | 15145 | 1g 80s 49c | 2026-12-07 13:15 UTC | 1g 80s 49c | 1g 80s 49c | volatile | 3 of 12 | 1 |  |
 | Ghostwalker Buckler of the Prophet | 15145 | 60s 0c | 2026-12-05 17:01 UTC | 67s 50c | 72s 50c | volatile | 6 of 12 | 2 | -56% |
 | Ghostwalker Buckler of the Sorcerer | 15145 | 99s 0c | 2026-11-23 15:16 UTC | 1g 0s 99c | 1g 0s 99c | volatile | 5 of 12 | 1 | +31% |
 | Ghostwalker Buckler of the Tiger | 15145 | 70s 0c | 2026-11-28 10:37 UTC | 49s 64c | 59s 89c | moving | 4 of 12 | 1 | -50% |
@@ -2662,9 +2662,9 @@
 | Thick Scale Shield of the Eagle | 15552 | 59s 0c | 2026-12-06 | 52s 40c | 52s 40c | steady | 5 of 12 | 1 |  |
 | Thick Scale Shield of the Elder | 15552 | 78s 0c | 2026-12-06 12:49 UTC | 66s 50c | 78s 0c | moving | 3 of 12 | 1 |  |
 | Thick Scale Shield of the Falcon | 15552 | 63s 49c | 2026-11-28 10:37 UTC | 59s 0c | 59s 0c | steady | 3 of 12 | 1 |  |
-| Thick Scale Shield of the Gorilla | 15552 | 52s 50c | 2026-11-29 | 58s 0c |  | steady | 2 of 12 | 2 |  |
+| Thick Scale Shield of the Gorilla | 15552 | 59s 0c | 2026-12-07 13:15 UTC | 59s 0c | 59s 0c | steady | 3 of 12 | 2 |  |
 | Thick Scale Shield of the Hierophant | 15552 | 1g 18s 0c | 2026-12-07 13:15 UTC | 1g 49s 49c | 1g 80s 0c | volatile | 11 of 12 | 2 | -40% |
-| Thick Scale Shield of the Monkey | 15552 | 59s 0c | 2026-11-28 12:53 UTC | 59s 0c |  | too new | 2 of 12 | 2 |  |
+| Thick Scale Shield of the Monkey | 15552 | 2g 0s 0c | 2026-12-07 13:15 UTC | 1g 29s 50c | 59s 0c | volatile | 3 of 12 | 1 |  |
 | Thick Scale Shield of the Owl | 15552 | 59s 0c | 2026-12-07 13:15 UTC | 62s 24c | 65s 49c | moving | 3 of 12 | 1 |  |
 | Thick Scale Shield of the Physician | 15552 | 1g 20s 50c | 2026-12-05 17:01 UTC | 52s 50c | 52s 50c | volatile | 6 of 12 | 2 |  |
 | Thick Scale Shield of the Prophet | 15552 | 65s 50c | 2026-12-06 12:49 UTC | 1g 10s 39c | 1g 10s 39c | volatile | 6 of 12 | 1 |  |
