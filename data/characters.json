@@ -12,7 +12,7 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-12-05T16:35:45Z",
+   "recorded_at": "2026-12-06T17:03:51Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -291,7 +291,7 @@
     {
      "name": "Durotar Supply and Logistics",
      "standing": "Neutral",
-     "progress": 2250,
+     "progress": 2325,
      "needed": 3000
     },
     {
@@ -314,18 +314,18 @@
     }
    ],
    "stats": {
-    "Health": 3198,
-    "Mana or energy": 4341,
-    "Strength": 52,
-    "Agility": 49,
-    "Stamina": 154,
-    "Intellect": 197,
-    "Spirit": 128,
-    "Armour": 858
+    "Health": 3003,
+    "Mana or energy": 4152,
+    "Strength": 41,
+    "Agility": 38,
+    "Stamina": 141,
+    "Intellect": 186,
+    "Spirit": 117,
+    "Armour": 1079
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -80,
+    "Dishonourable kills": -46,
     "Honour points": 115,
     "Renown": 0
    },
@@ -340,9 +340,9 @@
    "class": "Shaman",
    "race": "Windshaper Skyborne",
    "faction": "Horde",
-   "level": 28,
-   "item_level": 26.6,
-   "recorded_at": "2026-12-05T20:27:04Z",
+   "level": 30,
+   "item_level": 32.4,
+   "recorded_at": "2026-12-06T20:59:41Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -353,10 +353,16 @@
      "item_level": 31
     },
     {
+     "slot": "Neck",
+     "item": 13084,
+     "name": "Kaleidoscope Chain",
+     "item_level": 35
+    },
+    {
      "slot": "Shoulder",
-     "item": 270023,
-     "name": "Tanned Shoulderpads",
-     "item_level": 27
+     "item": 4197,
+     "name": "Berylline Pads",
+     "item_level": 36
     },
     {
      "slot": "Shirt",
@@ -366,51 +372,51 @@
     },
     {
      "slot": "Chest",
-     "item": 270043,
-     "name": "Dreamer's Chestguard",
-     "item_level": 32
-    },
-    {
-     "slot": "Waist",
-     "item": 10403,
-     "name": "Blackened Defias Belt",
-     "item_level": 22
-    },
-    {
-     "slot": "Legs",
-     "item": 273022,
-     "name": "Supple Bellyskin Leggings",
+     "item": 273026,
+     "name": "Garb of Florid Feathers",
      "item_level": 31
     },
     {
+     "slot": "Waist",
+     "item": 9855,
+     "name": "Archer's Belt of the Falcon",
+     "item_level": 35
+    },
+    {
+     "slot": "Legs",
+     "item": 6690,
+     "name": "Ferine Leggings",
+     "item_level": 34
+    },
+    {
      "slot": "Feet",
-     "item": 10411,
-     "name": "Footpads of the Fang",
-     "item_level": 22
+     "item": 15350,
+     "name": "Headhunter's Slippers of the Tiger",
+     "item_level": 34
     },
     {
      "slot": "Wrist",
-     "item": 270032,
-     "name": "Cultist's Armguards",
-     "item_level": 29
+     "item": 18948,
+     "name": "Barbaric Bracers",
+     "item_level": 32
     },
     {
      "slot": "Hands",
-     "item": 10413,
-     "name": "Gloves of the Fang",
-     "item_level": 19
+     "item": 9861,
+     "name": "Archer's Gloves of the Tiger",
+     "item_level": 35
+    },
+    {
+     "slot": "Finger",
+     "item": 6749,
+     "name": "Tiger Band",
+     "item_level": 32
     },
     {
      "slot": "Finger",
      "item": 17694,
      "name": "Band of the Fist",
      "item_level": 28
-    },
-    {
-     "slot": "Finger",
-     "item": 6414,
-     "name": "Seal of Sylvanas",
-     "item_level": 29
     },
     {
      "slot": "Trinket",
@@ -446,20 +452,20 @@
    "talents": {
     "points": {
      "Elemental Combat": 0,
-     "Enhancement": 25,
+     "Enhancement": 27,
      "Restoration": 0
     },
-    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAMzwHYGzY+AAAA"
+    "loadout": "CEdBzT2eoXLGqEykspPS/k8VfDAAegZmxHYGzY+AAAA"
    },
    "professions": [
     {
      "name": "Mining",
-     "skill": 141,
+     "skill": 151,
      "max": 225
     },
     {
      "name": "Skinning",
-     "skill": 173,
+     "skill": 190,
      "max": 225
     },
     {
@@ -483,49 +489,49 @@
      "name": "Axes",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 145
+     "max": 155
     },
     {
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 145
+     "max": 155
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 138,
-     "max": 145
+     "skill": 145,
+     "max": 155
     },
     {
      "name": "Maces",
      "category": "Weapon Skills",
      "skill": 16,
-     "max": 145
+     "max": 155
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 145
+     "max": 155
     },
     {
      "name": "Two-Handed Axes",
      "category": "Weapon Skills",
      "skill": 129,
-     "max": 145
+     "max": 155
     },
     {
      "name": "Two-Handed Maces",
      "category": "Weapon Skills",
-     "skill": 137,
-     "max": 145
+     "skill": 150,
+     "max": 155
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 6,
-     "max": 145
+     "max": 155
     },
     {
      "name": "Cloth",
@@ -562,55 +568,55 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Friendly",
-     "progress": 1961,
+     "progress": 2336,
      "needed": 6000
     },
     {
      "name": "Orgrimmar",
      "standing": "Friendly",
-     "progress": 2355,
+     "progress": 2767,
      "needed": 6000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Friendly",
-     "progress": 4783,
+     "progress": 5733,
      "needed": 6000
     },
     {
      "name": "Undercity",
      "standing": "Friendly",
-     "progress": 2316,
+     "progress": 2728,
      "needed": 6000
     },
     {
      "name": "Booty Bay",
      "standing": "Neutral",
-     "progress": 886,
+     "progress": 1036,
      "needed": 3000
     },
     {
      "name": "Everlook",
      "standing": "Neutral",
-     "progress": 886,
+     "progress": 1036,
      "needed": 3000
     },
     {
      "name": "Gadgetzan",
      "standing": "Neutral",
-     "progress": 886,
+     "progress": 1036,
      "needed": 3000
     },
     {
      "name": "Powderfuse",
      "standing": "Neutral",
-     "progress": 886,
+     "progress": 1036,
      "needed": 3000
     },
     {
      "name": "Ratchet",
      "standing": "Neutral",
-     "progress": 1273,
+     "progress": 1573,
      "needed": 3000
     },
     {
@@ -639,18 +645,18 @@
     }
    ],
    "stats": {
-    "Health": 2059,
-    "Mana or energy": 1626,
-    "Strength": 99,
-    "Agility": 83,
-    "Stamina": 115,
-    "Intellect": 85,
-    "Spirit": 79,
-    "Armour": 845
+    "Health": 1702,
+    "Mana or energy": 2024,
+    "Strength": 91,
+    "Agility": 99,
+    "Stamina": 89,
+    "Intellect": 107,
+    "Spirit": 72,
+    "Armour": 865
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -72,
+    "Dishonourable kills": -9,
     "Honour points": 0,
     "Renown": 0
    },
@@ -667,7 +673,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-05T16:35:00Z",
+   "recorded_at": "2026-12-06T17:04:39Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -892,7 +898,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -32,
+    "Dishonourable kills": -24,
     "Honour points": 0,
     "Renown": 0
    },
