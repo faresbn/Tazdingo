@@ -4,7 +4,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Fishing Hut | 300 | 279966 | 1 | 85s 50c | 64s 39c | 21s 11c | Auctionator |
-| Fish Bowl | 0 | 279967 | 1 | 1s 60c | 1s 7c | 53c | Auctionator |
+| Fishing Hut | 300 | 279966 | 1 | 85s 0c | 64s 35c | 20s 65c | Auctionator |
+| Fish Bowl | 0 | 279967 | 1 | 1s 60c | 1s 5c | 55c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
