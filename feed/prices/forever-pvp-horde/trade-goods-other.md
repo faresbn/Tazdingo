@@ -55,7 +55,7 @@
 | Magenta Dye | 249430 | 67s 75c | 2026-12-07 13:15 UTC | 43s 55c | 37s 40c | moving | 12 of 12 | 1378 | +30% |
 | Malachite | 774 | 28c | 2026-12-07 13:15 UTC | 17c | 16c | moving | 12 of 12 | 7418 | +6% |
 | Mild Spices | 2678 | 5c | 2026-12-07 13:15 UTC | 6c | 6c | volatile | 12 of 12 | 8154 | +0% |
-| Moss Agate | 1206 | 8s 90c | 2026-12-07 13:15 UTC | 8s 90c | 8s 90c | moving | 12 of 12 | 1362 | +0% |
+| Moss Agate | 1206 | 8s 90c | 2026-12-07 13:15 UTC | 8s 65c | 8s 77c | moving | 12 of 12 | 1362 | -3% |
 | Naga Scale | 7072 | 1s 50c | 2026-12-07 13:15 UTC | 1s 49c | 1s 49c | steady | 12 of 12 | 1354 | +0% |
 | Oily Blackmouth | 6358 | 4s 60c | 2026-12-07 13:15 UTC | 4s 60c | 3s 61c | volatile | 12 of 12 | 6456 | +104% |
 | Orange Dye | 6261 | 23s 99c | 2026-12-07 13:15 UTC | 10s 49c | 10s 68c | moving | 12 of 12 | 285 | -8% |

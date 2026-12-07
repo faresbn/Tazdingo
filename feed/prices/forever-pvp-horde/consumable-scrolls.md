@@ -68,7 +68,7 @@
 | Scroll: THAW WORDS | 213547 | 10s 80c | 2026-12-07 13:15 UTC | 5s 0c | 4s 50c | volatile | 12 of 12 | 324 | +26% |
 | Scroll: TOPAZ YORAK | 213544 | 9s 99c | 2026-12-07 13:15 UTC | 4s 62c | 4s 81c | volatile | 12 of 12 | 390 | +4% |
 | Scroll: UPDOG | 213543 | 12s 62c | 2026-12-07 13:15 UTC | 4s 50c | 4s 75c | moving | 12 of 12 | 354 | -14% |
-| Scroll: VOCE WELL | 211853 | 4s 24c | 2026-12-07 13:15 UTC | 5s 44c | 5s 59c | volatile | 12 of 12 | 222 | +2% |
+| Scroll: VOCE WELL | 211853 | 4s 49c | 2026-12-07 13:15 UTC | 5s 44c | 5s 59c | volatile | 12 of 12 | 222 | +2% |
 | Scroll: WUBBA WUBBA | 211784 | 4s 48c | 2026-12-07 13:15 UTC | 5s 94c | 5s 64c | moving | 12 of 12 | 230 | +21% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

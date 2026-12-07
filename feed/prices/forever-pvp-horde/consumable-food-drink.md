@@ -193,7 +193,7 @@
 | Strider Stew | 5477 | 95c | 2026-12-07 13:15 UTC | 58c | 46c | volatile | 12 of 12 | 2608 | +53% |
 | Succulent Pork Ribs | 2685 | 6s 0c | 2026-12-07 13:15 UTC | 6s 99c | 7s 9c | moving | 12 of 12 | 352 | -18% |
 | Sunny Tea | 249869 | 39s 71c | 2026-12-06 12:49 UTC | 34s 99c | 34s 90c | moving | 11 of 12 | 608 | +15% |
-| Sweet Nectar | 1708 | 1s 21c | 2026-12-07 13:15 UTC | 1s 17c | 1s 17c | moving | 11 of 12 | 474 | -5% |
+| Sweet Nectar | 1708 | 1s 21c | 2026-12-07 13:15 UTC | 1s 12c | 1s 15c | moving | 11 of 12 | 474 | -9% |
 | Sweetpaw Jam | 267341 | 14s 55c | 2026-12-07 13:15 UTC | 9s 93c | 9s 92c | moving | 12 of 12 | 319 | +11% |
 | Swiftstrike Steak | 250072 | 34s 90c | 2026-12-07 13:15 UTC | 24s 43c | 21s 78c | moving | 12 of 12 | 3180 | +23% |
 | Tasty Lion Steak | 3728 | 6s 49c | 2026-12-07 13:15 UTC | 5s 97c | 5s 97c | moving | 12 of 12 | 1122 | -10% |
@@ -206,7 +206,7 @@
 | Tough Hunk of Bread | 4540 | 2c | 2026-12-07 13:15 UTC | 1c | 1c | volatile | 12 of 12 | 276 | -80% |
 | Tough Jerky | 117 | 2c | 2026-12-07 13:15 UTC | 2c | 2c | volatile | 12 of 12 | 328 | -33% |
 | Triage Tea | 249868 | 17s 13c | 2026-12-07 13:15 UTC | 16s 91c | 16s 70c | volatile | 12 of 12 | 770 | +14% |
-| Twice-Spiced Raptor Slice | 250077 | 1s 58c | 2026-12-07 13:15 UTC | 1s 60c | 1s 59c | moving | 12 of 12 | 661 | +10% |
+| Twice-Spiced Raptor Slice | 250077 | 5s 59c | 2026-12-07 13:15 UTC | 1s 60c | 1s 59c | moving | 12 of 12 | 661 | +10% |
 | Undermine Clam Chowder | 16766 | 1s 17c | 2026-12-07 13:15 UTC | 1s 25c | 1s 29c | moving | 12 of 12 | 3119 | -6% |
 | Venomous Smoothie | 249871 | 2s 72c | 2026-12-07 13:15 UTC | 4s 80c | 4s 8c | moving | 12 of 12 | 1344 | +22% |
 | Westfall Stew | 733 | 8s 87c | 2026-12-07 13:15 UTC | 7s 99c | 7s 99c | volatile | 12 of 12 | 131 | -32% |

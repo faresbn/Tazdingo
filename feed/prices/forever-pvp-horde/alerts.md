@@ -10,7 +10,7 @@ Everything below is an estimate from listings, recorded at the time shown; none 
 
 At least 20% under the usual price. Exceptional ones are at least 30% under and far outside the item's normal spread; they come first. Confidence says how much history stands behind it; low-confidence ones are left out.
 
-The strongest 30 of 4547.
+The strongest 30 of 4537.
 
 | Item | ID | Latest | Usual | Under usual | Exceptional | Confidence | Recorded at |
 |---|---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@ None at the latest scan.
 
 Steady or moving items, listed most days, recorded at or under their cheaper days. The margin is an estimate after the 5% Auction House cut.
 
-The strongest 30 of 961.
+The strongest 30 of 944.
 
 | Item | ID | Latest | Usual | Estimated margin a unit | Steadiness | Recorded at |
 |---|---|---|---|---|---|---|
@@ -94,7 +94,7 @@ The strongest 30 of 961.
 
 At least 20% over usual with at most half the units usually listed, on the last full day.
 
-The strongest 30 of 835.
+The strongest 30 of 837.
 
 | Item | ID | Latest | Usual | Units vs usual | Recorded at |
 |---|---|---|---|---|---|
@@ -133,7 +133,7 @@ The strongest 30 of 835.
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 8909.
+The strongest 30 of 8941.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|
@@ -172,7 +172,7 @@ The strongest 30 of 8909.
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 4341.
+The strongest 30 of 4339.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|

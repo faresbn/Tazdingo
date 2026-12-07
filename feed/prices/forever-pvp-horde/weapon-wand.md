@@ -169,9 +169,9 @@
 | Satyr's Touch | 287036 | 3g 60s 50c | 2026-12-07 13:15 UTC | 3g 70s 0c | 3g 82s 19c | steady | 12 of 12 | 34 | -7% |
 | Scorching Wand | 5213 | 52s 17c | 2026-12-07 13:15 UTC | 52s 17c | 52s 15c | steady | 12 of 12 | 62 | +0% |
 | Shadow Wand | 5071 | 4s 50c | 2026-12-07 13:15 UTC | 4s 50c | 4s 50c | steady | 12 of 12 | 46 | +0% |
-| Skycaller | 12984 | 4g 89s 0c | 2026-12-07 13:15 UTC | 3g 98s 99c | 3g 93s 98c | moving | 12 of 12 | 16 | -2% |
+| Skycaller | 12984 | 9g 99s 99c | 2026-12-07 13:15 UTC | 3g 98s 99c | 3g 93s 98c | moving | 12 of 12 | 16 | -2% |
 | Smoldering Wand | 5208 | 49s 80c | 2026-12-07 13:15 UTC | 60s 0c | 95s 50c | moving | 12 of 12 | 6 | -41% |
-| Starfaller | 13063 | 4g 50s 1c | 2026-12-07 13:15 UTC | 1g 89s 98c | 1g 84s 0c | moving | 12 of 12 | 22 | +17% |
+| Starfaller | 13063 | 4g 50s 1c | 2026-12-07 13:15 UTC | 1g 89s 98c | 1g 84s 0c | moving | 12 of 12 | 24 | +17% |
 | Stonegaze Wand | 282020 | 3g 40s 0c | 2026-12-07 13:15 UTC | 3g 25s 0c | 3g 25s 0c | moving | 11 of 12 | 3 | -14% |
 | Summoner's Wand | 5245 | 55s 0c | 2026-12-07 13:15 UTC | 53s 0c | 52s 67c | steady | 12 of 12 | 16 | +2% |
 | Thunderwood | 13062 | 10g 45s 0c | 2026-12-07 13:15 UTC | 8g 64s 88c | 8g 22s 54c | moving | 10 of 12 | 11 | +29% |

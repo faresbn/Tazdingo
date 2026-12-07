@@ -156,7 +156,7 @@
 | Amethyst Band of the Wolf | 11971 | 1g 5s 0c | 2026-12-07 13:15 UTC | 1g 25s 78c | 1g 10s 0c | volatile | 12 of 12 | 4 | +78% |
 | Ancestral Orb | 15944 | 11s 12c | 2026-12-07 13:15 UTC | 9s 0c | 8s 68c | moving | 12 of 12 | 20 | +14% |
 | Ankh of Life | 1713 | 20g 90s 88c | 2026-12-07 13:15 UTC | 23g 80s 69c | 23g 40s 83c | moving | 12 of 12 | 12 | +13% |
-| Antipodean Rod | 2879 | 53s 44c | 2026-12-07 13:15 UTC | 46s 1c | 61s 47c | volatile | 12 of 12 | 18 | -40% |
+| Antipodean Rod | 2879 | 6g 67s 66c | 2026-12-07 13:15 UTC | 46s 1c | 61s 47c | volatile | 12 of 12 | 19 | -40% |
 | Apprentice's Shirt | 6096 | 9s 88c | 2026-12-07 13:15 UTC | 5s 81c | 6s 40c | volatile | 12 of 12 | 6 | -65% |
 | Aquamarine Ring | 11974 | 99s 89c | 2026-12-07 13:15 UTC | 95s 51c | 90s 11c | steady | 12 of 12 | 80 | +7% |
 | Aquamarine Ring of Agility | 11974 | 3g 99s 55c | 2026-12-07 13:15 UTC | 3g 48s 0c | 3g 10s 0c | volatile | 11 of 12 | 4 | +25% |
@@ -341,7 +341,7 @@
 | Aurora Sphere | 7610 | 58s 30c | 2026-12-07 13:15 UTC | 58s 13c | 58s 16c | steady | 12 of 12 | 22 | +0% |
 | Azora's Will | 4999 | 44s 0c | 2026-12-07 13:15 UTC | 35s 3c | 33s 51c | volatile | 12 of 12 | 25 | +27% |
 | Bael'dun Tankard | 286541 | 16s 50c | 2026-12-07 13:15 UTC | 16s 90c | 17s 4c | moving | 12 of 12 | 7 | -1% |
-| Band of Purification | 12996 | 3g 49s 0c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 16s 98c | moving | 12 of 12 | 14 | -16% |
+| Band of Purification | 12996 | 3g 49s 0c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 8s 49c | steady | 12 of 12 | 20 | -16% |
 | Band of the Hierophant | 13096 | 6g 11s 0c | 2026-12-07 13:15 UTC | 4g 68s 82c | 5g 39s 91c | moving | 12 of 12 | 17 | -23% |
 | Band of the Unicorn | 7553 | 98s 99c | 2026-12-07 13:15 UTC | 1g 5s 98c | 1g 2s 99c | volatile | 12 of 12 | 31 | +7% |
 | Band of Thorns | 5007 | 16s 80c | 2026-12-07 13:15 UTC | 17s 0c | 17s 0c | moving | 12 of 12 | 26 | -8% |
@@ -425,7 +425,7 @@
 | Basalt Ring of the Whale | 11996 | 49s 96c | 2026-12-07 13:15 UTC | 39s 99c | 39s 49c | volatile | 12 of 12 | 4 | +3% |
 | Basalt Ring of the Wolf | 11996 | 99s 99c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 10s 0c | moving | 11 of 12 | 3 | -37% |
 | Basilisk Bone | 13030 | 1g 44s 0c | 2026-12-07 13:15 UTC | 1g 60s 0c | 1g 41s 50c | steady | 12 of 12 | 10 | +16% |
-| Beacon of Hope | 9393 | 25g 0s 0c | 2026-12-07 13:15 UTC | 9g 0s 0c | 9g 0s 0c | moving | 12 of 12 | 7 | +0% |
+| Beacon of Hope | 9393 | 25g 0s 0c | 2026-12-07 13:15 UTC | 9g 0s 0c | 9g 0s 0c | moving | 12 of 12 | 8 | +0% |
 | Beaded Orb | 15969 | 6s 75c | 2026-12-07 13:15 UTC | 5s 50c | 6s 36c | moving | 12 of 12 | 26 | -38% |
 | Beaded Orb of Agility | 15969 | 7s 11c | 2026-12-05 17:01 UTC | 7s 79c | 7s 79c | volatile | 10 of 12 | 2 | -30% |
 | Beaded Orb of Arcane Protection | 15969 | 1g 9s 93c | 2026-12-07 13:15 UTC | 75s 46c | 14s 84c | volatile | 10 of 12 | 1 | +848% |
@@ -496,7 +496,7 @@
 | Bloodwoven Rod of the Whale | 15982 | 98s 40c | 2026-12-06 | 98s 40c |  | too new | 1 of 12 | 1 |  |
 | Bloodwoven Rod of the Wolf | 15982 | 2g 50s 0c | 2026-12-06 12:49 UTC | 1g 83s 0c | 1g 16s 0c | volatile | 3 of 12 | 1 |  |
 | Blue Linen Shirt | 2577 | 1s 99c | 2026-12-06 12:49 UTC | 2s 0c | 2s 3c | moving | 10 of 12 | 32 | -3% |
-| Blush Ember Ring | 13093 | 1g 88s 88c | 2026-12-07 13:15 UTC | 1g 80s 0c | 1g 74s 49c | moving | 12 of 12 | 18 | +24% |
+| Blush Ember Ring | 13093 | 1g 88s 88c | 2026-12-07 13:15 UTC | 1g 65s 80c | 1g 67s 39c | moving | 12 of 12 | 18 | +14% |
 | Bold Yellow Shirt | 3426 | 4g 99s 99c | 2026-11-24 16:00 UTC | 4g 40s 17c |  | steady | 2 of 12 | 1 |  |
 | Bonecaster's Star | 15986 | 1g 90s 0c | 2026-12-07 13:15 UTC | 1g 90s 0c | 1g 90s 0c | moving | 12 of 12 | 14 | -14% |
 | Bonecaster's Star of Agility | 15986 | 19g 4s 0c | 2026-12-06 12:49 UTC | 3g 21s 38c | 6g 99s 99c | volatile | 7 of 12 | 1 | -68% |
@@ -1682,7 +1682,7 @@
 | Greenweave Branch of the Whale | 9769 | 20s 0c | 2026-12-06 12:49 UTC | 24s 99c | 20s 0c | moving | 5 of 12 | 1 | +50% |
 | Greenweave Branch of the Wolf | 9769 | 25s 45c | 2026-12-06 12:49 UTC | 18s 0c | 18s 0c | moving | 7 of 12 | 2 | +9% |
 | Grove Scoundrel's Shirt | 271675 | 99s 0c | 2026-12-07 13:15 UTC | 1g 98s 0c | 1g 98s 0c | volatile | 12 of 12 | 9 | +34% |
-| Guardian's Emblem | 286995 | 19g 99s 0c | 2026-12-07 13:15 UTC | 24g 99s 39c | 22g 49s 19c | moving | 12 of 12 | 4 | +32% |
+| Guardian's Emblem | 286995 | 19g 99s 0c | 2026-12-07 13:15 UTC | 24g 99s 39c | 22g 49s 13c | moving | 12 of 12 | 5 | +32% |
 | Guild Tabard | 5976 | 1g 19s 98c | 2026-12-07 13:15 UTC | 99s 99c | 99s 93c | steady | 12 of 12 | 11 | +0% |
 | Heart of Alterac | 283254 | 50s 0c | 2026-12-07 13:15 UTC | 50s 82c | 50s 90c | steady | 12 of 12 | 6 | +1% |
 | Heart of Smoldar | 282088 | 8g 99s 99c | 2026-12-07 13:15 UTC | 9g 45s 98c | 7g 83s 32c | volatile | 10 of 12 | 2 | +136% |
@@ -2141,7 +2141,7 @@
 | Jungle Ring of the Tiger | 12016 | 14g 89s 90c | 2026-12-07 13:15 UTC | 14g 89s 90c | 14g 94s 95c | moving | 10 of 12 | 2 | -1% |
 | Jungle Ring of the Whale | 12016 | 2g 83s 0c | 2026-12-06 12:49 UTC | 2g 79s 99c | 2g 80s 0c | steady | 6 of 12 | 2 | -1% |
 | Jungle Ring of the Wolf | 12016 | 4g 59s 94c | 2026-12-07 13:15 UTC | 3g 59s 93c | 2g 81s 99c | moving | 10 of 12 | 3 | +28% |
-| Kaleidoscope Chain | 13084 | 9g 74s 98c | 2026-12-07 13:15 UTC | 7g 49s 99c | 6g 99s 99c | moving | 12 of 12 | 19 | +26% |
+| Kaleidoscope Chain | 13084 | 9g 74s 98c | 2026-12-07 13:15 UTC | 7g 49s 90c | 6g 99s 99c | moving | 12 of 12 | 19 | +26% |
 | Kobold Firestarter | 285192 | 59s 0c | 2026-12-07 13:15 UTC | 35s 0c | 29s 85c | volatile | 12 of 12 | 10 | +17% |
 | Lady Alizabeth's Pendant | 13002 | 2g 79s 98c | 2026-12-07 13:15 UTC | 2g 90s 72c | 2g 94s 85c | steady | 12 of 12 | 30 | -3% |
 | Lady Maye's Pendant | 14558 | 368g 99s 99c | 2026-12-07 13:15 UTC | 409g 32s 99c | 400g 77s 0c | moving | 11 of 12 | 3 | +5% |
@@ -2373,7 +2373,7 @@
 | Marble Necklace of the Whale | 12034 | 99s 0c | 2026-12-07 13:15 UTC | 1g 8s 99c | 1g 9s 99c | volatile | 6 of 12 | 2 |  |
 | Marble Necklace of the Wolf | 12034 | 2g 55s 0c | 2026-12-07 13:15 UTC | 3g 31s 99c | 2g 87s 50c | volatile | 6 of 12 | 2 | +24% |
 | Mark of Captivity | 287024 | 34g 99s 69c | 2026-12-07 13:15 UTC | 23g 49s 0c | 20g 99s 99c | volatile | 12 of 12 | 7 | +33% |
-| Mark of Kern | 2262 | 44g 99s 0c | 2026-12-07 13:15 UTC | 9g 37s 45c | 8g 84s 1c | moving | 11 of 12 | 10 | +4% |
+| Mark of Kern | 2262 | 44g 99s 0c | 2026-12-07 13:15 UTC | 9g 37s 45c | 8g 84s 1c | moving | 11 of 12 | 11 | +4% |
 | Mark of the Marsh | 286984 | 32g 90s 0c | 2026-12-07 13:15 UTC | 24g 99s 0c | 21g 80s 0c | volatile | 12 of 12 | 4 | +15% |
 | Marsh Chain | 12042 | 74s 90c | 2026-12-07 13:15 UTC | 65s 89c | 70s 36c | moving | 12 of 12 | 78 | -12% |
 | Marsh Chain of Agility | 12042 | 2g 98s 89c | 2026-12-07 13:15 UTC | 2g 99s 99c | 2g 99s 99c | volatile | 11 of 12 | 3 | -6% |
@@ -2806,9 +2806,9 @@
 | Orange Mageweave Shirt | 10056 | 14s 89c | 2026-12-07 13:15 UTC | 15s 0c | 15s 0c | steady | 12 of 12 | 70 | +0% |
 | Orange Martial Shirt | 10052 | 1g 9s 49c | 2026-12-07 13:15 UTC | 1g 16s 49c | 1g 15s 24c | moving | 12 of 12 | 76 | +11% |
 | Orb of Deception | 1973 | 24g 0s 0c | 2026-12-07 13:15 UTC | 14g 50s 95c | 17g 47s 0c | moving | 12 of 12 | 26 | -30% |
-| Orb of Mistmantle | 13031 | 97s 99c | 2026-12-07 13:15 UTC | 99s 0c | 98s 49c | moving | 12 of 12 | 14 | +21% |
+| Orb of Mistmantle | 13031 | 98s 95c | 2026-12-07 13:15 UTC | 99s 0c | 98s 49c | moving | 12 of 12 | 19 | +21% |
 | Orb of Power | 4838 | 48s 0c | 2026-12-07 13:15 UTC | 65s 0c | 52s 80c | volatile | 12 of 12 | 8 | +46% |
-| Pagan Rod | 15974 | 15s 85c | 2026-12-07 13:15 UTC | 19s 0c | 19s 0c | moving | 12 of 12 | 22 | -14% |
+| Pagan Rod | 15974 | 1g 14s 99c | 2026-12-07 13:15 UTC | 19s 0c | 19s 0c | moving | 12 of 12 | 22 | -14% |
 | Pagan Rod of Agility | 15974 | 5g 0s 0c | 2026-12-06 12:49 UTC | 48s 0c | 47s 50c | moving | 4 of 12 | 2 |  |
 | Pagan Rod of Arcane Protection | 15974 | 15s 0c | 2026-12-04 | 52s 33c |  | too new | 2 of 12 | 1 |  |
 | Pagan Rod of Arcane Wrath | 15974 | 29s 95c | 2026-11-24 16:00 UTC | 22s 47c |  | too new | 1 of 12 | 1 |  |
@@ -2829,7 +2829,7 @@
 | Pagan Rod of Spirit (2) | 15974 | 19s 0c | 2026-12-06 12:49 UTC | 19s 0c | 17s 83c | steady | 4 of 12 | 1 | +21% |
 | Pagan Rod of Stamina (2) | 15974 | 19s 0c | 2026-12-05 17:01 UTC | 23s 89c | 23s 89c | volatile | 6 of 12 | 1 |  |
 | Pagan Rod of Strength | 15974 | 1g 99s 0c | 2026-12-07 13:15 UTC | 23s 89c | 70s 99c | volatile | 11 of 12 | 1 | -66% |
-| Pagan Rod of the Bear | 15974 | 19s 0c | 2026-12-05 17:01 UTC | 19s 0c | 19s 33c | moving | 10 of 12 | 1 | -15% |
+| Pagan Rod of the Bear | 15974 | 15s 85c | 2026-12-07 13:15 UTC | 16s 0c | 19s 0c | moving | 11 of 12 | 1 | -44% |
 | Pagan Rod of the Boar | 15974 | 19s 0c | 2026-12-06 12:49 UTC | 19s 83c | 20s 67c | steady | 5 of 12 | 1 |  |
 | Pagan Rod of the Channeler | 15974 | 90s 67c | 2026-12-06 12:49 UTC | 69s 94c | 65s 83c | volatile | 10 of 12 | 2 | -14% |
 | Pagan Rod of the Eagle | 15974 | 75s 88c | 2026-12-06 12:49 UTC | 25s 0c | 50s 44c | volatile | 4 of 12 | 1 | -60% |
@@ -2885,7 +2885,7 @@
 | Petrified Band | 18343 | 2g 97s 0c | 2026-12-07 13:15 UTC | 3g 14s 74c | 3g 27s 0c | moving | 11 of 12 | 6 | -16% |
 | Piccolo of the Flaming Fire | 13379 | 16g 59s 0c | 2026-12-07 13:15 UTC | 2g 98s 0c | 2g 99s 92c | moving | 12 of 12 | 30 | -1% |
 | Pink Mageweave Shirt | 10055 | 81s 90c | 2026-12-07 13:15 UTC | 85s 0c | 85s 0c | volatile | 11 of 12 | 30 | -14% |
-| Plains Ring | 2039 | 6g 99s 92c | 2026-12-07 13:15 UTC | 4g 99s 98c | 4g 50s 0c | volatile | 12 of 12 | 7 | +22% |
+| Plains Ring | 2039 | 6g 99s 92c | 2026-12-07 13:15 UTC | 4g 99s 98c | 4g 50s 0c | moving | 12 of 12 | 7 | +22% |
 | Prairie Ring | 12007 | 40s 99c | 2026-12-07 13:15 UTC | 37s 0c | 35s 99c | moving | 12 of 12 | 35 | +16% |
 | Prairie Ring of Agility | 12007 | 2g 49s 99c | 2026-12-07 13:15 UTC | 1g 50s 97c | 2g 30s 0c | volatile | 7 of 12 | 1 | -45% |
 | Prairie Ring of Arcane Protection | 12007 | 39s 0c | 2026-12-06 12:49 UTC | 39s 0c | 39s 0c | moving | 8 of 12 | 2 | -16% |
@@ -3150,11 +3150,11 @@
 | Resplendent Orb of the Wolf | 15988 | 5g 99s 0c | 2026-12-06 12:49 UTC | 5g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Rich Purple Silk Shirt | 4335 | 97s 99c | 2026-12-07 13:15 UTC | 80s 94c | 84s 78c | moving | 12 of 12 | 28 | -14% |
 | Ring of Defense | 12985 | 87s 0c | 2026-12-07 13:15 UTC | 65s 0c | 64s 27c | volatile | 12 of 12 | 18 | +31% |
-| Ring of Precision | 1491 | 7g 40s 45c | 2026-12-07 13:15 UTC | 7g 49s 0c | 8g 24s 99c | moving | 12 of 12 | 7 | -8% |
+| Ring of Precision | 1491 | 19g 99s 50c | 2026-12-07 13:15 UTC | 7g 49s 0c | 8g 24s 99c | moving | 12 of 12 | 7 | -8% |
 | Ring of Saviors | 1447 | 18g 99s 92c | 2026-12-07 13:15 UTC | 14g 99s 99c | 14g 62s 99c | moving | 12 of 12 | 18 | +19% |
 | Ring of the Heavens | 12056 | 2g 12s 99c | 2026-12-07 13:15 UTC | 1g 79s 99c | 1g 79s 94c | steady | 12 of 12 | 41 | +0% |
 | Ring of the Moon | 12052 | 93s 95c | 2026-12-07 13:15 UTC | 90s 0c | 82s 90c | moving | 12 of 12 | 12 | +17% |
-| Ring of the Underwood | 2951 | 6g 94s 98c | 2026-12-07 13:15 UTC | 6g 89s 0c | 6g 29s 49c | moving | 12 of 12 | 22 | +25% |
+| Ring of the Underwood | 2951 | 6g 94s 98c | 2026-12-07 13:15 UTC | 6g 89s 0c | 6g 12s 50c | moving | 12 of 12 | 22 | +25% |
 | Ritual Stein | 15972 | 11s 80c | 2026-12-07 13:15 UTC | 11s 80c | 11s 94c | steady | 12 of 12 | 16 | -2% |
 | Ritual Stein of Agility | 15972 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 49s 89c | 1g 99s 79c | volatile | 9 of 12 | 2 | -50% |
 | Ritual Stein of Arcane Protection | 15972 | 15s 0c | 2026-12-05 17:01 UTC | 15s 0c | 15s 0c | steady | 3 of 12 | 1 | +28% |
@@ -3182,8 +3182,8 @@
 | Ritual Stein of the Tiger | 15972 | 50s 99c | 2026-12-07 13:15 UTC | 11s 99c | 15s 0c | volatile | 11 of 12 | 1 | -69% |
 | Ritual Stein of the Whale | 15972 | 22s 0c | 2026-12-07 13:15 UTC | 11s 99c | 11s 99c | moving | 5 of 12 | 2 | -10% |
 | Ritual Stein of the Wolf | 15972 | 12s 0c | 2026-12-07 13:15 UTC | 11s 99c | 12s 0c | moving | 7 of 12 | 1 | -20% |
-| River Pride Choker | 13087 | 4g 90s 0c | 2026-12-07 13:15 UTC | 4g 69s 99c | 4g 54s 99c | moving | 12 of 12 | 18 | +18% |
-| Rod of Molten Fire | 2565 | 79s 0c | 2026-12-07 13:15 UTC | 43s 99c | 41s 99c | volatile | 12 of 12 | 22 | +15% |
+| River Pride Choker | 13087 | 5g 69s 0c | 2026-12-07 13:15 UTC | 4g 69s 99c | 4g 54s 99c | moving | 12 of 12 | 18 | +18% |
+| Rod of Molten Fire | 2565 | 79s 0c | 2026-12-07 13:15 UTC | 43s 99c | 41s 99c | moving | 12 of 12 | 22 | +15% |
 | Royal Scepter | 9914 | 99s 0c | 2026-12-07 13:15 UTC | 95s 0c | 92s 99c | steady | 12 of 12 | 15 | +7% |
 | Royal Scepter of Agility | 9914 | 1g 51s 14c | 2026-12-07 13:15 UTC | 1g 51s 14c | 1g 51s 14c | volatile | 7 of 12 | 1 | +11% |
 | Royal Scepter of Arcane Protection | 9914 | 99s 99c | 2026-11-29 | 93s 59c |  | too new | 2 of 12 | 1 |  |
@@ -3716,7 +3716,7 @@
 | Swamp Ring of the Whale | 12015 | 2g 0s 0c | 2026-12-07 13:15 UTC | 1g 84s 0c | 1g 84s 0c | steady | 10 of 12 | 2 | +0% |
 | Swamp Ring of the Wolf | 12015 | 1g 98s 0c | 2026-12-07 13:15 UTC | 1g 88s 95c | 1g 84s 0c | steady | 11 of 12 | 2 | +3% |
 | Swamp Roamer's Band | 285089 | 78s 90c | 2026-12-07 13:15 UTC | 78s 90c | 63s 74c | moving | 12 of 12 | 8 | +24% |
-| Swampchill Fetish | 1992 | 7g 69s 0c | 2026-12-07 13:15 UTC | 6g 67s 0c | 4g 60s 83c | volatile | 12 of 12 | 4 | +54% |
+| Swampchill Fetish | 1992 | 7g 69s 0c | 2026-12-07 13:15 UTC | 6g 50s 0c | 4g 60s 83c | volatile | 12 of 12 | 5 | +50% |
 | Talisman of the Naga Lord | 5029 | 1g 36s 80c | 2026-12-07 13:15 UTC | 99s 99c | 98s 42c | moving | 12 of 12 | 12 | +11% |
 | Tarnished Silver Necklace | 9333 | 8s 99c | 2026-12-07 13:15 UTC | 5s 0c | 6s 80c | volatile | 12 of 12 | 54 | -65% |
 | Tellurium Band | 11988 | 99s 0c | 2026-12-07 13:15 UTC | 92s 7c | 91s 53c | steady | 12 of 12 | 50 | +4% |
@@ -3877,7 +3877,7 @@
 | Thallium Hoop of the Wolf | 11986 | 1g 17s 10c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 12 of 12 | 3 | -29% |
 | The 1 Ring | 8350 | 5g 99s 99c | 2026-12-07 13:15 UTC | 7g 0s 0c | 6g 87s 50c | moving | 12 of 12 | 18 | +19% |
 | The Lion Horn of Stormwind | 14557 | 597g 0s 0c | 2026-12-06 12:49 UTC | 572g 50s 0c | 564g 50s 0c | steady | 10 of 12 | 3 | +5% |
-| The Queen's Jewel | 13094 | 1g 17s 98c | 2026-12-07 13:15 UTC | 1g 17s 98c | 1g 5s 25c | moving | 12 of 12 | 18 | +16% |
+| The Queen's Jewel | 13094 | 1g 17s 98c | 2026-12-07 13:15 UTC | 1g 16s 54c | 1g 5s 25c | moving | 12 of 12 | 20 | +14% |
 | Thendal Apprentice's Shirt | 271655 | 8g 76s 13c | 2026-12-07 13:15 UTC | 6g 0s 0c | 6g 0s 0c | moving | 12 of 12 | 1 | +0% |
 | Thendal Novice's Shirt | 271663 | 1g 19s 59c | 2026-12-07 13:15 UTC | 99s 0c | 94s 0c | volatile | 12 of 12 | 6 | +96% |
 | Thendal Survivalist's Shirt | 271668 | 99s 0c | 2026-12-07 13:15 UTC | 14s 0c | 20s 49c | volatile | 12 of 12 | 10 | -32% |
@@ -3920,7 +3920,7 @@
 | Thistlefur Branch of the Wolf | 15976 | 70s 35c | 2026-12-07 13:15 UTC | 56s 17c | 45s 0c | moving | 3 of 12 | 1 |  |
 | Thug Shirt | 2105 | 38s 33c | 2026-12-06 12:49 UTC | 44s 90c | 44s 90c | volatile | 11 of 12 | 10 | +7% |
 | Thug Shirt | 6136 | 50s 0c | 2026-12-07 13:15 UTC | 1g 99s 99c | 2g 70s 49c | volatile | 12 of 12 | 3 | -27% |
-| Thunderbrow Ring | 13097 | 7g 99s 99c | 2026-12-07 13:15 UTC | 5g 55s 0c | 4g 94s 0c | volatile | 12 of 12 | 12 | +28% |
+| Thunderbrow Ring | 13097 | 7g 99s 99c | 2026-12-07 13:15 UTC | 5g 30s 0c | 4g 78s 0c | moving | 12 of 12 | 14 | +22% |
 | Topaz Ring | 11975 | 99s 0c | 2026-12-07 13:15 UTC | 93s 97c | 92s 98c | steady | 12 of 12 | 86 | +6% |
 | Topaz Ring of Agility | 11975 | 2g 59s 0c | 2026-12-07 13:15 UTC | 3g 10s 0c | 3g 86s 0c | volatile | 11 of 12 | 4 | -48% |
 | Topaz Ring of Arcane Protection | 11975 | 1g 85s 99c | 2026-12-05 17:01 UTC | 94s 98c | 94s 98c | volatile | 7 of 12 | 1 | -51% |

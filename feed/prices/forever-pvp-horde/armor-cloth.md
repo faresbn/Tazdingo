@@ -503,7 +503,7 @@
 | Al'Aketh Leggings | 277078 | 5g 0s 0c | 2026-12-06 12:49 UTC | 12g 74s 17c | 12g 74s 17c | moving | 3 of 12 | 1 |  |
 | Al'Aketh Shoes | 277079 | 10g 2s 0c | 2026-12-07 13:15 UTC | 8g 0s 0c | 8g 0s 0c | volatile | 5 of 12 | 1 |  |
 | Al'Aketh Vestments | 277074 | 10g 2s 0c | 2026-11-28 12:53 UTC | 15g 1s 0c | 15g 1s 0c | moving | 4 of 12 | 1 |  |
-| Amy's Blanket | 13005 | 6g 97s 99c | 2026-12-07 13:15 UTC | 77s 0c | 75s 60c | volatile | 12 of 12 | 20 | +30% |
+| Amy's Blanket | 13005 | 6g 97s 99c | 2026-12-07 13:15 UTC | 77s 0c | 75s 60c | volatile | 12 of 12 | 22 | +30% |
 | Ancestral Belt | 4672 | 1s 78c | 2026-12-07 13:15 UTC | 1s 0c | 1s 0c | volatile | 12 of 12 | 6 | +37% |
 | Ancestral Boots | 3289 | 3s 0c | 2026-12-07 13:15 UTC | 3s 99c | 3s 99c | volatile | 11 of 12 | 6 | +34% |
 | Ancestral Bracers | 3642 | 4s 0c | 2026-12-07 13:15 UTC | 4s 0c | 4s 17c | volatile | 11 of 12 | 17 | -11% |
@@ -1147,7 +1147,7 @@
 | Beaded Wraps of the Sorcerer | 14094 | 1g 40s 0c | 2026-12-07 13:15 UTC | 1g 40s 0c | 1g 14s 52c | moving | 9 of 12 | 3 | +41% |
 | Beaded Wraps of the Whale | 14094 | 4s 48c | 2026-12-07 13:15 UTC | 10s 99c | 10s 49c | volatile | 10 of 12 | 2 | +10% |
 | Beastwalker Robe | 4476 | 42s 0c | 2026-11-22 | 42s 0c |  | too new | 0 of 12 |  |  |
-| Beguiler Robes | 7728 | 4g 49s 90c | 2026-12-07 13:15 UTC | 3g 99s 98c | 4g 44s 95c | moving | 12 of 12 | 12 | -11% |
+| Beguiler Robes | 7728 | 13g 68s 80c | 2026-12-07 13:15 UTC | 3g 99s 98c | 4g 44s 95c | moving | 12 of 12 | 14 | -11% |
 | Belt of the Archmage | 18405 | 780g 37s 97c | 2026-12-07 13:15 UTC | 759g 0s 0c | 770g 0s 36c | steady | 12 of 12 | 4 | -3% |
 | Big Voodoo Cloak | 8216 | 1g 12s 98c | 2026-12-07 13:15 UTC | 93s 0c | 90s 55c | steady | 11 of 12 | 83 | +6% |
 | Black Mageweave Boots | 10026 | 1g 78s 97c | 2026-12-07 13:15 UTC | 1g 45s 86c | 1g 47s 68c | moving | 12 of 12 | 110 | -1% |
@@ -1157,7 +1157,7 @@
 | Black Mageweave Robe | 10001 | 54s 80c | 2026-12-07 13:15 UTC | 54s 80c | 54s 83c | steady | 12 of 12 | 60 | +2% |
 | Black Mageweave Shoulders | 10027 | 98s 25c | 2026-12-07 13:15 UTC | 92s 79c | 87s 99c | steady | 12 of 12 | 156 | +9% |
 | Black Mageweave Vest | 9998 | 51s 50c | 2026-12-07 13:15 UTC | 52s 12c | 51s 14c | steady | 12 of 12 | 152 | +4% |
-| Black Velvet Robes | 2800 | 1g 86s 16c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 0s 49c | moving | 12 of 12 | 22 | -19% |
+| Black Velvet Robes | 2800 | 1g 86s 16c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 0s 49c | moving | 12 of 12 | 28 | -19% |
 | Black Whelp Cloak | 7283 | 33s 96c | 2026-12-07 13:15 UTC | 33s 97c | 33s 98c | volatile | 12 of 12 | 35 | -14% |
 | Blackflame Cape | 13109 | 5g 99s 99c | 2026-12-07 13:15 UTC | 3g 25s 99c | 3g 13s 50c | volatile | 12 of 12 | 22 | +9% |
 | Blackforge Cape | 6424 | 50s 99c | 2026-12-07 13:15 UTC | 46s 0c | 46s 2c | steady | 12 of 12 | 24 | -1% |
@@ -3573,7 +3573,7 @@
 | Darkmist Wraps of the Prophet | 14244 | 90s 0c | 2026-12-05 17:01 UTC | 1g 62s 50c | 2g 21s 50c | volatile | 4 of 12 | 1 | -63% |
 | Darkmist Wraps of the Sorcerer | 14244 | 1g 3s 99c | 2026-12-07 13:15 UTC | 1g 50s 80c | 1g 40s 0c | moving | 11 of 12 | 3 | +15% |
 | Darkmist Wraps of the Whale | 14244 | 1g 0s 6c | 2026-12-07 13:15 UTC | 1g 7s 92c | 1g 7s 92c | moving | 10 of 12 | 2 | -6% |
-| Darkweave Breeches | 12987 | 2g 92s 30c | 2026-12-07 13:15 UTC | 2g 19s 99c | 1g 87s 98c | volatile | 12 of 12 | 18 | +45% |
+| Darkweave Breeches | 12987 | 9g 30s 0c | 2026-12-07 13:15 UTC | 2g 19s 99c | 1g 87s 98c | volatile | 12 of 12 | 20 | +45% |
 | Death's Head Vestment | 10581 | 8g 88s 88c | 2026-12-07 13:15 UTC | 8g 88s 88c | 10g 69s 92c | volatile | 12 of 12 | 3 | -28% |
 | Deep Flora Bindings | 286998 | 11g 48s 99c | 2026-12-07 13:15 UTC | 6g 89s 99c | 5g 65s 21c | volatile | 12 of 12 | 6 | +64% |
 | Deepdive Helmet | 10506 | 3g 49s 98c | 2026-12-07 13:15 UTC | 2g 50s 0c | 2g 99s 98c | moving | 10 of 12 | 6 | -17% |
@@ -5239,7 +5239,7 @@
 | Embroidered Pants | 2437 | 2g 22s 78c | 2026-12-05 17:01 UTC | 2g 22s 78c |  | too new | 2 of 12 | 1 |  |
 | Enchanter's Cowl | 4322 | 49s 54c | 2026-12-07 13:15 UTC | 34s 98c | 36s 88c | moving | 12 of 12 | 42 | -12% |
 | Enduring Cape | 14763 | 45s 99c | 2026-12-07 13:15 UTC | 59s 0c | 40s 0c | volatile | 12 of 12 | 8 | +58% |
-| Energy Cloak | 9397 | 17g 52s 44c | 2026-12-07 13:15 UTC | 1g 50s 0c | 2g 22s 18c | volatile | 12 of 12 | 6 | -44% |
+| Energy Cloak | 9397 | 17g 52s 44c | 2026-12-07 13:15 UTC | 1g 50s 0c | 2g 22s 18c | volatile | 12 of 12 | 7 | -44% |
 | Engineering Gloves | 1659 | 33s 0c | 2026-12-07 13:15 UTC | 33s 0c | 49s 99c | volatile | 11 of 12 | 4 | -51% |
 | Engraved Cape | 10231 | 99s 90c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 4s 50c | steady | 12 of 12 | 48 | -6% |
 | Engraved Cape of Agility | 10231 | 4g 49s 2c | 2026-12-07 13:15 UTC | 2g 99s 0c | 2g 77s 50c | volatile | 12 of 12 | 2 | +17% |
@@ -6223,7 +6223,7 @@
 | Girdle of Nobility | 5967 | 99s 99c | 2026-12-05 17:01 UTC | 74s 88c | 74s 88c | volatile | 7 of 12 | 2 |  |
 | Glimmering Cloak | 4711 | 16s 0c | 2026-12-07 13:15 UTC | 16s 95c | 16s 63c | steady | 12 of 12 | 18 | +11% |
 | Gloves of Meditation | 4318 | 14s 39c | 2026-12-07 13:15 UTC | 14s 0c | 14s 19c | steady | 12 of 12 | 152 | -3% |
-| Gloves of Old | 9395 | 3g 99s 99c | 2026-12-07 13:15 UTC | 40s 0c | 39s 50c | volatile | 12 of 12 | 18 | -1% |
+| Gloves of Old | 9395 | 3g 99s 99c | 2026-12-07 13:15 UTC | 40s 0c | 39s 50c | volatile | 12 of 12 | 20 | -1% |
 | Gloves of Spell Mastery | 14146 | 667g 67s 67c | 2026-12-07 13:15 UTC | 659g 99s 98c | 660g 0s 48c | steady | 12 of 12 | 3 | +1% |
 | Glowing Magical Bracelets | 13106 | 42s 0c | 2026-12-07 13:15 UTC | 50s 0c | 49s 50c | volatile | 12 of 12 | 26 | -4% |
 | Glyphed Cloak | 4732 | 26s 20c | 2026-12-07 13:15 UTC | 26s 49c | 26s 34c | steady | 12 of 12 | 44 | +1% |
@@ -6573,17 +6573,17 @@
 | Grand Cloak of the Wolf | 15190 | 11g 53s 68c | 2026-12-06 12:49 UTC | 1g 94s 98c | 1g 96s 99c | volatile | 8 of 12 | 1 | +0% |
 | Gray Woolen Robe | 2585 | 47s 21c | 2026-12-07 13:15 UTC | 47s 21c | 37s 99c | volatile | 12 of 12 | 28 | +29% |
 | Greater Adept's Robe | 6264 | 61s 40c | 2026-12-07 13:15 UTC | 62s 50c | 61s 15c | moving | 12 of 12 | 44 | +31% |
-| Green Lens | 10504 | 1g 88s 88c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 33c | moving | 12 of 12 | 143 | +9% |
-| Green Lens of Arcane Wrath | 10504 | 1g 88s 88c | 2026-12-07 13:15 UTC | 2g 37s 98c | 2g 33s 17c | moving | 12 of 12 | 10 | +9% |
+| Green Lens | 10504 | 1g 97s 98c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 33c | moving | 12 of 12 | 143 | +9% |
+| Green Lens of Arcane Wrath | 10504 | 2g 9s 0c | 2026-12-07 13:15 UTC | 2g 37s 98c | 2g 33s 17c | moving | 12 of 12 | 12 | +9% |
 | Green Lens of Concentration | 10504 | 45g 0s 0c | 2026-12-07 13:15 UTC | 45g 0s 0c | 27g 50s 0c | volatile | 6 of 12 | 1 |  |
-| Green Lens of Fiery Wrath | 10504 | 1g 88s 88c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 70c | moving | 12 of 12 | 22 | +8% |
-| Green Lens of Frozen Wrath | 10504 | 1g 88s 88c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 70c | moving | 12 of 12 | 18 | +8% |
-| Green Lens of Healing | 10504 | 1g 99s 0c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 19s 90c | steady | 11 of 12 | 24 | +9% |
-| Green Lens of Holy Wrath | 10504 | 1g 88s 88c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 33c | moving | 12 of 12 | 24 | +8% |
-| Green Lens of Magic | 10504 | 1g 88s 88c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 44c | steady | 12 of 12 | 16 | +8% |
-| Green Lens of Nature's Wrath | 10504 | 1g 88s 88c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 45c | moving | 12 of 12 | 20 | +8% |
+| Green Lens of Fiery Wrath | 10504 | 1g 99s 0c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 70c | moving | 12 of 12 | 22 | +8% |
+| Green Lens of Frozen Wrath | 10504 | 1g 99s 0c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 70c | moving | 12 of 12 | 18 | +8% |
+| Green Lens of Healing | 10504 | 2g 50s 0c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 19s 90c | steady | 11 of 12 | 24 | +9% |
+| Green Lens of Holy Wrath | 10504 | 1g 97s 98c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 33c | moving | 12 of 12 | 24 | +8% |
+| Green Lens of Magic | 10504 | 1g 97s 98c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 44c | steady | 12 of 12 | 18 | +8% |
+| Green Lens of Nature's Wrath | 10504 | 1g 98s 0c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 45c | moving | 12 of 12 | 20 | +8% |
 | Green Lens of Regeneration | 10504 | 7g 0s 0c | 2026-12-07 13:15 UTC | 35g 0s 0c | 8g 25s 0c | volatile | 10 of 12 | 1 | +583% |
-| Green Lens of Shadow Wrath | 10504 | 1g 99s 0c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 93c | moving | 12 of 12 | 16 | +8% |
+| Green Lens of Shadow Wrath | 10504 | 2g 50s 0c | 2026-12-07 13:15 UTC | 2g 35s 0c | 2g 24s 93c | moving | 12 of 12 | 16 | +8% |
 | Green Linen Bracers | 4308 | 4s 88c | 2026-12-07 13:15 UTC | 5s 0c | 4s 99c | moving | 12 of 12 | 50 | +2% |
 | Green Silk Armor | 7065 | 44s 43c | 2026-12-07 13:15 UTC | 40s 0c | 38s 94c | moving | 12 of 12 | 32 | +10% |
 | Green Silken Shoulders | 7057 | 25s 50c | 2026-12-07 13:15 UTC | 23s 70c | 23s 99c | steady | 12 of 12 | 82 | -1% |
@@ -7284,8 +7284,8 @@
 | Hillman's Cloak | 3719 | 14s 25c | 2026-12-07 13:15 UTC | 14s 0c | 13s 90c | steady | 12 of 12 | 360 | +3% |
 | Hippogryph Down Leggings | 284847 | 1g 67s 67c | 2026-12-07 13:15 UTC | 1g 35s 0c | 1g 37s 75c | moving | 12 of 12 | 6 | -13% |
 | Holy Diadem | 2623 | 1g 54s 0c | 2026-12-07 13:15 UTC | 89s 99c | 89s 0c | moving | 9 of 12 | 2 | +67% |
-| Holy Shroud | 2721 | 5g 95s 0c | 2026-12-07 13:15 UTC | 3g 94s 0c | 3g 49s 88c | moving | 12 of 12 | 20 | +21% |
-| Hotshot Pilot's Gloves | 9491 | 15g 36s 36c | 2026-12-07 13:15 UTC | 5g 20s 0c | 7g 82s 87c | volatile | 12 of 12 | 5 | -36% |
+| Holy Shroud | 2721 | 5g 95s 0c | 2026-12-07 13:15 UTC | 3g 94s 0c | 3g 49s 88c | moving | 12 of 12 | 22 | +21% |
+| Hotshot Pilot's Gloves | 9491 | 15g 36s 36c | 2026-12-07 13:15 UTC | 5g 20s 0c | 7g 82s 87c | moving | 12 of 12 | 6 | -36% |
 | Howling Hide | 284262 | 19g 63s 0c | 2026-12-07 13:15 UTC | 1g 90s 97c | 2g 10s 64c | volatile | 12 of 12 | 8 | -9% |
 | Hulking Cloak | 14745 | 5s 70c | 2026-12-07 13:15 UTC | 4s 97c | 4s 98c | moving | 12 of 12 | 16 | -9% |
 | Humbert's Pants | 4723 | 17s 0c | 2026-12-07 13:15 UTC | 24s 0c | 23s 1c | moving | 12 of 12 | 13 | +2% |
@@ -7881,7 +7881,7 @@
 | Journeyman's Vest | 2957 | 4s 40c | 2026-12-07 13:15 UTC | 4s 49c | 4s 49c | moving | 12 of 12 | 12 | +6% |
 | Juno's Shadow | 17061 | 6g 77s 0c | 2026-12-07 13:15 UTC | 4g 50s 0c | 4g 14s 25c | moving | 12 of 12 | 13 | +12% |
 | Keeper's Cloak | 14665 | 1g 2s 0c | 2026-12-07 13:15 UTC | 93s 0c | 92s 50c | steady | 12 of 12 | 16 | +5% |
-| Keller's Girdle | 2911 | 98s 99c | 2026-12-07 13:15 UTC | 84s 95c | 81s 46c | volatile | 12 of 12 | 28 | -30% |
+| Keller's Girdle | 2911 | 3g 50s 0c | 2026-12-07 13:15 UTC | 84s 95c | 81s 46c | volatile | 12 of 12 | 38 | -30% |
 | Khan's Cloak | 14781 | 54s 0c | 2026-12-07 13:15 UTC | 49s 4c | 47s 44c | moving | 12 of 12 | 14 | +3% |
 | Knight's Cloak | 7460 | 20s 0c | 2026-12-07 13:15 UTC | 21s 20c | 21s 10c | steady | 12 of 12 | 48 | +1% |
 | Knight's Cloak of Agility | 7460 | 65s 0c | 2026-12-07 13:15 UTC | 77s 0c | 78s 0c | moving | 12 of 12 | 3 | -3% |
@@ -8279,9 +8279,9 @@
 | Lunar Vest of the Sorcerer | 14249 | 1g 97s 0c | 2026-12-07 13:15 UTC | 2g 92s 0c | 2g 23s 49c | volatile | 12 of 12 | 3 | +73% |
 | Lunar Vest of the Whale | 14249 | 98s 99c | 2026-12-07 13:15 UTC | 95s 0c | 95s 0c | steady | 10 of 12 | 1 | -21% |
 | Lupine Cloak | 15015 | 86c | 2026-12-07 13:15 UTC | 1s 0c | 94c | moving | 12 of 12 | 6 | +12% |
-| Magefist Gloves | 12977 | 1g 19s 99c | 2026-12-07 13:15 UTC | 1g 19s 99c | 1g 19s 99c | moving | 12 of 12 | 19 | +9% |
+| Magefist Gloves | 12977 | 1g 19s 99c | 2026-12-07 13:15 UTC | 1g 19s 0c | 1g 19s 50c | moving | 12 of 12 | 19 | +8% |
 | Mageflame Cloak | 13007 | 2g 77s 89c | 2026-12-07 13:15 UTC | 2g 89s 99c | 2g 99s 92c | steady | 12 of 12 | 35 | -3% |
-| Magician's Mantle | 12998 | 4g 90s 94c | 2026-12-07 13:15 UTC | 5g 18s 99c | 4g 95s 47c | moving | 12 of 12 | 16 | +22% |
+| Magician's Mantle | 12998 | 5g 0s 0c | 2026-12-07 13:15 UTC | 5g 18s 99c | 4g 95s 47c | moving | 12 of 12 | 16 | +22% |
 | Magiskull Cuffs | 13107 | 3g 98s 1c | 2026-12-07 13:15 UTC | 3g 99s 15c | 3g 99s 5c | volatile | 12 of 12 | 12 | -4% |
 | Magister's Belt | 16685 | 3g 89s 0c | 2026-12-07 13:15 UTC | 2g 97s 0c | 2g 96s 49c | moving | 12 of 12 | 178 | +0% |
 | Magister's Bindings | 16683 | 4g 50s 89c | 2026-12-07 13:15 UTC | 4g 18s 84c | 4g 34s 86c | volatile | 12 of 12 | 94 | -29% |
@@ -8702,7 +8702,7 @@
 | Masterwork Cape of the Tiger | 10267 | 7g 50s 22c | 2026-12-07 13:15 UTC | 9g 40s 16c | 9g 88s 0c | moving | 9 of 12 | 4 | -5% |
 | Masterwork Cape of the Whale | 10267 | 2g 88s 87c | 2026-12-06 12:49 UTC | 2g 90s 0c | 2g 90s 0c | steady | 6 of 12 | 1 |  |
 | Masterwork Cape of the Wolf | 10267 | 2g 81s 0c | 2026-12-07 13:15 UTC | 2g 73s 48c | 2g 75s 50c | steady | 6 of 12 | 1 | -4% |
-| Mechbuilder's Overalls | 9508 | 9g 18s 0c | 2026-12-07 13:15 UTC | 8g 90s 99c | 4g 97s 41c | volatile | 12 of 12 | 8 | +125% |
+| Mechbuilder's Overalls | 9508 | 9g 18s 0c | 2026-12-07 13:15 UTC | 7g 0s 0c | 4g 97s 41c | volatile | 12 of 12 | 9 | +77% |
 | Melrache's Cape | 3331 | 50s 0c | 2026-12-07 13:15 UTC | 97s 0c | 3g 0s 0c | volatile | 7 of 12 | 1 | -81% |
 | Merciless Cloak | 15652 | 1g 19s 99c | 2026-12-07 13:15 UTC | 99s 70c | 1g 0s 0c | steady | 12 of 12 | 19 | +0% |
 | Merciless Cloak of Agility | 15652 | 4g 0s 0c | 2026-12-05 17:01 UTC | 2g 15s 38c | 2g 20s 69c | volatile | 10 of 12 | 2 | -57% |
@@ -8849,7 +8849,7 @@
 | Mistscape Sash | 4736 | 48s 98c | 2026-12-07 13:15 UTC | 44s 0c | 42s 75c | steady | 12 of 12 | 34 | +7% |
 | Mistscape Wizard Hat | 6429 | 46s 98c | 2026-12-07 13:15 UTC | 46s 98c | 46s 99c | steady | 12 of 12 | 16 | -1% |
 | Mistwalker Boots | 10629 | 4g 46s 35c | 2026-12-07 13:15 UTC | 4g 49s 99c | 5g 0s 0c | volatile | 12 of 12 | 9 | -30% |
-| Moccasins of the White Hare | 13099 | 68s 68c | 2026-12-07 13:15 UTC | 68s 99c | 67s 32c | volatile | 12 of 12 | 22 | +17% |
+| Moccasins of the White Hare | 13099 | 1g 0s 49c | 2026-12-07 13:15 UTC | 68s 99c | 67s 32c | volatile | 12 of 12 | 22 | +17% |
 | Mooncloth Circlet | 14140 | 700g 0s 0c | 2026-12-07 13:15 UTC | 512g 99s 54c | 562g 99s 99c | steady | 6 of 12 | 1 | -13% |
 | Mooncloth Gloves | 18409 | 390g 0s 0c | 2026-12-05 17:01 UTC | 480g 0s 0c | 480g 0s 0c | moving | 6 of 12 | 1 |  |
 | Mooncloth Shoulders | 14139 | 360g 99s 97c | 2026-12-07 13:15 UTC | 370g 0s 0c | 394g 47s 50c | steady | 12 of 12 | 2 | -8% |
@@ -9238,8 +9238,8 @@
 | Native Vest of the Sorcerer | 14096 | 2g 0s 0c | 2026-12-07 13:15 UTC | 1g 24s 99c | 99s 29c | volatile | 11 of 12 | 4 | +36% |
 | Native Vest of the Whale | 14096 | 4s 67c | 2026-12-07 13:15 UTC | 5s 38c | 6s 49c | volatile | 12 of 12 | 4 | -40% |
 | Naturopathy Footpads | 287038 | 45g 0s 0c | 2026-12-07 13:15 UTC | 33g 0s 0c | 31g 50s 0c | moving | 12 of 12 | 5 | +5% |
-| Necrology Robes | 2292 | 19g 99s 99c | 2026-12-07 13:15 UTC | 18g 0s 0c | 18g 90s 38c | volatile | 12 of 12 | 4 | -9% |
-| Necromancer Leggings | 2277 | 2g 99s 99c | 2026-12-07 13:15 UTC | 2g 22s 39c | 2g 22s 19c | moving | 12 of 12 | 16 | +7% |
+| Necrology Robes | 2292 | 19g 99s 99c | 2026-12-07 13:15 UTC | 18g 0s 0c | 18g 0s 0c | volatile | 12 of 12 | 4 | -9% |
+| Necromancer Leggings | 2277 | 4g 98s 0c | 2026-12-07 13:15 UTC | 2g 22s 39c | 2g 22s 19c | moving | 12 of 12 | 18 | +7% |
 | Neophyte's Boots | 51 | 2g 99s 99c | 2026-12-07 13:15 UTC | 89s 99c | 89s 99c | volatile | 11 of 12 | 3 | -5% |
 | Neophyte's Pants | 52 | 40s 0c | 2026-12-07 13:15 UTC | 44s 50c | 49s 0c | volatile | 10 of 12 | 1 | -41% |
 | Neophyte's Robe | 6144 | 1g 1s 0c | 2026-12-07 13:15 UTC | 89s 0c | 89s 0c | moving | 10 of 12 | 1 | +11% |
@@ -9726,7 +9726,7 @@
 | Padded Bracers | 3592 | 55s 21c | 2026-12-06 12:49 UTC | 88s 99c | 88s 99c | volatile | 6 of 12 | 2 |  |
 | Padded Gloves | 2158 | 45s 19c | 2026-12-06 12:49 UTC | 89s 0c | 89s 20c | volatile | 9 of 12 | 1 | -91% |
 | Padded Pants | 2159 | 90s 41c | 2026-12-06 12:49 UTC | 89s 0c | 89s 70c | volatile | 6 of 12 | 2 | -16% |
-| Pads of the Venom Spider | 13103 | 1g 25s 0c | 2026-12-07 13:15 UTC | 45s 99c | 44s 40c | volatile | 12 of 12 | 28 | +14% |
+| Pads of the Venom Spider | 13103 | 1g 25s 0c | 2026-12-07 13:15 UTC | 45s 99c | 44s 40c | volatile | 12 of 12 | 30 | +14% |
 | Pagan Bands | 14160 | 5s 0c | 2026-12-07 13:15 UTC | 4s 89c | 4s 50c | steady | 12 of 12 | 61 | +14% |
 | Pagan Bands of Arcane Protection | 14160 | 4s 48c | 2026-12-06 12:49 UTC | 5s 49c | 5s 99c | moving | 9 of 12 | 2 | -41% |
 | Pagan Bands of Arcane Wrath | 14160 | 1g 50s 0c | 2026-12-07 13:15 UTC | 99s 0c | 99s 49c | volatile | 8 of 12 | 1 | -34% |
@@ -11573,9 +11573,9 @@
 | Robust Cloak of the Whale | 15124 | 8s 90c | 2026-12-06 12:49 UTC | 10s 69c | 11s 30c | moving | 9 of 12 | 1 | -14% |
 | Robust Cloak of the Wolf | 15124 | 38s 86c | 2026-12-07 13:15 UTC | 39s 42c | 38s 86c | volatile | 8 of 12 | 2 | +74% |
 | Rose Colored Goggles | 10503 | 98s 90c | 2026-12-07 13:15 UTC | 98s 90c | 91s 75c | steady | 12 of 12 | 76 | +24% |
-| Rotmender's Garb | 286978 | 1g 5s 25c | 2026-12-07 13:15 UTC | 96s 0c | 95s 50c | moving | 12 of 12 | 30 | +19% |
+| Rotmender's Garb | 286978 | 1g 5s 25c | 2026-12-07 13:15 UTC | 95s 0c | 93s 5c | moving | 12 of 12 | 32 | +18% |
 | Rotmender's Gloves | 286979 | 1g 34s 98c | 2026-12-07 13:15 UTC | 40s 80c | 42s 90c | moving | 12 of 12 | 37 | -11% |
-| Rotmender's Sash | 286980 | 1g 99s 92c | 2026-12-07 13:15 UTC | 74s 99c | 62s 50c | moving | 12 of 12 | 33 | +47% |
+| Rotmender's Sash | 286980 | 1g 99s 92c | 2026-12-07 13:15 UTC | 74s 99c | 62s 50c | moving | 12 of 12 | 39 | +47% |
 | Royal Amice | 9912 | 53s 0c | 2026-12-07 13:15 UTC | 53s 0c | 50s 49c | steady | 12 of 12 | 37 | +5% |
 | Royal Amice of Arcane Protection | 9912 | 95s 0c | 2026-12-05 17:01 UTC | 80s 0c | 80s 0c | moving | 7 of 12 | 1 |  |
 | Royal Amice of Arcane Wrath | 9912 | 5g 0s 0c | 2026-12-07 13:15 UTC | 4g 49s 99c | 4g 49s 99c | volatile | 8 of 12 | 2 | -10% |
@@ -12245,7 +12245,7 @@
 | Scaled Cloak of the Wolf | 9831 | 30s 0c | 2026-11-24 16:00 UTC | 20s 0c | 21s 50c | moving | 6 of 12 | 1 | -20% |
 | Scarecrow Trousers | 4434 | 1g 9s 0c | 2026-12-07 13:15 UTC | 95s 0c | 95s 0c | moving | 12 of 12 | 4 | -6% |
 | Scarlet Initiate Robes | 3260 | 76s 92c | 2026-12-07 13:15 UTC | 80s 97c | 98s 67c | moving | 12 of 12 | 6 | -18% |
-| Scholarly Robes | 2034 | 55s 99c | 2026-12-07 13:15 UTC | 20s 0c | 20s 97c | volatile | 12 of 12 | 44 | -25% |
+| Scholarly Robes | 2034 | 55s 99c | 2026-12-07 13:15 UTC | 20s 0c | 20s 97c | volatile | 12 of 12 | 49 | -25% |
 | Scorpashi Cape | 14656 | 50s 0c | 2026-12-07 13:15 UTC | 49s 90c | 48s 0c | moving | 12 of 12 | 14 | +5% |
 | Scouting Cloak | 6585 | 5s 55c | 2026-12-07 13:15 UTC | 5s 59c | 5s 59c | steady | 12 of 12 | 66 | -2% |
 | Scouting Cloak of Agility | 6585 | 45s 17c | 2026-12-06 12:49 UTC | 45s 17c | 46s 87c | volatile | 10 of 12 | 3 | +4% |
@@ -12336,7 +12336,7 @@
 | Sentinel Cloak of the Tiger | 7446 | 1g 50s 0c | 2026-12-07 13:15 UTC | 1g 30s 84c | 99s 99c | volatile | 11 of 12 | 4 | +60% |
 | Sentinel Cloak of the Whale | 7446 | 30s 90c | 2026-12-07 13:15 UTC | 30s 90c | 30s 89c | steady | 6 of 12 | 2 | +0% |
 | Sentinel Cloak of the Wolf | 7446 | 30s 90c | 2026-12-07 13:15 UTC | 30s 96c | 30s 90c | moving | 11 of 12 | 2 | +0% |
-| Sentry Cloak | 2059 | 3g 49s 99c | 2026-12-07 13:15 UTC | 3g 49s 99c | 3g 68s 98c | volatile | 12 of 12 | 40 | -9% |
+| Sentry Cloak | 2059 | 3g 63s 99c | 2026-12-07 13:15 UTC | 3g 49s 99c | 3g 68s 98c | volatile | 12 of 12 | 40 | -9% |
 | Sentry's Cape | 15526 | 7s 99c | 2026-12-07 13:15 UTC | 7s 99c | 7s 98c | moving | 12 of 12 | 36 | +0% |
 | Sentry's Cape of Agility | 15526 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 8s 0c | 1g 20s 50c | moving | 10 of 12 | 2 | -43% |
 | Sentry's Cape of Arcane Protection | 15526 | 10s 49c | 2026-12-06 12:49 UTC | 9s 99c | 10s 2c | moving | 8 of 12 | 1 | -37% |
@@ -12589,7 +12589,7 @@
 | Shimmering Trousers of the Whale | 6568 | 11s 99c | 2026-12-07 13:15 UTC | 11s 0c | 9s 97c | moving | 11 of 12 | 4 | +15% |
 | Silk Headband | 7050 | 1g 0s 0c | 2026-12-07 13:15 UTC | 14s 10c | 15s 14c | steady | 12 of 12 | 156 | -14% |
 | Silk Wizard Hat | 3345 | 1g 35s 0c | 2026-12-06 12:49 UTC | 1g 0s 0c | 98s 99c | moving | 11 of 12 | 3 | -1% |
-| Silk-threaded Trousers | 1929 | 2g 50s 99c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 12 of 12 | 22 | +1% |
+| Silk-threaded Trousers | 1929 | 2g 50s 99c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 12 of 12 | 23 | +1% |
 | Silksand Boots | 14418 | 33s 79c | 2026-12-07 13:15 UTC | 32s 2c | 32s 1c | steady | 12 of 12 | 10 | +1% |
 | Silksand Bracers | 14419 | 24s 0c | 2026-12-07 13:15 UTC | 20s 97c | 21s 27c | steady | 12 of 12 | 10 | -8% |
 | Silksand Cape | 14420 | 31s 0c | 2026-12-07 13:15 UTC | 32s 99c | 30s 50c | steady | 12 of 12 | 8 | +14% |
@@ -13063,7 +13063,7 @@
 | Spider Belt | 4328 | 21s 0c | 2026-12-07 13:15 UTC | 24s 0c | 23s 74c | moving | 12 of 12 | 44 | -5% |
 | Spider Silk Slippers | 4321 | 57s 99c | 2026-12-07 13:15 UTC | 50s 50c | 49s 99c | moving | 12 of 12 | 58 | +10% |
 | Spider Web Robe | 3328 | 10s 74c | 2026-12-07 13:15 UTC | 2s 0c | 2s 25c | volatile | 12 of 12 | 14 | -60% |
-| Spidersilk Boots | 4320 | 97s 96c | 2026-12-07 13:15 UTC | 1g 0s 43c | 96s 98c | moving | 12 of 12 | 104 | +6% |
+| Spidersilk Boots | 4320 | 99s 99c | 2026-12-07 13:15 UTC | 1g 0s 43c | 96s 98c | moving | 12 of 12 | 104 | +6% |
 | Spiked Chain Cloak | 15519 | 9s 50c | 2026-12-07 13:15 UTC | 8s 79c | 8s 64c | moving | 12 of 12 | 22 | +1% |
 | Spiked Chain Cloak of Agility | 15519 | 91s 0c | 2026-12-05 17:01 UTC | 60s 20c | 60s 0c | volatile | 9 of 12 | 2 | +14% |
 | Spiked Chain Cloak of Arcane Protection | 15519 | 8s 4c | 2026-11-28 12:53 UTC | 8s 50c | 8s 49c | moving | 6 of 12 | 2 | +13% |
@@ -13283,7 +13283,7 @@
 | Tattered Cloth Gloves | 711 | 37s 48c | 2026-12-07 13:15 UTC | 37s 48c | 28s 45c | volatile | 12 of 12 | 47 | +67% |
 | Tattered Cloth Pants | 194 | 59s 98c | 2026-12-07 13:15 UTC | 59s 98c | 40s 50c | volatile | 12 of 12 | 24 | +233% |
 | Tattered Cloth Vest | 193 | 25s 17c | 2026-12-07 13:15 UTC | 25s 18c | 25s 17c | volatile | 12 of 12 | 31 | +68% |
-| Tattered Kirin Tor Cloak | 286994 | 18g 85s 22c | 2026-12-07 13:15 UTC | 19g 0s 0c | 18g 85s 22c | volatile | 11 of 12 | 5 | +90% |
+| Tattered Kirin Tor Cloak | 286994 | 18g 85s 22c | 2026-12-07 13:15 UTC | 19g 0s 0c | 17g 98s 0c | volatile | 11 of 12 | 5 | +90% |
 | Thendal Apprentice's Boots | 271659 | 6g 0s 0c | 2026-11-28 10:37 UTC | 6g 0s 0c | 6g 0s 0c | volatile | 6 of 12 | 1 | -60% |
 | Thendal Apprentice's Pants | 271658 | 6g 0s 0c | 2026-11-28 10:37 UTC | 6g 0s 0c | 6g 0s 0c | volatile | 6 of 12 | 1 | -60% |
 | Thendal Novice's Boots | 271661 | 9g 50s 0c | 2026-12-07 13:15 UTC | 1g 39s 97c | 1g 28s 97c | volatile | 11 of 12 | 4 | +9% |
@@ -13639,7 +13639,7 @@
 | Thug Boots | 6138 | 1g 99s 99c | 2026-12-07 13:15 UTC | 2g 0s 0c | 2g 0s 0c | moving | 11 of 12 | 3 | +98% |
 | Thug Pants | 120 | 4g 98s 0c | 2026-12-07 13:15 UTC | 3g 50s 0c | 2g 1s 0c | volatile | 11 of 12 | 2 | +355% |
 | Thug Pants | 6137 | 2g 1s 0c | 2026-12-07 13:15 UTC | 2g 1s 0c | 2g 1s 0c | volatile | 8 of 12 | 1 | -60% |
-| Tigerstrike Mantle | 13108 | 8g 77s 98c | 2026-12-07 13:15 UTC | 5g 55s 99c | 4g 87s 94c | moving | 12 of 12 | 23 | +33% |
+| Tigerstrike Mantle | 13108 | 8g 77s 98c | 2026-12-07 13:15 UTC | 5g 55s 99c | 4g 87s 94c | moving | 12 of 12 | 24 | +33% |
 | Tormented Cuffs | 287028 | 8g 41s 0c | 2026-12-07 13:15 UTC | 9g 99s 0c | 10g 49s 55c | volatile | 12 of 12 | 6 | -18% |
 | Tough Cloak | 1806 | 4s 63c | 2026-12-07 13:15 UTC | 4s 66c | 4s 67c | steady | 12 of 12 | 8 | -1% |
 | Tracker's Cloak | 9919 | 53s 12c | 2026-12-07 13:15 UTC | 52s 84c | 52s 92c | steady | 12 of 12 | 48 | +0% |
@@ -13690,7 +13690,7 @@
 | Trapper's Pants | 6126 | 2g 25s 0c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 10 of 12 | 2 | +55% |
 | Traveler's Cloak | 8297 | 1g 0s 0c | 2026-12-07 13:15 UTC | 98s 0c | 98s 50c | steady | 12 of 12 | 20 | -1% |
 | Treads of Rotting Flesh | 284161 | 3g 98s 0c | 2026-12-07 13:15 UTC | 2g 69s 0c | 2g 69s 0c | moving | 6 of 12 | 1 | +54% |
-| Tree Bark Jacket | 1486 | 4g 3s 99c | 2026-12-07 13:15 UTC | 4g 3s 99c | 3g 96s 99c | volatile | 12 of 12 | 8 | +36% |
+| Tree Bark Jacket | 1486 | 4g 3s 99c | 2026-12-07 13:15 UTC | 4g 3s 0c | 3g 96s 50c | volatile | 12 of 12 | 8 | +36% |
 | Tribal Cloak | 4674 | 59c | 2026-12-07 13:15 UTC | 59c | 71c | moving | 12 of 12 | 8 | -40% |
 | Trickster's Cloak | 15364 | 30s 68c | 2026-12-07 13:15 UTC | 30s 99c | 30s 0c | moving | 12 of 12 | 26 | +19% |
 | Trickster's Cloak of Agility | 15364 | 99s 99c | 2026-12-07 13:15 UTC | 1g 38s 0c | 1g 39s 25c | moving | 11 of 12 | 1 | -19% |
@@ -14101,9 +14101,9 @@
 | Vibrant Silk Cape | 5181 | 26s 99c | 2026-12-07 13:15 UTC | 26s 99c | 27s 49c | steady | 12 of 12 | 8 | -6% |
 | Vicar's Robe | 3569 | 19s 0c | 2026-12-07 13:15 UTC | 19s 44c | 18s 95c | moving | 12 of 12 | 12 | +7% |
 | Violet Robes | 5767 | 10g 0s 0c | 2026-12-07 13:15 UTC | 1g 0s 0c | 5g 49s 99c | volatile | 4 of 12 | 2 |  |
-| Violet Sorcerer's Leggings | 286988 | 17g 99s 0c | 2026-12-07 13:15 UTC | 17g 99s 0c | 18g 74s 73c | moving | 12 of 12 | 9 | -2% |
+| Violet Sorcerer's Leggings | 286988 | 20g 99s 0c | 2026-12-07 13:15 UTC | 17g 50s 0c | 18g 50s 23c | moving | 12 of 12 | 9 | -5% |
 | Violet Sorcerer's Sandals | 286987 | 6g 0s 0c | 2026-12-07 13:15 UTC | 6g 40s 0c | 6g 72s 0c | moving | 12 of 12 | 12 | -13% |
-| Violet Sorcerer's Wraps | 286989 | 8g 99s 99c | 2026-12-07 13:15 UTC | 8g 49s 0c | 8g 19s 99c | moving | 12 of 12 | 10 | +30% |
+| Violet Sorcerer's Wraps | 286989 | 10g 0s 0c | 2026-12-07 13:15 UTC | 8g 49s 0c | 8g 19s 99c | moving | 12 of 12 | 10 | +30% |
 | Vital Boots | 14214 | 23s 99c | 2026-12-07 13:15 UTC | 23s 99c | 21s 84c | steady | 12 of 12 | 18 | +10% |
 | Vital Boots of Arcane Protection | 14214 | 32s 99c | 2026-12-05 17:01 UTC | 31s 99c | 31s 99c | moving | 3 of 12 | 1 |  |
 | Vital Boots of Arcane Wrath | 14214 | 2g 41s 8c | 2026-12-07 13:15 UTC | 2g 41s 8c | 2g 41s 8c | moving | 8 of 12 | 1 |  |
@@ -15064,7 +15064,7 @@
 | Windchaser Woolies | 14433 | 99s 95c | 2026-12-07 13:15 UTC | 93s 90c | 91s 90c | steady | 12 of 12 | 20 | +4% |
 | Windchaser Wraps | 14427 | 1g 1s 97c | 2026-12-07 13:15 UTC | 1g 1s 97c | 98s 0c | steady | 12 of 12 | 7 | +6% |
 | Windserpent Scaled Cloak | 284866 | 15g 0s 0c | 2026-12-07 13:15 UTC | 10g 0s 0c | 10g 0s 49c | moving | 12 of 12 | 8 | -20% |
-| Wing of the Whelpling | 13121 | 1g 14s 87c | 2026-12-07 13:15 UTC | 1g 14s 87c | 1g 13s 93c | moving | 12 of 12 | 13 | +15% |
+| Wing of the Whelpling | 13121 | 1g 14s 87c | 2026-12-07 13:15 UTC | 1g 13s 0c | 1g 6s 50c | moving | 12 of 12 | 16 | +13% |
 | Wintersaber Hide Lined Gloves | 284266 | 5g 50s 0c | 2026-12-06 12:49 UTC | 8g 90s 0c | 9g 99s 0c | moving | 10 of 12 | 4 | -11% |
 | Wisdom of the Timbermaw | 19047 | 28g 17s 99c | 2026-12-07 13:15 UTC | 26g 99s 87c | 21g 49s 98c | moving | 12 of 12 | 42 | +37% |
 | Wise Man's Belt | 4786 | 27s 98c | 2026-12-07 13:15 UTC | 35s 90c | 27s 89c | volatile | 12 of 12 | 6 | +71% |

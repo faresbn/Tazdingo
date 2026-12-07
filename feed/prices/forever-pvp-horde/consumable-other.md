@@ -114,7 +114,7 @@
 | Craftsman's Writ: Limited Invulnerability Potion | 264122 | 21s 23c | 2026-12-07 13:15 UTC | 58s 0c | 67s 98c | volatile | 12 of 12 | 96 | -39% |
 | Craftsman's Writ: Mageweave Bag | 264104 | 99s 48c | 2026-12-07 13:15 UTC | 66s 2c | 66s 30c | volatile | 12 of 12 | 86 | -24% |
 | Craftsman's Writ: Major Rejuvenation Potion | 264123 | 77s 79c | 2026-12-07 13:15 UTC | 37s 99c | 43s 99c | volatile | 12 of 12 | 76 | -47% |
-| Craftsman's Writ: Mana Potion | 264062 | 1g 99s 93c | 2026-12-07 13:15 UTC | 1g 69s 0c | 1g 80s 51c | volatile | 12 of 12 | 52 | +3% |
+| Craftsman's Writ: Mana Potion | 264062 | 1g 99s 93c | 2026-12-07 13:15 UTC | 1g 45s 65c | 1g 57s 32c | volatile | 12 of 12 | 56 | -11% |
 | Craftsman's Writ: Masterwork Target Dummy | 264134 | 74c | 2026-12-07 13:15 UTC | 55c | 64c | volatile | 12 of 12 | 98 | -67% |
 | Craftsman's Writ: Mechanical Dragonling | 264080 | 2c | 2026-12-07 13:15 UTC | 2c | 41c | volatile | 12 of 12 | 126 | -98% |
 | Craftsman's Writ: Mechanical Repair Kit | 264090 | 69s 90c | 2026-12-07 13:15 UTC | 69s 90c | 73s 47c | moving | 12 of 12 | 111 | -26% |
@@ -292,7 +292,7 @@
 | Waylaid Crate: Flowering Expert Herbs | 248691 | 29c | 2026-12-07 13:15 UTC | 66c | 53c | volatile | 12 of 12 | 3067 | +20% |
 | Waylaid Crate: Journeyman Curiosities | 248689 | 54c | 2026-12-07 13:15 UTC | 75c | 65c | volatile | 12 of 12 | 3017 | +15% |
 | Waylaid Crate: Journeyman Fabrics | 248705 | 96s 96c | 2026-12-07 13:15 UTC | 85s 50c | 77s 95c | moving | 12 of 12 | 243 | +32% |
-| Waylaid Crate: Journeyman Herbs | 248686 | 58s 19c | 2026-12-07 13:15 UTC | 40s 0c | 38s 0c | moving | 12 of 12 | 424 | +19% |
+| Waylaid Crate: Journeyman Herbs | 248686 | 74s 93c | 2026-12-07 13:15 UTC | 40s 0c | 38s 0c | moving | 12 of 12 | 424 | +19% |
 | Waylaid Crate: Journeyman Ingots | 248706 | 44s 52c | 2026-12-07 13:15 UTC | 42s 85c | 39s 20c | moving | 12 of 12 | 601 | +16% |
 | Waylaid Crate: Journeyman Ore | 248687 | 67c | 2026-12-07 13:15 UTC | 91c | 87c | volatile | 12 of 12 | 1361 | +34% |
 | Waylaid Crate: Journeyman Parts | 248707 | 66s 48c | 2026-12-07 13:15 UTC | 67s 42c | 61s 24c | moving | 12 of 12 | 462 | +64% |
