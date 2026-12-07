@@ -613,23 +613,23 @@
 | Carnelian Loop of the Tiger | 11972 | 1g 75s 95c | 2026-12-07 13:15 UTC | 2g 5s 0c | 2g 28s 0c | moving | 12 of 12 | 3 | -24% |
 | Carnelian Loop of the Whale | 11972 | 46s 95c | 2026-12-07 13:15 UTC | 47s 96c | 61s 73c | volatile | 12 of 12 | 2 | -41% |
 | Carnelian Loop of the Wolf | 11972 | 46s 95c | 2026-12-05 17:01 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 9 of 12 | 2 | -50% |
-| Cerulean Ring | 11985 | 24s 0c | 2026-12-07 13:15 UTC | 24s 0c | 24s 0c | moving | 12 of 12 | 60 | +0% |
+| Cerulean Ring | 11985 | 24s 0c | 2026-12-07 13:15 UTC | 23s 99c | 23s 99c | moving | 12 of 12 | 60 | +0% |
 | Cerulean Ring of Agility | 11985 | 1g 88s 0c | 2026-12-07 13:15 UTC | 2g 0s 0c | 2g 0s 0c | volatile | 11 of 12 | 2 | -21% |
 | Cerulean Ring of Arcane Protection | 11985 | 27s 0c | 2026-12-07 13:15 UTC | 48s 98c | 40s 0c | moving | 7 of 12 | 2 | +51% |
-| Cerulean Ring of Concentration | 11985 | 2g 50s 0c | 2026-12-07 13:15 UTC | 35s 77c | 30s 30c | volatile | 11 of 12 | 3 | +23% |
+| Cerulean Ring of Concentration | 11985 | 2g 50s 0c | 2026-12-07 13:15 UTC | 23s 99c | 28s 0c | volatile | 11 of 12 | 3 | -18% |
 | Cerulean Ring of Eluding | 11985 | 24s 0c | 2026-12-07 13:15 UTC | 67s 81c | 45s 0c | volatile | 11 of 12 | 2 | +51% |
 | Cerulean Ring of Fire Protection | 11985 | 27s 0c | 2026-12-06 12:49 UTC | 21s 95c | 27s 0c | moving | 11 of 12 | 2 | -21% |
 | Cerulean Ring of Frost Protection | 11985 | 25s 0c | 2026-12-07 13:15 UTC | 45s 25c | 43s 1c | moving | 10 of 12 | 2 | +49% |
 | Cerulean Ring of Intellect | 11985 | 1g 21s 0c | 2026-11-23 15:16 UTC | 1g 21s 0c |  | too new | 0 of 12 |  |  |
 | Cerulean Ring of Intellect (2) | 11985 | 2g 14s 0c | 2026-12-07 13:15 UTC | 2g 14s 0c | 1g 39s 0c | volatile | 7 of 12 | 2 | +133% |
-| Cerulean Ring of Nature Protection | 11985 | 24s 0c | 2026-12-07 13:15 UTC | 35s 77c | 35s 77c | volatile | 9 of 12 | 1 | -53% |
+| Cerulean Ring of Nature Protection | 11985 | 24s 0c | 2026-12-07 13:15 UTC | 35s 77c | 35s 77c | volatile | 9 of 12 | 2 | -53% |
 | Cerulean Ring of Power | 11985 | 1g 10s 79c | 2026-12-07 13:15 UTC | 1g 45s 77c | 1g 45s 77c | moving | 11 of 12 | 2 | +2% |
-| Cerulean Ring of Regeneration | 11985 | 84s 98c | 2026-12-06 12:49 UTC | 98s 85c | 40s 77c | volatile | 11 of 12 | 2 | +256% |
+| Cerulean Ring of Regeneration | 11985 | 23s 99c | 2026-12-07 13:15 UTC | 40s 77c | 34s 28c | volatile | 12 of 12 | 2 | +47% |
 | Cerulean Ring of Shadow Protection | 11985 | 60s 0c | 2026-12-07 13:15 UTC | 23s 47c | 28s 90c | moving | 9 of 12 | 2 | -19% |
 | Cerulean Ring of Spirit | 11985 | 23s 0c | 2026-11-23 15:16 UTC | 30s 50c |  | too new | 0 of 12 |  |  |
 | Cerulean Ring of Spirit (2) | 11985 | 99s 99c | 2026-12-07 13:15 UTC | 40s 77c | 28s 0c | volatile | 9 of 12 | 2 | +70% |
 | Cerulean Ring of Stamina | 11985 | 23s 0c | 2026-11-24 16:00 UTC | 29s 75c |  | too new | 1 of 12 | 3 |  |
-| Cerulean Ring of Stamina (2) | 11985 | 1g 24s 0c | 2026-12-07 13:15 UTC | 60s 85c | 70s 37c | volatile | 10 of 12 | 3 | -24% |
+| Cerulean Ring of Stamina (2) | 11985 | 1g 24s 0c | 2026-12-07 13:15 UTC | 54s 0c | 60s 42c | volatile | 10 of 12 | 4 | -32% |
 | Cerulean Ring of Strength | 11985 | 94s 99c | 2026-12-07 13:15 UTC | 1g 99s 89c | 1g 99s 89c | volatile | 11 of 12 | 3 | +13% |
 | Cerulean Ring of the Bandit | 11985 | 4g 0s 0c | 2026-12-06 12:49 UTC | 1g 99s 84c | 1g 99s 84c | volatile | 11 of 12 | 4 | +0% |
 | Cerulean Ring of the Bear | 11985 | 1g 9s 46c | 2026-12-06 12:49 UTC | 1g 20s 95c | 1g 20s 47c | moving | 10 of 12 | 3 | +1% |
@@ -2503,7 +2503,7 @@
 | Meadow Ring of the Wolf | 12006 | 2g 88s 0c | 2026-12-07 13:15 UTC | 1g 88s 0c | 1g 49s 0c | moving | 11 of 12 | 3 | +42% |
 | Mechanical Dragonling | 4396 | 3g 55s 37c | 2026-12-07 13:15 UTC | 2g 18s 53c | 2g 18s 71c | moving | 12 of 12 | 36 | -11% |
 | Medallion of Grand Marshal Morris | 13091 | 14g 99s 0c | 2026-12-07 13:15 UTC | 3g 10s 0c | 3g 17s 97c | volatile | 12 of 12 | 37 | -7% |
-| Mindbender Loop | 5009 | 99s 0c | 2026-12-07 13:15 UTC | 18s 93c | 19s 49c | volatile | 12 of 12 | 33 | -10% |
+| Mindbender Loop | 5009 | 99s 0c | 2026-12-07 13:15 UTC | 18s 93c | 19s 49c | volatile | 12 of 12 | 36 | -10% |
 | Mindseye Circle | 10634 | 15g 0s 97c | 2026-12-07 13:15 UTC | 12g 19s 99c | 12g 43s 49c | moving | 12 of 12 | 12 | +3% |
 | Minor Recombobulator | 4381 | 70s 0c | 2026-12-07 13:15 UTC | 59s 0c | 64s 49c | moving | 12 of 12 | 84 | -20% |
 | Mistscape Stave | 7611 | 1g 40s 0c | 2026-12-07 13:15 UTC | 97s 0c | 97s 0c | steady | 12 of 12 | 15 | +6% |
@@ -2579,7 +2579,7 @@
 | Native Branch of the Whale | 15970 | 19s 37c | 2026-12-06 12:49 UTC | 18s 49c |  | too new | 2 of 12 | 1 |  |
 | Native Branch of the Wolf | 15970 | 6s 0c | 2026-12-05 17:01 UTC | 8s 64c | 7s 87c | volatile | 7 of 12 | 1 | -40% |
 | Necklace of Calisea | 1714 | 4g 0s 50c | 2026-12-07 13:15 UTC | 3g 79s 0c | 3g 27s 95c | moving | 12 of 12 | 26 | +33% |
-| Necklace of Harmony | 5180 | 1g 68s 0c | 2026-12-07 13:15 UTC | 1g 43s 99c | 1g 50s 48c | volatile | 12 of 12 | 8 | -4% |
+| Necklace of Harmony | 5180 | 1g 68s 0c | 2026-12-07 13:15 UTC | 1g 43s 99c | 1g 50s 0c | volatile | 12 of 12 | 8 | -4% |
 | Neophyte's Shirt | 53 | 29s 99c | 2026-12-07 13:15 UTC | 8s 0c | 9s 50c | volatile | 11 of 12 | 8 | -42% |
 | Nightsky Orb | 15929 | 43s 80c | 2026-12-07 13:15 UTC | 43s 99c | 43s 98c | steady | 12 of 12 | 30 | -1% |
 | Obsidian Band | 12004 | 1g 80s 98c | 2026-12-07 13:15 UTC | 1g 79s 5c | 1g 79s 30c | steady | 12 of 12 | 97 | -2% |
@@ -3154,7 +3154,7 @@
 | Ring of Saviors | 1447 | 18g 99s 92c | 2026-12-07 13:15 UTC | 14g 99s 99c | 14g 62s 99c | moving | 12 of 12 | 18 | +19% |
 | Ring of the Heavens | 12056 | 2g 12s 99c | 2026-12-07 13:15 UTC | 1g 79s 99c | 1g 79s 94c | steady | 12 of 12 | 41 | +0% |
 | Ring of the Moon | 12052 | 93s 95c | 2026-12-07 13:15 UTC | 90s 0c | 82s 90c | moving | 12 of 12 | 12 | +17% |
-| Ring of the Underwood | 2951 | 6g 94s 98c | 2026-12-07 13:15 UTC | 6g 94s 98c | 6g 29s 49c | moving | 12 of 12 | 22 | +26% |
+| Ring of the Underwood | 2951 | 6g 94s 98c | 2026-12-07 13:15 UTC | 6g 89s 0c | 6g 29s 49c | moving | 12 of 12 | 22 | +25% |
 | Ritual Stein | 15972 | 11s 80c | 2026-12-07 13:15 UTC | 11s 80c | 11s 94c | steady | 12 of 12 | 16 | -2% |
 | Ritual Stein of Agility | 15972 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 49s 89c | 1g 99s 79c | volatile | 9 of 12 | 2 | -50% |
 | Ritual Stein of Arcane Protection | 15972 | 15s 0c | 2026-12-05 17:01 UTC | 15s 0c | 15s 0c | steady | 3 of 12 | 1 | +28% |
@@ -3797,7 +3797,7 @@
 | Tellurium Necklace of the Tiger | 12023 | 2g 98s 99c | 2026-12-07 13:15 UTC | 4g 66s 9c | 4g 99s 99c | moving | 12 of 12 | 3 | -23% |
 | Tellurium Necklace of the Whale | 12023 | 69s 40c | 2026-12-07 13:15 UTC | 82s 0c | 97s 50c | volatile | 12 of 12 | 2 | -56% |
 | Tellurium Necklace of the Wolf | 12023 | 1g 65s 89c | 2026-12-07 13:15 UTC | 1g 72s 94c | 2g 5s 0c | moving | 11 of 12 | 2 | -21% |
-| Thallium Choker | 12020 | 1g 0s 0c | 2026-12-07 13:15 UTC | 79s 97c | 79s 98c | moving | 12 of 12 | 80 | -4% |
+| Thallium Choker | 12020 | 1g 0s 0c | 2026-12-07 13:15 UTC | 77s 0c | 78s 48c | moving | 12 of 12 | 80 | -8% |
 | Thallium Choker of Agility | 12020 | 3g 99s 98c | 2026-12-07 13:15 UTC | 3g 32s 51c | 3g 0s 0c | moving | 11 of 12 | 3 | +11% |
 | Thallium Choker of Arcane Protection | 12020 | 97s 80c | 2026-12-06 12:49 UTC | 75s 48c | 71s 0c | moving | 7 of 12 | 2 | -3% |
 | Thallium Choker of Concentration | 12020 | 1g 0s 0c | 2026-12-07 13:15 UTC | 88s 90c | 93s 45c | volatile | 12 of 12 | 3 | -9% |
@@ -3809,31 +3809,31 @@
 | Thallium Choker of Nature Protection | 12020 | 1g 0s 0c | 2026-12-05 17:01 UTC | 98s 0c | 98s 0c | moving | 9 of 12 | 1 | +6% |
 | Thallium Choker of Power | 12020 | 1g 96s 85c | 2026-12-07 13:15 UTC | 3g 96s 0c | 2g 64s 49c | volatile | 12 of 12 | 2 | +65% |
 | Thallium Choker of Regeneration | 12020 | 1g 0s 0c | 2026-12-07 13:15 UTC | 89s 94c | 88s 90c | moving | 9 of 12 | 3 | +10% |
-| Thallium Choker of Shadow Protection | 12020 | 1g 20s 99c | 2026-12-06 12:49 UTC | 1g 20s 95c | 1g 20s 95c | volatile | 7 of 12 | 2 | +42% |
+| Thallium Choker of Shadow Protection | 12020 | 99s 0c | 2026-12-07 13:15 UTC | 1g 20s 95c | 1g 9s 97c | volatile | 8 of 12 | 2 | +67% |
 | Thallium Choker of Spirit | 12020 | 1g 15s 98c | 2026-11-24 16:00 UTC | 1g 4s 0c |  | moving | 1 of 12 | 1 |  |
-| Thallium Choker of Spirit (2) | 12020 | 80s 89c | 2026-12-05 17:01 UTC | 98s 0c | 98s 0c | moving | 8 of 12 | 2 | +8% |
+| Thallium Choker of Spirit (2) | 12020 | 77s 0c | 2026-12-07 13:15 UTC | 89s 44c | 98s 0c | moving | 9 of 12 | 1 | -11% |
 | Thallium Choker of Stamina | 12020 | 2g 99s 99c | 2026-11-24 16:00 UTC | 2g 99s 99c |  | too new | 1 of 12 | 2 |  |
 | Thallium Choker of Stamina (2) | 12020 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 12s 50c | 1g 25s 0c | moving | 7 of 12 | 1 |  |
-| Thallium Choker of Strength | 12020 | 1g 50s 0c | 2026-12-07 13:15 UTC | 1g 99s 96c | 2g 75s 0c | volatile | 12 of 12 | 5 | -33% |
+| Thallium Choker of Strength | 12020 | 1g 87s 1c | 2026-12-07 13:15 UTC | 1g 99s 96c | 2g 75s 0c | volatile | 12 of 12 | 5 | -33% |
 | Thallium Choker of the Bandit | 12020 | 2g 77s 17c | 2026-12-06 12:49 UTC | 2g 6s 0c | 2g 20s 99c | moving | 10 of 12 | 4 | -10% |
-| Thallium Choker of the Bear | 12020 | 2g 65s 0c | 2026-12-07 13:15 UTC | 2g 0s 24c | 2g 11s 12c | moving | 12 of 12 | 3 | -9% |
+| Thallium Choker of the Bear | 12020 | 2g 65s 0c | 2026-12-07 13:15 UTC | 2g 0s 24c | 2g 11s 12c | moving | 12 of 12 | 4 | -9% |
 | Thallium Choker of the Beast | 12020 | 2g 97s 2c | 2026-12-07 13:15 UTC | 2g 0s 0c | 2g 0s 47c | moving | 12 of 12 | 4 | -5% |
-| Thallium Choker of the Boar | 12020 | 1g 49s 97c | 2026-12-06 12:49 UTC | 1g 49s 97c | 1g 31s 39c | moving | 8 of 12 | 2 | +14% |
+| Thallium Choker of the Boar | 12020 | 1g 49s 97c | 2026-12-07 13:15 UTC | 1g 49s 97c | 1g 34s 10c | moving | 9 of 12 | 2 | +17% |
 | Thallium Choker of the Champion | 12020 | 3g 14s 3c | 2026-12-07 13:15 UTC | 1g 93s 21c | 2g 0s 0c | volatile | 11 of 12 | 2 | -26% |
 | Thallium Choker of the Channeler | 12020 | 2g 0s 98c | 2026-12-06 12:49 UTC | 1g 85s 48c | 1g 99s 98c | moving | 9 of 12 | 1 | -26% |
 | Thallium Choker of the Defender | 12020 | 2g 88s 0c | 2026-12-07 13:15 UTC | 2g 56s 50c | 2g 93s 50c | volatile | 10 of 12 | 2 | -32% |
 | Thallium Choker of the Eagle | 12020 | 1g 49s 0c | 2026-12-06 12:49 UTC | 1g 54s 97c | 1g 80s 1c | moving | 10 of 12 | 2 | -23% |
-| Thallium Choker of the Elder | 12020 | 2g 32s 0c | 2026-12-06 12:49 UTC | 2g 41s 82c | 2g 52s 71c | moving | 10 of 12 | 2 | -19% |
+| Thallium Choker of the Elder | 12020 | 2g 33s 3c | 2026-12-07 13:15 UTC | 2g 33s 1c | 2g 50s 64c | moving | 11 of 12 | 2 | -9% |
 | Thallium Choker of the Falcon | 12020 | 3g 32s 3c | 2026-12-07 13:15 UTC | 1g 99s 0c | 1g 87s 88c | volatile | 12 of 12 | 5 | +13% |
 | Thallium Choker of the Gorilla | 12020 | 2g 44s 0c | 2026-12-07 13:15 UTC | 1g 98s 3c | 1g 98s 51c | moving | 12 of 12 | 2 | -12% |
 | Thallium Choker of the Hierophant | 12020 | 1g 99s 98c | 2026-12-07 13:15 UTC | 1g 87s 98c | 1g 87s 98c | volatile | 10 of 12 | 2 | +15% |
-| Thallium Choker of the Knight | 12020 | 3g 99s 98c | 2026-12-07 13:15 UTC | 2g 0s 0c | 2g 0s 0c | volatile | 12 of 12 | 2 | +2% |
-| Thallium Choker of the Monkey | 12020 | 2g 97s 3c | 2026-12-07 13:15 UTC | 2g 97s 3c | 2g 43s 62c | volatile | 12 of 12 | 4 | +29% |
+| Thallium Choker of the Knight | 12020 | 3g 99s 98c | 2026-12-07 13:15 UTC | 2g 0s 0c | 1g 97s 86c | volatile | 12 of 12 | 2 | +2% |
+| Thallium Choker of the Monkey | 12020 | 2g 99s 3c | 2026-12-07 13:15 UTC | 2g 97s 3c | 2g 43s 62c | volatile | 12 of 12 | 4 | +29% |
 | Thallium Choker of the Owl | 12020 | 1g 50s 0c | 2026-12-07 13:15 UTC | 1g 50s 0c | 1g 50s 0c | volatile | 11 of 12 | 4 | -2% |
 | Thallium Choker of the Physician | 12020 | 3g 93s 98c | 2026-12-07 13:15 UTC | 3g 93s 98c | 2g 42s 78c | volatile | 12 of 12 | 2 | +164% |
-| Thallium Choker of the Prophet | 12020 | 1g 50s 0c | 2026-12-07 13:15 UTC | 2g 35s 56c | 2g 82s 99c | volatile | 10 of 12 | 1 | -29% |
+| Thallium Choker of the Prophet | 12020 | 3g 87s 0c | 2026-12-07 13:15 UTC | 2g 35s 56c | 2g 82s 99c | volatile | 10 of 12 | 1 | -29% |
 | Thallium Choker of the Sorcerer | 12020 | 2g 74s 0c | 2026-12-06 12:49 UTC | 3g 12s 0c | 3g 30s 94c | moving | 10 of 12 | 3 | -27% |
-| Thallium Choker of the Tiger | 12020 | 3g 19s 87c | 2026-12-07 13:15 UTC | 3g 1s 0c | 3g 19s 93c | moving | 12 of 12 | 4 | -14% |
+| Thallium Choker of the Tiger | 12020 | 3g 19s 87c | 2026-12-07 13:15 UTC | 3g 1s 0c | 3g 19s 49c | moving | 12 of 12 | 4 | -14% |
 | Thallium Choker of the Whale | 12020 | 1g 25s 0c | 2026-12-07 13:15 UTC | 1g 0s 99c | 1g 0s 99c | moving | 11 of 12 | 3 | -10% |
 | Thallium Choker of the Wolf | 12020 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 57s 99c | 1g 70s 0c | moving | 8 of 12 | 2 | -12% |
 | Thallium Hoop | 11986 | 20s 7c | 2026-12-07 13:15 UTC | 22s 0c | 22s 55c | steady | 12 of 12 | 92 | -7% |
