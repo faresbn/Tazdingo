@@ -4,7 +4,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Greenhouse | 140 | 279964 | 1 | 48s 50c | 33s 71c | 14s 79c | Auctionator |
+| Greenhouse | 140 | 279964 | 1 | 48s 96c | 38s 4c | 10s 92c | Auctionator |
 | Incense Candle | 0 | 279962 | 1 | 1s 98c | 80c | 1s 18c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
