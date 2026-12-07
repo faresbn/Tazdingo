@@ -22,10 +22,10 @@
 | Rune Thread | 14341 | 43s 42c | 2026-12-07 13:15 UTC | 43s 19c | 43s 43c | steady | 12 of 12 | 1986 | -1% |
 | Runecloth | 14047 | 4s 89c | 2026-12-07 13:15 UTC | 4s 86c | 4s 89c | moving | 12 of 12 | 21582 | -4% |
 | Shadow Silk | 10285 | 10s 0c | 2026-12-07 13:15 UTC | 10s 0c | 10s 0c | steady | 12 of 12 | 1401 | +0% |
-| Silk Cloth | 4306 | 1s 88c | 2026-12-07 13:15 UTC | 1s 88c | 1s 85c | moving | 12 of 12 | 21918 | +2% |
+| Silk Cloth | 4306 | 1s 88c | 2026-12-07 13:15 UTC | 1s 75c | 1s 81c | moving | 12 of 12 | 21918 | -5% |
 | Silken Thread | 4291 | 4s 95c | 2026-12-07 13:15 UTC | 4s 44c | 4s 43c | steady | 12 of 12 | 3276 | +0% |
 | Spider's Silk | 3182 | 14s 50c | 2026-12-07 13:15 UTC | 14s 50c | 15s 26c | moving | 12 of 12 | 918 | -7% |
 | Thick Spider's Silk | 4337 | 7s 50c | 2026-12-07 13:15 UTC | 7s 49c | 7s 49c | steady | 12 of 12 | 1438 | +0% |
-| Wool Cloth | 2592 | 2s 71c | 2026-12-07 13:15 UTC | 2s 49c | 2s 55c | moving | 12 of 12 | 16082 | -3% |
+| Wool Cloth | 2592 | 2s 96c | 2026-12-07 13:15 UTC | 2s 49c | 2s 55c | moving | 12 of 12 | 16082 | -3% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

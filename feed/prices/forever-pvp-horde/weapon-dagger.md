@@ -47,7 +47,7 @@
 | Battle Knife of the Wolf | 15241 | 1g 45s 0c | 2026-12-07 13:15 UTC | 1g 0s 21c | 1g 0s 10c | volatile | 10 of 12 | 2 | +34% |
 | Bayne's Bite | 283462 | 2g 96s 99c | 2026-12-07 13:15 UTC | 74s 49c | 59s 99c | volatile | 11 of 12 | 5 | +28% |
 | Big Bronze Knife | 3848 | 28s 0c | 2026-12-07 13:15 UTC | 28s 97c | 28s 0c | moving | 12 of 12 | 106 | +23% |
-| Blackfang | 2236 | 2g 50s 0c | 2026-12-07 13:15 UTC | 2g 19s 99c | 1g 47s 93c | volatile | 12 of 12 | 22 | +122% |
+| Blackfang | 2236 | 2g 50s 0c | 2026-12-07 13:15 UTC | 1g 50s 87c | 1g 45s 0c | volatile | 12 of 12 | 24 | +52% |
 | Bloodstrike Dagger | 15247 | 9g 0s 0c | 2026-12-07 13:15 UTC | 9g 0s 0c | 9g 25s 0c | steady | 12 of 12 | 6 | -8% |
 | Bloodstrike Dagger of Agility | 15247 | 39g 99s 99c | 2026-12-02 | 44g 99s 99c |  | too new | 2 of 12 | 1 |  |
 | Bloodstrike Dagger of Arcane Protection | 15247 | 9g 59s 0c | 2026-12-04 | 9g 59s 0c |  | too new | 1 of 12 | 1 |  |
@@ -108,7 +108,7 @@
 | Carving Knife of the Tiger | 2140 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 0s 0c | moving | 11 of 12 | 6 | +2% |
 | Carving Knife of the Whale | 2140 | 30s 0c | 2026-12-05 17:01 UTC | 30s 0c | 33s 33c | volatile | 11 of 12 | 5 | +0% |
 | Carving Knife of the Wolf | 2140 | 42s 0c | 2026-12-06 12:49 UTC | 49s 99c | 49s 69c | volatile | 10 of 12 | 4 | +0% |
-| Claw of the Shadowmancer | 2912 | 7g 99s 0c | 2026-12-07 13:15 UTC | 2g 94s 0c | 2g 54s 97c | volatile | 12 of 12 | 19 | +15% |
+| Claw of the Shadowmancer | 2912 | 7g 99s 0c | 2026-12-07 13:15 UTC | 2g 94s 0c | 2g 54s 97c | volatile | 12 of 12 | 20 | +15% |
 | Copper Dagger | 7166 | 49s 99c | 2026-12-07 13:15 UTC | 30s 50c | 26s 99c | volatile | 12 of 12 | 84 | +36% |
 | Cross Dagger | 2819 | 38s 56c | 2026-12-07 13:15 UTC | 38s 29c | 38s 29c | steady | 12 of 12 | 82 | +0% |
 | Cross Dagger of Agility | 2819 | 99s 0c | 2026-12-06 12:49 UTC | 38s 90c | 99s 69c | volatile | 11 of 12 | 4 | -76% |
@@ -292,7 +292,7 @@
 | Dreadblade of the Whale | 4088 | 2g 98s 50c | 2026-12-07 13:15 UTC | 2g 45s 98c | 2g 70s 0c | moving | 11 of 12 | 2 | -9% |
 | Dreadblade of the Wolf | 4088 | 2g 45s 50c | 2026-12-05 17:01 UTC | 2g 33s 75c | 2g 30s 44c | steady | 7 of 12 | 3 | -24% |
 | Ebon Shiv | 7947 | 6g 73s 98c | 2026-12-07 13:15 UTC | 3g 0s 0c | 3g 7s 97c | moving | 12 of 12 | 78 | -9% |
-| Evocator's Blade | 2567 | 7g 99s 80c | 2026-12-07 13:15 UTC | 5g 99s 48c | 5g 99s 48c | moving | 11 of 12 | 12 | +0% |
+| Evocator's Blade | 2567 | 7g 99s 80c | 2026-12-07 13:15 UTC | 5g 99s 48c | 5g 99s 48c | moving | 11 of 12 | 13 | +0% |
 | Fine Pointed Dagger | 4023 | 62s 90c | 2026-12-07 13:15 UTC | 65s 0c | 64s 50c | steady | 12 of 12 | 12 | +0% |
 | Fisherman Knife | 2763 | 5s 14c | 2026-12-07 13:15 UTC | 3s 59c | 3s 79c | moving | 12 of 12 | 9 | -10% |
 | Flesh Piercer | 3336 | 45s 0c | 2026-12-07 13:15 UTC | 47s 99c | 48s 95c | steady | 11 of 12 | 14 | -4% |

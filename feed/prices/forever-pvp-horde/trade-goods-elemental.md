@@ -10,7 +10,7 @@
 | Core of Earth | 7075 | 4s 0c | 2026-12-07 13:15 UTC | 5s 50c | 5s 63c | volatile | 12 of 12 | 1090 | -2% |
 | Elemental Air | 7069 | 59s 88c | 2026-12-07 13:15 UTC | 63s 50c | 70s 0c | moving | 12 of 12 | 845 | -10% |
 | Elemental Earth | 7067 | 53s 95c | 2026-12-07 13:15 UTC | 50s 0c | 48s 4c | moving | 12 of 12 | 2159 | +22% |
-| Elemental Fire | 7068 | 84s 98c | 2026-12-07 13:15 UTC | 84s 98c | 79s 74c | moving | 12 of 12 | 2202 | +22% |
+| Elemental Fire | 7068 | 84s 98c | 2026-12-07 13:15 UTC | 84s 22c | 79s 74c | moving | 12 of 12 | 2202 | +21% |
 | Elemental Water | 7070 | 10s 0c | 2026-12-07 13:15 UTC | 10s 85c | 10s 79c | moving | 12 of 12 | 2502 | -1% |
 | Essence of Air | 7082 | 2g 0s 23c | 2026-12-07 13:15 UTC | 2g 16s 92c | 2g 19s 41c | moving | 12 of 12 | 704 | -9% |
 | Essence of Earth | 7076 | 2g 49s 98c | 2026-12-07 13:15 UTC | 2g 69s 69c | 3g 17s 42c | moving | 12 of 12 | 495 | -24% |

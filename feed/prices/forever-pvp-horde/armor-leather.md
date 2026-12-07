@@ -816,7 +816,7 @@
 | Bandit Pants of the Wolf | 9781 | 65s 99c | 2026-12-07 13:15 UTC | 23s 63c | 21s 77c | volatile | 7 of 12 | 1 | +42% |
 | Bandit Shoulders | 10405 | 31s 90c | 2026-12-07 13:15 UTC | 26s 50c | 25s 73c | volatile | 12 of 12 | 12 | +4% |
 | Barbaric Belt | 4264 | 1g 25s 74c | 2026-12-07 13:15 UTC | 1g 23s 0c | 1g 5s 49c | moving | 12 of 12 | 26 | +39% |
-| Barbaric Bracers | 18948 | 1g 67s 79c | 2026-12-07 13:15 UTC | 1g 67s 79c | 1g 49s 98c | moving | 12 of 12 | 41 | +30% |
+| Barbaric Bracers | 18948 | 1g 67s 79c | 2026-12-07 13:15 UTC | 1g 65s 24c | 1g 49s 98c | moving | 12 of 12 | 48 | +28% |
 | Barbaric Gloves | 4254 | 45s 99c | 2026-12-07 13:15 UTC | 19s 99c | 21s 62c | moving | 12 of 12 | 86 | -15% |
 | Barbaric Harness | 5739 | 82s 85c | 2026-12-07 13:15 UTC | 29s 0c | 28s 88c | steady | 12 of 12 | 128 | +1% |
 | Barbaric Leggings | 5963 | 32s 0c | 2026-12-07 13:15 UTC | 32s 42c | 32s 12c | steady | 12 of 12 | 72 | +3% |
@@ -1019,7 +1019,7 @@
 | Bileblister Claws | 275610 | 19g 0s 0c | 2026-12-07 13:15 UTC | 22g 50s 0c | 22g 62s 50c | moving | 8 of 12 | 6 |  |
 | Black Bear Hide Vest | 2069 | 11s 0c | 2026-11-09 | 11s 0c |  | too new | 0 of 12 |  |  |
 | Black Whelp Tunic | 20575 | 78s 99c | 2026-12-07 13:15 UTC | 45s 64c | 45s 62c | steady | 12 of 12 | 36 | +1% |
-| Blackened Defias Gloves | 10401 | 99s 86c | 2026-12-07 13:15 UTC | 79s 98c | 79s 82c | volatile | 12 of 12 | 32 | +1% |
+| Blackened Defias Gloves | 10401 | 2g 35s 0c | 2026-12-07 13:15 UTC | 79s 98c | 79s 82c | volatile | 12 of 12 | 32 | +1% |
 | Blackheart's Vest | 282094 | 2g 99s 99c | 2026-12-07 13:15 UTC | 4g 50s 0c | 4g 75s 12c | moving | 11 of 12 | 6 | -25% |
 | Bloodstained Pants | 282713 | 51s 25c | 2026-12-07 13:15 UTC | 50s 0c | 49s 99c | moving | 12 of 12 | 6 | +2% |
 | Blue Suede Belt | 252481 | 1g 88s 0c | 2026-12-07 13:15 UTC | 1g 88s 0c | 1g 88s 49c | moving | 12 of 12 | 32 | -1% |
@@ -1032,7 +1032,7 @@
 | Boulder Pads | 4810 | 50s 0c | 2026-12-07 13:15 UTC | 50s 0c | 49s 0c | steady | 11 of 12 | 7 | +11% |
 | Brambleweed Leggings | 5422 | 11s 0c | 2026-11-05 | 11s 0c |  | too new | 0 of 12 |  |  |
 | Brawler Gloves | 720 | 2g 77s 88c | 2026-12-07 13:15 UTC | 1g 0s 99c | 89s 0c | moving | 12 of 12 | 18 | +27% |
-| Briar Tredders | 10582 | 4g 0s 0c | 2026-12-07 13:15 UTC | 2g 15s 0c | 2g 9s 72c | volatile | 12 of 12 | 9 | +22% |
+| Briar Tredders | 10582 | 4g 0s 0c | 2026-12-07 13:15 UTC | 2g 15s 0c | 2g 9s 72c | moving | 12 of 12 | 9 | +22% |
 | Bristlebark Amice | 14573 | 1g 9s 0c | 2026-12-07 13:15 UTC | 1g 1s 50c | 1g 0s 0c | moving | 12 of 12 | 9 | +2% |
 | Bristlebark Belt | 14567 | 18s 98c | 2026-12-07 13:15 UTC | 18s 45c | 15s 93c | moving | 12 of 12 | 19 | +46% |
 | Bristlebark Bindings | 14569 | 1g 85s 0c | 2026-12-07 13:15 UTC | 32s 0c | 25s 0c | volatile | 12 of 12 | 20 | +33% |
@@ -2319,7 +2319,7 @@
 | Dervish Tunic of the Tiger | 6603 | 2g 99s 0c | 2026-12-07 13:15 UTC | 2g 40s 64c | 2g 23s 39c | moving | 10 of 12 | 2 | +8% |
 | Dervish Tunic of the Whale | 6603 | 24s 0c | 2026-12-05 17:01 UTC | 30s 0c | 27s 25c | moving | 8 of 12 | 2 | +28% |
 | Dervish Tunic of the Wolf | 6603 | 74s 40c | 2026-12-06 12:49 UTC | 1g 9s 0c | 1g 9s 0c | moving | 10 of 12 | 1 | +0% |
-| Deviate Scale Belt | 6468 | 2g 33s 0c | 2026-12-07 13:15 UTC | 2g 33s 0c | 1g 90s 24c | moving | 12 of 12 | 62 | +38% |
+| Deviate Scale Belt | 6468 | 2g 33s 0c | 2026-12-07 13:15 UTC | 2g 20s 96c | 1g 90s 24c | moving | 12 of 12 | 62 | +31% |
 | Deviate Scale Gloves | 6467 | 40s 90c | 2026-12-07 13:15 UTC | 49s 91c | 41s 44c | volatile | 12 of 12 | 52 | +100% |
 | Devilsaur Gauntlets | 15063 | 12g 30s 56c | 2026-12-07 13:15 UTC | 12g 30s 56c | 13g 24s 48c | moving | 12 of 12 | 77 | -16% |
 | Devilsaur Leggings | 15062 | 43g 97s 94c | 2026-12-07 13:15 UTC | 43g 97s 94c | 46g 51s 84c | steady | 12 of 12 | 64 | -8% |
@@ -2338,7 +2338,7 @@
 | Dokebi Hat | 14584 | 59s 99c | 2026-12-07 13:15 UTC | 65s 0c | 65s 50c | volatile | 12 of 12 | 11 | +3% |
 | Dokebi Leggings | 14585 | 30s 95c | 2026-12-07 13:15 UTC | 28s 97c | 28s 48c | steady | 12 of 12 | 10 | +0% |
 | Dokebi Mantle | 14587 | 28s 0c | 2026-12-07 13:15 UTC | 22s 34c | 23s 16c | moving | 12 of 12 | 9 | -3% |
-| Drakewing Bands | 12999 | 75s 0c | 2026-12-07 13:15 UTC | 60s 80c | 45s 48c | volatile | 12 of 12 | 24 | +55% |
+| Drakewing Bands | 12999 | 1g 0s 0c | 2026-12-07 13:15 UTC | 60s 80c | 45s 48c | volatile | 12 of 12 | 25 | +55% |
 | Durable Bearhide Pauldrons | 282717 | 55s 89c | 2026-12-07 13:15 UTC | 25s 0c | 25s 49c | volatile | 12 of 12 | 10 | -4% |
 | Dusky Belt | 7387 | 70s 0c | 2026-12-07 13:15 UTC | 35s 99c | 33s 55c | moving | 12 of 12 | 58 | +7% |
 | Dusky Boots | 7390 | 79s 99c | 2026-12-07 13:15 UTC | 1g 9s 0c | 92s 72c | moving | 12 of 12 | 42 | +18% |
@@ -2360,14 +2360,14 @@
 | Embossed Leather Gloves | 4239 | 1s 98c | 2026-12-07 13:15 UTC | 1s 99c | 1s 97c | steady | 12 of 12 | 436 | +4% |
 | Embossed Leather Pants | 4242 | 8s 95c | 2026-12-07 13:15 UTC | 5s 99c | 5s 8c | volatile | 12 of 12 | 146 | +49% |
 | Embossed Leather Vest | 2300 | 14s 90c | 2026-12-07 13:15 UTC | 9s 80c | 6s 62c | volatile | 12 of 12 | 60 | +162% |
-| Enchanted Kodo Bracers | 13119 | 85s 0c | 2026-12-07 13:15 UTC | 52s 50c | 50s 74c | volatile | 12 of 12 | 26 | +20% |
-| Enduring Cap | 3020 | 1g 45s 49c | 2026-12-07 13:15 UTC | 1g 5s 98c | 1g 3s 57c | moving | 12 of 12 | 24 | +8% |
+| Enchanted Kodo Bracers | 13119 | 85s 0c | 2026-12-07 13:15 UTC | 52s 50c | 50s 74c | volatile | 12 of 12 | 33 | +20% |
+| Enduring Cap | 3020 | 1g 45s 49c | 2026-12-07 13:15 UTC | 1g 0s 89c | 1g 1s 3c | moving | 12 of 12 | 24 | +2% |
 | Expert Goldminer's Helmet | 9375 | 99g 99s 99c | 2026-12-07 13:15 UTC | 142g 20s 0c | 147g 99s 31c | moving | 11 of 12 | 2 | -4% |
 | Feather-Stitched Moccasins | 282642 | 70s 0c | 2026-12-05 17:01 UTC | 70s 0c | 46s 0c | volatile | 8 of 12 | 2 | +71% |
 | Feathered Breastplate | 8349 | 6g 0s 98c | 2026-12-07 13:15 UTC | 5g 33s 49c | 5g 50s 0c | steady | 11 of 12 | 27 | -11% |
 | Feathered Headdress | 3011 | 59s 0c | 2026-12-07 13:15 UTC | 84s 57c | 94s 48c | volatile | 12 of 12 | 5 | -34% |
 | Feathermoon Headdress | 13113 | 5g 80s 72c | 2026-12-07 13:15 UTC | 5g 90s 99c | 7g 7s 86c | volatile | 12 of 12 | 6 | -42% |
-| Feet of the Lynx | 1121 | 8g 78s 50c | 2026-12-07 13:15 UTC | 5g 0s 0c | 4g 92s 50c | moving | 12 of 12 | 32 | +14% |
+| Feet of the Lynx | 1121 | 8g 78s 50c | 2026-12-07 13:15 UTC | 5g 0s 0c | 4g 92s 50c | moving | 12 of 12 | 35 | +14% |
 | Feral Bindings | 15306 | 10s 97c | 2026-12-07 13:15 UTC | 9s 11c | 9s 0c | moving | 12 of 12 | 44 | +50% |
 | Feral Bindings of Agility | 15306 | 1g 0s 0c | 2026-11-28 12:53 UTC | 96s 99c | 98s 49c | moving | 6 of 12 | 2 |  |
 | Feral Bindings of Arcane Protection | 15306 | 6s 80c | 2026-11-28 10:37 UTC | 13s 0c | 10s 0c | moving | 9 of 12 | 2 | +86% |
@@ -2553,7 +2553,7 @@
 | Fine Leather Tunic | 4243 | 10s 80c | 2026-12-07 13:15 UTC | 10s 84c | 10s 82c | steady | 12 of 12 | 168 | +3% |
 | Flayed Scorpid Bands | 284320 | 2g 2s 0c | 2026-12-07 13:15 UTC | 3g 52s 0c | 3g 52s 0c | volatile | 4 of 12 | 2 |  |
 | Fletcher's Gloves | 7348 | 24s 98c | 2026-12-07 13:15 UTC | 9s 0c | 7s 70c | moving | 12 of 12 | 73 | +25% |
-| Flintrock Shoulders | 7755 | 18g 64s 0c | 2026-12-07 13:15 UTC | 30g 0s 0c | 27g 9s 97c | volatile | 12 of 12 | 6 | +33% |
+| Flintrock Shoulders | 7755 | 28g 64s 0c | 2026-12-07 13:15 UTC | 30g 0s 0c | 27g 9s 97c | volatile | 12 of 12 | 6 | +33% |
 | Foreman's Enforcers | 285351 | 45s 56c | 2026-12-07 13:15 UTC | 30s 89c | 30s 44c | moving | 12 of 12 | 9 | +12% |
 | Forest Leather Belt | 6382 | 9s 90c | 2026-12-07 13:15 UTC | 10s 0c | 9s 69c | volatile | 12 of 12 | 24 | +19% |
 | Forest Leather Boots | 3057 | 14s 0c | 2026-12-07 13:15 UTC | 14s 0c | 14s 44c | volatile | 12 of 12 | 20 | +4% |
@@ -2570,7 +2570,7 @@
 | Frostsaber Tunic | 15068 | 3g 28s 0c | 2026-11-28 12:53 UTC | 8g 64s 0c | 9g 0s 0c | volatile | 5 of 12 | 3 |  |
 | Furbolg Shaman's Girdle | 284268 | 2g 80s 87c | 2026-12-07 13:15 UTC | 2g 95s 93c | 2g 95s 96c | steady | 12 of 12 | 8 | -6% |
 | Gauntlets of the Sea | 8346 | 2g 93s 99c | 2026-12-07 13:15 UTC | 3g 50s 94c | 3g 61s 99c | moving | 11 of 12 | 22 | -4% |
-| Gem-studded Leather Belt | 4262 | 45s 48c | 2026-12-07 13:15 UTC | 44s 0c | 38s 42c | volatile | 12 of 12 | 82 | +24% |
+| Gem-studded Leather Belt | 4262 | 1g 10s 0c | 2026-12-07 13:15 UTC | 44s 0c | 38s 42c | volatile | 12 of 12 | 93 | +24% |
 | Ghostwalker Belt | 15148 | 21s 0c | 2026-12-07 13:15 UTC | 21s 0c | 21s 49c | steady | 12 of 12 | 25 | -2% |
 | Ghostwalker Belt of Agility | 15148 | 2g 68s 0c | 2026-12-06 12:49 UTC | 2g 73s 0c | 2g 18s 88c | volatile | 11 of 12 | 1 | +78% |
 | Ghostwalker Belt of Arcane Protection | 15148 | 21s 0c | 2026-12-07 13:15 UTC | 21s 49c |  | too new | 2 of 12 | 1 |  |
@@ -2881,7 +2881,7 @@
 | Girdle of Insight | 18504 | 99g 99s 97c | 2026-12-07 13:15 UTC | 99g 99s 98c |  | too new | 2 of 12 | 2 |  |
 | Gloomshroud Armor | 1489 | 29g 0s 0c | 2026-12-07 13:15 UTC | 12g 66s 0c | 12g 82s 99c | volatile | 12 of 12 | 6 | -28% |
 | Gloves of Holy Might | 867 | 29g 0s 0c | 2026-12-07 13:15 UTC | 29g 0s 0c | 28g 99s 50c | moving | 12 of 12 | 23 | +0% |
-| Gloves of the Fang | 10413 | 2g 75s 99c | 2026-12-07 13:15 UTC | 2g 0s 96c | 1g 84s 50c | moving | 12 of 12 | 31 | +9% |
+| Gloves of the Fang | 10413 | 2g 75s 99c | 2026-12-07 13:15 UTC | 2g 0s 96c | 1g 84s 50c | moving | 12 of 12 | 38 | +9% |
 | Glowing Leather Bracers | 2017 | 55s 0c | 2026-12-05 17:01 UTC | 72s 50c |  | volatile | 2 of 12 | 2 |  |
 | Glyphed Belt | 6421 | 23s 0c | 2026-12-07 13:15 UTC | 23s 54c | 23s 40c | steady | 12 of 12 | 34 | +1% |
 | Glyphed Boots | 6420 | 39s 48c | 2026-12-07 13:15 UTC | 39s 79c | 39s 89c | steady | 12 of 12 | 22 | -1% |
@@ -5032,7 +5032,7 @@
 | Lupine Vest of the Whale | 15018 | 7s 75c | 2026-12-05 17:01 UTC | 12s 71c | 12s 71c | volatile | 9 of 12 | 2 | -58% |
 | Lupine Vest of the Wolf | 15018 | 83s 70c | 2026-12-06 12:49 UTC | 67s 30c | 67s 30c | moving | 8 of 12 | 2 | -25% |
 | Malefic Bracers | 18700 | 11g 0s 99c | 2026-12-07 13:15 UTC | 9g 0s 0c | 9g 74s 0c | volatile | 12 of 12 | 12 | -14% |
-| Mantle of Thieves | 2264 | 16g 56s 99c | 2026-12-07 13:15 UTC | 16g 56s 99c | 14g 77s 0c | moving | 12 of 12 | 9 | +19% |
+| Mantle of Thieves | 2264 | 16g 56s 99c | 2026-12-07 13:15 UTC | 15g 99s 99c | 14g 77s 0c | moving | 12 of 12 | 9 | +15% |
 | Mar Alom's Grip | 12547 | 20g 49s 98c | 2026-12-07 13:15 UTC | 29g 90s 96c | 29g 95s 47c | moving | 12 of 12 | 5 | +4% |
 | Matriarch's Prowlers | 286616 | 2g 97s 98c | 2026-12-07 13:15 UTC | 6g 99s 99c | 4g 95s 0c | volatile | 11 of 12 | 4 | +66% |
 | Metalworking Gloves | 1944 | 11s 0c | 2026-12-07 13:15 UTC | 7s 32c | 6s 41c | volatile | 12 of 12 | 16 | +16% |
@@ -6632,7 +6632,7 @@
 | Peerless Shoulders of the Tiger | 15432 | 8g 9s 0c | 2026-12-06 12:49 UTC | 10g 72s 39c | 12g 67s 89c | moving | 6 of 12 | 1 | -59% |
 | Peerless Shoulders of the Whale | 15432 | 1g 88s 97c | 2026-12-05 17:01 UTC | 1g 88s 97c | 1g 88s 97c | steady | 5 of 12 | 1 | -3% |
 | Peerless Shoulders of the Wolf | 15432 | 2g 0s 0c | 2026-12-06 12:49 UTC | 1g 88s 20c | 1g 94s 5c | steady | 4 of 12 | 1 |  |
-| Petrolspill Leggings | 9509 | 5g 97s 99c | 2026-12-07 13:15 UTC | 8g 24s 0c | 8g 60s 99c | volatile | 12 of 12 | 8 | -25% |
+| Petrolspill Leggings | 9509 | 8g 16s 99c | 2026-12-07 13:15 UTC | 8g 24s 0c | 8g 60s 99c | volatile | 12 of 12 | 8 | -25% |
 | Pilferer's Gloves | 7358 | 93s 0c | 2026-12-07 13:15 UTC | 84s 97c | 74s 39c | moving | 12 of 12 | 75 | +28% |
 | Pioneer Belt | 6517 | 1s 0c | 2026-12-07 13:15 UTC | 1s 0c | 1s 0c | steady | 9 of 12 | 2 | +0% |
 | Pioneer Boots | 6518 | 8s 65c | 2026-12-07 13:15 UTC | 8s 27c | 7s 90c | volatile | 11 of 12 | 6 | -3% |
@@ -7371,7 +7371,7 @@
 | Prospector's Pads | 14566 | 29s 99c | 2026-12-07 13:15 UTC | 30s 99c | 30s 97c | moving | 12 of 12 | 26 | +15% |
 | Prospector's Sash | 14559 | 8s 64c | 2026-12-07 13:15 UTC | 4s 27c | 4s 13c | steady | 12 of 12 | 36 | +7% |
 | Prospector's Woolies | 14565 | 15s 0c | 2026-12-07 13:15 UTC | 18s 0c | 18s 54c | volatile | 12 of 12 | 22 | -20% |
-| Quillward Harness | 10583 | 48g 93s 0c | 2026-12-07 13:15 UTC | 42g 0s 0c | 41g 49s 50c | moving | 12 of 12 | 3 | +42% |
+| Quillward Harness | 10583 | 48g 94s 0c | 2026-12-07 13:15 UTC | 42g 0s 0c | 41g 49s 50c | moving | 12 of 12 | 3 | +42% |
 | Rageclaw Belt | 15378 | 99s 99c | 2026-12-07 13:15 UTC | 92s 90c | 93s 95c | steady | 12 of 12 | 25 | +1% |
 | Rageclaw Belt of Agility | 15378 | 5g 22s 96c | 2026-12-07 13:15 UTC | 1g 75s 0c | 1g 66s 90c | volatile | 7 of 12 | 1 |  |
 | Rageclaw Belt of Arcane Protection | 15378 | 79s 98c | 2026-11-23 15:16 UTC | 79s 98c |  | too new | 0 of 12 |  |  |
@@ -8817,7 +8817,7 @@
 | Rough Leather Gloves | 797 | 1g 58s 40c | 2026-12-07 13:15 UTC | 1g 17s 69c | 75s 0c | volatile | 10 of 12 | 2 | +57% |
 | Rough Leather Pants | 798 | 3g 18s 60c | 2026-12-07 13:15 UTC | 70s 99c | 75s 99c | volatile | 8 of 12 | 2 | -7% |
 | Rough Leather Vest | 799 | 76s 0c | 2026-12-05 17:01 UTC | 88s 99c | 88s 99c | volatile | 7 of 12 | 2 |  |
-| Roused Nature Footwraps | 286991 | 3g 33s 83c | 2026-12-07 13:15 UTC | 3g 33s 83c | 3g 27s 41c | volatile | 12 of 12 | 6 | +45% |
+| Roused Nature Footwraps | 286991 | 3g 33s 83c | 2026-12-07 13:15 UTC | 3g 21s 0c | 3g 20s 91c | volatile | 12 of 12 | 6 | +39% |
 | Ruffian Belt | 5975 | 34s 98c | 2026-12-07 13:15 UTC | 34s 98c | 34s 98c | volatile | 12 of 12 | 3 | -20% |
 | Ruffled Chaplet | 5753 | 3g 0s 0c | 2026-12-07 13:15 UTC | 2g 14s 80c | 2g 14s 79c | moving | 9 of 12 | 1 | +18% |
 | Rugged Leather Pants | 7280 | 10s 98c | 2026-12-06 12:49 UTC | 9s 68c | 9s 78c | moving | 10 of 12 | 22 | +16% |
@@ -9674,8 +9674,8 @@
 | Shadowskin Gloves | 18238 | 2g 90s 0c | 2026-12-07 13:15 UTC | 1g 89s 89c | 1g 85s 39c | volatile | 12 of 12 | 28 | +38% |
 | Sheepshear Mantle | 13115 | 1g 1s 85c | 2026-12-07 13:15 UTC | 1g 9s 99c | 1g 5s 92c | moving | 12 of 12 | 30 | -4% |
 | Silithid Flesh Bindings | 286570 | 1g 0s 0c | 2026-12-07 13:15 UTC | 99s 0c | 99s 4c | steady | 12 of 12 | 6 | -1% |
-| Silver-lined Belt | 13011 | 1g 20s 0c | 2026-12-07 13:15 UTC | 69s 50c | 69s 0c | moving | 11 of 12 | 17 | +2% |
-| Skin-Flayed Footguards | 287000 | 11g 99s 0c | 2026-12-07 13:15 UTC | 11g 99s 0c | 14g 0s 49c | moving | 12 of 12 | 7 | -17% |
+| Silver-lined Belt | 13011 | 1g 20s 0c | 2026-12-07 13:15 UTC | 69s 50c | 69s 0c | moving | 11 of 12 | 20 | +2% |
+| Skin-Flayed Footguards | 287000 | 14g 0s 0c | 2026-12-07 13:15 UTC | 11g 99s 0c | 14g 0s 49c | moving | 12 of 12 | 7 | -17% |
 | Sleek Feathered Tunic | 4861 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 17s 47c | 1g 25s 0c | moving | 11 of 12 | 6 | -6% |
 | Smooth Leather Armor | 3976 | 85s 0c | 2026-12-07 13:15 UTC | 79s 0c | 85s 0c | steady | 12 of 12 | 6 | -16% |
 | Smooth Leather Belt | 3969 | 48s 0c | 2026-12-07 13:15 UTC | 48s 0c | 49s 0c | volatile | 12 of 12 | 8 | -41% |
@@ -9690,9 +9690,9 @@
 | Squealer's Belt | 4951 | 3s 99c | 2026-12-07 13:15 UTC | 5s 0c | 4s 94c | volatile | 12 of 12 | 6 | -2% |
 | Stable Boots | 4789 | 14s 98c | 2026-12-07 13:15 UTC | 20s 20c | 14s 75c | volatile | 12 of 12 | 8 | +39% |
 | Stalking Pants | 4831 | 2g 24s 0c | 2026-12-07 13:15 UTC | 1g 45s 0c | 1g 10s 82c | volatile | 10 of 12 | 4 | +31% |
-| Starsight Tunic | 12988 | 89s 0c | 2026-12-07 13:15 UTC | 50s 0c | 47s 99c | volatile | 12 of 12 | 24 | +18% |
+| Starsight Tunic | 12988 | 89s 0c | 2026-12-07 13:15 UTC | 50s 0c | 47s 99c | volatile | 12 of 12 | 25 | +18% |
 | Stonebark Gauntlets | 18344 | 4g 20s 55c | 2026-12-07 13:15 UTC | 6g 40s 99c | 6g 34s 99c | volatile | 12 of 12 | 10 | +1% |
-| Stonemason Trousers | 1934 | 3g 13s 0c | 2026-12-07 13:15 UTC | 3g 13s 0c | 2g 95s 0c | moving | 12 of 12 | 9 | +33% |
+| Stonemason Trousers | 1934 | 4g 13s 0c | 2026-12-07 13:15 UTC | 3g 13s 0c | 2g 95s 0c | moving | 12 of 12 | 9 | +33% |
 | Stormshroud Armor | 15056 | 65g 67s 43c | 2026-12-07 13:15 UTC | 63g 98s 67c | 65g 66s 16c | steady | 12 of 12 | 14 | -9% |
 | Stormshroud Gloves | 21278 | 127g 76s 92c | 2026-12-07 13:15 UTC | 119g 88s 0c | 123g 82s 46c | moving | 12 of 12 | 10 | -6% |
 | Stormshroud Shoulders | 15058 | 35g 99s 2c | 2026-12-07 13:15 UTC | 37g 40s 80c | 37g 20s 40c | steady | 12 of 12 | 12 | +10% |
@@ -10439,7 +10439,7 @@
 | Thick Leather Shoulderpads | 3967 | 39s 96c | 2026-12-07 13:15 UTC | 39s 96c | 38s 0c | moving | 12 of 12 | 8 | +19% |
 | Thick Leather Tunic | 3968 | 36s 89c | 2026-12-07 13:15 UTC | 44s 0c | 38s 90c | moving | 11 of 12 | 7 | +19% |
 | Thick Murloc Armor | 5782 | 78s 87c | 2026-12-07 13:15 UTC | 78s 0c | 75s 44c | moving | 12 of 12 | 14 | +30% |
-| Thicket Bindings | 286985 | 29g 90s 0c | 2026-12-07 13:15 UTC | 9g 78s 0c | 7g 80s 0c | volatile | 11 of 12 | 7 | +120% |
+| Thicket Bindings | 286985 | 29g 90s 0c | 2026-12-07 13:15 UTC | 9g 78s 0c | 7g 80s 0c | volatile | 11 of 12 | 9 | +120% |
 | Timbermaw Brawlers | 19049 | 102g 6s 4c | 2026-12-07 13:15 UTC | 105g 99s 97c | 110g 64s 49c | moving | 12 of 12 | 9 | -10% |
 | Timbermaw Tunic | 252484 | 219g 99s 67c | 2026-12-07 13:15 UTC | 215g 99s 99c | 210g 95s 49c | steady | 12 of 12 | 25 | +6% |
 | Tooled Leather Belt | 252544 | 97s 86c | 2026-12-07 13:15 UTC | 97s 86c | 97s 43c | moving | 12 of 12 | 128 | +2% |
@@ -10455,7 +10455,7 @@
 | Tough Leather Pants | 1808 | 9s 50c | 2026-12-07 13:15 UTC | 10s 0c | 9s 75c | moving | 12 of 12 | 8 | +12% |
 | Tough Leather Shoulderpads | 1809 | 5s 55c | 2026-12-07 13:15 UTC | 4s 80c | 4s 99c | steady | 12 of 12 | 8 | -5% |
 | Toughened Leather Armor | 2314 | 54s 37c | 2026-12-07 13:15 UTC | 8s 0c | 7s 64c | moving | 12 of 12 | 96 | +8% |
-| Toughened Leather Gloves | 4253 | 67s 67c | 2026-12-07 13:15 UTC | 68s 0c | 59s 5c | moving | 12 of 12 | 150 | +27% |
+| Toughened Leather Gloves | 4253 | 87s 99c | 2026-12-07 13:15 UTC | 68s 0c | 59s 5c | moving | 12 of 12 | 168 | +27% |
 | Tracker's Belt | 9916 | 42s 99c | 2026-12-07 13:15 UTC | 44s 98c | 44s 98c | steady | 12 of 12 | 44 | -4% |
 | Tracker's Belt of Agility | 9916 | 1g 43s 49c | 2026-12-06 12:49 UTC | 1g 72s 23c | 2g 0s 97c | moving | 7 of 12 | 1 | -35% |
 | Tracker's Belt of Arcane Protection | 9916 | 99s 0c | 2026-12-07 13:15 UTC | 1g 49s 50c | 94s 0c | volatile | 8 of 12 | 1 | +199% |
@@ -11070,7 +11070,7 @@
 | Trickster's Vest of the Tiger | 15359 | 7g 14s 60c | 2026-12-07 13:15 UTC | 7g 14s 60c | 6g 57s 60c | moving | 8 of 12 | 1 |  |
 | Trickster's Vest of the Whale | 15359 | 60s 0c | 2026-11-28 10:37 UTC | 95s 0c | 95s 0c | moving | 3 of 12 | 1 |  |
 | Trickster's Vest of the Wolf | 15359 | 59s 99c | 2026-12-07 13:15 UTC | 1g 57s 50c | 1g 57s 50c | volatile | 6 of 12 | 2 | +5% |
-| Troll's Bane Leggings | 13114 | 4g 88s 98c | 2026-12-07 13:15 UTC | 4g 29s 99c | 4g 24s 49c | moving | 12 of 12 | 14 | +9% |
+| Troll's Bane Leggings | 13114 | 5g 0s 96c | 2026-12-07 13:15 UTC | 4g 29s 99c | 4g 24s 49c | moving | 12 of 12 | 14 | +9% |
 | Tromping Miner's Boots | 9382 | 1g 86s 16c | 2026-12-05 17:01 UTC | 1g 99s 99c | 1g 99s 99c | moving | 7 of 12 | 1 |  |
 | Twilight Enforcer's Legs | 287009 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 18s 0c | 1g 19s 89c | moving | 12 of 12 | 16 | -10% |
 | Unbridled Leggings | 18298 | 3g 15s 77c | 2026-12-07 13:15 UTC | 3g 55s 98c | 4g 4s 0c | moving | 12 of 12 | 14 | -23% |
@@ -11078,8 +11078,8 @@
 | Unearthed Bands of Agility | 9428 | 29g 69s 69c | 2026-12-06 12:49 UTC | 49g 0s 0c | 49g 40s 0c | volatile | 11 of 12 | 2 | -51% |
 | Unearthed Bands of Arcane Protection | 9428 | 10g 0s 0c | 2026-12-06 12:49 UTC | 11g 47s 0c | 10g 0s 0c | volatile | 5 of 12 | 1 | +254% |
 | Unearthed Bands of Arcane Wrath | 9428 | 4g 90s 0c | 2026-12-07 13:15 UTC | 4g 49s 0c | 4g 59s 33c | moving | 6 of 12 | 1 |  |
-| Unearthed Bands of Defense | 9428 | 3g 99s 0c | 2026-12-07 13:15 UTC | 4g 99s 0c | 5g 90s 0c | volatile | 9 of 12 | 1 | -22% |
-| Unearthed Bands of Fire Protection | 9428 | 4g 0s 0c | 2026-12-05 17:01 UTC | 27g 34s 84c |  | too new | 2 of 12 | 1 |  |
+| Unearthed Bands of Defense | 9428 | 98g 99s 0c | 2026-12-07 13:15 UTC | 4g 99s 0c | 5g 90s 0c | volatile | 9 of 12 | 1 | -22% |
+| Unearthed Bands of Fire Protection | 9428 | 3g 99s 0c | 2026-12-07 13:15 UTC | 4g 0s 0c | 4g 0s 0c | volatile | 3 of 12 | 1 |  |
 | Unearthed Bands of Frost Protection | 9428 | 3g 15s 0c | 2026-11-23 15:16 UTC | 3g 94s 0c |  | too new | 1 of 12 | 1 |  |
 | Unearthed Bands of Healing | 9428 | 4g 90s 0c | 2026-12-06 12:49 UTC | 9g 62s 62c | 9g 62s 62c | volatile | 8 of 12 | 1 | -47% |
 | Unearthed Bands of Intellect | 9428 | 8g 11s 0c | 2026-11-24 16:00 UTC | 8g 11s 0c |  | steady | 1 of 12 | 1 |  |
@@ -11087,31 +11087,31 @@
 | Unearthed Bands of Magic | 9428 | 3g 99s 0c | 2026-12-07 13:15 UTC | 3g 84s 34c |  | too new | 2 of 12 | 1 |  |
 | Unearthed Bands of Nature Protection | 9428 | 5g 98s 0c | 2026-11-28 12:53 UTC | 4g 0s 98c | 3g 98s 46c | moving | 6 of 12 | 1 | -3% |
 | Unearthed Bands of Nature's Wrath | 9428 | 8g 25s 0c | 2026-12-05 17:01 UTC | 8g 25s 0c | 8g 25s 0c | volatile | 3 of 12 | 2 |  |
-| Unearthed Bands of Power | 9428 | 24g 99s 99c | 2026-12-07 13:15 UTC | 25g 0s 0c | 25g 0s 0c | volatile | 8 of 12 | 1 | -2% |
+| Unearthed Bands of Power | 9428 | 25g 99s 99c | 2026-12-07 13:15 UTC | 25g 0s 0c | 25g 0s 0c | volatile | 8 of 12 | 1 | -2% |
 | Unearthed Bands of Shadow Protection | 9428 | 5g 0s 0c | 2026-12-07 13:15 UTC | 5g 67s 83c | 5g 67s 67c | volatile | 7 of 12 | 1 |  |
 | Unearthed Bands of Spirit | 9428 | 2g 15s 0c | 2026-11-23 15:51 UTC | 3g 42s 50c |  | too new | 0 of 12 |  |  |
 | Unearthed Bands of Spirit (2) | 9428 | 5g 15s 81c | 2026-12-05 17:01 UTC | 4g 99s 0c | 4g 66s 0c | moving | 8 of 12 | 1 | +15% |
 | Unearthed Bands of Stamina | 9428 | 11g 95s 95c | 2026-11-24 16:00 UTC | 11g 95s 95c |  | too new | 1 of 12 | 1 |  |
-| Unearthed Bands of Stamina (2) | 9428 | 27g 99s 0c | 2026-12-07 13:15 UTC | 14g 0s 98c | 9g 25s 0c | volatile | 10 of 12 | 2 | +103% |
+| Unearthed Bands of Stamina (2) | 9428 | 27g 99s 0c | 2026-12-07 13:15 UTC | 9g 99s 0c | 9g 25s 0c | volatile | 10 of 12 | 2 | +45% |
 | Unearthed Bands of Strength | 9428 | 7g 0s 0c | 2026-12-05 17:01 UTC | 7g 23s 50c |  | too new | 2 of 12 | 1 |  |
-| Unearthed Bands of the Bandit | 9428 | 21g 99s 99c | 2026-12-07 13:15 UTC | 22g 50s 0c | 21g 46s 49c | volatile | 12 of 12 | 3 | +25% |
+| Unearthed Bands of the Bandit | 9428 | 49g 99s 99c | 2026-12-07 13:15 UTC | 22g 50s 0c | 21g 46s 49c | volatile | 12 of 12 | 3 | +25% |
 | Unearthed Bands of the Bear | 9428 | 29g 0s 0c | 2026-12-07 13:15 UTC | 53g 70s 0c | 29g 0s 0c | volatile | 10 of 12 | 1 | +333% |
 | Unearthed Bands of the Beast | 9428 | 14g 99s 99c | 2026-12-07 13:15 UTC | 18g 0s 0c | 22g 94s 99c | volatile | 12 of 12 | 3 | -60% |
-| Unearthed Bands of the Boar | 9428 | 15g 99s 69c | 2026-12-07 13:15 UTC | 15g 99s 69c | 15g 99s 69c | moving | 3 of 12 | 2 |  |
-| Unearthed Bands of the Champion | 9428 | 6g 50s 0c | 2026-12-06 12:49 UTC | 9g 10s 0c | 9g 60s 47c | volatile | 10 of 12 | 1 | -22% |
+| Unearthed Bands of the Boar | 9428 | 15g 99s 69c | 2026-12-07 13:15 UTC | 13g 8s 11c | 13g 8s 11c | moving | 3 of 12 | 2 |  |
+| Unearthed Bands of the Champion | 9428 | 88g 99s 0c | 2026-12-07 13:15 UTC | 9g 10s 0c | 9g 70s 0c | volatile | 11 of 12 | 1 | -35% |
 | Unearthed Bands of the Channeler | 9428 | 3g 99s 0c | 2026-12-07 13:15 UTC | 6g 45s 0c | 6g 45s 0c | moving | 4 of 12 | 1 |  |
 | Unearthed Bands of the Eagle | 9428 | 29g 89s 0c | 2026-12-07 13:15 UTC | 29g 2s 90c | 19g 50s 95c | volatile | 10 of 12 | 1 | +330% |
 | Unearthed Bands of the Elder | 9428 | 5g 54s 74c | 2026-12-06 12:49 UTC | 3g 81s 84c |  | too new | 2 of 12 | 1 |  |
-| Unearthed Bands of the Falcon | 9428 | 29g 69s 69c | 2026-12-07 13:15 UTC | 30g 0s 0c | 29g 84s 84c | volatile | 10 of 12 | 2 | +153% |
+| Unearthed Bands of the Falcon | 9428 | 29g 69s 69c | 2026-12-07 13:15 UTC | 30g 0s 0c | 27g 50s 0c | volatile | 10 of 12 | 2 | +153% |
 | Unearthed Bands of the Gorilla | 9428 | 24g 99s 99c | 2026-12-07 13:15 UTC | 27g 49s 99c | 24g 99s 99c | moving | 5 of 12 | 1 |  |
 | Unearthed Bands of the Hierophant | 9428 | 7g 75s 0c | 2026-12-06 12:49 UTC | 7g 75s 0c | 7g 75s 0c | moving | 6 of 12 | 1 |  |
 | Unearthed Bands of the Monkey | 9428 | 25g 0s 0c | 2026-12-07 13:15 UTC | 29g 99s 99c | 34g 49s 99c | moving | 6 of 12 | 1 |  |
-| Unearthed Bands of the Owl | 9428 | 3g 69s 69c | 2026-12-06 12:49 UTC | 3g 69s 69c |  | too new | 2 of 12 | 1 |  |
+| Unearthed Bands of the Owl | 9428 | 3g 99s 0c | 2026-12-07 13:15 UTC | 3g 84s 34c | 3g 99s 0c | volatile | 3 of 12 | 1 |  |
 | Unearthed Bands of the Physician | 9428 | 3g 15s 0c | 2026-11-23 15:16 UTC | 3g 15s 0c |  | too new | 0 of 12 |  |  |
 | Unearthed Bands of the Prophet | 9428 | 9g 0s 0c | 2026-12-06 12:49 UTC | 8g 75s 0c |  | too new | 2 of 12 | 2 |  |
 | Unearthed Bands of the Sorcerer | 9428 | 5g 0s 8c | 2026-12-07 13:15 UTC | 7g 70s 4c | 9g 50s 0c | volatile | 7 of 12 | 1 | -19% |
 | Unearthed Bands of the Tiger | 9428 | 235g 99s 0c | 2026-12-07 13:15 UTC | 192g 49s 50c | 99g 99s 99c | volatile | 10 of 12 | 2 | +103% |
-| Unearthed Bands of the Whale | 9428 | 4g 25s 0c | 2026-12-05 17:01 UTC | 6g 99s 0c | 6g 99s 0c | moving | 9 of 12 | 1 | +0% |
+| Unearthed Bands of the Whale | 9428 | 11g 35s 72c | 2026-12-07 13:15 UTC | 6g 99s 0c | 6g 99s 0c | moving | 10 of 12 | 1 | +0% |
 | Unearthed Bands of the Wolf | 9428 | 7g 15s 0c | 2026-12-06 12:49 UTC | 7g 15s 0c |  | too new | 1 of 12 | 1 |  |
 | Ursol'lok's Paws | 284573 | 1g 70s 0c | 2026-12-07 13:15 UTC | 1g 74s 10c | 1g 78s 20c | volatile | 5 of 12 | 1 | -2% |
 | Volcanic Breastplate | 15053 | 7g 98s 99c | 2026-12-07 13:15 UTC | 9g 20s 99c | 9g 45s 93c | moving | 12 of 12 | 17 | -17% |

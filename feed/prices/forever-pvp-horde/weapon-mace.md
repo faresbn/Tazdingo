@@ -336,7 +336,7 @@
 | Copper Mace | 2844 | 59s 0c | 2026-12-07 13:15 UTC | 10s 99c | 11s 49c | volatile | 12 of 12 | 64 | -12% |
 | Cracked Sledge | 1414 | 3s 0c | 2026-12-07 13:15 UTC | 1s 9c | 1s 65c | moving | 12 of 12 | 16 | -42% |
 | Cranial Thumper | 4303 | 25s 0c | 2026-12-07 13:15 UTC | 75s 77c | 49s 0c | volatile | 11 of 12 | 4 | +68% |
-| Crested Scepter | 3414 | 29g 0s 0c | 2026-12-07 13:15 UTC | 24g 70s 98c | 19g 19s 45c | volatile | 12 of 12 | 7 | +98% |
+| Crested Scepter | 3414 | 29g 0s 0c | 2026-12-07 13:15 UTC | 23g 90s 96c | 19g 19s 45c | volatile | 12 of 12 | 8 | +91% |
 | Crusader's Mace | 215376 | 12s 70c | 2026-12-07 13:15 UTC | 12s 70c | 12s 65c | steady | 12 of 12 | 32 | +1% |
 | Crushing Maul | 4022 | 1g 20s 98c | 2026-12-07 13:15 UTC | 1g 21s 0c | 1g 21s 0c | steady | 12 of 12 | 7 | -2% |
 | Cudgel | 2492 | 27s 99c | 2026-12-07 13:15 UTC | 19s 99c | 25s 44c | volatile | 12 of 12 | 18 | -30% |
@@ -345,7 +345,7 @@
 | Deadwood Sledge | 13025 | 1g 99s 99c | 2026-12-07 13:15 UTC | 1g 14s 98c | 1g 14s 99c | moving | 12 of 12 | 16 | -2% |
 | Den Guardian's Crusher | 284700 | 50g 0s 0c | 2026-12-07 13:15 UTC | 1g 80s 0c | 1g 48s 0c | volatile | 10 of 12 | 3 | +71% |
 | Dense Triangle Mace | 3203 | 4g 0s 98c | 2026-12-07 13:15 UTC | 3g 51s 0c | 3g 44s 99c | moving | 12 of 12 | 16 | +13% |
-| Diamond Hammer | 2194 | 2g 49s 99c | 2026-12-07 13:15 UTC | 1g 89s 0c | 1g 45s 5c | volatile | 12 of 12 | 17 | +75% |
+| Diamond Hammer | 2194 | 3g 28s 99c | 2026-12-07 13:15 UTC | 1g 89s 0c | 1g 45s 5c | volatile | 12 of 12 | 18 | +75% |
 | Diamond-Tip Bludgeon | 15227 | 2g 79s 0c | 2026-12-07 13:15 UTC | 2g 45s 30c | 2g 35s 50c | steady | 12 of 12 | 41 | +11% |
 | Diamond-Tip Bludgeon of Agility | 15227 | 2g 79s 0c | 2026-12-07 13:15 UTC | 2g 45s 35c | 2g 89s 50c | moving | 10 of 12 | 2 | -18% |
 | Diamond-Tip Bludgeon of Arcane Protection | 15227 | 2g 85s 0c | 2026-12-06 12:49 UTC | 2g 95s 0c | 3g 49s 34c | moving | 8 of 12 | 1 | -41% |
@@ -387,10 +387,10 @@
 | Diamond-Tip Bludgeon of the Wolf | 15227 | 2g 69s 0c | 2026-12-06 12:49 UTC | 2g 45s 33c | 2g 44s 16c | moving | 10 of 12 | 2 | +7% |
 | Dreamslayer | 7752 | 5g 0s 0c | 2026-12-07 13:15 UTC | 3g 38s 89c | 2g 51s 45c | volatile | 12 of 12 | 10 | +70% |
 | Driftwood Club | 1394 | 8g 0s 0c | 2026-12-06 12:49 UTC | 7g 98s 99c | 7g 99s 49c | volatile | 10 of 12 | 4 | -20% |
-| Ebony Boneclub | 10571 | 3g 80s 99c | 2026-12-07 13:15 UTC | 3g 74s 0c | 3g 60s 0c | volatile | 11 of 12 | 9 | +35% |
+| Ebony Boneclub | 10571 | 3g 80s 99c | 2026-12-07 13:15 UTC | 3g 60s 0c | 3g 49s 0c | volatile | 11 of 12 | 9 | +30% |
 | Enchanted Battlehammer | 12776 | 12g 99s 0c | 2026-12-07 13:15 UTC | 22g 55s 20c | 25g 61s 2c | moving | 12 of 12 | 12 | -19% |
 | Excavator's Brand | 9386 | 19g 60s 0c | 2026-12-07 13:15 UTC | 11g 44s 0c | 7g 99s 0c | volatile | 12 of 12 | 7 | +76% |
-| Face Smasher | 1483 | 2g 73s 0c | 2026-12-07 13:15 UTC | 2g 73s 0c | 3g 11s 50c | volatile | 12 of 12 | 12 | -14% |
+| Face Smasher | 1483 | 2g 73s 0c | 2026-12-07 13:15 UTC | 2g 50s 99c | 3g 0s 49c | volatile | 12 of 12 | 12 | -21% |
 | Farmer's Shovel | 3334 | 3s 90c | 2026-12-07 13:15 UTC | 3s 90c | 3s 91c | moving | 12 of 12 | 43 | -10% |
 | Fierce Mauler | 15266 | 8g 84s 99c | 2026-12-07 13:15 UTC | 8g 50s 98c | 8g 39s 98c | steady | 12 of 12 | 42 | +6% |
 | Fierce Mauler of Agility | 15266 | 8g 90s 50c | 2026-12-07 13:15 UTC | 8g 90s 50c | 8g 90s 50c | steady | 9 of 12 | 3 | -4% |
@@ -675,12 +675,12 @@
 | Leaden Mace of the Tiger | 865 | 50s 84c | 2026-12-07 13:15 UTC | 50s 85c | 50s 92c | steady | 10 of 12 | 2 | +0% |
 | Leaden Mace of the Whale | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 96c | 50s 96c | steady | 9 of 12 | 2 | +0% |
 | Leaden Mace of the Wolf | 865 | 50s 84c | 2026-12-06 12:49 UTC | 50s 84c | 50s 89c | steady | 9 of 12 | 2 | +0% |
-| Looming Gavel | 13048 | 1g 24s 3c | 2026-12-07 13:15 UTC | 1g 0s 98c | 1g 12s 50c | volatile | 12 of 12 | 24 | -27% |
+| Looming Gavel | 13048 | 1g 24s 3c | 2026-12-07 13:15 UTC | 1g 0s 1c | 1g 0s 49c | volatile | 12 of 12 | 24 | -27% |
 | Mace | 852 | 4g 89s 0c | 2026-12-07 13:15 UTC | 59s 0c | 63s 50c | volatile | 10 of 12 | 3 | -13% |
 | Mass of McGowan | 13006 | 45g 99s 98c | 2026-12-07 13:15 UTC | 42g 56s 98c | 41g 28s 92c | moving | 12 of 12 | 8 | +6% |
 | Masterwork Stormhammer | 12794 | 77g 77s 74c | 2026-12-07 13:15 UTC | 77g 77s 74c | 89g 99s 98c | moving | 12 of 12 | 10 | -14% |
 | Maul | 924 | 1g 1s 0c | 2026-12-03 | 1g 25s 4c | 1g 25s 4c | moving | 4 of 12 | 1 |  |
-| Midnight Mace | 936 | 1g 47s 95c | 2026-12-07 13:15 UTC | 1g 47s 95c | 1g 42s 97c | moving | 12 of 12 | 22 | +13% |
+| Midnight Mace | 936 | 1g 47s 95c | 2026-12-07 13:15 UTC | 1g 38s 0c | 1g 33s 75c | moving | 12 of 12 | 22 | +6% |
 | Mighty Iron Hammer | 3492 | 60s 76c | 2026-12-07 13:15 UTC | 74s 0c | 72s 0c | moving | 12 of 12 | 8 | +13% |
 | Mithril Warhammer | 250608 | 1g 30s 0c | 2026-12-07 13:15 UTC | 1g 59s 0c | 1g 30s 0c | volatile | 12 of 12 | 28 | +53% |
 | Molok's Masher | 282702 | 2g 50s 0c | 2026-12-05 17:01 UTC | 2g 50s 0c | 2g 75s 49c | volatile | 8 of 12 | 2 | -32% |
@@ -754,7 +754,7 @@
 | Oak Mallet of the Whale | 3193 | 21s 99c | 2026-12-06 12:49 UTC | 79s 90c | 60s 30c | volatile | 10 of 12 | 2 | +96% |
 | Oak Mallet of the Wolf | 3193 | 1g 50s 0c | 2026-12-07 13:15 UTC | 43s 1c | 30s 66c | volatile | 10 of 12 | 2 | +54% |
 | Ornamental Mace | 1815 | 3s 66c | 2026-12-07 13:15 UTC | 3s 66c | 3s 66c | steady | 12 of 12 | 14 | -2% |
-| Oscillating Power Hammer | 9488 | 17g 98s 99c | 2026-12-07 13:15 UTC | 2g 50s 90c | 2g 50s 39c | volatile | 12 of 12 | 6 | -4% |
+| Oscillating Power Hammer | 9488 | 17g 98s 99c | 2026-12-07 13:15 UTC | 2g 50s 90c | 2g 50s 39c | volatile | 12 of 12 | 8 | -4% |
 | Painbringer | 15265 | 5g 80s 89c | 2026-12-07 13:15 UTC | 5g 67s 99c | 5g 44s 99c | steady | 12 of 12 | 66 | +8% |
 | Painbringer of Agility | 15265 | 9g 99s 99c | 2026-12-07 13:15 UTC | 5g 67s 99c | 5g 59s 42c | moving | 12 of 12 | 3 | +3% |
 | Painbringer of Arcane Protection | 15265 | 5g 70s 0c | 2026-12-05 17:01 UTC | 5g 84s 99c | 5g 84s 99c | steady | 5 of 12 | 1 |  |

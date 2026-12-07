@@ -24,7 +24,7 @@
 | Recipe: Elixir of Minor Spirit | 250380 | 30s 0c | 2026-12-07 13:15 UTC | 19s 75c | 13s 41c | volatile | 12 of 12 | 26 | +98% |
 | Recipe: Elixir of Ogre's Strength | 6211 | 24s 99c | 2026-12-07 13:15 UTC | 24s 99c | 20s 54c | moving | 11 of 12 | 54 | +47% |
 | Recipe: Elixir of Shadow Power | 9301 | 1g 30s 0c | 2026-12-07 13:15 UTC | 1g 18s 58c | 1g 18s 78c | moving | 12 of 12 | 48 | -1% |
-| Recipe: Elixir of Spirit | 250382 | 49s 99c | 2026-12-07 13:15 UTC | 47s 90c | 19s 43c | volatile | 12 of 12 | 25 | +339% |
+| Recipe: Elixir of Spirit | 250382 | 49s 99c | 2026-12-07 13:15 UTC | 40s 0c | 19s 43c | volatile | 12 of 12 | 25 | +267% |
 | Recipe: Elixir of Strength | 250385 | 50g 0s 0c | 2026-12-07 13:15 UTC | 51g 99s 99c | 50g 0s 0c | volatile | 5 of 12 | 1 |  |
 | Recipe: Elixir of Superior Defense | 13478 | 1g 34s 0c | 2026-12-07 13:15 UTC | 1g 34s 98c | 1g 42s 33c | moving | 12 of 12 | 47 | -11% |
 | Recipe: Elixir of the Mongoose | 13491 | 3g 0s 0c | 2026-12-07 13:15 UTC | 51s 88c | 56s 0c | volatile | 12 of 12 | 162 | -32% |

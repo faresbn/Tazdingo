@@ -11,7 +11,7 @@
 | Annihilator | 12798 | 500g 0s 0c | 2026-12-04 | 500g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Axe of Rin'ji | 13014 | 4g 97s 99c | 2026-12-07 13:15 UTC | 5g 39s 99c | 5g 39s 99c | moving | 12 of 12 | 22 | -6% |
 | Axe of the Deep Woods | 811 | 69g 0s 68c | 2026-12-07 13:15 UTC | 68g 0s 0c | 68g 33s 50c | moving | 12 of 12 | 18 | -6% |
-| Axe of the Enforcer | 1454 | 8g 49s 0c | 2026-12-07 13:15 UTC | 7g 0s 0c | 6g 79s 0c | moving | 9 of 12 | 7 | +4% |
+| Axe of the Enforcer | 1454 | 23g 99s 0c | 2026-12-07 13:15 UTC | 7g 0s 0c | 6g 79s 0c | moving | 9 of 12 | 7 | +4% |
 | Balanced War Axe | 13819 | 1g 99s 98c | 2026-12-07 13:15 UTC | 1g 99s 98c | 1g 99s 99c | steady | 12 of 12 | 10 | -5% |
 | Barbarian War Axe | 3201 | 44s 90c | 2026-12-07 13:15 UTC | 44s 85c | 44s 88c | steady | 12 of 12 | 66 | +0% |
 | Barbarian War Axe of Agility | 3201 | 1g 50s 80c | 2026-12-07 13:15 UTC | 1g 50s 80c | 94s 45c | volatile | 12 of 12 | 3 | +69% |
@@ -108,7 +108,7 @@
 | Battle Slayer of the Whale | 3199 | 22s 49c | 2026-12-06 12:49 UTC | 22s 56c | 22s 58c | steady | 10 of 12 | 2 | +0% |
 | Battle Slayer of the Wolf | 3199 | 77s 0c | 2026-12-07 13:15 UTC | 22s 65c | 31s 32c | volatile | 10 of 12 | 4 | -75% |
 | Bearded Axe | 2025 | 50s 0c | 2026-12-06 12:49 UTC | 75s 0c | 85s 49c | volatile | 8 of 12 | 1 | -25% |
-| Bearded Boneaxe | 2878 | 1g 48s 0c | 2026-12-07 13:15 UTC | 1g 22s 0c | 1g 35s 0c | moving | 12 of 12 | 18 | -16% |
+| Bearded Boneaxe | 2878 | 1g 48s 0c | 2026-12-07 13:15 UTC | 1g 22s 0c | 1g 30s 99c | moving | 12 of 12 | 18 | -16% |
 | Beaten Battle Axe | 1417 | 1s 17c | 2026-12-07 13:15 UTC | 1s 17c | 1s 20c | volatile | 12 of 12 | 12 | -33% |
 | Black Metal War Axe | 2015 | 67s 0c | 2026-12-05 17:01 UTC | 67s 0c | 67s 0c | moving | 3 of 12 | 1 |  |
 | Blackrock Champion's Axe | 1455 | 55s 0c | 2026-12-05 17:01 UTC | 55s 0c |  | steady | 1 of 12 | 1 |  |
@@ -614,7 +614,7 @@
 | Greater Scythe of the Tiger | 15234 | 2g 0s 0c | 2026-12-07 13:15 UTC | 2g 50s 0c | 2g 22s 0c | volatile | 11 of 12 | 5 | +119% |
 | Greater Scythe of the Whale | 15234 | 1g 13s 52c | 2026-12-06 12:49 UTC | 1g 31s 99c | 1g 18s 30c | moving | 9 of 12 | 2 | +12% |
 | Greater Scythe of the Wolf | 15234 | 1g 80s 0c | 2026-12-07 13:15 UTC | 1g 80s 0c | 1g 15s 40c | moving | 11 of 12 | 2 | +58% |
-| Grimclaw | 1481 | 5g 33s 0c | 2026-12-07 13:15 UTC | 5g 0s 94c | 5g 16s 97c | moving | 12 of 12 | 4 | -13% |
+| Grimclaw | 1481 | 5g 33s 0c | 2026-12-07 13:15 UTC | 5g 0s 0c | 5g 0s 47c | moving | 12 of 12 | 4 | -13% |
 | Grinning Axe | 1639 | 2g 84s 99c | 2026-12-07 13:15 UTC | 2g 85s 0c | 2g 85s 0c | steady | 12 of 12 | 42 | +0% |
 | Grinning Axe of Agility | 1639 | 6g 85s 97c | 2026-12-07 13:15 UTC | 4g 49s 0c | 5g 55s 93c | moving | 10 of 12 | 2 | -24% |
 | Grinning Axe of Arcane Protection | 1639 | 2g 84s 99c | 2026-12-07 13:15 UTC | 3g 0s 0c | 2g 92s 95c | steady | 6 of 12 | 1 |  |
@@ -681,7 +681,7 @@
 | Grunt Axe of the Tiger | 4568 | 45s 0c | 2026-12-07 13:15 UTC | 50s 0c | 49s 99c | volatile | 11 of 12 | 4 | +56% |
 | Grunt Axe of the Whale | 4568 | 29s 78c | 2026-12-07 13:15 UTC | 22s 0c | 20s 0c | moving | 12 of 12 | 2 | +30% |
 | Grunt Axe of the Wolf | 4568 | 45s 78c | 2026-12-07 13:15 UTC | 45s 78c | 34s 0c | volatile | 12 of 12 | 3 | +59% |
-| Guillotine Axe | 2807 | 5g 50s 99c | 2026-12-07 13:15 UTC | 2g 99s 98c | 3g 32s 49c | volatile | 12 of 12 | 13 | -10% |
+| Guillotine Axe | 2807 | 8g 99s 0c | 2026-12-07 13:15 UTC | 2g 99s 98c | 3g 32s 49c | volatile | 12 of 12 | 13 | -10% |
 | Hacking Cleaver | 15232 | 79s 89c | 2026-12-07 13:15 UTC | 61s 0c | 61s 3c | steady | 12 of 12 | 62 | +0% |
 | Hacking Cleaver of Agility | 15232 | 1g 20s 0c | 2026-12-07 13:15 UTC | 99s 90c | 99s 90c | volatile | 9 of 12 | 3 | -12% |
 | Hacking Cleaver of Arcane Protection | 15232 | 61s 19c | 2026-12-06 12:49 UTC | 61s 0c | 61s 1c | steady | 6 of 12 | 1 | -2% |
@@ -724,7 +724,7 @@
 | Hand Axe | 2134 | 44s 67c | 2026-12-07 13:15 UTC | 13s 54c | 13s 54c | volatile | 12 of 12 | 16 | -2% |
 | Hatchet | 853 | 2g 50s 0c | 2026-12-07 13:15 UTC | 64s 99c | 64s 99c | volatile | 12 of 12 | 4 | -16% |
 | Headchopper | 1680 | 3g 80s 0c | 2026-12-07 13:15 UTC | 3g 11s 11c | 3g 5s 55c | moving | 8 of 12 | 1 | +7% |
-| Headsplitter | 7786 | 2g 15s 98c | 2026-12-07 13:15 UTC | 2g 10s 0c | 2g 0s 48c | moving | 12 of 12 | 12 | +31% |
+| Headsplitter | 7786 | 4g 89s 0c | 2026-12-07 13:15 UTC | 2g 10s 0c | 2g 0s 48c | moving | 12 of 12 | 12 | +31% |
 | Heavy Flint Axe | 4019 | 83s 78c | 2026-12-07 13:15 UTC | 83s 99c | 84s 0c | steady | 12 of 12 | 10 | +0% |
 | Heavy Mithril Axe | 7941 | 2g 3s 86c | 2026-12-07 13:15 UTC | 1g 56s 86c | 1g 58s 98c | moving | 12 of 12 | 52 | -7% |
 | Hefty War Axe | 3779 | 28s 44c | 2026-12-07 13:15 UTC | 28s 44c | 28s 71c | steady | 12 of 12 | 24 | -1% |
@@ -801,7 +801,7 @@
 | Massive Battle Axe of the Boar | 15269 | 89s 99c | 2026-12-07 13:15 UTC | 30s 39c | 30s 38c | moving | 12 of 12 | 2 | +0% |
 | Massive Battle Axe of the Eagle | 15269 | 50s 23c | 2026-12-07 13:15 UTC | 39s 95c | 39s 49c | moving | 11 of 12 | 2 | +32% |
 | Massive Battle Axe of the Falcon | 15269 | 30s 23c | 2026-12-07 13:15 UTC | 30s 38c | 30s 40c | volatile | 11 of 12 | 2 | -8% |
-| Massive Battle Axe of the Gorilla | 15269 | 45s 26c | 2026-12-06 12:49 UTC | 45s 26c | 31s 50c | volatile | 11 of 12 | 3 | +49% |
+| Massive Battle Axe of the Gorilla | 15269 | 30s 19c | 2026-12-07 13:15 UTC | 45s 26c | 31s 25c | volatile | 12 of 12 | 3 | +49% |
 | Massive Battle Axe of the Monkey | 15269 | 49s 99c | 2026-12-07 13:15 UTC | 49s 99c | 50s 0c | volatile | 11 of 12 | 4 | -38% |
 | Massive Battle Axe of the Owl | 15269 | 3g 64s 32c | 2026-12-07 13:15 UTC | 30s 40c | 30s 40c | steady | 11 of 12 | 2 | +0% |
 | Massive Battle Axe of the Tiger | 15269 | 1g 21s 0c | 2026-12-07 13:15 UTC | 31s 10c | 85s 0c | volatile | 12 of 12 | 4 | -63% |
@@ -926,7 +926,7 @@
 | Razor Axe of the Tiger | 15272 | 5g 99s 99c | 2026-12-07 13:15 UTC | 5g 87s 0c | 5g 65s 0c | steady | 9 of 12 | 2 | +5% |
 | Razor Axe of the Whale | 15272 | 33g 88s 0c | 2026-12-07 13:15 UTC | 5g 78s 50c | 5g 67s 50c | steady | 8 of 12 | 2 | +2% |
 | Razor Axe of the Wolf | 15272 | 5g 99s 0c | 2026-12-07 13:15 UTC | 5g 90s 0c | 5g 94s 50c | moving | 12 of 12 | 1 | -26% |
-| Razor's Edge | 12990 | 1g 97s 49c | 2026-12-07 13:15 UTC | 1g 9s 0c | 99s 97c | volatile | 12 of 12 | 21 | +17% |
+| Razor's Edge | 12990 | 1g 97s 49c | 2026-12-07 13:15 UTC | 1g 9s 0c | 99s 97c | moving | 12 of 12 | 22 | +17% |
 | Resurged Axe | 287006 | 2g 99s 0c | 2026-12-07 13:15 UTC | 3g 32s 99c | 3g 16s 49c | moving | 12 of 12 | 12 | +15% |
 | Ribsplitter | 12527 | 14g 53s 13c | 2026-12-07 13:15 UTC | 11g 40s 99c | 11g 20s 48c | moving | 12 of 12 | 18 | -3% |
 | Ribsplitter of Agility | 12527 | 58g 49s 99c | 2026-12-07 13:15 UTC | 99g 99s 99c | 99g 90s 90c | volatile | 9 of 12 | 1 | +73% |
@@ -1119,8 +1119,8 @@
 | Splitting Hatchet of the Tiger | 15231 | 1g 0s 35c | 2026-12-07 13:15 UTC | 1g 0s 35c | 1g 4s 17c | volatile | 12 of 12 | 4 | -50% |
 | Splitting Hatchet of the Whale | 15231 | 50s 30c | 2026-12-07 13:15 UTC | 50s 29c | 50s 29c | steady | 10 of 12 | 2 | +0% |
 | Splitting Hatchet of the Wolf | 15231 | 1g 50s 22c | 2026-12-07 13:15 UTC | 50s 39c | 80s 24c | volatile | 12 of 12 | 1 | -44% |
-| Stalvan's Reaper | 934 | 1g 99s 98c | 2026-12-07 13:15 UTC | 2g 0s 0c | 1g 99s 99c | volatile | 12 of 12 | 26 | +4% |
-| Steelclaw Reaver | 7761 | 14g 98s 0c | 2026-12-07 13:15 UTC | 5g 0s 0c | 4g 60s 49c | moving | 12 of 12 | 14 | +19% |
+| Stalvan's Reaper | 934 | 1g 99s 98c | 2026-12-07 13:15 UTC | 2g 0s 0c | 1g 99s 93c | volatile | 12 of 12 | 26 | +4% |
+| Steelclaw Reaver | 7761 | 14g 98s 0c | 2026-12-07 13:15 UTC | 5g 0s 0c | 4g 60s 49c | moving | 12 of 12 | 17 | +19% |
 | Stone War Axe | 1828 | 25s 0c | 2026-12-07 13:15 UTC | 16s 10c | 16s 12c | steady | 12 of 12 | 14 | -2% |
 | Supercharger Battle Axe | 9486 | 4g 73s 99c | 2026-12-07 13:15 UTC | 3g 98s 90c | 3g 0s 47c | moving | 11 of 12 | 8 | +70% |
 | Tabar | 1196 | 1g 67s 0c | 2026-12-07 13:15 UTC | 99s 97c | 85s 0c | volatile | 12 of 12 | 6 | +72% |

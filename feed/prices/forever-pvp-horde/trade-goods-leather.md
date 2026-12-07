@@ -16,7 +16,7 @@
 | Cured Medium Hide | 4233 | 14s 8c | 2026-12-07 13:15 UTC | 13s 50c | 10s 34c | moving | 12 of 12 | 2058 | +43% |
 | Cured Rugged Hide | 15407 | 24g 13s 0c | 2026-12-07 13:15 UTC | 23g 99s 99c | 24g 52s 90c | steady | 12 of 12 | 378 | -11% |
 | Cured Thick Hide | 8172 | 11s 95c | 2026-12-07 13:15 UTC | 11s 79c | 11s 35c | moving | 12 of 12 | 2363 | +6% |
-| Deeprock Salt | 8150 | 3s 42c | 2026-12-07 13:15 UTC | 2s 96c | 3s 2c | moving | 12 of 12 | 3231 | -9% |
+| Deeprock Salt | 8150 | 3s 42c | 2026-12-07 13:15 UTC | 2s 88c | 2s 97c | moving | 12 of 12 | 3231 | -11% |
 | Deviate Scale | 6470 | 88c | 2026-12-07 13:15 UTC | 1s 4c | 1s 5c | moving | 12 of 12 | 2140 | -4% |
 | Devilsaur Leather | 15417 | 68s 29c | 2026-12-07 13:15 UTC | 68s 29c | 72s 72c | steady | 12 of 12 | 2330 | -15% |
 | Enchanted Leather | 12810 | 1g 66s 99c | 2026-12-07 13:15 UTC | 1g 65s 66c | 1g 63s 40c | moving | 12 of 12 | 2602 | +6% |
@@ -25,8 +25,8 @@
 | Frostsaber Leather | 15422 | 13s 93c | 2026-12-07 13:15 UTC | 12s 99c | 13s 12c | moving | 12 of 12 | 2190 | -3% |
 | Green Dragonscale | 15412 | 5s 0c | 2026-12-07 13:15 UTC | 5s 0c | 5s 0c | steady | 12 of 12 | 2942 | +0% |
 | Green Whelp Scale | 7392 | 6s 80c | 2026-12-07 13:15 UTC | 7s 10c | 9s 18c | moving | 12 of 12 | 356 | -27% |
-| Heavy Hide | 4235 | 21s 94c | 2026-12-07 13:15 UTC | 21s 94c | 21s 71c | moving | 12 of 12 | 1254 | +11% |
-| Heavy Leather | 4234 | 4s 35c | 2026-12-07 13:15 UTC | 3s 39c | 3s 35c | moving | 12 of 12 | 10906 | +11% |
+| Heavy Hide | 4235 | 21s 94c | 2026-12-07 13:15 UTC | 21s 59c | 21s 54c | moving | 12 of 12 | 1254 | +9% |
+| Heavy Leather | 4234 | 4s 41c | 2026-12-07 13:15 UTC | 3s 38c | 3s 21c | moving | 12 of 12 | 10906 | +11% |
 | Heavy Scorpid Scale | 15408 | 12s 44c | 2026-12-07 13:15 UTC | 12s 44c | 13s 30c | moving | 12 of 12 | 3024 | -12% |
 | Heavy Silithid Carapace | 20501 | 25s 96c | 2026-12-07 13:15 UTC | 40s 35c | 51s 74c | volatile | 12 of 12 | 136 | -30% |
 | Ironfeather | 15420 | 3s 80c | 2026-12-07 13:15 UTC | 1s 33c | 1s 26c | moving | 12 of 12 | 7762 | +19% |
@@ -38,7 +38,7 @@
 | Medium Hide | 4232 | 11s 89c | 2026-12-07 13:15 UTC | 9s 94c | 8s 18c | moving | 12 of 12 | 1550 | +31% |
 | Medium Leather | 2319 | 2s 49c | 2026-12-07 13:15 UTC | 1s 99c | 1s 96c | moving | 12 of 12 | 12362 | +5% |
 | Perfect Deviate Scale | 6471 | 19s 95c | 2026-12-07 13:15 UTC | 17s 44c | 15s 0c | moving | 11 of 12 | 426 | +19% |
-| Pristine Hide | 249428 | 3s 99c | 2026-12-07 13:15 UTC | 2s 71c | 2s 68c | moving | 12 of 12 | 3731 | +4% |
+| Pristine Hide | 249428 | 3s 99c | 2026-12-07 13:15 UTC | 2s 60c | 2s 63c | steady | 12 of 12 | 3731 | +0% |
 | Pristine Leather | 249427 | 3s 38c | 2026-12-07 13:15 UTC | 3s 0c | 3s 0c | moving | 12 of 12 | 2568 | +0% |
 | Pristine Scale | 249429 | 34s 77c | 2026-12-07 13:15 UTC | 20s 75c | 20s 32c | volatile | 12 of 12 | 2998 | +7% |
 | Raptor Hide | 4461 | 2s 8c | 2026-12-07 13:15 UTC | 2s 8c | 2s 8c | steady | 12 of 12 | 2156 | +0% |

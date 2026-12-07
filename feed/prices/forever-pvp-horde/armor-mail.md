@@ -298,7 +298,7 @@
 | Ancient Vambraces of the Tiger | 15600 | 99s 99c | 2026-11-23 15:51 UTC | 74s 98c |  | too new | 1 of 12 | 1 |  |
 | Ancient Vambraces of the Whale | 15600 | 49s 34c | 2026-12-07 13:15 UTC | 52s 96c | 54s 0c | steady | 7 of 12 | 1 | -2% |
 | Ancient Vambraces of the Wolf | 15600 | 66s 66c | 2026-12-07 13:15 UTC | 67s 33c | 67s 33c | moving | 4 of 12 | 1 |  |
-| Archon Chestpiece | 7759 | 18g 1s 0c | 2026-12-07 13:15 UTC | 18g 0s 0c | 16g 24s 99c | moving | 12 of 12 | 5 | +4% |
+| Archon Chestpiece | 7759 | 18g 1s 0c | 2026-12-07 13:15 UTC | 15g 1s 0c | 14g 75s 49c | moving | 12 of 12 | 5 | -13% |
 | Arena Bands | 18711 | 10g 44s 74c | 2026-12-07 13:15 UTC | 9g 44s 0c | 9g 21s 99c | volatile | 12 of 12 | 6 | +19% |
 | Augmented Chain Belt | 2419 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 24s 0c | 1g 24s 0c | steady | 7 of 12 | 1 |  |
 | Augmented Chain Bracers | 2421 | 1g 50s 0c | 2026-12-07 13:15 UTC | 1g 24s 0c | 1g 24s 0c | steady | 6 of 12 | 1 |  |
@@ -2001,7 +2001,7 @@
 | Captain's Waistguard of the Tiger | 7494 | 75s 99c | 2026-12-07 13:15 UTC | 75s 99c | 89s 0c | volatile | 12 of 12 | 4 | -23% |
 | Captain's Waistguard of the Whale | 7494 | 1g 0s 0c | 2026-12-05 17:01 UTC | 44s 95c | 45s 90c | moving | 7 of 12 | 1 | +7% |
 | Captain's Waistguard of the Wolf | 7494 | 47s 98c | 2026-12-05 17:01 UTC | 44s 93c | 47s 98c | moving | 3 of 12 | 1 | -42% |
-| Caverndeep Trudgers | 9510 | 7g 10s 98c | 2026-12-07 13:15 UTC | 9g 0s 80c | 10g 0s 80c | volatile | 11 of 12 | 5 | -30% |
+| Caverndeep Trudgers | 9510 | 20g 0s 80c | 2026-12-07 13:15 UTC | 9g 0s 80c | 10g 0s 80c | volatile | 11 of 12 | 6 | -30% |
 | Chainmail Armor | 847 | 30s 0c | 2026-11-21 09:03 UTC | 6s 0c | 8s 0c | volatile | 4 of 12 | 1 | -76% |
 | Chainmail Belt | 1845 | 21s 0c | 2026-12-07 13:15 UTC | 10s 0c | 11s 0c | volatile | 11 of 12 | 3 | -15% |
 | Chainmail Boots | 849 | 18s 99c | 2026-12-07 13:15 UTC | 18s 99c | 40s 97c | volatile | 11 of 12 | 4 | -81% |
@@ -2379,14 +2379,14 @@
 | Cloudy Skyforged Legguards | 276996 | 89s 99c | 2026-12-07 13:15 UTC | 69s 95c | 64s 34c | moving | 12 of 12 | 6 | +21% |
 | Cloudy Skyforged Pauldrons | 277041 | 1g 47s 99c | 2026-12-07 13:15 UTC | 1g 70s 99c | 1g 97s 91c | moving | 11 of 12 | 44 | -14% |
 | Cloudy Skyforged Wristguards | 276993 | 49s 0c | 2026-12-07 13:15 UTC | 49s 90c | 49s 91c | volatile | 12 of 12 | 18 | +0% |
-| Construct's Grips | 286992 | 2g 50s 0c | 2026-12-07 13:15 UTC | 2g 0s 0c | 2g 0s 0c | moving | 12 of 12 | 15 | +6% |
+| Construct's Grips | 286992 | 3g 0s 0c | 2026-12-07 13:15 UTC | 2g 0s 0c | 2g 0s 0c | moving | 12 of 12 | 18 | +6% |
 | Copper Bracers | 2853 | 1s 99c | 2026-12-07 13:15 UTC | 69c | 82c | volatile | 12 of 12 | 86 | -17% |
 | Copper Chain Belt | 2851 | 3s 30c | 2026-12-07 13:15 UTC | 2s 10c | 2s 2c | steady | 12 of 12 | 155 | +6% |
 | Copper Chain Boots | 3469 | 25s 47c | 2026-12-07 13:15 UTC | 20s 0c | 19s 49c | volatile | 12 of 12 | 36 | +33% |
 | Copper Chain Pants | 2852 | 2s 30c | 2026-12-07 13:15 UTC | 2s 30c | 2s 25c | moving | 12 of 12 | 158 | +6% |
 | Copper Chain Vest | 3471 | 40s 0c | 2026-12-07 13:15 UTC | 34s 97c | 34s 96c | moving | 11 of 12 | 41 | +25% |
 | Cord of Elements | 16673 | 2g 80s 90c | 2026-12-07 13:15 UTC | 3g 33s 98c | 3g 99s 76c | volatile | 12 of 12 | 80 | -49% |
-| Corroded Handguards | 287003 | 85s 0c | 2026-12-07 13:15 UTC | 99s 0c | 99s 99c | volatile | 12 of 12 | 9 | -10% |
+| Corroded Handguards | 287003 | 2g 99s 99c | 2026-12-07 13:15 UTC | 99s 0c | 99s 99c | volatile | 12 of 12 | 9 | -10% |
 | Cracked Carapace Hauberk | 283480 | 51s 99c | 2026-12-07 13:15 UTC | 55s 0c | 55s 0c | moving | 11 of 12 | 4 | -23% |
 | Crusader's Armguards | 10191 | 97s 99c | 2026-12-07 13:15 UTC | 99s 98c | 99s 0c | steady | 12 of 12 | 14 | +1% |
 | Crusader's Armguards of Agility | 10191 | 1g 99s 99c | 2026-12-01 | 1g 99s 99c |  | too new | 1 of 12 | 1 |  |
@@ -2671,7 +2671,7 @@
 | Crusader's Pauldrons of the Wolf | 10200 | 4g 0s 0c | 2026-12-06 | 2g 42s 0c | 2g 42s 0c | volatile | 3 of 12 | 1 |  |
 | Crushridge Bindings | 13199 | 1g 15s 84c | 2026-12-07 13:15 UTC | 1g 80s 74c | 1g 55s 89c | volatile | 12 of 12 | 22 | +16% |
 | Dargol's Hauberk | 3330 | 59s 40c | 2026-12-05 17:01 UTC | 99s 0c | 89s 50c | moving | 8 of 12 | 2 | +10% |
-| Death Bindings | 286981 | 55s 99c | 2026-12-07 13:15 UTC | 32s 0c | 27s 97c | moving | 12 of 12 | 50 | +60% |
+| Death Bindings | 286981 | 55s 99c | 2026-12-07 13:15 UTC | 28s 95c | 27s 54c | moving | 12 of 12 | 50 | +45% |
 | Defender Boots | 6573 | 9s 76c | 2026-12-07 13:15 UTC | 9s 89c | 9s 97c | moving | 12 of 12 | 33 | -1% |
 | Defender Boots of Agility | 6573 | 9s 76c | 2026-12-07 13:15 UTC | 17s 55c | 17s 55c | volatile | 11 of 12 | 4 | -63% |
 | Defender Boots of Arcane Protection | 6573 | 25s 40c | 2026-12-06 12:49 UTC | 25s 35c | 25s 15c | moving | 10 of 12 | 2 | +46% |
@@ -3172,7 +3172,7 @@
 | Engraved Pauldrons of the Whale | 10237 | 1g 89s 60c | 2026-12-06 12:49 UTC | 1g 85s 20c | 1g 85s 20c | steady | 8 of 12 | 2 | -4% |
 | Engraved Pauldrons of the Wolf | 10237 | 1g 90s 0c | 2026-12-04 | 2g 17s 49c |  | too new | 2 of 12 | 2 |  |
 | Feardred's Gauntlets | 284285 | 1g 25s 0c | 2026-11-15 | 4g 54s 0c |  | volatile | 0 of 12 |  |  |
-| Firemane Leggings | 13129 | 2g 94s 98c | 2026-12-07 13:15 UTC | 2g 40s 0c | 2g 10s 0c | moving | 12 of 12 | 20 | +21% |
+| Firemane Leggings | 13129 | 2g 94s 98c | 2026-12-07 13:15 UTC | 2g 20s 0c | 2g 0s 0c | moving | 12 of 12 | 20 | +11% |
 | Fishscale Hauberk | 281891 | 3g 40s 55c | 2026-12-07 13:15 UTC | 3g 81s 29c | 4g 22s 0c | moving | 9 of 12 | 3 | -16% |
 | Flesheater's Scales | 282004 | 2g 42s 65c | 2026-12-07 13:15 UTC | 2g 99s 0c | 3g 0s 0c | volatile | 11 of 12 | 3 | +0% |
 | Flimsy Chain Belt | 2649 | 40c | 2026-12-07 13:15 UTC | 1s 0c | 2s 50c | volatile | 11 of 12 | 4 | -90% |
@@ -3667,7 +3667,7 @@
 | Fortified Spaulders of the Whale | 9817 | 65s 0c | 2026-12-07 13:15 UTC | 19s 24c | 19s 50c | moving | 9 of 12 | 1 | -8% |
 | Fortified Spaulders of the Wolf | 9817 | 18s 0c | 2026-12-06 12:49 UTC | 19s 50c | 19s 50c | moving | 7 of 12 | 2 |  |
 | Frostmane Chain Vest | 2109 | 5g 0s 0c | 2026-12-07 13:15 UTC | 7g 50s 0c | 5g 0s 0c | volatile | 3 of 12 | 1 |  |
-| Frostreaver Crown | 13127 | 4g 39s 0c | 2026-12-07 13:15 UTC | 2g 80s 96c | 2g 77s 98c | moving | 12 of 12 | 16 | +4% |
+| Frostreaver Crown | 13127 | 4g 39s 0c | 2026-12-07 13:15 UTC | 2g 80s 96c | 2g 77s 98c | moving | 12 of 12 | 17 | +4% |
 | Garneg's War Belt | 6200 | 1g 50s 13c | 2026-12-07 13:15 UTC | 1g 4s 99c | 1g 3s 99c | moving | 11 of 12 | 4 | +24% |
 | Gauntlets of Elements | 16672 | 12g 90s 98c | 2026-12-07 13:15 UTC | 16g 98s 88c | 31g 95s 50c | volatile | 12 of 12 | 31 | -59% |
 | Gauntlets of Ogre Strength | 3341 | 17s 59c | 2026-12-07 13:15 UTC | 17s 59c | 17s 78c | steady | 12 of 12 | 19 | -5% |
@@ -3707,7 +3707,7 @@
 | Gemmed Copper Gauntlets of the Tiger | 3474 | 67s 0c | 2026-12-06 12:49 UTC | 83s 49c | 99s 99c | moving | 5 of 12 | 1 |  |
 | Gemmed Copper Gauntlets of the Whale | 3474 | 35s 0c | 2026-12-05 17:01 UTC | 50s 0c | 50s 0c | moving | 9 of 12 | 2 | +14% |
 | Gemmed Copper Gauntlets of the Wolf | 3474 | 30s 0c | 2026-12-07 13:15 UTC | 21s 98c | 20s 0c | volatile | 10 of 12 | 3 | +10% |
-| Girdle of Golem Strength | 9405 | 99s 97c | 2026-12-07 13:15 UTC | 99s 0c | 98s 49c | moving | 12 of 12 | 16 | +5% |
+| Girdle of Golem Strength | 9405 | 3g 74s 95c | 2026-12-07 13:15 UTC | 99s 0c | 98s 49c | moving | 12 of 12 | 20 | +5% |
 | Glimmering Mail Bracers | 6387 | 16s 38c | 2026-12-07 13:15 UTC | 15s 13c | 14s 99c | moving | 12 of 12 | 12 | +4% |
 | Glimmering Mail Breastplate | 4071 | 34s 45c | 2026-12-07 13:15 UTC | 29s 40c | 29s 52c | steady | 12 of 12 | 12 | -1% |
 | Glimmering Mail Coif | 6389 | 70s 66c | 2026-12-07 13:15 UTC | 70s 66c | 69s 33c | moving | 12 of 12 | 22 | +30% |
@@ -5485,7 +5485,7 @@
 | Laminated Scale Gloves | 3996 | 49s 0c | 2026-12-07 13:15 UTC | 69s 0c | 69s 0c | moving | 11 of 12 | 6 | +2% |
 | Laminated Scale Pants | 3997 | 80s 9c | 2026-12-07 13:15 UTC | 80s 13c | 85s 0c | steady | 11 of 12 | 6 | -20% |
 | Laminated Scale Shoulderpads | 3998 | 70s 76c | 2026-12-07 13:15 UTC | 77s 82c | 79s 82c | moving | 12 of 12 | 7 | -18% |
-| Legguards of the Vault | 9396 | 14g 11s 0c | 2026-12-07 13:15 UTC | 10g 50s 0c | 10g 74s 49c | moving | 12 of 12 | 6 | -3% |
+| Legguards of the Vault | 9396 | 27g 89s 21c | 2026-12-07 13:15 UTC | 10g 50s 0c | 10g 74s 49c | moving | 12 of 12 | 6 | -3% |
 | Legionnaire's Leggings | 4816 | 80s 97c | 2026-12-07 13:15 UTC | 1g 0s 88c | 80s 48c | moving | 12 of 12 | 4 | +46% |
 | Light Chain Armor | 2398 | 10s 0c | 2026-12-07 13:15 UTC | 44s 42c | 37s 21c | volatile | 12 of 12 | 2 | +25% |
 | Light Chain Belt | 2399 | 8s 0c | 2026-12-07 13:15 UTC | 15s 99c | 8s 0c | volatile | 12 of 12 | 6 | +220% |
@@ -8188,7 +8188,7 @@
 | Protector Legguards | 14796 | 1g 97s 99c | 2026-12-07 13:15 UTC | 1g 97s 99c | 1g 93s 99c | steady | 12 of 12 | 10 | +0% |
 | Protector Pads | 14797 | 1g 15s 0c | 2026-12-07 13:15 UTC | 1g 22s 0c | 1g 22s 0c | steady | 12 of 12 | 6 | -5% |
 | Protector Waistband | 14793 | 99s 0c | 2026-12-07 13:15 UTC | 99s 0c | 99s 0c | steady | 12 of 12 | 8 | -1% |
-| Pugilist Bracers | 4438 | 65g 0s 0c | 2026-12-07 13:15 UTC | 7g 20s 99c | 7g 53s 99c | moving | 12 of 12 | 5 | +5% |
+| Pugilist Bracers | 4438 | 65g 0s 0c | 2026-12-07 13:15 UTC | 6g 13s 75c | 6g 67s 37c | moving | 12 of 12 | 5 | -11% |
 | Radiant Belt | 12416 | 3g 70s 98c | 2026-12-07 13:15 UTC | 2g 95s 99c | 2g 98s 49c | moving | 12 of 12 | 46 | -1% |
 | Radiant Boots | 12419 | 1g 91s 99c | 2026-12-07 13:15 UTC | 1g 79s 50c | 1g 80s 75c | steady | 12 of 12 | 68 | -2% |
 | Radiant Breastplate | 12415 | 1g 72s 45c | 2026-12-07 13:15 UTC | 1g 75s 0c | 1g 87s 0c | moving | 12 of 12 | 38 | -6% |
@@ -8378,7 +8378,7 @@
 | Ravager's Mantle | 14776 | 68s 11c | 2026-12-07 13:15 UTC | 69s 99c | 74s 34c | moving | 12 of 12 | 12 | -7% |
 | Ravager's Sandals | 14769 | 60s 0c | 2026-12-07 13:15 UTC | 65s 98c | 65s 98c | steady | 12 of 12 | 8 | +0% |
 | Ravager's Woolies | 14775 | 89s 88c | 2026-12-07 13:15 UTC | 89s 88c | 91s 45c | steady | 12 of 12 | 12 | -2% |
-| Ravasaur Scale Boots | 13124 | 90s 0c | 2026-12-07 13:15 UTC | 98s 0c | 94s 5c | volatile | 12 of 12 | 15 | +9% |
+| Ravasaur Scale Boots | 13124 | 95s 0c | 2026-12-07 13:15 UTC | 98s 0c | 94s 5c | volatile | 12 of 12 | 15 | +9% |
 | Red Dragonscale Breastplate | 15047 | 17g 88s 92c | 2026-12-07 13:15 UTC | 22g 0s 45c | 24g 48s 40c | moving | 12 of 12 | 20 | -24% |
 | Red Dragonscale Leggings | 252603 | 105g 0s 0c | 2026-12-07 13:15 UTC | 104g 99s 92c | 114g 0s 0c | moving | 10 of 12 | 6 | -29% |
 | Reinforced Chain Belt | 1754 | 3s 59c | 2026-12-07 13:15 UTC | 3s 59c | 3s 59c | steady | 12 of 12 | 6 | +0% |
@@ -8676,7 +8676,7 @@
 | Renegade Pauldrons of the Tiger | 9872 | 1g 10s 29c | 2026-12-07 13:15 UTC | 99s 46c | 1g 1s 1c | volatile | 12 of 12 | 3 | -3% |
 | Renegade Pauldrons of the Whale | 9872 | 40s 85c | 2026-12-07 13:15 UTC | 41s 0c | 41s 0c | steady | 9 of 12 | 2 | -7% |
 | Renegade Pauldrons of the Wolf | 9872 | 40s 90c | 2026-12-07 13:15 UTC | 41s 0c | 40s 99c | steady | 11 of 12 | 2 | +0% |
-| Reticulated Bone Gauntlets | 9435 | 1g 9s 99c | 2026-12-07 13:15 UTC | 1g 10s 0c | 1g 15s 73c | moving | 12 of 12 | 24 | -16% |
+| Reticulated Bone Gauntlets | 9435 | 1g 99s 99c | 2026-12-07 13:15 UTC | 1g 10s 0c | 1g 15s 73c | moving | 12 of 12 | 24 | -16% |
 | Risen Sentry's Links | 287002 | 1g 99s 98c | 2026-12-07 13:15 UTC | 2g 0s 0c | 1g 99s 99c | moving | 12 of 12 | 15 | +16% |
 | Rot-Fused Greaves | 285101 | 5g 10s 0c | 2026-12-07 13:15 UTC | 2g 24s 88c | 1g 99s 83c | volatile | 12 of 12 | 3 | +18% |
 | Rough Bronze Boots | 6350 | 5s 45c | 2026-12-07 13:15 UTC | 4s 48c | 4s 13c | steady | 12 of 12 | 104 | +14% |
@@ -8704,11 +8704,11 @@
 | Scalemail Gloves | 718 | 67s 66c | 2026-12-05 17:01 UTC | 71s 58c | 87s 25c | moving | 8 of 12 | 1 | -28% |
 | Scalemail Pants | 286 | 99s 0c | 2026-11-28 12:53 UTC | 99s 0c | 99s 0c | moving | 8 of 12 | 3 | +0% |
 | Scalemail Vest | 285 | 11s 0c | 2026-12-05 17:01 UTC | 74s 49c | 98s 99c | volatile | 7 of 12 | 1 | -25% |
-| Scarlet Belt | 10329 | 44s 97c | 2026-12-07 13:15 UTC | 45s 99c | 59s 12c | moving | 12 of 12 | 82 | -40% |
+| Scarlet Belt | 10329 | 70s 99c | 2026-12-07 13:15 UTC | 45s 99c | 59s 12c | moving | 12 of 12 | 86 | -40% |
 | Scarlet Boots | 10332 | 34g 66s 60c | 2026-12-07 13:15 UTC | 28g 0s 0c | 29g 99s 99c | moving | 12 of 12 | 8 | -7% |
-| Scarlet Chestpiece | 10328 | 43g 49s 99c | 2026-12-07 13:15 UTC | 41g 55s 0c | 39g 50s 0c | moving | 12 of 12 | 6 | +9% |
-| Scarlet Gauntlets | 10331 | 2g 50s 25c | 2026-12-07 13:15 UTC | 3g 19s 32c | 3g 29s 49c | moving | 12 of 12 | 28 | -22% |
-| Scarlet Wristguards | 10333 | 38s 30c | 2026-12-07 13:15 UTC | 39s 50c | 49s 97c | volatile | 12 of 12 | 40 | -54% |
+| Scarlet Chestpiece | 10328 | 60g 0s 0c | 2026-12-07 13:15 UTC | 41g 55s 0c | 39g 50s 0c | moving | 12 of 12 | 6 | +9% |
+| Scarlet Gauntlets | 10331 | 2g 50s 25c | 2026-12-07 13:15 UTC | 3g 19s 32c | 3g 29s 49c | moving | 12 of 12 | 30 | -22% |
+| Scarlet Wristguards | 10333 | 48s 0c | 2026-12-07 13:15 UTC | 39s 50c | 49s 97c | volatile | 12 of 12 | 42 | -54% |
 | Sentry's Armsplints | 15532 | 15s 0c | 2026-12-07 13:15 UTC | 15s 0c | 15s 0c | moving | 12 of 12 | 42 | +3% |
 | Sentry's Armsplints of Agility | 15532 | 16s 99c | 2026-12-06 12:49 UTC | 16s 99c | 17s 89c | volatile | 10 of 12 | 4 | -70% |
 | Sentry's Armsplints of Arcane Protection | 15532 | 15s 0c | 2026-12-07 13:15 UTC | 15s 0c | 15s 99c | moving | 6 of 12 | 1 |  |
@@ -8991,10 +8991,10 @@
 | Sentry's Surcoat of the Tiger | 15524 | 1g 34s 0c | 2026-12-07 13:15 UTC | 1g 39s 11c | 1g 39s 11c | moving | 11 of 12 | 2 | +10% |
 | Sentry's Surcoat of the Whale | 15524 | 70s 88c | 2026-12-05 17:01 UTC | 40s 0c | 40s 0c | moving | 3 of 12 | 1 |  |
 | Sentry's Surcoat of the Wolf | 15524 | 37s 0c | 2026-12-05 17:01 UTC | 50s 99c | 50s 99c | moving | 6 of 12 | 1 |  |
-| Shining Silver Breastplate | 2870 | 1g 33s 99c | 2026-12-07 13:15 UTC | 1g 18s 69c | 1g 13s 33c | steady | 12 of 12 | 32 | +18% |
+| Shining Silver Breastplate | 2870 | 1g 33s 99c | 2026-12-07 13:15 UTC | 1g 18s 69c | 1g 13s 33c | steady | 12 of 12 | 34 | +18% |
 | Silithid Hauberk | 286571 | 3g 16s 80c | 2026-12-07 13:15 UTC | 4g 50s 0c | 3g 80s 0c | moving | 9 of 12 | 2 | +32% |
 | Silver Defias Belt | 832 | 1g 4s 0c | 2026-12-04 | 1g 4s 0c |  | too new | 1 of 12 | 1 |  |
-| Silver-linked Footguards | 12982 | 2g 80s 0c | 2026-12-07 13:15 UTC | 2g 80s 0c | 2g 62s 50c | volatile | 12 of 12 | 18 | +27% |
+| Silver-linked Footguards | 12982 | 4g 20s 99c | 2026-12-07 13:15 UTC | 2g 80s 0c | 2g 62s 50c | volatile | 12 of 12 | 19 | +27% |
 | Silvered Bronze Boots | 3482 | 14s 48c | 2026-12-07 13:15 UTC | 14s 52c | 14s 50c | steady | 12 of 12 | 189 | +2% |
 | Silvered Bronze Breastplate | 2869 | 74s 94c | 2026-12-07 13:15 UTC | 37s 50c | 38s 70c | volatile | 12 of 12 | 22 | -15% |
 | Silvered Bronze Gauntlets | 3483 | 14s 29c | 2026-12-07 13:15 UTC | 13s 95c | 13s 93c | steady | 12 of 12 | 224 | +2% |
@@ -9380,7 +9380,7 @@
 | Sparkleshell Legguards of the Tiger | 15582 | 1g 69s 33c | 2026-12-05 17:01 UTC | 2g 30s 0c | 3g 5s 0c | volatile | 9 of 12 | 2 | -50% |
 | Sparkleshell Legguards of the Whale | 15582 | 90s 0c | 2026-12-07 13:15 UTC | 90s 0c | 90s 0c | steady | 4 of 12 | 2 |  |
 | Sparkleshell Legguards of the Wolf | 15582 | 1g 64s 99c | 2026-11-24 16:00 UTC | 1g 15s 0c | 1g 40s 0c | moving | 6 of 12 | 1 | -30% |
-| Sparkleshell Mantle | 13131 | 1g 50s 0c | 2026-12-07 13:15 UTC | 2g 99s 0c | 2g 48s 95c | moving | 11 of 12 | 15 | +62% |
+| Sparkleshell Mantle | 13131 | 3g 99s 0c | 2026-12-07 13:15 UTC | 2g 99s 0c | 2g 48s 95c | moving | 11 of 12 | 15 | +62% |
 | Sparkleshell Sabatons | 15576 | 80s 98c | 2026-12-07 13:15 UTC | 62s 99c | 62s 99c | moving | 12 of 12 | 10 | -9% |
 | Sparkleshell Sabatons of Agility | 15576 | 1g 11s 0c | 2026-12-07 13:15 UTC | 85s 99c | 93s 99c | moving | 4 of 12 | 1 |  |
 | Sparkleshell Sabatons of Arcane Protection | 15576 | 89s 0c | 2026-12-05 17:01 UTC | 84s 99c |  | too new | 2 of 12 | 1 |  |
@@ -10271,7 +10271,7 @@
 | Thick Scale Shoulder Pads of the Tiger | 15553 | 2g 0s 0c | 2026-12-06 12:49 UTC | 3g 30s 0c | 3g 15s 0c | moving | 6 of 12 | 2 |  |
 | Thick Scale Shoulder Pads of the Whale | 15553 | 40s 0c | 2026-11-28 12:53 UTC | 40s 0c | 40s 0c | steady | 3 of 12 | 1 |  |
 | Thick Scale Shoulder Pads of the Wolf | 15553 | 39s 0c | 2026-12-06 12:49 UTC | 44s 50c | 39s 50c | moving | 4 of 12 | 1 | +11% |
-| Thorbia's Gauntlets | 12994 | 2g 19s 0c | 2026-12-07 13:15 UTC | 2g 59s 0c | 2g 8s 50c | volatile | 12 of 12 | 22 | +36% |
+| Thorbia's Gauntlets | 12994 | 3g 25s 11c | 2026-12-07 13:15 UTC | 2g 59s 0c | 2g 8s 50c | volatile | 12 of 12 | 22 | +36% |
 | Time-Forgotten Bindings | 287041 | 11g 98s 0c | 2026-12-07 13:15 UTC | 11g 98s 0c | 12g 95s 0c | volatile | 12 of 12 | 6 | -17% |
 | Tough Scorpid Boots | 8209 | 1g 26s 0c | 2026-12-07 13:15 UTC | 1g 26s 0c | 1g 26s 0c | moving | 12 of 12 | 17 | -5% |
 | Tough Scorpid Bracers | 8205 | 50s 90c | 2026-12-07 13:15 UTC | 60s 0c | 57s 74c | steady | 12 of 12 | 30 | +5% |

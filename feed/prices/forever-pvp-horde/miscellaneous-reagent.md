@@ -16,7 +16,7 @@
 | Essence of Agony | 8923 | 51c | 2026-12-07 13:15 UTC | 53c | 62c | moving | 12 of 12 | 766 | -26% |
 | Essence of Anarchy | 273129 | 2g 55s 99c | 2026-12-07 13:15 UTC | 2g 64s 95c | 2g 65s 2c | steady | 12 of 12 | 258 | +0% |
 | Essence of Pain | 2930 | 12c | 2026-12-07 13:15 UTC | 17c | 19c | volatile | 12 of 12 | 1705 | -45% |
-| Fish Oil | 17058 | 21c | 2026-12-07 13:15 UTC | 20c | 19c | volatile | 12 of 12 | 3518 | +11% |
+| Fish Oil | 17058 | 21c | 2026-12-07 13:15 UTC | 19c | 18c | volatile | 12 of 12 | 3518 | +6% |
 | Flash Powder | 5140 | 41c | 2026-12-07 13:15 UTC | 41c | 35c | moving | 12 of 12 | 8786 | +32% |
 | Golem Heart | 273127 | 3g 69s 0c | 2026-12-07 13:15 UTC | 2g 66s 98c | 2g 63s 88c | steady | 12 of 12 | 263 | +3% |
 | Holy Candle | 17028 | 6s 77c | 2026-12-07 13:15 UTC | 6s 77c | 7s 21c | moving | 12 of 12 | 321 | -15% |
