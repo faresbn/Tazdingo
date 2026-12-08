@@ -10,17 +10,23 @@ names and player IDs, other players (guild members, inspected players, ForeverDB
 list), and ForeverDB's upload queue. The original file is not committed either, for the same
 reason (an exception to committing addon files unchanged; docs/DECISIONS.md).
 
+With --allthethings, each character also gets AllTheThings' completion and collection lists
+(scripts/allthethings.py), matched by player ID to the same labels. If that file can't be read, the
+ForeverDB snapshots are still written, without it, and a warning is printed.
+
 Run on the player's Mac (the 8-hourly watcher runs it); never during the build. Usage:
-    python3 scripts/characters.py <path to ForeverDB.lua>
+    python3 scripts/characters.py <path to ForeverDB.lua> [--allthethings <path to AllTheThings.lua>]
 """
 from __future__ import annotations
 
 import argparse
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+import allthethings
 from auctionator import InvalidCapture, LuaData
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -149,7 +155,7 @@ def levels(db: dict) -> dict[str, int]:
     return {text(key): int(number(record.get(b"level")) or 0) for key, record in own_records(db)}
 
 
-def extract(raw: bytes) -> dict:
+def extract(raw: bytes, att_raw: bytes | None = None) -> dict:
     """The record written to data/characters.json: own characters only, labelled, no names or IDs."""
     db = load(raw)
     picked = own_records(db)
@@ -158,15 +164,33 @@ def extract(raw: bytes) -> dict:
     collections = db.get(b"collections") if isinstance(db.get(b"collections"), dict) else {}
     named = labels(db)
     chars = [{"label": named[text(key)], **character(record, collections.get(key) or {})} for key, record in picked]
-    return {"source": {"addon": "ForeverDB", "table": "ForeverDB_DB.armory",
-                       "note": "Each character's snapshot from when it last logged out or reloaded. Labels, not names."},
-            "characters": sorted(chars, key=lambda c: (-(c["level"] or 0), c["label"]))}
+    record = {"source": {"addon": "ForeverDB", "table": "ForeverDB_DB.armory",
+                         "note": "Each character's snapshot from when it last logged out or reloaded. Labels, not names."},
+              "characters": sorted(chars, key=lambda c: (-(c["level"] or 0), c["label"]))}
+    if att_raw is not None:
+        att = allthethings.extract(att_raw, named)
+        for c in record["characters"]:
+            if c["label"] in att["characters"]:
+                c["allthethings"] = att["characters"][c["label"]]
+        record["account"] = {"allthethings": att["account"]}
+        record["source"]["allthethings"] = ("AllTheThings.lua (ATTCharacterData, ATTAccountWideData): IDs of quests completed, "
+                                            "flight paths, areas explored, achievements and spells per character; mounts, pets, "
+                                            "toys, titles and appearances for the account. The game's own IDs.")
+    return record
 
 
-def refresh(path: Path, root: Path = ROOT) -> dict:
+def refresh(path: Path, root: Path = ROOT, att_path: Path | None = None) -> dict:
     if path.stat().st_size > LIMIT:
         raise InvalidCapture(f"{path.name} is larger than expected")
-    record = extract(path.read_bytes())
+    raw = path.read_bytes()
+    record = None
+    if att_path is not None:
+        try:
+            record = extract(raw, att_path.read_bytes())
+        except (InvalidCapture, OSError) as error:  # ForeverDB's snapshots still go through
+            print(f"AllTheThings not read ({error}); characters written without it", file=sys.stderr)
+    if record is None:
+        record = extract(raw)
     (root / "data/characters.json").write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n")
     return {c["label"]: f"level {c['level']}, recorded {c['recorded_at']}" for c in record["characters"]}
 
@@ -174,4 +198,6 @@ def refresh(path: Path, root: Path = ROOT) -> dict:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("file", type=Path, help="ForeverDB.lua from the account's SavedVariables folder")
-    print(json.dumps(refresh(parser.parse_args().file), indent=2))
+    parser.add_argument("--allthethings", type=Path, help="AllTheThings.lua from the same folder")
+    args = parser.parse_args()
+    print(json.dumps(refresh(args.file, att_path=args.allthethings), indent=2))

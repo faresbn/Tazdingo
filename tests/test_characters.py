@@ -47,6 +47,31 @@ def lua(armory: str, own=(OWN, OWN2)) -> bytes:
 SAMPLE = lua(record(OWN, "Mainname", 29) + record(OWN2, "Altname", 12) + record(OTHER, "Strangername", 60, "Rogue", "Troll"))
 
 
+ATT = f'''\r
+ATTCharacterData = {{\r
+["{OWN}"] = {{\r
+["guid"] = "{OWN}", ["name"] = "Mainname", ["realm"] = "Hiddenrealm", ["text"] = "|cff8788eeMainname Hiddenrealm-|r",\r
+["lastPlayed"] = 1796736811, ["lvl"] = 29,\r
+["Quests"] = {{ [2] = 1, [513] = 1, [92517] = 1, }},\r
+["FlightPaths"] = {{ [10] = 1, [58] = 1, }},\r
+["Exploration"] = {{ [480] = 1, }},\r
+["Achievements"] = {{ [64280] = 1, }},\r
+["Spells"] = {{ [2538] = 1, [12056] = 1, }},\r
+["Lockouts"] = {{ }},\r
+}},\r
+["{OTHER}"] = {{ ["name"] = "Strangername", ["Quests"] = {{ [7] = 1, }}, }},\r
+}}\r
+ATTAccountWideData = {{\r
+["Mounts"] = {{ [5784] = 1, [1309208] = 1, }},\r
+["BattlePets"] = {{ [5161] = 1, }},\r
+["Toys"] = {{ }},\r
+["Sources"] = {{ [156265] = 1, [157157] = 1, [158564] = 1, }},\r
+}}\r
+AllTheThingsSettings = nil\r
+AllTheThingsProfiles = {{ ["Profiles"] = {{ ["Mainname-Hiddenrealm"] = "Default", }}, }}\r
+'''.encode()
+
+
 class Characters(unittest.TestCase):
     def test_only_own_characters_under_labels(self):
         chars = characters.extract(SAMPLE)["characters"]
@@ -84,6 +109,41 @@ class Characters(unittest.TestCase):
             source.write_bytes(SAMPLE)
             characters.refresh(source, root)
             self.assertEqual(len(json.loads((root / "data/characters.json").read_text())["characters"]), 2)
+
+
+    def test_allthethings_progress_under_labels(self):
+        record = characters.extract(SAMPLE, ATT)
+        main = record["characters"][0]
+        self.assertEqual(main["label"], "Orc Warlock")
+        self.assertEqual(main["allthethings"], {"last_played": "2026-12-08T13:33:31Z", "quests": [2, 513, 92517],
+                                                "flight_paths": [10, 58], "explored_areas": [480], "achievements": [64280],
+                                                "spells": [2538, 12056]})
+        self.assertNotIn("allthethings", record["characters"][1])  # no AllTheThings record for this one
+        self.assertEqual(record["account"]["allthethings"], {"mounts": [5784, 1309208], "pets": [5161], "toys": [],
+                                                             "titles": [], "appearances": [156265, 157157, 158564]})
+
+    def test_allthethings_copies_no_names_ids_or_strangers(self):
+        out = json.dumps(characters.extract(SAMPLE, ATT))
+        for secret in ("Mainname", "Hiddenrealm", "Strangername", "Player-", "Default"):
+            self.assertNotIn(secret, out)
+
+    def test_unreadable_allthethings_still_writes_the_snapshots(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data").mkdir()
+            (root / "ForeverDB.lua").write_bytes(SAMPLE)
+            (root / "AllTheThings.lua").write_bytes(b"Something = {}\n")
+            characters.refresh(root / "ForeverDB.lua", root, root / "AllTheThings.lua")
+            record = json.loads((root / "data/characters.json").read_text())
+            self.assertEqual(len(record["characters"]), 2)
+            self.assertNotIn("account", record)
+
+    def test_feed_counts_allthethings(self):
+        import feed
+        page = feed.characters(characters.extract(SAMPLE, ATT))
+        self.assertIn("| Orc Warlock | 3 | 2 | 1 | 1 | 2 | 2026-12-08 13:33:31 UTC |", page)
+        self.assertIn("Account-wide collections: 2 mounts, 1 pets, 0 toys, 0 titles, 3 appearances.", page)
+        self.assertNotIn("Completion (AllTheThings)", feed.characters(characters.extract(SAMPLE)))
 
 
 if __name__ == "__main__":
