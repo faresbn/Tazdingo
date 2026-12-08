@@ -12,6 +12,12 @@ Asked for by Fares on 30 October ("I want to very quickly notice there's nothing
 - **Professions overview leads with the gold-making pages** (What to craft, Materials, Camping, Waylaid Crates); the professions follow as a compact grid.
 - **Oxblood is used** as the design decision below always said: for the open tab, the menu rule and the cheatsheet's margin line only.
 
+## AllTheThings (8 December)
+
+- **The 8-hourly job adds AllTheThings' progress to the character snapshots** (Fares: "I want to add AllTheThings to the update scripts"; plan approved "Yes, build it"). Per character: the IDs of quests completed, flight paths, areas explored, achievements and spells known; for the account, mounts, pets, toys, titles and appearances. `feed/characters.md` shows the counts; `data/characters.json` keeps the ID lists.
+- **The same labels and the same exception as ForeverDB.lua:** a character is copied only when ForeverDB has labelled its player ID; names, IDs, realms, settings and profiles aren't copied, and AllTheThings.lua isn't committed (it names the account's characters).
+- **Counts and IDs, not names,** for now: our data has no quest, flight-path or area name tables, and the game's IDs are enough to look one up.
+
 ## A co-player's PC (12 November)
 
 - **A co-player gets a free GitHub account** (Fares: "Free GitHub account"), set up by Fares and fully controlled by Codex on their Windows PC ("it will only be for this sort of stuff"). Codex there must say what access it needs when it's blocked, not work around it.
