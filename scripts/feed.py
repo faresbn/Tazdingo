@@ -144,6 +144,17 @@ def characters(record: dict) -> str:
                      ", ".join(f"{k} {v}" for k, v in c["talents"]["points"].items() if v) or "none",
                      ", ".join(f"{p['name']} {p['skill']}/{p['max']}" for p in c["professions"]) or "none",
                      (c["recorded_at"] or "unknown").replace("T", " ").replace("Z", " UTC")] for c in chars])]
+    att = [c for c in chars if c.get("allthethings")]
+    if att:
+        parts += ["", "## Completion (AllTheThings)", "",
+                  "Counted from AllTheThings' own record, saved when each character last played. The lists of IDs behind "
+                  f"each count (the game's own quest, flight path, area, achievement and spell IDs) are in {link('data/characters.json')}.", "",
+                  table(["Character", "Quests completed", "Flight paths", "Areas explored", "Achievements", "Spells and recipes known", "Last played"],
+                        [[c["label"], *(len(c["allthethings"][k]) for k in ("quests", "flight_paths", "explored_areas", "achievements", "spells")),
+                          (c["allthethings"]["last_played"] or "unknown").replace("T", " ").replace("Z", " UTC")] for c in att])]
+        account = (record.get("account") or {}).get("allthethings")
+        if account:
+            parts += ["", "Account-wide collections: " + ", ".join(f"{len(v)} {k}" for k, v in account.items()) + "."]
     for c in chars:
         parts += ["", f"## {c['label']}", "",
                   f"{c['faction']}, level {c['level']}, item level {c['item_level']}; recorded "
