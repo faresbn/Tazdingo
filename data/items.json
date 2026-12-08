@@ -2,7 +2,7 @@
  "source": {
   "credit": "Data from ForeverDB.net (https://foreverdb.net)",
   "file": "Data/SearchNames.lua",
-  "data_version": "2026-12-07.5f51736a",
+  "data_version": "2026-12-08.1cbcf72f",
   "client_build": "1.60.1.71309",
   "sha256": "412a76a00d1ee572e25bc9f552da21d16f4349d5d617bca00bf2b1855f4b6a6b",
   "fetched_on": "2026-12-08"
@@ -6369,6 +6369,7 @@
   "19170": "Ebon Hand",
   "19221": "Darkmoon Special Reserve",
   "19222": "Cheap Beer",
+  "19223": "Darkmoon Dog",
   "19224": "Red Hot Wings",
   "19225": "Deep Fried Candybar",
   "19227": "Ace of Beasts",
@@ -6412,6 +6413,8 @@
   "19293": "Last Year's Mutton",
   "19295": "Darkmoon Flower",
   "19299": "Fizzy Faire Drink",
+  "19300": "Bottled Winterspring Water",
+  "19304": "Spiced Beef Jerky",
   "19440": "Powerful Anti-Venom",
   "19441": "Huge Venom Sac",
   "19483": "Peeling the Onion",
@@ -8234,6 +8237,7 @@
   "282568": "Fireflare Handwraps",
   "282631": "Xorothian Footwraps",
   "282632": "Scalding Staff",
+  "282636": "Silkspun Gloves",
   "282642": "Feather-Stitched Moccasins",
   "282653": "Dissolved Locket",
   "282654": "Gnawed Bone",
