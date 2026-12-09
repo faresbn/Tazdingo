@@ -4,13 +4,13 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Pet Bombling | 205 | 11825 | 1 | 22g 23s 19c | 2g 7s 17c | 20g 16s 2c | Auctionator |
 | Hyper-Radiant Flame Reflector | 290 | 18638 | 1 | 69g 99s 99c | 62g 46s 27c | 7g 53s 72c | Auctionator |
 | SAF-T Disposable Parachute | 250 | 260810 | 1 | 6g 48s 0c | 1g 43s 90c | 5g 4s 10c | Auctionator |
+| Tranquil Mechanical Yeti | 0 | 21277 | 1 | 36g 0s 0c | 31g 31s 9c | 4g 68s 91c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 40g 20s 96c | 36g 69s 96c | 3g 51s 0c | Auctionator |
+| Spellpower Goggles Xtreme Plus | 270 | 15999 | 1 | 7g 36s 0c | 3g 88s 66c | 3g 47s 34c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 14g 99s 99c | 11g 96s 31c | 3g 3s 68c | Auctionator |
 | EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 14g 99s 98c | 12g 94s 89c | 2g 5s 9c | Auctionator |
-| Deepdive Helmet | 230 | 10506 | 1 | 3g 30s 0c | 1g 34s 3c | 1g 95s 97c | Auctionator |
 | Dimensional Ripper - Everlook | 0 | 18984 | 1 | 10g 0s 49c | 8g 25s 38c | 1g 75s 11c | Auctionator |
 | Alarm-O-Bot | 265 | 18645 | 1 | 5g 0s 0c | 3g 43s 29c | 1g 56s 71c | Auctionator |
 | Goblin Jumper Cables XL | 265 | 18587 | 1 | 11g 30s 88c | 10g 2s 88c | 1g 28s 0c | Auctionator |
@@ -38,7 +38,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | SAF-T Bell | 175 | 260799 | 1 | 28s 99c | 16s 91c | 12s 8c | Auctionator |
 | SAF-T Bomb | 215 | 260805 | 1 | 74s 98c | 63s 80c | 11s 18c | Auctionator |
 | Goblin Sapper Charge | 205 | 10646 | 1 | 53s 0c | 42s 21c | 10s 79c | Auctionator |
-| EZ-Thro Copper Bomb XL | 130 | 260795 | 1 | 44s 44c | 34s 8c | 10s 36c | Auctionator |
 | Inlaid Mithril Cylinder Plans | 200 | 10713 | 1 | 34s 0c | 25s 0c | 9s 0c | Auctionator |
 | SAF-T Casing | 215 | 260804 | 1 | 40s 0c | 31s 99c | 8s 1c | Auctionator |
 | Green Tinted Goggles | 150 | 4385 | 1 | 40s 89c | 33s 42c | 7s 47c | Auctionator |
@@ -63,5 +62,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Heavy Blasting Powder | 125 | 4377 | 1 | 3s 70c | 2s 98c | 72c | Auctionator |
 | Rough Dynamite | 1 | 4358 | 2 | 60c | 47c | 13c | Auctionator |
 | Ornate Spyglass | 135 | 5507 | 1 | 40s 0c | 39s 96c | 4c | Auctionator |
+| Gyrofreeze Ice Reflector | 260 | 18634 | 1 | 49g 99s 93c | 22g 18s 88c | 27g 81s 5c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

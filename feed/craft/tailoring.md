@@ -4,7 +4,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Belt of the Archmage | 295 | 18405 | 1 | 759g 0s 0c | 652g 16s 32c | 106g 83s 68c | Auctionator |
 | Mooncloth | 230 | 14342 | 1 | 68g 79s 98c | 1g 60s 0c | 67g 19s 98c | Auctionator |
 | Felcloth Bag | 0 | 21341 | 1 | 36g 97s 0c | 19g 15s 82c | 17g 81s 18c | Auctionator |
 | Robe of Winter Night | 245 | 14136 | 1 | 50g 0s 0c | 39g 69s 36c | 10g 30s 64c | Auctionator |
@@ -15,11 +14,9 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Bright Yellow Shirt | 110 | 4332 | 1 | 2g 47s 0c | 14s 80c | 2g 32s 20c | Auctionator |
 | Big Bag of Enchantment | 255 | 22249 | 1 | 18g 50s 89c | 17g 3s 40c | 1g 47s 49c | Auctionator |
 | Earthen Silk Belt | 160 | 7061 | 1 | 3g 95s 0c | 2g 95s 60c | 99s 40c | Auctionator |
-| Crimson Silk Robe | 170 | 7063 | 1 | 5g 7s 91c | 4g 18s 36c | 89s 55c | Auctionator |
 | Ghostweave Vest | 225 | 14141 | 1 | 6g 99s 99c | 6g 25s 76c | 74s 23c | Auctionator |
 | Cloudy Stormsewn Cuffs | 50 | 277011 | 1 | 60s 0c | 2s 67c | 57s 33c | Auctionator |
 | Icy Cloak | 165 | 4327 | 1 | 1g 95s 95c | 1g 40s 16c | 55s 79c | Auctionator |
-| Shadoweave Gloves | 205 | 10023 | 1 | 2g 69s 0c | 2g 13s 80c | 55s 20c | Auctionator |
 | Star Belt | 165 | 4329 | 1 | 1g 90s 98c | 1g 38s 84c | 52s 14c | Auctionator |
 | Felcloth Boots | 240 | 14108 | 1 | 6g 67s 66c | 6g 15s 84c | 51s 82c | Auctionator |
 | Shadoweave Mask | 200 | 10025 | 1 | 2g 20s 92c | 1g 69s 52c | 51s 40c | Auctionator |
@@ -31,18 +28,19 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Stormsewn Shoes | 55 | 277015 | 1 | 46s 6c | 3s 46c | 42s 60c | Auctionator |
 | Azure Stormsewn Shoes | 55 | 277039 | 1 | 45s 63c | 3s 46c | 42s 17c | Auctionator |
 | Dreamweave Vest | 205 | 10021 | 1 | 2g 37s 94c | 1g 99s 30c | 38s 64c | Auctionator |
+| Azure Stormsewn Vest | 60 | 277034 | 1 | 40s 67c | 4s 15c | 36s 52c | Auctionator |
 | Cloudy Stormsewn Handwraps | 55 | 277012 | 1 | 39s 99c | 3s 56c | 36s 43c | Auctionator |
 | Shadoweave Robe | 195 | 10004 | 1 | 1g 49s 99c | 1g 14s 28c | 35s 71c | Auctionator |
 | Ghostweave Pants | 245 | 14144 | 1 | 5g 87s 30c | 5g 51s 80c | 35s 50c | Auctionator |
-| Silk Reagent Bag | 125 | 253973 | 1 | 5g 74s 97c | 5g 41s 62c | 33s 35c | Auctionator |
 | Felcloth Pants | 230 | 14107 | 1 | 5g 39s 0c | 5g 8s 20c | 30s 80c | Auctionator |
 | Robes of Arcana | 125 | 5770 | 1 | 95s 0c | 65s 78c | 29s 22c | Auctionator |
 | Orange Martial Shirt | 185 | 10052 | 1 | 1g 16s 49c | 89s 52c | 26s 97c | Auctionator |
 | Stormcloth Gloves | 185 | 10011 | 1 | 1g 49s 0c | 1g 22s 50c | 26s 50c | Auctionator |
 | Shadoweave Pants | 190 | 10002 | 1 | 1g 38s 69c | 1g 14s 28c | 24s 41c | Auctionator |
 | Rich Purple Silk Shirt | 150 | 4335 | 1 | 88s 88c | 65s 20c | 23s 68c | Auctionator |
+| Earthen Leggings | 140 | 253999 | 1 | 1g 14s 77c | 91s 15c | 23s 62c | Auctionator |
+| Black Swashbuckler's Shirt | 165 | 4336 | 1 | 80s 94c | 59s 0c | 21s 94c | Auctionator |
 | Tuxedo Jacket | 140 | 10036 | 1 | 1g 99s 99c | 1g 83s 80c | 16s 19c | Auctionator |
-| Greater Adept's Robe | 90 | 6264 | 1 | 62s 50c | 47s 30c | 15s 20c | Auctionator |
 | Shadoweave Shoulders | 210 | 10028 | 1 | 2g 19s 0c | 2g 3s 80c | 15s 20c | Auctionator |
 | Colorful Kilt | 70 | 10048 | 1 | 59s 0c | 45s 30c | 13s 70c | Auctionator |
 | Cindercloth Robe | 205 | 10042 | 1 | 3g 25s 99c | 3g 14s 10c | 11s 89c | Auctionator |
@@ -77,7 +75,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Brown Linen Robe | 30 | 6238 | 1 | 3s 19c | 2s 47c | 72c | Auctionator |
 | Brown Linen Vest | 10 | 2568 | 1 | 1s 20c | 89c | 31c | Auctionator |
 | Bolt of Linen Cloth | 1 | 2996 | 1 | 79c | 62c | 17c | Auctionator |
-| Cenarion Herb Bag | 230 | 22251 | 1 | 10g 79s 49c | 4g 42s 26c | 6g 37s 23c | Auctionator snapshot |
+| Cenarion Herb Bag | 230 | 22251 | 1 | 11g 8s 96c | 4g 42s 26c | 6g 66s 70c | Auctionator snapshot |
 | Faction Banner | 0 | 279973 | 1 | 10s 33c | 89c | 9s 44c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
