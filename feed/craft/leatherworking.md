@@ -6,12 +6,10 @@ Estimated listing margins compare the product’s asking value with its reagent 
 |---|---|---|---|---|---|---|---|
 | Azure Gustwoven Hood | 175 | 277050 | 1 | 82g 93s 59c | 1g 90s 96c | 81g 2s 63c | Auctionator |
 | Stormshroud Gloves | 290 | 21278 | 1 | 123g 50s 88c | 84g 34s 54c | 39g 16s 34c | Auctionator |
+| Storm Gauntlets | 270 | 12632 | 1 | 65g 69s 0c | 47g 97s 24c | 17g 71s 76c | Auctionator |
 | Scalegut Clenchers | 285 | 275616 | 1 | 20g 0s 0c | 7g 22s 35c | 12g 77s 65c | Auctionator |
 | Stormshroud Armor | 260 | 15056 | 1 | 63g 98s 67c | 52g 94s 97c | 11g 3s 70c | Auctionator |
-| Bileblister Claws | 285 | 275610 | 1 | 22g 25s 0c | 12g 5s 40c | 10g 19s 60c | Auctionator |
 | Stormshroud Shoulders | 270 | 15058 | 1 | 37g 0s 0c | 28g 54s 98c | 8g 45s 2c | Auctionator |
-| Black Dragonscale Shoulders | 270 | 15051 | 1 | 67g 99s 99c | 60g 69s 54c | 7g 30s 45c | Auctionator |
-| Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 90s 99c | 13g 81s 0c | 6g 9s 99c | Auctionator |
 | Dawn Treaders | 265 | 19052 | 1 | 91g 50s 0c | 86g 3s 56c | 5g 46s 44c | Auctionator |
 | Black Dragonscale Leggings | 290 | 15052 | 1 | 74g 82s 44c | 69g 79s 39c | 5g 3s 5c | Auctionator |
 | Cured Rugged Hide | 225 | 15407 | 2 | 47g 99s 98c | 44g 93s 93c | 3g 6s 5c | Auctionator |
@@ -76,5 +74,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Handstitched Leather Belt | 25 | 4237 | 1 | 7s 77c | 6s 52c | 1s 25c | Auctionator |
 | Handstitched Leather Pants | 15 | 2303 | 1 | 4s 99c | 4s 38c | 61c | Auctionator |
 | Wicked Leather Shoulders | 270 | 252556 | 1 | 27g 0s 0c | 26g 99s 99c | 1c | Auctionator |
+| Stormshroud Pants | 250 | 15057 | 1 | 29g 0s 0c | 20g 53s 32c | 8g 46s 68c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

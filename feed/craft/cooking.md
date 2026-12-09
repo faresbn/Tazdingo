@@ -42,6 +42,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Plated Armorfish | 225 | 286152 | 1 | 2s 39c | 2s 30c | 9c | Auctionator |
 | Mithril Headed Trout | 175 | 8364 | 1 | 64c | 58c | 6c | Auctionator |
 | Spotted Yellowtail | 225 | 6887 | 1 | 82c | 80c | 2c | Auctionator |
-| Loch Frenzy Delight | 50 | 6316 | 1 | 70s 0c | 2s 75c | 67s 25c | Auctionator snapshot |
+| Loch Frenzy Delight | 50 | 6316 | 1 | 18s 99c | 2s 75c | 16s 24c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
