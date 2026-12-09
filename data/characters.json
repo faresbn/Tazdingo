@@ -13,9 +13,9 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-12-08T18:23:52Z",
+   "recorded_at": "2026-12-09T06:33:21Z",
    "recorded_on": "logout",
-   "build": "71309",
+   "build": "71346",
    "gear": [
     {
      "slot": "Head",
@@ -220,25 +220,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 2516,
+     "progress": 2541,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 4700,
+     "progress": 4806,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 471,
+     "progress": 477,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1282,
+     "progress": 1288,
      "needed": 12000
     },
     {
@@ -312,12 +312,6 @@
      "standing": "Neutral",
      "progress": 1800,
      "needed": 3000
-    },
-    {
-     "name": "Shen'dralar",
-     "standing": "Neutral",
-     "progress": 0,
-     "needed": 3000
     }
    ],
    "stats": {
@@ -342,7 +336,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-08T18:23:28Z",
+    "last_played": "2026-12-09T06:17:00Z",
     "quests": [
      23,
      24,
@@ -552,14 +546,17 @@
      2950,
      2951,
      2952,
+     2973,
      3001,
      3090,
      3121,
+     3122,
      3161,
      3301,
      3341,
      3366,
      3369,
+     3380,
      3523,
      3525,
      3911,

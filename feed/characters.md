@@ -4,7 +4,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 10 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-08 18:23:52 UTC |
+| Orc Warlock | 47 | 42.6 | Affliction 31, Demonology 10 | Enchanting 251/300, Tailoring 225/300, Cooking 279/300, First Aid 277/300, Fishing 1/75, Riding 75/75 | 2026-12-09 06:33:21 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-08 18:10:44 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-08 18:11:28 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
@@ -17,7 +17,7 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 539 | 22 | 24 | 29 | 244 | 2026-12-08 18:23:28 UTC |
+| Orc Warlock | 542 | 22 | 24 | 29 | 244 | 2026-12-09 06:17:00 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 67 | 2026-12-08 18:10:17 UTC |
 | Troll Rogue | 96 | 0 | 0 | 7 | 61 | 2026-12-08 18:11:08 UTC |
 
@@ -25,7 +25,7 @@ Account-wide collections: 3 mounts, 4 pets, 1 toys, 0 titles, 962 appearances.
 
 ## Orc Warlock
 
-Horde, level 47, item level 42.6; recorded 2026-12-08 18:23:52 UTC on logout, build 71309.
+Horde, level 47, item level 42.6; recorded 2026-12-09 06:33:21 UTC on logout, build 71346.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -69,10 +69,10 @@ Talents: Affliction 31, Demonology 10, Destruction 0. Loadout code: `CIdBa0K/6fj
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 2516/12000 |
-| Orgrimmar | Honored | 4700/12000 |
-| Thunder Bluff | Honored | 471/12000 |
-| Undercity | Honored | 1282/12000 |
+| Darkspear Trolls | Honored | 2541/12000 |
+| Orgrimmar | Honored | 4806/12000 |
+| Thunder Bluff | Honored | 477/12000 |
+| Undercity | Honored | 1288/12000 |
 | Booty Bay | Friendly | 1446/6000 |
 | Everlook | Friendly | 986/6000 |
 | Gadgetzan | Friendly | 2134/6000 |
@@ -85,7 +85,6 @@ Talents: Affliction 31, Demonology 10, Destruction 0. Loadout code: `CIdBa0K/6fj
 | Earthen Ring | Neutral | 1800/3000 |
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
-| Shen'dralar | Neutral | 0/3000 |
 
 Stats: Health 2703, Mana or energy 4152, Strength 41, Agility 38, Stamina 141, Intellect 186, Spirit 117, Armour 1079. PvP: Honourable kills 0, Dishonourable kills -105, Honour points 121, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
