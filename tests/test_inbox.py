@@ -25,15 +25,31 @@ def git(root, *args):
     return subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
 
 
+SEED = None  # one bare copy of the repository for the whole module; see setUpModule
+
+
+def setUpModule():
+    """Push the repository's history once. Pushing it into a fresh remote for every test took about
+    ten seconds each (the whole history is repacked), most of the suite's time; a local clone of
+    this copy hardlinks its objects instead, so each test still gets its own remote in well under a second."""
+    global SEED
+    SEED = tempfile.TemporaryDirectory()
+    git(SEED.name, "init", "-q", "--bare", "--initial-branch=main", "seed.git")
+    git(ROOT, "push", "-q", str(Path(SEED.name) / "seed.git"), "HEAD:refs/heads/main")  # whatever is checked out, even a detached CI checkout
+
+
+def tearDownModule():
+    SEED.cleanup()
+
+
 class InboxCase(unittest.TestCase):
-    """Each test works on a throwaway clone with a bare remote; the slow full check is replaced."""
+    """Each test works on a throwaway clone with its own bare remote; the slow full check is replaced."""
 
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         base = Path(self.dir.name)
         self.remote = base / "remote.git"
-        git(base, "init", "-q", "--bare", "--initial-branch=main", str(self.remote))
-        git(ROOT, "push", "-q", str(self.remote), "HEAD:refs/heads/main")  # whatever is checked out, even a detached CI checkout
+        git(base, "clone", "-q", "--bare", str(Path(SEED.name) / "seed.git"), str(self.remote))
         self.root = base / "work"
         git(base, "clone", "-q", str(self.remote), str(self.root))
         git(self.root, "config", "user.name", "test")
