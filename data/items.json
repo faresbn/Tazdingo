@@ -2,9 +2,9 @@
  "source": {
   "credit": "Data from ForeverDB.net (https://foreverdb.net)",
   "file": "Data/SearchNames.lua",
-  "data_version": "2026-12-09.027af1a8",
+  "data_version": "2026-12-09.8e85db2a",
   "client_build": "1.60.1.71346",
-  "sha256": "1c29cdc347bc1bb7ea15ed202faededcbf9a05bffe8aafcfaed1158dae1b2eaf",
+  "sha256": "9f0785b6cc942e3d50da23d174758844fd9983b222b83f0b6f502327f5ea1638",
   "fetched_on": "2026-12-09"
  },
  "names": {
@@ -4281,6 +4281,7 @@
   "12717": "Plans: Lionheart Helm",
   "12720": "Plans: Stronghold Gauntlets",
   "12728": "Pattern: Invulnerable Mail",
+  "12731": "Pristine Hide of the Beast",
   "12735": "Frayed Abomination Stitching",
   "12753": "Skin of Shadow",
   "12764": "Thorium Greatsword",
@@ -8481,7 +8482,6 @@
   10580,
   10585,
   10723,
-  12731,
   12779,
   22762,
   22763,
