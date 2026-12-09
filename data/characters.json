@@ -13,7 +13,7 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-12-08T13:35:33Z",
+   "recorded_at": "2026-12-08T18:23:52Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -312,21 +312,27 @@
      "standing": "Neutral",
      "progress": 1800,
      "needed": 3000
+    },
+    {
+     "name": "Shen'dralar",
+     "standing": "Neutral",
+     "progress": 0,
+     "needed": 3000
     }
    ],
    "stats": {
-    "Health": 3003,
+    "Health": 2703,
     "Mana or energy": 4152,
     "Strength": 41,
     "Agility": 38,
     "Stamina": 141,
     "Intellect": 186,
-    "Spirit": 140,
-    "Armour": 573
+    "Spirit": 117,
+    "Armour": 1079
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -86,
+    "Dishonourable kills": -105,
     "Honour points": 121,
     "Renown": 0
    },
@@ -336,7 +342,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-08T13:33:31Z",
+    "last_played": "2026-12-08T18:23:28Z",
     "quests": [
      23,
      24,
@@ -644,6 +650,11 @@
      92519,
      92706,
      92914,
+     93016,
+     93341,
+     93362,
+     93394,
+     93594,
      93644,
      93653,
      93654,
@@ -755,6 +766,8 @@
      95982,
      95992,
      95998,
+     96010,
+     96018,
      96047,
      96056,
      96057,
@@ -918,7 +931,8 @@
      16651,
      16675,
      16677,
-     16678
+     16678,
+     16742
     ],
     "achievements": [
      15329,
@@ -1206,7 +1220,7 @@
    "faction": "Horde",
    "level": 33,
    "item_level": 32.8,
-   "recorded_at": "2026-12-08T13:03:48Z",
+   "recorded_at": "2026-12-08T18:10:44Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -1520,7 +1534,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -114,
+    "Dishonourable kills": -113,
     "Honour points": 6,
     "Renown": 0
    },
@@ -1530,7 +1544,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-08T13:01:06Z",
+    "last_played": "2026-12-08T18:10:17Z",
     "quests": [
      2,
      23,
@@ -2111,7 +2125,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-07T13:19:00Z",
+   "recorded_at": "2026-12-08T18:11:28Z",
    "recorded_on": "logout",
    "build": "71309",
    "gear": [
@@ -2336,7 +2350,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 80,
+    "Dishonourable kills": -105,
     "Honour points": 0,
     "Renown": 0
    },
@@ -2346,7 +2360,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-07T13:18:38Z",
+    "last_played": "2026-12-08T18:11:08Z",
     "quests": [
      784,
      788,
