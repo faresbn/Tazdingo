@@ -13,7 +13,7 @@
    "faction": "Horde",
    "level": 47,
    "item_level": 42.6,
-   "recorded_at": "2026-12-09T06:33:21Z",
+   "recorded_at": "2026-12-09T12:40:09Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -129,10 +129,10 @@
    "talents": {
     "points": {
      "Affliction": 31,
-     "Demonology": 10,
-     "Destruction": 0
+     "Demonology": 11,
+     "Destruction": 2
     },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAAAAzgxMzYMmBzFcC"
+    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgLAAGzgxMzYMmBzFcC"
    },
    "professions": [
     {
@@ -171,37 +171,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 23,
-     "max": 235
+     "max": 240
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 232,
-     "max": 235
+     "skill": 235,
+     "max": 240
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 4,
-     "max": 235
+     "max": 240
     },
     {
      "name": "Swords",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 235
+     "max": 240
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 13,
-     "max": 235
+     "max": 240
     },
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 208,
-     "max": 235
+     "skill": 212,
+     "max": 240
     },
     {
      "name": "Cloth",
@@ -220,25 +220,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 2541,
+     "progress": 2553,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 4806,
+     "progress": 4856,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 477,
+     "progress": 490,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1288,
+     "progress": 1301,
      "needed": 12000
     },
     {
@@ -315,18 +315,18 @@
     }
    ],
    "stats": {
-    "Health": 2703,
-    "Mana or energy": 4152,
+    "Health": 3534,
+    "Mana or energy": 4210,
     "Strength": 41,
-    "Agility": 38,
-    "Stamina": 141,
-    "Intellect": 186,
-    "Spirit": 117,
-    "Armour": 1079
+    "Agility": 39,
+    "Stamina": 194,
+    "Intellect": 188,
+    "Spirit": 119,
+    "Armour": 97
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -105,
+    "Dishonourable kills": -108,
     "Honour points": 121,
     "Renown": 0
    },
@@ -336,7 +336,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-09T06:17:00Z",
+    "last_played": "2026-12-09T11:28:13Z",
     "quests": [
      23,
      24,
@@ -557,6 +557,7 @@
      3366,
      3369,
      3380,
+     3444,
      3523,
      3525,
      3911,
@@ -618,6 +619,8 @@
      6921,
      6922,
      6981,
+     7044,
+     7046,
      7321,
      8365,
      8366,
@@ -717,6 +720,7 @@
      95261,
      95267,
      95278,
+     95283,
      95288,
      95293,
      95294,
@@ -915,6 +919,7 @@
      392,
      439,
      604,
+     607,
      976,
      977,
      978,
@@ -923,6 +928,7 @@
      1108,
      1336,
      1939,
+     2408,
      2577,
      2657,
      16651,
@@ -1217,9 +1223,9 @@
    "faction": "Horde",
    "level": 33,
    "item_level": 32.8,
-   "recorded_at": "2026-12-08T18:10:44Z",
+   "recorded_at": "2026-12-09T17:03:14Z",
    "recorded_on": "logout",
-   "build": "71309",
+   "build": "71346",
    "gear": [
     {
      "slot": "Head",
@@ -1531,7 +1537,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -113,
+    "Dishonourable kills": 60,
     "Honour points": 6,
     "Renown": 0
    },
@@ -1541,7 +1547,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-08T18:10:17Z",
+    "last_played": "2026-12-09T17:03:08Z",
     "quests": [
      2,
      23,
@@ -3320,6 +3326,7 @@
     157607,
     157608,
     157609,
+    157610,
     157611,
     157615,
     157616,
@@ -3626,11 +3633,13 @@
     161468,
     161480,
     161587,
+    161660,
     161712,
     161713,
     161714,
     161717,
     161719,
+    161883,
     161885,
     161958,
     161960,
@@ -3705,6 +3714,9 @@
     163252,
     163303,
     163372,
+    163390,
+    163397,
+    163400,
     163741,
     163926,
     164381,
@@ -3906,6 +3918,7 @@
     309111,
     309125,
     309126,
+    309505,
     309589,
     309750,
     309753,

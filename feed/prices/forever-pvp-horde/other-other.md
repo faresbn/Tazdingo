@@ -84,7 +84,6 @@
 | Icepane Warhammer | 2254 | 20g 0s 0c | 2026-12-09 09:37 UTC | 20g 0s 0c | 20g 0s 0c | steady | 8 of 13 | 2 |  |
 | Imp in a Jar | 18688 | 116g 0s 0c | 2026-12-09 09:37 UTC | 100g 0s 0c | 116g 0s 0c | volatile | 11 of 13 | 3 | -78% |
 | Indomitable Vest | 14680 | 3g 0s 0c | 2026-12-05 17:01 UTC | 3g 38s 50c |  | too new | 2 of 13 | 1 |  |
-| Item 12731 | 12731 | 100g 1s 0c | 2026-12-09 09:37 UTC | 100g 1s 0c |  | too new | 1 of 13 | 1 |  |
 | Item 1513 | 1513 | 2s 91c | 2026-12-09 09:37 UTC | 2s 93c | 2s 93c | steady | 13 of 13 | 12 | +0% |
 | Item 2508 | 2508 | 23s 14c | 2026-12-09 09:37 UTC | 24s 55c | 23s 14c | volatile | 11 of 13 | 3 | +23% |
 | Item 6297 | 6297 | 9c | 2026-12-09 09:37 UTC | 9c | 9c | volatile | 13 of 13 | 85 | +12% |
@@ -110,6 +109,7 @@
 | Platemail Boots | 8089 | 61s 0c | 2026-12-04 | 61s 0c |  | too new | 1 of 13 | 1 |  |
 | Platemail Gloves | 8091 | 41s 0c | 2026-12-04 | 41s 0c |  | too new | 1 of 13 | 1 |  |
 | Polished Shortbow | 2505 | 2g 0s 0c | 2026-12-06 12:49 UTC | 2g 0s 0c | 2g 0s 0c | moving | 3 of 13 | 1 |  |
+| Pristine Hide of the Beast | 12731 | 100g 1s 0c | 2026-12-09 09:37 UTC | 100g 1s 0c |  | too new | 1 of 13 | 1 |  |
 | Radish Kimchi | 21033 | 15s 0c | 2026-12-02 | 18s 50c |  | too new | 2 of 13 | 8 |  |
 | Red Hot Wings | 19224 | 12s 0c | 2026-12-09 09:37 UTC | 19s 99c | 19s 99c | volatile | 3 of 13 | 236 |  |
 | Red Traditional Hanbok | 13899 | 25g 53s 0c | 2026-12-04 | 25g 53s 0c | 25g 53s 0c | steady | 3 of 13 | 1 |  |
