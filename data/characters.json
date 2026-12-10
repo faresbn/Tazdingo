@@ -11,9 +11,9 @@
    "class": "Warlock",
    "race": "Orc",
    "faction": "Horde",
-   "level": 47,
-   "item_level": 42.6,
-   "recorded_at": "2026-12-09T12:40:09Z",
+   "level": 48,
+   "item_level": 43.9,
+   "recorded_at": "2026-12-09T20:04:31Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -31,9 +31,9 @@
     },
     {
      "slot": "Shoulder",
-     "item": 4197,
-     "name": "Berylline Pads",
-     "item_level": 36
+     "item": 17732,
+     "name": "Rotgrip Mantle",
+     "item_level": 53
     },
     {
      "slot": "Shirt",
@@ -121,18 +121,18 @@
     },
     {
      "slot": "Ranged",
-     "item": 217287,
-     "name": "Greater Mystic Wand",
-     "item_level": 35
+     "item": 17745,
+     "name": "Noxious Shooter",
+     "item_level": 51
     }
    ],
    "talents": {
     "points": {
-     "Affliction": 31,
+     "Affliction": 32,
      "Demonology": 11,
      "Destruction": 2
     },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgLAAGzgxMzYMmBzFcC"
+    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgLAAGzgxMzYMmBzHcC"
    },
    "professions": [
     {
@@ -171,37 +171,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 23,
-     "max": 240
+     "max": 245
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 235,
-     "max": 240
+     "skill": 236,
+     "max": 245
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 4,
-     "max": 240
+     "max": 245
     },
     {
      "name": "Swords",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 240
+     "max": 245
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 13,
-     "max": 240
+     "max": 245
     },
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 212,
-     "max": 240
+     "skill": 220,
+     "max": 245
     },
     {
      "name": "Cloth",
@@ -220,25 +220,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 2553,
+     "progress": 2556,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 4856,
+     "progress": 4858,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 490,
+     "progress": 500,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1301,
+     "progress": 1303,
      "needed": 12000
     },
     {
@@ -290,6 +290,12 @@
      "needed": 6000
     },
     {
+     "name": "Cenarion Circle",
+     "standing": "Neutral",
+     "progress": 150,
+     "needed": 3000
+    },
+    {
      "name": "Durotar Supply and Logistics",
      "standing": "Neutral",
      "progress": 2325,
@@ -315,19 +321,19 @@
     }
    ],
    "stats": {
-    "Health": 3534,
-    "Mana or energy": 4210,
-    "Strength": 41,
-    "Agility": 39,
-    "Stamina": 194,
-    "Intellect": 188,
-    "Spirit": 119,
-    "Armour": 97
+    "Health": 3031,
+    "Mana or energy": 4735,
+    "Strength": 46,
+    "Agility": 44,
+    "Stamina": 158,
+    "Intellect": 217,
+    "Spirit": 133,
+    "Armour": 1109
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -108,
-    "Honour points": 121,
+    "Dishonourable kills": 34,
+    "Honour points": 124,
     "Renown": 0
    },
    "collected": {
@@ -336,7 +342,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-09T11:28:13Z",
+    "last_played": "2026-12-09T20:03:52Z",
     "quests": [
      23,
      24,
@@ -546,6 +552,7 @@
      2950,
      2951,
      2952,
+     2965,
      2973,
      3001,
      3090,
@@ -621,6 +628,9 @@
      6981,
      7044,
      7046,
+     7064,
+     7065,
+     7069,
      7321,
      8365,
      8366,
@@ -901,6 +911,7 @@
      38,
      40,
      42,
+     44,
      55,
      56,
      58,
@@ -926,6 +937,9 @@
      982,
      983,
      1108,
+     1235,
+     1236,
+     1237,
      1336,
      1939,
      2408,
@@ -1092,6 +1106,7 @@
      10841,
      10846,
      11778,
+     11784,
      12044,
      12046,
      12048,
@@ -3246,6 +3261,7 @@
     157160,
     157165,
     157173,
+    157178,
     157191,
     157211,
     157226,
@@ -3639,6 +3655,7 @@
     161714,
     161717,
     161719,
+    161879,
     161883,
     161885,
     161958,
@@ -3697,6 +3714,7 @@
     162648,
     162653,
     162678,
+    162687,
     162977,
     162978,
     162979,
@@ -3714,9 +3732,20 @@
     163252,
     163303,
     163372,
+    163374,
+    163375,
+    163381,
+    163386,
+    163389,
     163390,
+    163392,
+    163394,
+    163395,
+    163396,
     163397,
     163400,
+    163403,
+    163404,
     163741,
     163926,
     164381,
