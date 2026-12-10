@@ -2,10 +2,10 @@
  "source": {
   "credit": "Data from ForeverDB.net (https://foreverdb.net)",
   "file": "Data/SearchNames.lua",
-  "data_version": "2026-12-09.8e85db2a",
+  "data_version": "2026-12-10.a22c6b22",
   "client_build": "1.60.1.71346",
   "sha256": "9f0785b6cc942e3d50da23d174758844fd9983b222b83f0b6f502327f5ea1638",
-  "fetched_on": "2026-12-09"
+  "fetched_on": "2026-12-10"
  },
  "names": {
   "25": "Worn Shortsword",
