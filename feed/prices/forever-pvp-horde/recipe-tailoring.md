@@ -131,7 +131,7 @@
 | Pattern: Robe of the Void | 14514 | 3g 50s 80c | 2026-12-11 07:44 UTC | 1g 89s 89c | 2g 45s 0c | volatile | 13 of 13 | 75 | -34% |
 | Pattern: Robes of Arcana | 5773 | 8g 68s 0c | 2026-12-11 07:44 UTC | 8g 3s 99c | 6g 10s 60c | moving | 12 of 13 | 12 | +54% |
 | Pattern: Runecloth Bag | 14468 | 33s 32c | 2026-12-11 07:44 UTC | 32s 93c | 33s 65c | volatile | 13 of 13 | 72 | -3% |
-| Pattern: Runecloth Headband | 14498 | 1g 95s 95c | 2026-12-11 07:44 UTC | 1g 39s 49c | 1g 35s 50c | moving | 13 of 13 | 30 | +3% |
+| Pattern: Runecloth Headband | 14498 | 1g 95s 95c | 2026-12-11 07:44 UTC | 1g 39s 49c | 1g 35s 50c | moving | 13 of 13 | 34 | +3% |
 | Pattern: Runecloth Pants | 14491 | 55s 0c | 2026-12-11 07:44 UTC | 64s 58c | 65s 99c | volatile | 13 of 13 | 43 | -8% |
 | Pattern: Runecloth Shoulders | 14504 | 1g 5s 50c | 2026-12-11 07:44 UTC | 1g 5s 49c | 1g 9s 34c | volatile | 13 of 13 | 78 | -12% |
 | Pattern: Runecloth Tunic | 14470 | 2g 31s 98c | 2026-12-11 07:44 UTC | 44s 0c | 39s 34c | volatile | 13 of 13 | 27 | +12% |

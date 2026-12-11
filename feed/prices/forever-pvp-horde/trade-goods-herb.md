@@ -17,7 +17,7 @@
 | Dreamfoil | 13463 | 57s 42c | 2026-12-11 07:44 UTC | 54s 25c | 43s 47c | volatile | 13 of 13 | 6645 | +36% |
 | Earthroot | 2449 | 1s 50c | 2026-12-11 07:44 UTC | 1s 80c | 2s 49c | moving | 13 of 13 | 11172 | -40% |
 | Fadeleaf | 3818 | 14s 74c | 2026-12-11 07:44 UTC | 9s 75c | 8s 97c | volatile | 13 of 13 | 3319 | +15% |
-| Firebloom | 4625 | 23s 94c | 2026-12-11 07:44 UTC | 23s 94c | 19s 86c | moving | 13 of 13 | 3539 | +21% |
+| Firebloom | 4625 | 24s 94c | 2026-12-11 07:44 UTC | 23s 94c | 19s 86c | moving | 13 of 13 | 3539 | +21% |
 | Frilled Lichen | 249399 | 1g 0s 99c | 2026-12-11 07:44 UTC | 90s 97c | 69s 97c | moving | 13 of 13 | 1512 | +39% |
 | Ghost Mushroom | 8845 | 90s 95c | 2026-12-11 07:44 UTC | 75s 60c | 65s 0c | moving | 13 of 13 | 2778 | +38% |
 | Golden Sansam | 13464 | 28s 42c | 2026-12-11 07:44 UTC | 23s 2c | 20s 9c | moving | 13 of 13 | 3737 | +30% |
@@ -27,8 +27,8 @@
 | Icecap | 13467 | 18s 33c | 2026-12-11 07:44 UTC | 19s 36c | 17s 0c | moving | 13 of 13 | 5445 | +31% |
 | Khadgar's Whisker | 3358 | 7s 36c | 2026-12-11 07:44 UTC | 7s 45c | 7s 36c | moving | 13 of 13 | 4397 | +8% |
 | Kingsblood | 3356 | 9s 89c | 2026-12-11 07:44 UTC | 5s 36c | 3s 99c | volatile | 13 of 13 | 5318 | +47% |
-| Liferoot | 3357 | 4s 94c | 2026-12-11 07:44 UTC | 4s 94c | 4s 68c | steady | 13 of 13 | 5290 | +11% |
-| Mageroyal | 785 | 1s 50c | 2026-12-11 07:44 UTC | 2s 36c | 2s 45c | moving | 13 of 13 | 6452 | -18% |
+| Liferoot | 3357 | 5s 0c | 2026-12-11 07:44 UTC | 4s 94c | 4s 68c | steady | 13 of 13 | 5290 | +11% |
+| Mageroyal | 785 | 1s 72c | 2026-12-11 07:44 UTC | 2s 36c | 2s 45c | moving | 13 of 13 | 6452 | -18% |
 | Marefoil | 248823 | 46s 99c | 2026-12-11 07:44 UTC | 50s 49c | 51s 0c | moving | 13 of 13 | 1699 | -1% |
 | Mountain Silversage | 13465 | 15s 64c | 2026-12-11 07:44 UTC | 17s 36c | 17s 57c | moving | 13 of 13 | 12380 | -1% |
 | Peacebloom | 2447 | 95c | 2026-12-11 07:44 UTC | 1s 56c | 1s 90c | moving | 13 of 13 | 11987 | -26% |

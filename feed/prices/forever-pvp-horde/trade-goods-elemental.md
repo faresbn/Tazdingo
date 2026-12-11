@@ -20,7 +20,7 @@
 | Globe of Water | 7079 | 4s 0c | 2026-12-11 07:44 UTC | 4s 0c | 4s 0c | steady | 13 of 13 | 1491 | +0% |
 | Heart of Fire | 7077 | 60s 0c | 2026-12-11 07:44 UTC | 67s 59c | 71s 18c | moving | 13 of 13 | 914 | -14% |
 | Heart of the Wild | 10286 | 4s 0c | 2026-12-11 07:44 UTC | 4s 0c | 4s 0c | moving | 13 of 13 | 2009 | +0% |
-| Ichor of Undeath | 7972 | 4s 0c | 2026-12-11 07:44 UTC | 4s 0c | 4s 0c | steady | 13 of 13 | 2467 | +0% |
+| Ichor of Undeath | 7972 | 4s 0c | 2026-12-11 07:44 UTC | 3s 99c | 4s 0c | steady | 13 of 13 | 2467 | +0% |
 | Living Essence | 12803 | 6g 16s 98c | 2026-12-11 07:44 UTC | 4g 17s 25c | 3g 40s 0c | volatile | 13 of 13 | 610 | +178% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
