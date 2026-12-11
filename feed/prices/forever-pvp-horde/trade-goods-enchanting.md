@@ -20,7 +20,7 @@
 | Illusion Dust | 16204 | 14s 95c | 2026-12-11 07:44 UTC | 11s 47c | 12s 40c | moving | 13 of 13 | 11704 | -12% |
 | Large Brilliant Shard | 14344 | 2g 21s 71c | 2026-12-11 07:44 UTC | 2g 80s 95c | 2g 85s 0c | moving | 13 of 13 | 1961 | -4% |
 | Large Glimmering Shard | 11084 | 95s 87c | 2026-12-11 07:44 UTC | 75s 83c | 70s 97c | moving | 13 of 13 | 1737 | +24% |
-| Large Glowing Shard | 11139 | 27s 99c | 2026-12-11 07:44 UTC | 35s 46c | 27s 99c | moving | 13 of 13 | 899 | +42% |
+| Large Glowing Shard | 11139 | 27s 99c | 2026-12-11 07:44 UTC | 35s 46c | 27s 96c | moving | 13 of 13 | 899 | +42% |
 | Large Radiant Shard | 11178 | 1g 29s 99c | 2026-12-11 07:44 UTC | 1g 69s 50c | 2g 14s 24c | moving | 13 of 13 | 1309 | -27% |
 | Lesser Astral Essence | 10998 | 17s 99c | 2026-12-11 07:44 UTC | 8s 12c | 7s 55c | moving | 13 of 13 | 2338 | +23% |
 | Lesser Eternal Essence | 16202 | 1g 42s 94c | 2026-12-11 07:44 UTC | 1g 43s 38c | 1g 34s 97c | steady | 13 of 13 | 2012 | +12% |
@@ -41,6 +41,6 @@
 | Soul Dust | 11083 | 4s 42c | 2026-12-11 07:44 UTC | 5s 11c | 4s 67c | steady | 13 of 13 | 6550 | +12% |
 | Strange Dust | 10940 | 1s 46c | 2026-12-11 07:44 UTC | 1s 63c | 1s 62c | moving | 13 of 13 | 13079 | +5% |
 | Truesilver Rod | 11144 | 38s 98c | 2026-12-11 07:44 UTC | 36s 81c | 37s 40c | steady | 13 of 13 | 409 | -2% |
-| Vision Dust | 11137 | 7s 11c | 2026-12-11 07:44 UTC | 6s 94c | 7s 27c | steady | 13 of 13 | 10704 | -5% |
+| Vision Dust | 11137 | 7s 11c | 2026-12-11 07:44 UTC | 6s 91c | 7s 27c | steady | 13 of 13 | 10704 | -5% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

@@ -45,7 +45,7 @@
 | Red Mageweave Bag | 10051 | 1g 69s 15c | 2026-12-11 07:44 UTC | 1g 70s 53c | 1g 69s 15c | steady | 13 of 13 | 421 | +1% |
 | Red Woolen Bag | 5763 | 21s 80c | 2026-12-11 07:44 UTC | 21s 90c | 21s 24c | steady | 13 of 13 | 146 | +7% |
 | Runecloth Bag | 14046 | 2g 45s 50c | 2026-12-11 07:44 UTC | 7g 24s 93c | 5g 99s 99c | volatile | 13 of 13 | 109 | +23% |
-| Runecloth Reagent Bag | 254079 | 2g 29s 89c | 2026-12-11 07:44 UTC | 2g 64s 63c | 2g 68s 90c | steady | 13 of 13 | 480 | -4% |
+| Runecloth Reagent Bag | 254079 | 2g 29s 90c | 2026-12-11 07:44 UTC | 2g 64s 63c | 2g 68s 90c | steady | 13 of 13 | 480 | -4% |
 | Silk Reagent Bag | 253973 | 9g 0s 0c | 2026-12-11 07:44 UTC | 5g 74s 99c | 4g 99s 98c | moving | 11 of 13 | 14 | +17% |
 | Small Black Pouch | 5571 | 2s 47c | 2026-12-11 07:44 UTC | 2s 47c | 2s 48c | steady | 13 of 13 | 51 | +0% |
 | Small Blue Pouch | 828 | 2s 47c | 2026-12-11 07:44 UTC | 2s 47c | 2s 48c | steady | 13 of 13 | 92 | -1% |
