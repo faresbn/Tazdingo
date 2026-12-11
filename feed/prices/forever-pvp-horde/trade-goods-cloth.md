@@ -12,12 +12,12 @@
 | Bolt of Silk Cloth | 4305 | 8s 75c | 2026-12-11 07:44 UTC | 8s 78c | 8s 76c | steady | 13 of 13 | 2529 | +0% |
 | Bolt of Woolen Cloth | 2997 | 9s 20c | 2026-12-11 07:44 UTC | 9s 29c | 8s 56c | steady | 13 of 13 | 2434 | +16% |
 | Coarse Thread | 2320 | 17c | 2026-12-11 07:44 UTC | 13c | 13c | moving | 13 of 13 | 7346 | +8% |
-| Felcloth | 14256 | 60s 0c | 2026-12-11 07:44 UTC | 93s 13c | 88s 97c | moving | 13 of 13 | 1847 | +5% |
+| Felcloth | 14256 | 60s 0c | 2026-12-11 07:44 UTC | 93s 13c | 88s 97c | moving | 13 of 13 | 1856 | +5% |
 | Fine Thread | 2321 | 1s 10c | 2026-12-11 07:44 UTC | 1s 4c | 94c | moving | 13 of 13 | 6382 | +13% |
 | Heavy Silken Thread | 8343 | 18s 49c | 2026-12-11 07:44 UTC | 17s 69c | 17s 30c | steady | 13 of 13 | 1551 | +3% |
 | Ironweb Spider Silk | 14227 | 71s 0c | 2026-12-11 07:44 UTC | 71s 70c | 73s 96c | steady | 13 of 13 | 1506 | -9% |
 | Linen Cloth | 2589 | 25c | 2026-12-11 07:44 UTC | 26c | 27c | moving | 13 of 13 | 26764 | -16% |
-| Mageweave Cloth | 4338 | 4s 25c | 2026-12-11 07:44 UTC | 4s 38c | 4s 23c | steady | 13 of 13 | 13140 | +6% |
+| Mageweave Cloth | 4338 | 4s 25c | 2026-12-11 07:44 UTC | 4s 37c | 4s 20c | steady | 13 of 13 | 13140 | +5% |
 | Mooncloth | 14342 | 45g 99s 99c | 2026-12-11 07:44 UTC | 64g 30s 38c | 68g 79s 98c | moving | 13 of 13 | 166 | -8% |
 | Rune Thread | 14341 | 44s 53c | 2026-12-11 07:44 UTC | 43s 27c | 43s 42c | steady | 13 of 13 | 2038 | +0% |
 | Runecloth | 14047 | 4s 95c | 2026-12-11 07:44 UTC | 4s 87c | 4s 89c | moving | 13 of 13 | 21255 | +0% |

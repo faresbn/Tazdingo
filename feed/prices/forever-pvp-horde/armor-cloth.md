@@ -5511,10 +5511,10 @@
 | Eye of Flame | 3075 | 8g 89s 0c | 2026-12-11 07:44 UTC | 8g 80s 94c | 9g 89s 99c | moving | 13 of 13 | 38 | -18% |
 | Feathered Cape | 5971 | 74s 0c | 2026-11-28 10:37 UTC | 81s 50c | 64s 0c | moving | 3 of 13 | 1 | +1% |
 | Fel Cape | 279269 | 369g 29s 98c | 2026-12-11 07:44 UTC | 369g 29s 98c |  | too new | 1 of 13 | 5 |  |
-| Felcloth Boots | 14108 | 5g 39s 87c | 2026-12-11 07:44 UTC | 6g 54s 30c | 6g 15s 0c | moving | 13 of 13 | 45 | +9% |
-| Felcloth Gloves | 18407 | 59g 99s 85c | 2026-12-11 07:44 UTC | 52g 69s 95c | 50g 98s 79c | steady | 13 of 13 | 37 | +5% |
+| Felcloth Boots | 14108 | 5g 39s 87c | 2026-12-11 07:44 UTC | 6g 54s 30c | 6g 15s 0c | moving | 13 of 13 | 50 | +9% |
+| Felcloth Gloves | 18407 | 59g 99s 85c | 2026-12-11 07:44 UTC | 50g 69s 0c | 49g 99s 98c | steady | 13 of 13 | 37 | +1% |
 | Felcloth Hood | 14111 | 3g 38s 99c | 2026-12-11 07:44 UTC | 4g 40s 34c | 4g 80s 73c | volatile | 13 of 13 | 75 | -12% |
-| Felcloth Pants | 14107 | 5g 45s 97c | 2026-12-11 07:44 UTC | 5g 29s 99c | 5g 29s 99c | steady | 13 of 13 | 42 | +2% |
+| Felcloth Pants | 14107 | 5g 45s 97c | 2026-12-11 07:44 UTC | 5g 21s 94c | 5g 19s 99c | steady | 13 of 13 | 54 | +0% |
 | Felcloth Robe | 14106 | 18g 99s 0c | 2026-12-11 07:44 UTC | 10g 61s 4c | 9g 49s 0c | volatile | 13 of 13 | 15 | +12% |
 | Felcloth Shoulders | 14112 | 5g 49s 0c | 2026-12-11 07:44 UTC | 7g 29s 99c | 6g 29s 0c | volatile | 13 of 13 | 42 | +24% |
 | Fellicent's Bindings | 283471 | 50s 99c | 2026-12-11 07:44 UTC | 52s 99c | 37s 75c | volatile | 12 of 13 | 5 | +112% |

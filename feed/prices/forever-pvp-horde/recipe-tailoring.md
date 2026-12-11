@@ -48,9 +48,9 @@
 | Pattern: Earthenweave Vest | 254122 | 69s 80c | 2026-12-11 07:44 UTC | 79s 85c | 79s 0c | moving | 13 of 13 | 22 | +1% |
 | Pattern: Enchanted Mageweave Pouch | 22307 | 69s 37c | 2026-12-11 07:44 UTC | 64s 91c | 64s 83c | moving | 13 of 13 | 29 | +0% |
 | Pattern: Enchanted Runecloth Bag | 22308 | 2g 34s 99c | 2026-12-11 07:44 UTC | 2g 82s 48c | 2g 37s 54c | moving | 13 of 13 | 29 | +28% |
-| Pattern: Felcloth Boots | 14492 | 66s 99c | 2026-12-09 09:37 UTC | 58s 41c | 57s 70c | moving | 12 of 13 | 28 | +1% |
+| Pattern: Felcloth Boots | 14492 | 57s 89c | 2026-12-11 07:44 UTC | 59s 44c | 57s 89c | moving | 13 of 13 | 29 | +4% |
 | Pattern: Felcloth Hood | 14496 | 59s 66c | 2026-12-11 07:44 UTC | 73s 50c | 62s 0c | moving | 13 of 13 | 30 | +22% |
-| Pattern: Felcloth Robe | 14506 | 4g 93s 93c | 2026-12-11 07:44 UTC | 99s 95c | 99s 99c | steady | 13 of 13 | 81 | +0% |
+| Pattern: Felcloth Robe | 14506 | 4g 93s 93c | 2026-12-11 07:44 UTC | 99s 95c | 99s 99c | steady | 13 of 13 | 84 | +0% |
 | Pattern: Felcloth Shoulders | 14508 | 1g 49s 99c | 2026-12-11 07:44 UTC | 1g 49s 91c | 1g 49s 93c | steady | 13 of 13 | 74 | +0% |
 | Pattern: Fiery Cord | 254042 | 16s 95c | 2026-12-11 07:44 UTC | 16s 96c | 16s 98c | moving | 13 of 13 | 30 | -11% |
 | Pattern: Fiery Gloves | 254100 | 42s 99c | 2026-12-11 07:44 UTC | 39s 97c | 40s 0c | steady | 13 of 13 | 34 | +0% |
