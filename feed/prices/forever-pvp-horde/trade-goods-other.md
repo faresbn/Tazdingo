@@ -19,7 +19,7 @@
 | Blue Dye | 6260 | 99c | 2026-12-11 07:44 UTC | 64c | 54c | moving | 13 of 13 | 3090 | +19% |
 | Blue Pearl | 4611 | 23s 74c | 2026-12-11 07:44 UTC | 22s 85c | 19s 79c | moving | 13 of 13 | 1040 | +22% |
 | Blue Sapphire | 12361 | 3g 98s 96c | 2026-12-11 07:44 UTC | 4g 9s 52c | 4g 15s 70c | moving | 13 of 13 | 424 | -13% |
-| Cerulean Dye | 249409 | 2g 24s 0c | 2026-12-11 07:44 UTC | 2g 38s 84c | 1g 64s 35c | volatile | 13 of 13 | 1588 | +71% |
+| Cerulean Dye | 249409 | 2g 24s 0c | 2026-12-11 07:44 UTC | 2g 37s 16c | 1g 64s 35c | volatile | 13 of 13 | 1588 | +69% |
 | Chef's Knife | 273636 | 2s 89c | 2026-12-11 07:44 UTC | 2s 69c | 3s 0c | volatile | 13 of 13 | 38 | -65% |
 | Citrine | 3864 | 8s 56c | 2026-12-11 07:44 UTC | 8s 78c | 9s 0c | steady | 13 of 13 | 716 | -4% |
 | Clever Poultice | 255717 | 4s 87c | 2026-12-11 07:44 UTC | 5s 48c | 5s 99c | volatile | 13 of 13 | 109 | -44% |
