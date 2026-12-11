@@ -220,6 +220,7 @@
 | Journeyman Campfire Kit | 279961 | 79s 76c | 2026-12-09 09:37 UTC | 41s 0c | 47s 76c | steady | 13 of 13 | 341 | -15% |
 | Lodestone | 279960 | 10s 50c | 2026-12-09 09:37 UTC | 3s 40c | 3s 40c | volatile | 13 of 13 | 1057 | +2% |
 | Loom | 279959 | 1g 59s 51c | 2026-12-09 09:37 UTC | 4g 10s 68c | 4g 14s 99c | volatile | 13 of 13 | 114 | -16% |
+| Magic Candle | 1399 | 12s 0c | 2026-12-03 | 12s 0c |  | too new | 1 of 13 | 16 |  |
 | Magic Dust | 2091 | 2g 97s 98c | 2026-12-09 09:37 UTC | 2g 0s 0c | 1g 99s 98c | volatile | 13 of 13 | 152 | +21% |
 | Mana Well | 279956 | 1s 99c | 2026-12-09 09:37 UTC | 2s 30c | 2s 50c | moving | 13 of 13 | 705 | -11% |
 | Master Forge | 279955 | 2g 33s 0c | 2026-12-09 09:37 UTC | 4g 24s 31c | 4g 25s 11c | moving | 13 of 13 | 106 | -6% |

@@ -28,6 +28,7 @@
 | Codex of Defense | 18357 | 45g 1s 97c | 2026-12-09 09:37 UTC | 61g 99s 99c | 47g 0s 0c | volatile | 13 of 13 | 19 | +58% |
 | Cortello's Riddle | 4056 | 1g 45s 61c | 2026-12-09 09:37 UTC | 99s 0c | 1g 0s 0c | volatile | 13 of 13 | 4 | -65% |
 | Crest of Beckoning: Fire | 20416 | 99g 90s 0c | 2026-12-09 09:37 UTC | 99g 90s 0c | 99g 45s 0c | moving | 10 of 13 | 1 | +33% |
+| Crest of Beckoning: Stone | 20419 | 50g 1s 0c | 2026-11-29 | 50g 1s 0c |  | too new | 1 of 13 | 1 |  |
 | Crest of Beckoning: Water | 20420 | 50g 1s 0c | 2026-11-28 10:37 UTC | 50g 1s 0c | 50g 1s 0c | steady | 6 of 13 | 1 |  |
 | Cuergo's Treasure Map | 9254 | 2g 77s 96c | 2026-12-09 09:37 UTC | 2g 11s 21c | 2g 1s 0c | moving | 13 of 13 | 79 | +26% |
 | Dark Iron Residue | 18945 | 1s 0c | 2026-12-09 09:37 UTC | 1s 0c | 1s 0c | steady | 13 of 13 | 31160 | +0% |
@@ -97,6 +98,7 @@
 | Holy Bologna: What the Light Won't Tell You | 18362 | 46g 49s 99c | 2026-12-09 09:37 UTC | 59g 99s 98c | 64g 40s 60c | moving | 13 of 13 | 17 | -10% |
 | Hops | 1274 | 81c | 2026-12-09 09:37 UTC | 16c | 17c | volatile | 13 of 13 | 163 | -11% |
 | Ice Thistle E'ko | 12435 | 14s 92c | 2026-12-09 09:37 UTC | 14s 39c | 14s 39c | moving | 13 of 13 | 355 | +0% |
+| Imp in a Jar | 18688 | 116g 0s 0c | 2026-12-09 09:37 UTC | 100g 0s 0c | 116g 0s 0c | volatile | 11 of 13 | 3 | -78% |
 | Imperfect Draenethyst Fragment | 10593 | 74s 97c | 2026-12-09 09:37 UTC | 80s 0c | 90s 10c | moving | 13 of 13 | 154 | -12% |
 | Incendicite Ore | 3340 | 31c | 2026-12-09 09:37 UTC | 31c | 31c | moving | 13 of 13 | 500 | -11% |
 | Indurium Ore | 5833 | 98c | 2026-12-09 09:37 UTC | 1s 5c | 1s 12c | volatile | 13 of 13 | 799 | -19% |
@@ -112,12 +114,14 @@
 | Packet of Tharlendris Seeds | 11022 | 4s 89c | 2026-12-09 09:37 UTC | 3s 74c | 3s 96c | volatile | 13 of 13 | 2326 | -11% |
 | Portals Deck | 19277 | 37g 80s 81c | 2026-12-09 09:37 UTC | 29g 99s 99c | 29g 99s 99c | moving | 13 of 13 | 9 | +0% |
 | Pristine Black Diamond | 18335 | 13g 99s 99c | 2026-12-09 09:37 UTC | 7g 98s 99c | 7g 10s 0c | moving | 13 of 13 | 194 | +23% |
+| Pristine Hide of the Beast | 12731 | 100g 1s 0c | 2026-12-09 09:37 UTC | 100g 1s 0c |  | too new | 1 of 13 | 1 |  |
 | Raw Plated Armorfish | 13890 | 69c | 2026-12-09 09:37 UTC | 70c | 70c | steady | 13 of 13 | 2527 | -8% |
 | Red Power Crystal | 11186 | 27s 95c | 2026-12-09 09:37 UTC | 10s 0c | 10s 0c | moving | 13 of 13 | 2701 | -6% |
 | Ruined Tome | 15696 | 1c | 2026-12-09 09:37 UTC | 1c | 2c | volatile | 13 of 13 | 38 | -91% |
 | Rune of Opening | 3745 | 10c | 2026-12-09 09:37 UTC | 2c | 2c | volatile | 13 of 13 | 2442 | -33% |
 | Scorpok Pincer | 8393 | 80s 0c | 2026-12-09 09:37 UTC | 79s 99c | 79s 50c | moving | 13 of 13 | 656 | +11% |
 | Scroll: Create Crest of Beckoning | 20528 | 139g 0s 0c | 2026-11-28 10:37 UTC | 139g 0s 0c |  | volatile | 2 of 13 | 1 |  |
+| Scroll: Create Signet of Beckoning | 20531 | 189g 0s 0c | 2026-12-05 17:01 UTC | 244g 50s 0c |  | too new | 2 of 13 | 1 |  |
 | Scroll: Create Signet of Beckoning | 20532 | 199g 99s 99c | 2026-12-09 09:37 UTC | 249g 99s 99c | 249g 99s 99c | moving | 11 of 13 | 1 | -4% |
 | Security DELTA Data Access Card | 9327 | 6s 33c | 2026-12-09 09:37 UTC | 6s 33c | 6s 20c | steady | 13 of 13 | 39 | +2% |
 | Seven of Beasts | 19235 | 15g 80s 5c | 2026-12-09 09:37 UTC | 5g 70s 89c | 4g 99s 64c | volatile | 13 of 13 | 44 | +135% |
@@ -138,6 +142,9 @@
 | Shredder Operating Manual - Page 7 | 16651 | 6s 19c | 2026-12-09 09:37 UTC | 6s 17c | 5s 0c | volatile | 13 of 13 | 164 | +75% |
 | Shredder Operating Manual - Page 8 | 16652 | 5s 85c | 2026-12-09 09:37 UTC | 10s 90c | 6s 87c | volatile | 13 of 13 | 147 | +119% |
 | Shredder Operating Manual - Page 9 | 16653 | 4s 99c | 2026-12-09 09:37 UTC | 3s 86c | 3s 86c | volatile | 13 of 13 | 175 | -11% |
+| Signet of Beckoning: Fire | 20432 | 99g 9s 9c | 2026-12-09 09:37 UTC | 144g 50s 50c | 144g 50s 50c | volatile | 6 of 13 | 1 |  |
+| Signet of Beckoning: Stone | 20435 | 99g 1s 0c | 2026-12-08 13:05 UTC | 99g 1s 0c |  | too new | 2 of 13 | 1 |  |
+| Signet of Beckoning: Thunder | 20433 | 25g 1s 0c | 2026-12-09 09:37 UTC | 25g 1s 0c | 25g 1s 0c | moving | 5 of 13 | 1 |  |
 | Six of Beasts | 19234 | 13g 66s 65c | 2026-12-09 09:37 UTC | 4g 0s 0c | 3g 99s 99c | volatile | 13 of 13 | 51 | +10% |
 | Six of Elementals | 19273 | 29g 99s 86c | 2026-12-09 09:37 UTC | 6g 19s 64c | 6g 50s 66c | volatile | 13 of 13 | 42 | -36% |
 | Six of Portals | 19282 | 3g 0s 98c | 2026-12-09 09:37 UTC | 1g 98s 0c | 1g 56s 89c | volatile | 13 of 13 | 36 | +37% |

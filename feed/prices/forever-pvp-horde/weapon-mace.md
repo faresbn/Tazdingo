@@ -203,6 +203,7 @@
 | Birchwood Maul of the Whale | 4570 | 39s 89c | 2026-12-09 09:37 UTC | 35s 42c | 26s 74c | volatile | 12 of 13 | 4 | +61% |
 | Birchwood Maul of the Wolf | 4570 | 11s 99c | 2026-12-08 13:05 UTC | 35s 55c | 35s 59c | volatile | 12 of 13 | 4 | -32% |
 | Black Malice | 3194 | 8g 88s 0c | 2026-12-09 09:37 UTC | 6g 99s 97c | 5g 25s 0c | volatile | 13 of 13 | 15 | +55% |
+| Blackrock Mace | 1296 | 3g 54s 1c | 2026-12-09 09:37 UTC | 3g 54s 1c | 3g 54s 1c | volatile | 5 of 13 | 3 |  |
 | Blanchard's Stout | 13046 | 7g 0s 0c | 2026-12-09 09:37 UTC | 7g 0s 0c | 7g 30s 0c | moving | 13 of 13 | 17 | -8% |
 | Blesswind Hammer | 15229 | 3g 19s 30c | 2026-12-09 09:37 UTC | 3g 20s 0c | 3g 20s 0c | steady | 13 of 13 | 65 | +0% |
 | Blesswind Hammer of Agility | 15229 | 3g 19s 30c | 2026-12-09 09:37 UTC | 3g 45s 75c | 4g 2s 38c | volatile | 12 of 13 | 2 | -16% |
@@ -242,6 +243,7 @@
 | Blesswind Hammer of the Tiger | 15229 | 4g 98s 98c | 2026-12-09 09:37 UTC | 4g 4s 89c | 4g 4s 88c | moving | 13 of 13 | 3 | +23% |
 | Blesswind Hammer of the Whale | 15229 | 3g 19s 30c | 2026-12-09 09:37 UTC | 3g 20s 0c | 3g 20s 0c | steady | 6 of 13 | 1 |  |
 | Blesswind Hammer of the Wolf | 15229 | 3g 50s 0c | 2026-12-08 13:05 UTC | 3g 30s 99c | 3g 30s 99c | steady | 10 of 13 | 2 | +0% |
+| Block Mallet | 1938 | 80s 0c | 2026-11-29 | 80s 0c |  | too new | 1 of 13 | 1 |  |
 | Bludgeoning Cudgel | 1823 | 7s 80c | 2026-12-09 09:37 UTC | 7s 85c | 7s 85c | steady | 13 of 13 | 11 | -1% |
 | Bludstone Hammer | 13028 | 6g 16s 90c | 2026-12-09 09:37 UTC | 6g 16s 90c | 6g 16s 90c | moving | 13 of 13 | 12 | -6% |
 | Blunting Mace | 4021 | 72s 80c | 2026-12-09 09:37 UTC | 72s 80c | 73s 16c | steady | 13 of 13 | 8 | -2% |
@@ -476,6 +478,7 @@
 | Giant Club of the Wolf | 15226 | 2g 0s 0c | 2026-12-09 09:37 UTC | 87s 49c | 87s 55c | volatile | 11 of 13 | 1 | -3% |
 | Giant Mace | 1197 | 2g 28s 99c | 2026-12-09 09:37 UTC | 3g 50s 0c | 99s 98c | volatile | 13 of 13 | 3 | +600% |
 | Gnoll Punisher | 1214 | 4g 0s 0c | 2026-12-09 09:37 UTC | 1g 12s 64c | 1g 30s 0c | volatile | 13 of 13 | 4 | -26% |
+| Gnoll Skull Basher | 1440 | 19g 90s 0c | 2026-12-09 09:37 UTC | 4g 23s 53c | 4g 23s 53c | volatile | 5 of 13 | 2 |  |
 | Goblin Nutcracker | 8194 | 1g 38s 69c | 2026-12-09 09:37 UTC | 1g 38s 85c | 1g 38s 78c | steady | 13 of 13 | 67 | +0% |
 | Goblin Nutcracker of Agility | 8194 | 1g 38s 70c | 2026-12-09 09:37 UTC | 1g 39s 0c | 1g 38s 89c | steady | 12 of 13 | 2 | +0% |
 | Goblin Nutcracker of Arcane Protection | 8194 | 1g 97s 0c | 2026-12-09 09:37 UTC | 1g 38s 65c | 1g 38s 84c | steady | 8 of 13 | 2 | +0% |
@@ -562,6 +565,7 @@
 | Heaven's Light | 13026 | 2g 30s 0c | 2026-12-09 09:37 UTC | 2g 30s 0c | 2g 40s 0c | moving | 13 of 13 | 17 | -10% |
 | Heavy Bronze Mace | 3491 | 85s 42c | 2026-12-09 09:37 UTC | 83s 10c | 80s 20c | moving | 13 of 13 | 47 | +19% |
 | Heavy Copper Maul | 6214 | 61s 99c | 2026-12-09 09:37 UTC | 46s 0c | 42s 88c | volatile | 13 of 13 | 64 | +35% |
+| Heavy Gnoll War Club | 1218 | 3g 99s 99c | 2026-12-06 12:49 UTC | 3g 99s 99c |  | too new | 2 of 13 | 1 |  |
 | Heavy Hammer | 1510 | 1s 90c | 2026-12-09 09:37 UTC | 1s 99c | 1s 60c | moving | 13 of 13 | 10 | +30% |
 | Heavy Spiked Mace | 4778 | 1g 24s 98c | 2026-12-08 13:05 UTC | 1g 14s 48c | 1g 14s 0c | steady | 11 of 13 | 7 | +14% |
 | Hefty Battlehammer | 15259 | 33s 0c | 2026-12-09 09:37 UTC | 33s 0c | 33s 0c | steady | 13 of 13 | 49 | +0% |
@@ -594,6 +598,7 @@
 | Hefty Battlehammer of the Whale | 15259 | 34s 0c | 2026-12-09 09:37 UTC | 33s 0c | 33s 0c | volatile | 13 of 13 | 4 | +0% |
 | Hefty Battlehammer of the Wolf | 15259 | 48s 88c | 2026-12-08 13:05 UTC | 33s 0c | 33s 0c | moving | 12 of 13 | 2 | -19% |
 | Huge Stone Club | 1523 | 1g 3s 0c | 2026-12-09 09:37 UTC | 1g 3s 0c | 1g 2s 98c | steady | 13 of 13 | 11 | +0% |
+| Icepane Warhammer | 2254 | 20g 0s 0c | 2026-12-09 09:37 UTC | 20g 0s 0c | 20g 0s 0c | steady | 8 of 13 | 2 |  |
 | Iridescent Hammer | 5541 | 1g 95s 99c | 2026-12-09 09:37 UTC | 99s 98c | 99s 98c | moving | 13 of 13 | 62 | +6% |
 | Iron Morningstar | 250606 | 1g 90s 0c | 2026-12-09 09:37 UTC | 2g 10s 23c | 2g 20s 25c | moving | 13 of 13 | 9 | -9% |
 | Ironwood Maul | 4777 | 1g 9s 99c | 2026-12-09 09:37 UTC | 99s 99c | 80s 98c | moving | 13 of 13 | 9 | +29% |
@@ -628,6 +633,7 @@
 | Jagged Star of the Whale | 15223 | 23s 75c | 2026-12-09 09:37 UTC | 23s 75c | 29s 69c | moving | 10 of 13 | 2 | -33% |
 | Jagged Star of the Wolf | 15223 | 55s 72c | 2026-12-09 09:37 UTC | 23s 79c | 23s 70c | steady | 12 of 13 | 2 | +0% |
 | Kazon's Maul | 2058 | 37g 97s 4c | 2026-12-09 09:37 UTC | 6g 50s 0c | 10g 0s 0c | volatile | 9 of 13 | 3 | -46% |
+| Kobold Mining Mallet | 1389 | 3g 51s 4c | 2026-12-07 13:15 UTC | 2g 61s 85c | 2g 61s 85c | volatile | 5 of 13 | 2 |  |
 | Kobold Mining Shovel | 1195 | 1g 20s 22c | 2026-12-05 17:01 UTC | 2g 5s 0c | 2g 5s 0c | volatile | 9 of 13 | 9 | -32% |
 | Korg Bat | 1679 | 99s 99c | 2026-12-09 09:37 UTC | 99s 90c | 99s 40c | steady | 13 of 13 | 10 | +1% |
 | Kovork's Rattle | 5256 | 93s 0c | 2026-12-08 13:05 UTC | 90s 0c | 90s 0c | steady | 12 of 13 | 6 | +5% |
@@ -684,6 +690,7 @@
 | Mighty Iron Hammer | 3492 | 58s 76c | 2026-12-09 09:37 UTC | 68s 0c | 68s 0c | moving | 13 of 13 | 8 | +9% |
 | Mithril Warhammer | 250608 | 1g 80s 95c | 2026-12-09 09:37 UTC | 1g 59s 0c | 1g 59s 0c | moving | 13 of 13 | 24 | +14% |
 | Molok's Masher | 282702 | 2g 99s 99c | 2026-12-08 13:05 UTC | 2g 50s 0c | 2g 99s 99c | moving | 9 of 13 | 2 | -33% |
+| Morning Star | 2532 | 5g 57s 81c | 2026-12-06 12:49 UTC | 8g 7s 81c | 8g 7s 81c | moving | 4 of 13 | 1 |  |
 | Mug O' Hurt | 4090 | 2g 10s 0c | 2026-12-09 09:37 UTC | 2g 40s 96c | 2g 50s 0c | volatile | 13 of 13 | 18 | -20% |
 | Murphstar | 1207 | 99s 0c | 2026-12-09 09:37 UTC | 99s 0c | 98s 83c | steady | 13 of 13 | 74 | +0% |
 | Murphstar of Agility | 1207 | 99s 0c | 2026-12-08 13:05 UTC | 99s 0c | 1g 4s 84c | moving | 12 of 13 | 4 | -11% |
@@ -869,6 +876,7 @@
 | Royal Mallet of the Wolf | 15263 | 2g 99s 0c | 2026-12-08 13:05 UTC | 2g 99s 0c | 3g 4s 0c | moving | 10 of 13 | 2 | -14% |
 | Runed Mithril Hammer | 7946 | 3g 20s 0c | 2026-12-09 09:37 UTC | 2g 65s 97c | 2g 45s 88c | moving | 13 of 13 | 59 | +19% |
 | Rusty Warhammer | 1514 | 2s 95c | 2026-12-09 09:37 UTC | 2s 95c | 2s 95c | steady | 13 of 13 | 11 | +0% |
+| Scarlet Judge's Mace | 284072 | 17g 99s 88c | 2026-12-09 09:37 UTC | 19g 82s 0c | 19g 82s 0c | volatile | 8 of 13 | 1 |  |
 | Sequoia Branch | 15261 | 1g 35s 0c | 2026-12-09 09:37 UTC | 1g 35s 16c | 1g 35s 27c | steady | 13 of 13 | 60 | +0% |
 | Sequoia Branch of Agility | 15261 | 1g 37s 0c | 2026-12-09 09:37 UTC | 1g 46s 0c | 1g 46s 0c | moving | 12 of 13 | 2 | -7% |
 | Sequoia Branch of Arcane Protection | 15261 | 5g 41s 0c | 2026-12-09 09:37 UTC | 5g 41s 0c | 1g 40s 0c | volatile | 11 of 13 | 1 | +286% |
@@ -977,6 +985,7 @@
 | Sergeant's Warhammer of the Wolf | 2079 | 13s 49c | 2026-12-09 09:37 UTC | 10s 17c | 10s 22c | steady | 12 of 13 | 3 | -1% |
 | Shadowhide Maul | 1458 | 40s 0c | 2026-11-23 15:16 UTC | 1g 0s 0c |  | volatile | 0 of 13 |  |  |
 | Silver Hand Training Hammer | 215373 | 12s 58c | 2026-12-09 09:37 UTC | 12s 59c | 12s 58c | steady | 13 of 13 | 32 | +0% |
+| Sinslayer's Smasher | 284177 | 20g 0s 0c | 2026-12-09 09:37 UTC | 20g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Skeletal Club | 2256 | 99s 0c | 2026-12-09 09:37 UTC | 92s 0c | 80s 22c | moving | 13 of 13 | 33 | +19% |
 | Skullcrusher Mace | 1608 | 3g 28s 0c | 2026-12-09 09:37 UTC | 2g 50s 0c | 2g 39s 99c | moving | 13 of 13 | 63 | +14% |
 | Skullcrusher Mace of Agility | 1608 | 2g 80s 0c | 2026-12-08 13:05 UTC | 2g 79s 90c | 2g 75s 0c | moving | 11 of 13 | 3 | +23% |
@@ -1185,6 +1194,7 @@
 | Stout Battlehammer of the Tiger | 789 | 1g 90s 0c | 2026-12-09 09:37 UTC | 19s 67c | 19s 77c | volatile | 13 of 13 | 5 | -21% |
 | Stout Battlehammer of the Whale | 789 | 19s 60c | 2026-12-08 13:05 UTC | 19s 66c | 19s 67c | steady | 12 of 13 | 2 | +0% |
 | Stout Battlehammer of the Wolf | 789 | 19s 60c | 2026-12-08 13:05 UTC | 19s 60c | 19s 63c | steady | 10 of 13 | 2 | +0% |
+| Studded Blackjack | 1913 | 20g 0s 0c | 2026-12-09 09:37 UTC | 20g 0s 0c | 20g 0s 0c | steady | 3 of 13 | 1 |  |
 | Supreme Smasher | 287015 | 11g 10s 0c | 2026-12-09 09:37 UTC | 12g 4s 0c | 12g 77s 99c | moving | 13 of 13 | 10 | -20% |
 | Taran Icebreaker | 2915 | 95g 99s 0c | 2026-12-09 09:37 UTC | 95g 0s 0c | 93g 99s 0c | moving | 13 of 13 | 13 | +2% |
 | The Jackhammer | 9423 | 19g 99s 98c | 2026-12-09 09:37 UTC | 22g 99s 98c | 21g 99s 99c | moving | 13 of 13 | 4 | +19% |
@@ -1194,10 +1204,12 @@
 | The Shoveler | 9391 | 2g 95s 90c | 2026-12-09 09:37 UTC | 2g 25s 96c | 2g 25s 96c | moving | 13 of 13 | 10 | +4% |
 | Thornstone Sledgehammer | 1722 | 5g 50s 85c | 2026-12-09 09:37 UTC | 5g 50s 85c | 4g 80s 90c | moving | 13 of 13 | 17 | +26% |
 | Thunderstomp's Horn | 286537 | 70s 98c | 2026-12-09 09:37 UTC | 64s 0c | 41s 99c | volatile | 13 of 13 | 6 | +71% |
+| Trogg Beater | 3571 | 80s 0c | 2026-11-29 | 80s 0c |  | too new | 1 of 13 | 1 |  |
 | Twig of the World Tree | 13047 | 9g 87s 0c | 2026-12-09 09:37 UTC | 11g 50s 0c | 14g 0s 99c | moving | 13 of 13 | 27 | -28% |
 | Viking Warhammer | 1721 | 3g 80s 0c | 2026-12-09 09:37 UTC | 3g 99s 99c | 3g 99s 99c | moving | 13 of 13 | 20 | -4% |
 | Viscous Hammer | 13045 | 9g 50s 99c | 2026-12-09 09:37 UTC | 8g 63s 0c | 6g 39s 98c | moving | 13 of 13 | 15 | +48% |
 | Volcanic Hammer | 12792 | 7g 94s 85c | 2026-12-09 09:37 UTC | 8g 32s 85c | 9g 2s 88c | moving | 13 of 13 | 8 | -28% |
+| War Maul | 2533 | 1g 50s 0c | 2026-12-05 17:01 UTC | 1g 50s 0c |  | too new | 2 of 13 | 1 |  |
 | Weighted Sap | 1926 | 8g 50s 0c | 2026-12-09 09:37 UTC | 99s 99c | 74s 99c | volatile | 4 of 13 | 1 |  |
 | Wicked Blackjack | 827 | 99s 0c | 2026-12-08 13:05 UTC | 99s 50c | 99s 50c | volatile | 4 of 13 | 2 |  |
 | Wicked Spiked Mace | 920 | 59s 0c | 2026-12-05 17:01 UTC | 51s 0c |  | steady | 2 of 13 | 1 | +10% |

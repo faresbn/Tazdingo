@@ -666,8 +666,12 @@
 | Heavy Copper Broadsword | 3487 | 61s 98c | 2026-12-09 09:37 UTC | 30s 34c | 25s 49c | volatile | 12 of 13 | 14 | +19% |
 | Heavy Marauder Scimitar | 1493 | 8g 30s 0c | 2026-12-09 09:37 UTC | 7g 61s 80c | 6g 99s 0c | moving | 13 of 13 | 9 | +27% |
 | Helm Splitter | 286755 | 20g 0s 0c | 2026-12-09 09:37 UTC | 1g 0s 0c | 99s 0c | volatile | 13 of 13 | 5 | +54% |
+| Holy War Sword | 15221 | 12g 80s 0c | 2026-12-08 13:05 UTC | 19g 30s 0c |  | too new | 2 of 13 | 1 |  |
+| Holy War Sword of the Bandit | 15221 | 12g 80s 0c | 2026-12-08 13:05 UTC | 12g 80s 0c |  | too new | 1 of 13 | 1 |  |
+| Holy War Sword of the Prophet | 15221 | 25g 80s 0c | 2026-12-05 17:01 UTC | 25g 80s 0c |  | too new | 1 of 13 | 1 |  |
 | Ironpatch Blade | 12976 | 6g 53s 54c | 2026-12-09 09:37 UTC | 5g 48s 99c | 5g 22s 54c | volatile | 13 of 13 | 18 | +83% |
 | Jade Serpentblade | 3850 | 1g 99s 99c | 2026-12-09 09:37 UTC | 1g 40s 0c | 1g 28s 85c | moving | 13 of 13 | 22 | +11% |
+| Keen Machete | 18610 | 18g 88s 0c | 2026-12-09 09:37 UTC | 19g 0s 0c | 19g 0s 0c | steady | 8 of 13 | 3 |  |
 | Knightly Longsword | 864 | 97s 0c | 2026-12-09 09:37 UTC | 97s 0c | 97s 0c | steady | 13 of 13 | 93 | +0% |
 | Knightly Longsword of Agility | 864 | 2g 25s 0c | 2026-12-09 09:37 UTC | 1g 40s 0c | 1g 49s 0c | volatile | 13 of 13 | 5 | -6% |
 | Knightly Longsword of Arcane Protection | 864 | 97s 19c | 2026-12-09 09:37 UTC | 97s 35c | 98s 74c | steady | 12 of 13 | 2 | -3% |
@@ -940,6 +944,7 @@
 | Notched Shortsword of the Tiger | 727 | 1g 0s 0c | 2026-12-09 09:37 UTC | 75s 0c | 72s 99c | volatile | 13 of 13 | 8 | +15% |
 | Notched Shortsword of the Whale | 727 | 29s 47c | 2026-12-09 09:37 UTC | 6s 0c | 6s 0c | volatile | 13 of 13 | 4 | -8% |
 | Notched Shortsword of the Wolf | 727 | 20s 0c | 2026-12-08 13:05 UTC | 25s 99c | 27s 15c | volatile | 12 of 13 | 5 | -20% |
+| Old Greatsword | 1513 | 2s 91c | 2026-12-09 09:37 UTC | 2s 93c | 2s 93c | steady | 13 of 13 | 12 | +0% |
 | Onyx Claymore | 3417 | 2g 99s 96c | 2026-12-09 09:37 UTC | 3g 10s 98c | 3g 0s 0c | moving | 13 of 13 | 12 | +13% |
 | Phantom Blade | 7961 | 11g 39s 97c | 2026-12-09 09:37 UTC | 9g 18s 37c | 9g 18s 37c | moving | 13 of 13 | 82 | -1% |
 | Pitted Defias Shortsword | 2057 | 5g 0s 0c | 2026-12-09 09:37 UTC | 5g 0s 0c | 1g 50s 50c | volatile | 10 of 13 | 1 | +400% |

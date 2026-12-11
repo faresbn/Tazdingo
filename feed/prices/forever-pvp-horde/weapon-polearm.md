@@ -16,6 +16,7 @@
 | Grim Reaper | 13054 | 2g 0s 0c | 2026-12-09 09:37 UTC | 2g 0s 0c | 2g 0s 0c | moving | 13 of 13 | 13 | +0% |
 | Headhunting Spear | 1522 | 1g 3s 0c | 2026-12-09 09:37 UTC | 1g 2s 75c | 1g 2s 76c | steady | 13 of 13 | 24 | +0% |
 | Khoo's Point | 13058 | 6g 32s 98c | 2026-12-09 09:37 UTC | 2g 40s 0c | 2g 40s 0c | steady | 13 of 13 | 11 | +0% |
+| Pearl-encrusted Spear | 1406 | 1g 25s 0c | 2026-12-02 | 1g 12s 50c |  | too new | 2 of 13 | 2 |  |
 | Pitchfork | 1485 | 18s 0c | 2026-12-09 09:37 UTC | 17s 0c | 14s 50c | moving | 13 of 13 | 19 | +18% |
 | Poison-tipped Bone Spear | 1726 | 45g 99s 45c | 2026-12-09 09:37 UTC | 1g 54s 0c | 1g 45s 96c | moving | 13 of 13 | 16 | +14% |
 | Ruthless Shiv | 7758 | 29g 50s 95c | 2026-12-09 09:37 UTC | 15g 0s 0c | 13g 94s 95c | moving | 12 of 13 | 6 | +13% |

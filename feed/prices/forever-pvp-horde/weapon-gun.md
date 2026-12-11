@@ -63,6 +63,7 @@
 | Mithril Heavy-bore Rifle | 10510 | 3g 29s 0c | 2026-12-09 09:37 UTC | 1g 48s 99c | 1g 40s 0c | moving | 13 of 13 | 9 | +24% |
 | Moonsight Rifle | 4383 | 1g 18s 50c | 2026-12-09 09:37 UTC | 1g 18s 50c | 84s 98c | moving | 13 of 13 | 35 | +42% |
 | Oiled Blunderbuss | 2786 | 11s 74c | 2026-12-09 09:37 UTC | 11s 74c | 11s 74c | steady | 13 of 13 | 14 | -1% |
+| Old Blunderbuss | 2508 | 23s 14c | 2026-12-09 09:37 UTC | 24s 55c | 23s 14c | volatile | 11 of 13 | 3 | +23% |
 | Ornate Blunderbuss | 2509 | 4s 99c | 2026-12-09 09:37 UTC | 10s 75c | 9s 50c | volatile | 11 of 13 | 3 | +17% |
 | Pellet Rifle | 8182 | 2s 50c | 2026-12-09 09:37 UTC | 89c | 99c | volatile | 13 of 13 | 17 | -35% |
 | Percussion Shotgun | 15323 | 3g 28s 99c | 2026-12-09 09:37 UTC | 2g 70s 0c | 2g 45s 33c | moving | 13 of 13 | 53 | +19% |

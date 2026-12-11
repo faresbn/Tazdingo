@@ -1566,6 +1566,14 @@
 | Exalted Girdle of the Wolf | 14977 | 1g 88s 0c | 2026-12-06 12:49 UTC | 2g 94s 47c | 2g 94s 47c | moving | 6 of 13 | 1 | +0% |
 | Exalted Harness | 14975 | 10g 4s 0c | 2026-11-27 | 10g 4s 0c |  | too new | 1 of 13 | 1 |  |
 | Exalted Harness of the Physician | 14975 | 10g 4s 0c | 2026-11-27 | 10g 4s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Helmet | 14979 | 15g 10s 21c | 2026-12-09 09:37 UTC | 14g 12s 60c | 14g 12s 60c | moving | 6 of 13 | 2 |  |
+| Exalted Helmet of Defense | 14979 | 32g 20s 0c | 2026-12-07 13:15 UTC | 25g 70s 0c |  | too new | 2 of 13 | 1 |  |
+| Exalted Helmet of Fire Protection | 14979 | 19g 50s 0c | 2026-12-04 | 19g 50s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Helmet of Power | 14979 | 7g 99s 99c | 2026-12-08 13:05 UTC | 8g 99s 99c |  | too new | 2 of 13 | 1 |  |
+| Exalted Helmet of the Beast | 14979 | 15g 10s 21c | 2026-12-09 09:37 UTC | 18g 20s 0c | 18g 20s 0c | steady | 3 of 13 | 1 |  |
+| Exalted Helmet of the Gorilla | 14979 | 13g 0s 0c | 2026-12-07 13:15 UTC | 13g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Helmet of the Owl | 14979 | 15g 0s 0c | 2026-12-07 13:15 UTC | 17g 60s 0c |  | too new | 2 of 13 | 1 |  |
+| Exalted Helmet of the Tiger | 14979 | 13g 15s 0c | 2026-12-03 | 13g 15s 0c |  | too new | 1 of 13 | 1 |  |
 | Exalted Legplates | 14980 | 30g 89s 0c | 2026-12-09 09:37 UTC | 10g 88s 99c | 13g 88s 0c | volatile | 11 of 13 | 4 | -37% |
 | Exalted Legplates of Agility | 14980 | 13g 0s 0c | 2026-12-04 | 13g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Exalted Legplates of Arcane Protection | 14980 | 15g 89s 0c | 2026-12-02 | 15g 89s 0c |  | too new | 1 of 13 | 1 |  |
@@ -1585,6 +1593,24 @@
 | Exalted Legplates of the Monkey | 14980 | 22g 89s 0c | 2026-12-05 17:01 UTC | 24g 89s 0c | 24g 89s 0c | moving | 4 of 13 | 1 |  |
 | Exalted Legplates of the Tiger | 14980 | 15g 88s 0c | 2026-12-03 | 15g 88s 0c |  | too new | 2 of 13 | 2 |  |
 | Exalted Legplates of the Whale | 14980 | 25g 0s 0c | 2026-12-03 | 25g 0s 0c |  | too new | 2 of 13 | 1 |  |
+| Exalted Sabatons | 14978 | 49g 99s 99c | 2026-12-09 09:37 UTC | 16g 37s 49c | 16g 18s 74c | volatile | 8 of 13 | 2 |  |
+| Exalted Sabatons of Healing | 14978 | 49g 99s 99c | 2026-12-08 13:05 UTC | 49g 99s 99c | 49g 99s 99c | steady | 4 of 13 | 1 |  |
+| Exalted Sabatons of Holy Wrath | 14978 | 15g 0s 80c | 2026-12-04 | 15g 0s 80c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of Intellect (2) | 14978 | 16g 37s 49c | 2026-12-08 13:05 UTC | 14g 18s 74c |  | too new | 2 of 13 | 2 |  |
+| Exalted Sabatons of Magic | 14978 | 15g 0s 80c | 2026-12-04 | 15g 0s 80c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of Nature Protection | 14978 | 15g 0s 80c | 2026-12-04 | 15g 0s 80c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of Power | 14978 | 20g 0s 0c | 2026-12-06 12:49 UTC | 20g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of Shadow Protection | 14978 | 49g 99s 99c | 2026-12-09 09:37 UTC | 49g 99s 99c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of Stamina (2) | 14978 | 20g 0s 0c | 2026-12-06 12:49 UTC | 20g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of the Beast | 14978 | 17g 37s 49c | 2026-12-08 13:05 UTC | 19g 99s 99c | 19g 99s 99c | moving | 5 of 13 | 1 |  |
+| Exalted Sabatons of the Defender | 14978 | 40g 0s 0c | 2026-12-05 17:01 UTC | 45g 0s 0c |  | too new | 2 of 13 | 1 |  |
+| Exalted Sabatons of the Falcon | 14978 | 56g 9s 0c | 2026-12-08 13:05 UTC | 56g 9s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of the Hierophant | 14978 | 22g 9s 0c | 2026-12-05 17:01 UTC | 22g 9s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of the Knight | 14978 | 29g 99s 99c | 2026-12-04 | 29g 99s 99c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of the Monkey | 14978 | 22g 9s 0c | 2026-12-05 17:01 UTC | 18g 54s 90c |  | too new | 2 of 13 | 1 |  |
+| Exalted Sabatons of the Owl | 14978 | 15g 9s 0c | 2026-12-01 | 15g 9s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of the Prophet | 14978 | 15g 0s 80c | 2026-12-04 | 15g 0s 80c |  | too new | 1 of 13 | 1 |  |
+| Exalted Sabatons of the Wolf | 14978 | 56g 66s 0c | 2026-12-03 | 56g 66s 0c |  | too new | 1 of 13 | 1 |  |
 | Field Plate Armor | 9286 | 79s 0c | 2026-12-09 09:37 UTC | 88s 94c | 88s 95c | steady | 13 of 13 | 38 | -1% |
 | Field Plate Armor of Agility | 9286 | 85s 93c | 2026-12-08 13:05 UTC | 93s 0c | 93s 0c | steady | 9 of 13 | 1 | +16% |
 | Field Plate Armor of Arcane Protection | 9286 | 1g 24s 80c | 2026-11-28 10:37 UTC | 3g 13s 36c | 2g 55s 40c | volatile | 4 of 13 | 1 | +23% |
@@ -4424,6 +4450,8 @@
 | Pauldrons of the Stone Guardian | 287042 | 37g 89s 99c | 2026-12-08 13:05 UTC | 25g 94s 99c | 27g 94s 99c | moving | 11 of 13 | 6 | -24% |
 | Plated Fist of Hakoo | 13071 | 6g 61s 87c | 2026-12-09 09:37 UTC | 6g 61s 87c | 6g 30s 0c | moving | 13 of 13 | 14 | +20% |
 | Platemail Armor | 8094 | 4g 0s 0c | 2026-11-28 12:53 UTC | 4g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Platemail Boots | 8089 | 61s 0c | 2026-12-04 | 61s 0c |  | too new | 1 of 13 | 1 |  |
+| Platemail Gloves | 8091 | 41s 0c | 2026-12-04 | 41s 0c |  | too new | 1 of 13 | 1 |  |
 | Platemail Leggings | 8093 | 4g 0s 0c | 2026-11-28 12:53 UTC | 4g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Revenant Boots | 10131 | 1g 10s 98c | 2026-12-09 09:37 UTC | 99s 97c | 99s 0c | steady | 13 of 13 | 34 | +1% |
 | Revenant Boots of Agility | 10131 | 1g 70s 54c | 2026-12-08 13:05 UTC | 99s 99c | 1g 6s 99c | moving | 10 of 13 | 1 | -17% |

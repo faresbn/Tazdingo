@@ -48,6 +48,8 @@
 | Bayne's Bite | 283462 | 89s 99c | 2026-12-09 09:37 UTC | 74s 99c | 89s 49c | volatile | 12 of 13 | 4 | -19% |
 | Big Bronze Knife | 3848 | 68s 38c | 2026-12-09 09:37 UTC | 28s 97c | 28s 97c | moving | 13 of 13 | 104 | +7% |
 | Blackfang | 2236 | 1g 90s 99c | 2026-12-09 09:37 UTC | 1g 90s 99c | 1g 45s 0c | volatile | 13 of 13 | 18 | +91% |
+| Blackvenom Blade | 4446 | 4g 99s 0c | 2026-12-01 | 4g 99s 0c |  | too new | 1 of 13 | 1 |  |
+| Bloodstained Knife | 3225 | 15g 0s 0c | 2026-12-09 09:37 UTC | 15g 0s 0c | 15g 0s 0c | steady | 3 of 13 | 1 |  |
 | Bloodstrike Dagger | 15247 | 9g 55s 0c | 2026-12-09 09:37 UTC | 9g 55s 0c | 9g 50s 0c | steady | 13 of 13 | 5 | +6% |
 | Bloodstrike Dagger of Agility | 15247 | 39g 99s 99c | 2026-12-02 | 44g 99s 99c |  | too new | 2 of 13 | 1 |  |
 | Bloodstrike Dagger of Arcane Protection | 15247 | 9g 59s 0c | 2026-12-04 | 9g 59s 0c |  | too new | 1 of 13 | 1 |  |
@@ -476,6 +478,7 @@
 | Sliverblade | 5756 | 10g 0s 0c | 2026-12-09 09:37 UTC | 10g 99s 99c | 8g 99s 0c | volatile | 13 of 13 | 9 | +28% |
 | Small Dagger | 2764 | 4s 95c | 2026-12-08 13:05 UTC | 4s 40c | 4s 40c | steady | 12 of 13 | 8 | +0% |
 | Small Green Dagger | 4302 | 79s 0c | 2026-12-09 09:37 UTC | 79s 0c | 79s 0c | volatile | 13 of 13 | 4 | -1% |
+| Small Hand Blade | 816 | 4g 0s 0c | 2026-12-09 09:37 UTC | 2g 90s 0c | 3g 40s 0c | moving | 8 of 13 | 4 | -26% |
 | Snarling Fang | 285043 | 4g 0s 0c | 2026-12-09 09:37 UTC | 2g 77s 99c | 2g 60s 0c | moving | 13 of 13 | 5 | +11% |
 | Spiked Dagger | 13822 | 1g 15s 0c | 2026-12-09 09:37 UTC | 1g 14s 98c | 1g 14s 99c | steady | 13 of 13 | 11 | +0% |
 | Stealthblade | 10625 | 18g 29s 99c | 2026-12-09 09:37 UTC | 18g 69s 98c | 18g 69s 98c | moving | 13 of 13 | 15 | -2% |
@@ -490,6 +493,7 @@
 | Trogg Dagger | 2787 | 2g 50s 0c | 2026-12-08 13:05 UTC | 6g 0s 0c | 7g 50s 0c | volatile | 5 of 13 | 1 |  |
 | Tusk of Grunter | 282010 | 1g 50s 0c | 2026-11-15 | 1g 50s 0c |  | too new | 0 of 13 |  |  |
 | Vendetta | 776 | 70g 0s 0c | 2026-12-09 09:37 UTC | 17g 99s 49c | 17g 99s 49c | moving | 13 of 13 | 5 | +7% |
+| Venom Web Fang | 899 | 2g 54s 12c | 2026-12-01 | 2g 54s 12c |  | too new | 1 of 13 | 2 |  |
 | Vorpal Dagger | 15245 | 3g 18s 0c | 2026-12-09 09:37 UTC | 2g 69s 0c | 2g 43s 0c | steady | 13 of 13 | 60 | +14% |
 | Vorpal Dagger of Agility | 15245 | 7g 99s 0c | 2026-12-08 13:05 UTC | 3g 50s 0c | 4g 2s 69c | volatile | 12 of 13 | 4 | -41% |
 | Vorpal Dagger of Arcane Protection | 15245 | 2g 41s 0c | 2026-12-05 17:01 UTC | 2g 45s 89c | 2g 45s 89c | steady | 5 of 13 | 1 |  |

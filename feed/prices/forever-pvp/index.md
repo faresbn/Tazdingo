@@ -30,12 +30,11 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp/consumable-scrolls.md`: Consumable: Scrolls, 64 items.
 - `feed/prices/forever-pvp/container.md`: Container, 50 items.
 - `feed/prices/forever-pvp/key.md`: Key, 12 items.
-- `feed/prices/forever-pvp/miscellaneous-junk.md`: Miscellaneous: Junk, 317 items.
+- `feed/prices/forever-pvp/miscellaneous-junk.md`: Miscellaneous: Junk, 319 items.
 - `feed/prices/forever-pvp/miscellaneous-mount.md`: Miscellaneous: Mount, 12 items.
 - `feed/prices/forever-pvp/miscellaneous-other.md`: Miscellaneous: Other, 9 items.
 - `feed/prices/forever-pvp/miscellaneous-pet.md`: Miscellaneous: Pet, 42 items.
 - `feed/prices/forever-pvp/miscellaneous-reagent.md`: Miscellaneous: Reagent, 31 items.
-- `feed/prices/forever-pvp/other.md`: Other, 4 items.
 - `feed/prices/forever-pvp/projectile.md`: Projectile, 21 items.
 - `feed/prices/forever-pvp/quest-quest.md`: Quest: Quest, 161 items.
 - `feed/prices/forever-pvp/quiver.md`: Quiver, 11 items.
@@ -65,12 +64,12 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp/weapon-dagger.md`: Weapon: Dagger, 80 items.
 - `feed/prices/forever-pvp/weapon-fishing-pole.md`: Weapon: Fishing Pole, 4 items.
 - `feed/prices/forever-pvp/weapon-fist-weapon.md`: Weapon: Fist Weapon, 5 items.
-- `feed/prices/forever-pvp/weapon-gun.md`: Weapon: Gun, 46 items.
+- `feed/prices/forever-pvp/weapon-gun.md`: Weapon: Gun, 47 items.
 - `feed/prices/forever-pvp/weapon-mace.md`: Weapon: Mace, 151 items.
 - `feed/prices/forever-pvp/weapon-miscellaneous.md`: Weapon: Miscellaneous, 4 items.
 - `feed/prices/forever-pvp/weapon-polearm.md`: Weapon: Polearm, 17 items.
 - `feed/prices/forever-pvp/weapon-staff.md`: Weapon: Staff, 68 items.
-- `feed/prices/forever-pvp/weapon-sword.md`: Weapon: Sword, 161 items.
+- `feed/prices/forever-pvp/weapon-sword.md`: Weapon: Sword, 162 items.
 - `feed/prices/forever-pvp/weapon-thrown.md`: Weapon: Thrown, 19 items.
 - `feed/prices/forever-pvp/weapon-wand.md`: Weapon: Wand, 45 items.
 

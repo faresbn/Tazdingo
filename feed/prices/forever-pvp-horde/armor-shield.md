@@ -1790,6 +1790,15 @@
 | Merciless Shield of the Tiger | 15657 | 2g 87s 89c | 2026-12-04 | 2g 87s 89c | 2g 87s 89c | moving | 3 of 13 | 1 |  |
 | Merciless Shield of the Whale | 15657 | 4g 25s 0c | 2026-12-06 12:49 UTC | 3g 40s 0c | 3g 40s 0c | moving | 7 of 13 | 1 | +0% |
 | Merciless Shield of the Wolf | 15657 | 2g 70s 0c | 2026-11-28 10:37 UTC | 2g 69s 99c | 2g 69s 99c | moving | 4 of 13 | 1 |  |
+| Mercurial Guard | 10158 | 7g 89s 0c | 2026-12-08 13:05 UTC | 9g 99s 67c | 10g 5s 33c | moving | 6 of 13 | 2 |  |
+| Mercurial Guard of Agility | 10158 | 9g 99s 67c | 2026-12-06 12:49 UTC | 10g 5s 83c |  | too new | 2 of 13 | 1 |  |
+| Mercurial Guard of Nature Protection | 10158 | 10g 11s 0c | 2026-12-05 17:01 UTC | 10g 11s 0c |  | too new | 1 of 13 | 1 |  |
+| Mercurial Guard of Stamina (2) | 10158 | 7g 89s 0c | 2026-12-08 13:05 UTC | 7g 89s 0c |  | too new | 1 of 13 | 1 |  |
+| Mercurial Guard of the Champion | 10158 | 20g 0s 0c | 2026-12-06 | 20g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Mercurial Guard of the Channeler | 10158 | 20g 0s 0c | 2026-12-06 | 20g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Mercurial Guard of the Elder | 10158 | 7g 89s 0c | 2026-12-08 13:05 UTC | 7g 89s 0c |  | too new | 1 of 13 | 1 |  |
+| Mercurial Guard of the Falcon | 10158 | 14g 0s 0c | 2026-12-07 13:15 UTC | 14g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Mercurial Guard of the Gorilla | 10158 | 6g 66s 0c | 2026-12-02 | 8g 66s 0c |  | too new | 2 of 13 | 1 |  |
 | Metal Buckler | 17189 | 1g 90s 0c | 2026-12-06 12:49 UTC | 2g 13s 50c | 2g 37s 0c | moving | 7 of 13 | 2 |  |
 | Mountainside Buckler | 13082 | 1g 40s 0c | 2026-12-09 09:37 UTC | 2g 9s 0c | 2g 15s 0c | moving | 13 of 13 | 23 | -5% |
 | Myrmidon's Defender | 8134 | 1g 64s 0c | 2026-12-09 09:37 UTC | 1g 65s 0c | 1g 65s 0c | steady | 13 of 13 | 8 | +0% |
@@ -2433,6 +2442,7 @@
 | Skullflame Shield | 1168 | 486g 0s 0c | 2026-12-09 09:37 UTC | 520g 99s 94c | 520g 99s 94c | steady | 13 of 13 | 13 | +0% |
 | Slayer's Shield | 15892 | 35s 90c | 2026-12-09 09:37 UTC | 36s 51c | 36s 50c | steady | 13 of 13 | 8 | +2% |
 | Small Round Shield | 2219 | 7s 0c | 2026-12-09 09:37 UTC | 6s 98c | 6s 90c | moving | 13 of 13 | 11 | +1% |
+| Small Shield | 17184 | 44s 0c | 2026-12-09 09:37 UTC | 98s 67c | 98s 67c | moving | 5 of 13 | 4 |  |
 | Soldier's Shield | 6560 | 40s 0c | 2026-12-09 09:37 UTC | 8s 40c | 7s 88c | moving | 13 of 13 | 31 | +7% |
 | Soldier's Shield of Agility | 6560 | 45s 0c | 2026-12-09 09:37 UTC | 45s 0c | 45s 0c | volatile | 11 of 13 | 2 | +165% |
 | Soldier's Shield of Arcane Protection | 6560 | 49s 97c | 2026-11-23 15:16 UTC | 17s 11c |  | volatile | 2 of 13 | 1 |  |
@@ -2697,6 +2707,7 @@
 | Thick Scale Shield of the Tiger | 15552 | 79s 0c | 2026-12-06 12:49 UTC | 79s 0c |  | too new | 2 of 13 | 1 |  |
 | Thick Scale Shield of the Whale | 15552 | 59s 0c | 2026-11-28 12:53 UTC | 55s 75c |  | steady | 2 of 13 | 2 |  |
 | Thick Scale Shield of the Wolf | 15552 | 58s 0c | 2026-12-09 09:37 UTC | 58s 0c | 78s 65c | moving | 10 of 13 | 1 | -61% |
+| Thuggish Shield | 6203 | 1g 0s 0c | 2026-12-05 17:01 UTC | 1g 0s 0c |  | too new | 2 of 13 | 1 |  |
 | Tower Shield | 2222 | 10s 2c | 2026-12-09 09:37 UTC | 10s 5c | 10s 20c | steady | 13 of 13 | 10 | -2% |
 | Tribal Buckler | 3649 | 6s 50c | 2026-12-09 09:37 UTC | 12s 49c | 9s 1c | volatile | 13 of 13 | 10 | +83% |
 | Trickster's Protector | 15367 | 64s 0c | 2026-12-09 09:37 UTC | 68s 0c | 67s 98c | steady | 13 of 13 | 7 | +4% |
@@ -2730,6 +2741,7 @@
 | Trickster's Protector of the Tiger | 15367 | 67s 98c | 2026-12-08 13:05 UTC | 68s 98c |  | too new | 2 of 13 | 1 |  |
 | Trickster's Protector of the Whale | 15367 | 63s 0c | 2026-11-30 | 63s 0c |  | too new | 1 of 13 | 2 |  |
 | Trickster's Protector of the Wolf | 15367 | 84s 89c | 2026-12-08 13:05 UTC | 97s 0c | 92s 94c | moving | 6 of 13 | 1 |  |
+| Troll Protector | 2040 | 65g 86s 86c | 2026-12-09 09:37 UTC | 61g 36s 86c | 61g 36s 86c | steady | 4 of 13 | 2 |  |
 | Tyrant's Shield | 14842 | 1g 34s 94c | 2026-12-09 09:37 UTC | 1g 34s 95c | 1g 34s 94c | steady | 12 of 13 | 8 | +1% |
 | Unearthed Barrier | 286982 | 58g 0s 0c | 2026-12-09 09:37 UTC | 58g 0s 0c | 55g 0s 0c | moving | 13 of 13 | 5 | +26% |
 | Valorous Shield | 8282 | 1g 65s 49c | 2026-12-09 09:37 UTC | 1g 66s 67c | 1g 67s 69c | steady | 13 of 13 | 9 | -6% |
@@ -2848,6 +2860,7 @@
 | Warmonger's Buckler of the Whale | 9958 | 1g 48s 0c | 2026-12-09 09:37 UTC | 1g 56s 0c | 1g 58s 0c | volatile | 8 of 13 | 1 | -89% |
 | Warmonger's Buckler of the Wolf | 9958 | 1g 52s 0c | 2026-12-07 13:15 UTC | 1g 58s 0c | 1g 58s 0c | steady | 6 of 13 | 1 | -3% |
 | Warrior's Shield | 1438 | 30s 0c | 2026-12-08 13:05 UTC | 20s 99c | 32s 49c | volatile | 12 of 13 | 3 | -65% |
+| Warstrike Buckler | 14812 | 4g 81s 0c | 2026-12-06 12:49 UTC | 4g 81s 0c |  | too new | 1 of 13 | 1 |  |
 | Wicked Chain Shield | 15543 | 85s 89c | 2026-12-09 09:37 UTC | 44s 80c | 42s 0c | steady | 13 of 13 | 9 | +7% |
 | Wicked Chain Shield of Agility | 15543 | 44s 80c | 2026-12-07 13:15 UTC | 46s 27c | 43s 40c | moving | 6 of 13 | 1 | +10% |
 | Wicked Chain Shield of Arcane Protection | 15543 | 50s 0c | 2026-12-05 17:01 UTC | 50s 0c |  | steady | 2 of 13 | 1 |  |

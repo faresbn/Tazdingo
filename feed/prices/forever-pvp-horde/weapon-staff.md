@@ -52,7 +52,9 @@
 | Cedar Walking Stick | 1822 | 10s 89c | 2026-12-08 13:05 UTC | 10s 96c | 10s 97c | steady | 12 of 13 | 12 | +0% |
 | Channeler's Staff | 4437 | 1g 0s 96c | 2026-12-09 09:37 UTC | 1g 15s 82c | 80s 0c | moving | 12 of 13 | 3 | +75% |
 | Chipped Quarterstaff | 1813 | 5s 20c | 2026-12-09 09:37 UTC | 5s 20c | 5s 20c | steady | 13 of 13 | 16 | +0% |
+| Crooked Staff | 1388 | 1g 97s 0c | 2026-12-09 09:37 UTC | 5g 99s 99c | 5g 99s 99c | volatile | 5 of 13 | 3 |  |
 | Cryptbone Staff | 2013 | 78s 0c | 2026-11-27 | 66s 50c |  | moving | 1 of 13 | 1 |  |
+| Defias Mage Staff | 1928 | 20g 16s 0c | 2026-12-01 | 20g 16s 0c |  | too new | 1 of 13 | 1 |  |
 | Diviner Long Staff | 15274 | 3g 17s 0c | 2026-12-09 09:37 UTC | 3g 18s 0c | 3g 18s 0c | steady | 13 of 13 | 50 | +0% |
 | Diviner Long Staff of Agility | 15274 | 3g 17s 0c | 2026-12-09 09:37 UTC | 4g 99s 98c | 5g 32s 65c | moving | 10 of 13 | 4 | -38% |
 | Diviner Long Staff of Arcane Protection | 15274 | 5g 50s 87c | 2026-12-08 13:05 UTC | 5g 17s 88c | 4g 20s 97c | moving | 11 of 13 | 1 | +39% |
@@ -376,6 +378,7 @@
 | Spiritchaser Staff of the Wolf | 1613 | 2g 91s 28c | 2026-12-09 09:37 UTC | 1g 92s 0c | 1g 91s 77c | moving | 10 of 13 | 2 | +0% |
 | Staff of Conjuring | 1933 | 6g 50s 0c | 2026-12-07 13:15 UTC | 5g 51s 97c | 6g 0s 98c | moving | 10 of 13 | 2 | -26% |
 | Staff of Hale Magefire | 13000 | 9g 20s 94c | 2026-12-09 09:37 UTC | 10g 99s 97c | 12g 95s 98c | moving | 13 of 13 | 8 | -21% |
+| Staff of Horrors | 880 | 9g 41s 0c | 2026-12-09 09:37 UTC | 9g 41s 0c | 9g 41s 0c | steady | 3 of 13 | 1 |  |
 | Staff of Jordan | 873 | 128g 0s 0c | 2026-12-09 09:37 UTC | 124g 90s 90c | 112g 90s 0c | moving | 13 of 13 | 21 | +20% |
 | Staff of Nobles | 3902 | 3g 20s 0c | 2026-12-08 13:05 UTC | 2g 74s 41c | 2g 97s 20c | volatile | 12 of 13 | 2 | -36% |
 | Staff of Protection | 12252 | 17g 4s 1c | 2026-12-09 09:37 UTC | 9g 50s 0c | 10g 89s 28c | moving | 10 of 13 | 1 | -13% |
