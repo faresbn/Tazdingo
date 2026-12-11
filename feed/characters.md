@@ -4,9 +4,9 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 49 | 44.9 | Affliction 32, Demonology 11, Destruction 2 | Enchanting 251/300, Tailoring 230/300, Cooking 279/300, First Aid 282/300, Fishing 1/75, Riding 75/75 | 2026-12-11 10:18:54 UTC |
+| Orc Warlock | 49 | 44.9 | Affliction 33, Demonology 11, Destruction 2 | Enchanting 251/300, Tailoring 230/300, Cooking 279/300, First Aid 282/300, Fishing 1/75, Riding 75/75 | 2026-12-11 12:26:02 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-11 07:43:19 UTC |
-| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-11 10:50:05 UTC |
+| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-11 15:29:09 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -17,15 +17,15 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 561 | 23 | 35 | 30 | 245 | 2026-12-11 10:06:09 UTC |
+| Orc Warlock | 570 | 25 | 43 | 31 | 245 | 2026-12-11 12:03:35 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 67 | 2026-12-11 07:41:28 UTC |
-| Troll Rogue | 96 | 0 | 0 | 7 | 61 | 2026-12-11 10:49:52 UTC |
+| Troll Rogue | 96 | 0 | 0 | 7 | 61 | 2026-12-11 15:27:15 UTC |
 
-Account-wide collections: 3 mounts, 4 pets, 1 toys, 0 titles, 989 appearances.
+Account-wide collections: 3 mounts, 4 pets, 1 toys, 0 titles, 992 appearances.
 
 ## Orc Warlock
 
-Horde, level 49, item level 44.9; recorded 2026-12-11 10:18:54 UTC on logout, build 71346.
+Horde, level 49, item level 44.9; recorded 2026-12-11 12:26:02 UTC on logout, build 71346.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Horde, level 49, item level 44.9; recorded 2026-12-11 10:18:54 UTC on logout, bu
 | Off hand | Shadow-Seer Orb | 287016 | 45 |
 | Ranged | Noxious Shooter | 17745 | 51 |
 
-Talents: Affliction 32, Demonology 11, Destruction 2. Loadout code: `CIdBa0K/6fjlwoPQnhZ43PxtUAAgLAAGzgxMzYMmBzHcC`.
+Talents: Affliction 33, Demonology 11, Destruction 2. Loadout code: `CIdBa0K/6fjlwoPQnhZ43PxtUAAgLAAGzgxMzYMmhHY+gTA`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
@@ -58,21 +58,21 @@ Talents: Affliction 32, Demonology 11, Destruction 2. Loadout code: `CIdBa0K/6fj
 | First Aid | Profession | 282 | 300 |
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
-| Daggers | Weapon Skills | 23 | 245 |
-| Defense | Weapon Skills | 237 | 245 |
-| Staves | Weapon Skills | 4 | 245 |
-| Swords | Weapon Skills | 1 | 245 |
-| Unarmed | Weapon Skills | 13 | 245 |
-| Wands | Weapon Skills | 220 | 245 |
+| Daggers | Weapon Skills | 23 | 250 |
+| Defense | Weapon Skills | 239 | 250 |
+| Staves | Weapon Skills | 4 | 250 |
+| Swords | Weapon Skills | 1 | 250 |
+| Unarmed | Weapon Skills | 13 | 250 |
+| Wands | Weapon Skills | 221 | 250 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Language: Orcish | Languages | 300 | 300 |
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 2756/12000 |
-| Orgrimmar | Honored | 4946/12000 |
-| Thunder Bluff | Honored | 737/12000 |
-| Undercity | Honored | 1391/12000 |
+| Darkspear Trolls | Honored | 2758/12000 |
+| Orgrimmar | Honored | 4956/12000 |
+| Thunder Bluff | Honored | 740/12000 |
+| Undercity | Honored | 1393/12000 |
 | Booty Bay | Friendly | 1446/6000 |
 | Everlook | Friendly | 986/6000 |
 | Gadgetzan | Friendly | 2134/6000 |
@@ -81,14 +81,14 @@ Talents: Affliction 32, Demonology 11, Destruction 2. Loadout code: `CIdBa0K/6fj
 | Argent Dawn | Neutral | 1250/3000 |
 | Bloodsail Buccaneers | Hated | 31875/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
-| Cenarion Circle | Neutral | 150/3000 |
+| Cenarion Circle | Neutral | 300/3000 |
 | Durotar Supply and Logistics | Neutral | 2325/3000 |
 | Earthen Ring | Neutral | 2100/3000 |
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
-| Timbermaw Hold | Hostile | 2600/3000 |
+| Timbermaw Hold | Unfriendly | 110/3000 |
 
-Stats: Health 3106, Mana or energy 4407, Strength 42, Agility 40, Stamina 143, Intellect 198, Spirit 121, Armour 595. PvP: Honourable kills 0, Dishonourable kills -14, Honour points 124, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 3879, Mana or energy 4707, Strength 56, Agility 54, Stamina 212, Intellect 214, Spirit 137, Armour 1453. PvP: Honourable kills 0, Dishonourable kills -95, Honour points 124, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 
@@ -157,7 +157,7 @@ Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 114, Stamina 91, I
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-11 10:50:05 UTC on logout, build 71346.
+Horde, level 12, item level 9; recorded 2026-12-11 15:29:09 UTC on logout, build 71346.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -203,7 +203,7 @@ Talents: Assassination 0, Combat 6, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -66, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 92, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
