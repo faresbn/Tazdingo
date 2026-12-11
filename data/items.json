@@ -2,10 +2,10 @@
  "source": {
   "credit": "Data from ForeverDB.net (https://foreverdb.net)",
   "file": "Data/SearchNames.lua",
-  "data_version": "2026-12-10.a22c6b22",
+  "data_version": "2026-12-11.29556d8d",
   "client_build": "1.60.1.71346",
-  "sha256": "9f0785b6cc942e3d50da23d174758844fd9983b222b83f0b6f502327f5ea1638",
-  "fetched_on": "2026-12-10"
+  "sha256": "f26040544bdc06f38d1cd791dc09491d0468a7943993c17984664a129930e174",
+  "fetched_on": "2026-12-11"
  },
  "names": {
   "25": "Worn Shortsword",
@@ -315,6 +315,7 @@
   "1510": "Heavy Hammer",
   "1511": "Commoner's Sword",
   "1512": "Crude Battle Axe",
+  "1513": "Old Greatsword",
   "1514": "Rusty Warhammer",
   "1515": "Rough Wooden Staff",
   "1516": "Worn Hatchet",
@@ -764,6 +765,7 @@
   "2505": "Polished Shortbow",
   "2506": "Hornwood Recurve Bow",
   "2507": "Laminated Recurve Bow",
+  "2508": "Old Blunderbuss",
   "2509": "Ornate Blunderbuss",
   "2510": "Solid Blunderbuss",
   "2511": "Hunter's Boomstick",
@@ -2248,9 +2250,11 @@
   "6294": "12 Pound Mud Snapper",
   "6295": "15 Pound Mud Snapper",
   "6296": "Patch of Bat Hair",
+  "6297": "Old Skull",
   "6298": "Bloody Bat Fang",
   "6299": "Sickly Looking Fish",
   "6300": "Husk Fragment",
+  "6301": "Old Teamster's Skull",
   "6302": "Delicate Insect Wing",
   "6303": "Raw Slitherskin Mackerel",
   "6304": "Damp Diary Page (Day 4)",
@@ -8474,11 +8478,7 @@
  },
  "missing": [
   0,
-  1513,
   2460,
-  2508,
-  6297,
-  6301,
   10580,
   10585,
   10723,

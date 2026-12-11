@@ -243,6 +243,7 @@
 | Corpse Harvester of the Tiger | 15237 | 3g 13s 0c | 2026-12-07 13:15 UTC | 5g 7s 99c | 5g 87s 32c | moving | 10 of 13 | 2 | -39% |
 | Corpse Harvester of the Whale | 15237 | 3g 8s 90c | 2026-12-08 13:05 UTC | 3g 8s 90c | 3g 10s 95c | moving | 7 of 13 | 2 | -12% |
 | Corpse Harvester of the Wolf | 15237 | 4g 5s 60c | 2026-12-09 09:37 UTC | 3g 8s 50c | 3g 11s 0c | steady | 7 of 13 | 2 |  |
+| Crescent Axe | 2522 | 2g 99s 99c | 2026-12-06 12:49 UTC | 2g 99s 99c |  | too new | 1 of 13 | 1 |  |
 | Crescent Edge | 15235 | 3g 10s 0c | 2026-12-09 09:37 UTC | 2g 66s 0c | 2g 39s 99c | moving | 13 of 13 | 49 | +18% |
 | Crescent Edge of Agility | 15235 | 7g 0s 0c | 2026-12-09 09:37 UTC | 2g 79s 72c | 5g 4s 15c | volatile | 10 of 13 | 3 | -46% |
 | Crescent Edge of Arcane Protection | 15235 | 2g 30s 0c | 2026-11-28 12:53 UTC | 2g 28s 50c | 2g 28s 50c | steady | 6 of 13 | 1 |  |
@@ -498,6 +499,7 @@
 | Forester's Axe of the Tiger | 790 | 45s 14c | 2026-12-09 09:37 UTC | 49s 17c | 45s 14c | volatile | 13 of 13 | 8 | +23% |
 | Forester's Axe of the Whale | 790 | 20s 9c | 2026-12-08 13:05 UTC | 20s 18c | 25s 23c | moving | 12 of 13 | 3 | -45% |
 | Forester's Axe of the Wolf | 790 | 20s 11c | 2026-12-08 13:05 UTC | 20s 18c | 24s 59c | moving | 10 of 13 | 2 | -41% |
+| Francisca | 2530 | 3g 57s 0c | 2026-12-09 09:37 UTC | 5g 74s 75c | 5g 74s 75c | volatile | 5 of 13 | 1 |  |
 | Frostmane Hand Axe | 2260 | 1g 2s 0c | 2026-12-04 | 5g 50s 99c | 9g 99s 99c | volatile | 3 of 13 | 2 |  |
 | Gigantic War Axe | 15270 | 3g 40s 99c | 2026-12-09 09:37 UTC | 2g 59s 0c | 2g 47s 94c | steady | 13 of 13 | 50 | +14% |
 | Gigantic War Axe of Agility | 15270 | 3g 41s 40c | 2026-12-09 09:37 UTC | 2g 76s 99c | 2g 99s 99c | volatile | 9 of 13 | 3 | -31% |
@@ -1047,6 +1049,7 @@
 | Scalping Tomahawk of the Tiger | 4561 | 2g 4s 0c | 2026-12-09 09:37 UTC | 99s 0c | 99s 50c | volatile | 12 of 13 | 8 | -3% |
 | Scalping Tomahawk of the Whale | 4561 | 20s 0c | 2026-12-08 13:05 UTC | 24s 99c | 41s 51c | volatile | 12 of 13 | 3 | -44% |
 | Scalping Tomahawk of the Wolf | 4561 | 12s 0c | 2026-12-09 09:37 UTC | 33s 0c | 42s 99c | volatile | 12 of 13 | 2 | -63% |
+| Scythe Axe | 5749 | 5g 19s 84c | 2026-12-09 09:37 UTC | 5g 19s 84c | 5g 19s 84c | moving | 4 of 13 | 1 |  |
 | Serathil | 13015 | 9g 30s 99c | 2026-12-09 09:37 UTC | 9g 88s 99c | 9g 88s 99c | moving | 13 of 13 | 12 | +0% |
 | Severing Axe | 4562 | 3s 99c | 2026-12-09 09:37 UTC | 3s 99c | 3s 96c | moving | 13 of 13 | 125 | +8% |
 | Severing Axe of Agility | 4562 | 22s 76c | 2026-12-09 09:37 UTC | 14s 99c | 22s 90c | volatile | 13 of 13 | 7 | -44% |
@@ -1077,6 +1080,7 @@
 | Severing Axe of the Whale | 4562 | 13s 70c | 2026-12-09 09:37 UTC | 8s 0c | 5s 45c | volatile | 13 of 13 | 5 | +55% |
 | Severing Axe of the Wolf | 4562 | 29s 99c | 2026-12-09 09:37 UTC | 25s 0c | 16s 78c | volatile | 13 of 13 | 4 | +94% |
 | Shadow Crescent Axe | 3856 | 1g 29s 45c | 2026-12-09 09:37 UTC | 1g 39s 51c | 1g 78s 0c | moving | 13 of 13 | 16 | -29% |
+| Shadowhide Battle Axe | 2175 | 1g 41s 0c | 2026-12-09 09:37 UTC | 2g 41s 83c | 1g 98s 44c | volatile | 9 of 13 | 1 | +79% |
 | Shiny War Axe | 1824 | 15s 99c | 2026-12-09 09:37 UTC | 11s 84c | 12s 0c | moving | 11 of 13 | 11 | -1% |
 | Short-handled Battle Axe | 1812 | 4s 49c | 2026-12-09 09:37 UTC | 4s 52c | 4s 52c | steady | 13 of 13 | 16 | +0% |
 | Shovelphlange's Mining Axe | 9378 | 35g 71s 65c | 2026-12-09 09:37 UTC | 35g 71s 65c |  | too new | 2 of 13 | 2 |  |
@@ -1129,6 +1133,7 @@
 | The Minotaur | 9481 | 23g 22s 98c | 2026-12-09 09:37 UTC | 24g 99s 99c | 26g 99s 99c | volatile | 12 of 13 | 4 | -36% |
 | Thick War Axe | 3489 | 50s 58c | 2026-12-09 09:37 UTC | 50s 58c | 48s 79c | moving | 12 of 13 | 40 | +8% |
 | Tomahawk | 2490 | 15s 96c | 2026-12-09 09:37 UTC | 34s 96c | 34s 96c | volatile | 13 of 13 | 17 | -11% |
+| Trogg Hand Axe | 2054 | 5g 0s 0c | 2026-12-07 13:15 UTC | 7g 50s 0c |  | too new | 2 of 13 | 1 |  |
 | Twin-bladed Axe | 15268 | 10s 73c | 2026-12-09 09:37 UTC | 10s 20c | 10s 20c | steady | 13 of 13 | 96 | +0% |
 | Twin-bladed Axe of Agility | 15268 | 98s 0c | 2026-12-09 09:37 UTC | 40s 0c | 64s 0c | volatile | 13 of 13 | 3 | -53% |
 | Twin-bladed Axe of Arcane Protection | 15268 | 10s 99c | 2026-12-08 13:05 UTC | 18s 87c | 17s 64c | volatile | 11 of 13 | 5 | +35% |

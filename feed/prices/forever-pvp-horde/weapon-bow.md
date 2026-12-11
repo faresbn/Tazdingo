@@ -162,6 +162,7 @@
 | Mishandled Recurve Bow | 2782 | 9s 0c | 2026-12-09 09:37 UTC | 7s 50c | 7s 60c | steady | 13 of 13 | 12 | -2% |
 | Monolithic Bow | 9426 | 49g 50s 0c | 2026-12-09 09:37 UTC | 11g 91s 0c | 11g 89s 97c | moving | 13 of 13 | 6 | +12% |
 | Needle Threader | 13021 | 2g 0s 90c | 2026-12-09 09:37 UTC | 2g 30s 0c | 2g 37s 99c | moving | 13 of 13 | 17 | -5% |
+| Polished Shortbow | 2505 | 2g 0s 0c | 2026-12-06 12:49 UTC | 2g 0s 0c | 2g 0s 0c | moving | 3 of 13 | 1 |  |
 | Precision Bow | 8183 | 99s 99c | 2026-12-09 09:37 UTC | 30s 29c | 30s 0c | volatile | 13 of 13 | 24 | +3% |
 | Quillfire Bow | 15295 | 2g 66s 0c | 2026-12-09 09:37 UTC | 2g 40s 28c | 2g 34s 0c | steady | 13 of 13 | 40 | +4% |
 | Quillfire Bow of Agility | 15295 | 4g 39s 8c | 2026-12-09 09:37 UTC | 3g 69s 65c | 3g 48s 0c | volatile | 11 of 13 | 2 | +6% |
@@ -231,6 +232,7 @@
 | Stiff Recurve Bow | 2785 | 10s 60c | 2026-12-09 09:37 UTC | 10s 68c | 10s 69c | steady | 13 of 13 | 12 | -1% |
 | Stinging Bow | 10624 | 12g 75s 15c | 2026-12-09 09:37 UTC | 5g 60s 98c | 5g 50s 50c | moving | 13 of 13 | 11 | +6% |
 | Sturdy Recurve | 11306 | 74s 91c | 2026-12-09 09:37 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 13 of 13 | 7 | -9% |
+| Sylvan Shortbow | 11308 | 4g 55s 0c | 2026-12-09 09:37 UTC | 6g 12s 49c | 7g 0s 0c | moving | 9 of 13 | 2 | -27% |
 | Taut Compound Bow | 3778 | 15s 33c | 2026-12-09 09:37 UTC | 15s 45c | 15s 49c | steady | 13 of 13 | 19 | +0% |
 | Trueshot Bow | 4087 | 95s 0c | 2026-12-09 09:37 UTC | 93s 23c | 89s 9c | steady | 13 of 13 | 66 | +6% |
 | Trueshot Bow of Agility | 4087 | 1g 60s 99c | 2026-12-09 09:37 UTC | 2g 66s 66c | 2g 18s 99c | volatile | 13 of 13 | 4 | +101% |

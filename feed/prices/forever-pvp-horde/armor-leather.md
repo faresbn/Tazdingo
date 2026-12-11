@@ -298,9 +298,15 @@
 | Adventurer's Tunic of the Whale | 10264 | 4g 10s 0c | 2026-12-09 09:37 UTC | 4g 50s 0c | 4g 50s 0c | steady | 4 of 13 | 1 |  |
 | Adventurer's Tunic of the Wolf | 10264 | 4g 99s 99c | 2026-12-09 09:37 UTC | 4g 99s 49c | 4g 99s 0c | steady | 6 of 13 | 1 | +0% |
 | Agile Boots | 4788 | 32s 11c | 2026-12-09 09:37 UTC | 32s 11c | 28s 0c | volatile | 13 of 13 | 16 | +17% |
+| Al'Aketh Armguards | 277069 | 8g 0s 0c | 2026-12-09 09:37 UTC | 8g 0s 0c | 8g 0s 0c | steady | 4 of 13 | 1 |  |
+| Al'Aketh Belt | 277065 | 19g 0s 0c | 2026-12-09 09:37 UTC | 10g 0s 0c | 10g 0s 0c | volatile | 7 of 13 | 2 | +43% |
+| Al'Aketh Bracers | 277063 | 6g 0s 0c | 2026-12-08 13:05 UTC | 8g 0s 0c | 8g 0s 0c | moving | 9 of 13 | 2 | +0% |
 | Al'Aketh Footwraps | 277073 | 7s 0c | 2026-11-07 | 7s 0c |  | too new | 0 of 13 |  |  |
+| Al'Aketh Gloves | 277064 | 8g 0s 0c | 2026-12-05 17:01 UTC | 8g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Al'Aketh Harness | 277062 | 20g 0s 0c | 2026-12-09 09:37 UTC | 18g 0s 0c | 19g 0s 0c | steady | 10 of 13 | 3 | -10% |
 | Al'Aketh Jerkin | 277068 | 20g 0s 0c | 2026-12-09 09:37 UTC | 20g 0s 0c | 20g 0s 0c | moving | 6 of 13 | 2 |  |
 | Al'Aketh Mitts | 277070 | 10g 0s 0c | 2026-11-30 | 10g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Al'Aketh Pants | 277072 | 20g 0s 0c | 2026-12-06 12:49 UTC | 20g 0s 0c |  | too new | 2 of 13 | 1 |  |
 | Al'Aketh Strap | 277071 | 31g 1s 0c | 2026-12-09 09:37 UTC | 19g 50s 50c | 19g 50s 50c | volatile | 4 of 13 | 1 |  |
 | Al'Aketh Trousers | 277066 | 20g 0s 0c | 2026-12-06 12:49 UTC | 20g 0s 0c | 20g 0s 0c | volatile | 3 of 13 | 1 |  |
 | Arcane Remnant Leggings | 286990 | 3g 0s 0c | 2026-12-09 09:37 UTC | 1g 12s 0c | 1g 12s 0c | volatile | 13 of 13 | 8 | -8% |
@@ -2345,6 +2351,7 @@
 | Dokebi Mantle | 14587 | 30s 0c | 2026-12-09 09:37 UTC | 28s 0c | 23s 99c | moving | 13 of 13 | 8 | +26% |
 | Drakewing Bands | 12999 | 35s 98c | 2026-12-09 09:37 UTC | 48s 99c | 48s 99c | volatile | 13 of 13 | 25 | +8% |
 | Durable Bearhide Pauldrons | 282717 | 34s 49c | 2026-12-09 09:37 UTC | 34s 49c | 28s 49c | volatile | 13 of 13 | 11 | +27% |
+| Duskstalker's Hide | 284165 | 25g 0s 0c | 2026-12-09 09:37 UTC | 25g 0s 0c |  | too new | 2 of 13 | 1 |  |
 | Dusky Belt | 7387 | 70s 0c | 2026-12-09 09:37 UTC | 49s 0c | 35s 99c | volatile | 13 of 13 | 56 | +58% |
 | Dusky Boots | 7390 | 1g 49s 98c | 2026-12-09 09:37 UTC | 1g 9s 0c | 94s 45c | volatile | 13 of 13 | 40 | +18% |
 | Dusky Bracers | 7378 | 1g 72s 49c | 2026-12-09 09:37 UTC | 40s 89c | 40s 89c | moving | 13 of 13 | 127 | +4% |
@@ -2898,6 +2905,7 @@
 | Glyphed Helm | 6422 | 37s 50c | 2026-12-09 09:37 UTC | 37s 79c | 37s 79c | steady | 13 of 13 | 16 | +0% |
 | Glyphed Leggings | 4060 | 56s 47c | 2026-12-09 09:37 UTC | 56s 75c | 56s 75c | steady | 13 of 13 | 31 | +0% |
 | Glyphed Mitts | 6419 | 25s 0c | 2026-12-09 09:37 UTC | 24s 0c | 24s 24c | steady | 13 of 13 | 27 | -2% |
+| Gnoll Kindred Bracers | 1213 | 49s 0c | 2026-12-07 13:15 UTC | 99s 0c | 99s 0c | volatile | 8 of 13 | 1 |  |
 | Gnoll War Harness | 1211 | 1g 0s 0c | 2026-12-08 13:05 UTC | 1g 50s 0c | 1g 50s 0c | moving | 3 of 13 | 1 |  |
 | Gnomish Harm Prevention Belt | 10721 | 2g 80s 98c | 2026-12-09 09:37 UTC | 2g 80s 0c | 1g 88s 98c | volatile | 13 of 13 | 14 | +108% |
 | Golden Mantle of the Dawn | 19058 | 185g 28s 0c | 2026-12-09 09:37 UTC | 109g 0s 96c | 105g 28s 0c | moving | 13 of 13 | 7 | +9% |
@@ -4244,6 +4252,7 @@
 | Indomitable Gauntlets | 14685 | 3g 0s 0c | 2026-12-09 09:37 UTC | 2g 99s 0c | 2g 99s 50c | moving | 12 of 13 | 4 | -20% |
 | Indomitable Headdress | 14686 | 18g 0s 0c | 2026-12-09 09:37 UTC | 4g 75s 0c | 3g 99s 98c | moving | 10 of 13 | 2 | +19% |
 | Indomitable Leggings | 14687 | 3g 51s 0c | 2026-12-09 09:37 UTC | 3g 0s 15c | 3g 44s 0c | moving | 13 of 13 | 5 | -20% |
+| Indomitable Vest | 14680 | 3g 0s 0c | 2026-12-05 17:01 UTC | 3g 38s 50c |  | too new | 2 of 13 | 1 |  |
 | Infiltrator Armor | 7407 | 55s 99c | 2026-12-09 09:37 UTC | 37s 0c | 37s 0c | steady | 13 of 13 | 47 | +0% |
 | Infiltrator Armor of Agility | 7407 | 2g 54s 35c | 2026-12-08 13:05 UTC | 2g 20s 0c | 2g 19s 99c | moving | 12 of 13 | 4 | +0% |
 | Infiltrator Armor of Arcane Protection | 7407 | 60s 66c | 2026-12-08 13:05 UTC | 38s 33c | 37s 0c | moving | 9 of 13 | 1 | +4% |
@@ -8022,6 +8031,7 @@
 | Rawhide Shoulderpads | 1801 | 4s 99c | 2026-12-09 09:37 UTC | 6s 0c | 5s 55c | volatile | 13 of 13 | 7 | +14% |
 | Rawhide Tunic | 1802 | 3s 47c | 2026-12-09 09:37 UTC | 3s 47c | 3s 49c | steady | 13 of 13 | 7 | -7% |
 | Red Whelp Gloves | 7284 | 1g 60s 99c | 2026-12-09 09:37 UTC | 78s 87c | 79s 41c | moving | 13 of 13 | 52 | -10% |
+| Reinforced Leather Vest | 2470 | 5g 0s 0c | 2026-11-30 | 5g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Righteous Armor | 10070 | 1g 54s 98c | 2026-12-09 09:37 UTC | 1g 54s 98c | 1g 59s 94c | steady | 13 of 13 | 38 | -3% |
 | Righteous Armor of Agility | 10070 | 1g 54s 98c | 2026-12-09 09:37 UTC | 3g 50s 99c | 4g 8s 99c | moving | 10 of 13 | 4 | -22% |
 | Righteous Armor of Arcane Protection | 10070 | 2g 33s 0c | 2026-12-05 17:01 UTC | 1g 96s 50c | 1g 77s 99c | steady | 4 of 13 | 1 | +10% |
@@ -8842,6 +8852,7 @@
 | Robust Tunic of the Tiger | 15128 | 1g 89s 0c | 2026-12-09 09:37 UTC | 2g 0s 0c | 2g 0s 0c | volatile | 3 of 13 | 1 |  |
 | Robust Tunic of the Whale | 15128 | 38s 0c | 2026-12-09 09:37 UTC | 38s 0c | 38s 0c | moving | 7 of 13 | 1 | +6% |
 | Robust Tunic of the Wolf | 15128 | 1g 1s 0c | 2026-12-02 | 1g 1s 0c |  | too new | 1 of 13 | 1 |  |
+| Rog'mar Trainee Shoulderpads | 281676 | 4g 99s 99c | 2026-12-09 09:37 UTC | 6g 24s 99c | 6g 24s 99c | moving | 4 of 13 | 1 |  |
 | Rough Leather Belt | 1839 | 1s 0c | 2026-12-09 09:37 UTC | 19s 50c | 39s 0c | volatile | 10 of 13 | 2 | -74% |
 | Rough Leather Boots | 796 | 3g 1s 0c | 2026-12-08 13:05 UTC | 1g 51s 30c | 98s 99c | volatile | 9 of 13 | 2 | +53% |
 | Rough Leather Bracers | 1840 | 1g 66s 50c | 2026-12-07 13:15 UTC | 1g 21s 75c | 88s 0c | volatile | 10 of 13 | 2 | +38% |
@@ -9728,7 +9739,9 @@
 | Stormshroud Gloves | 21278 | 122g 31s 80c | 2026-12-09 09:37 UTC | 122g 31s 80c | 122g 31s 80c | moving | 13 of 13 | 9 | -2% |
 | Stormshroud Pants | 15057 | 29g 0s 0c | 2026-12-09 09:37 UTC | 29g 0s 0c |  | too new | 1 of 13 | 24 |  |
 | Stormshroud Shoulders | 15058 | 44g 98s 94c | 2026-12-09 09:37 UTC | 37g 0s 0c | 37g 40s 80c | moving | 13 of 13 | 11 | -1% |
+| Studded Belt | 2464 | 97s 0c | 2026-12-09 09:37 UTC | 97s 0c | 97s 0c | volatile | 5 of 13 | 1 |  |
 | Studded Boots | 2467 | 1g 99s 99c | 2026-12-04 | 1g 14s 49c | 1g 99s 99c | volatile | 3 of 13 | 1 | -43% |
+| Studded Bracers | 2468 | 97s 0c | 2026-12-09 09:37 UTC | 97s 0c | 97s 0c | volatile | 5 of 13 | 1 |  |
 | Studded Doublet | 2463 | 42s 0c | 2026-12-09 09:37 UTC | 42s 0c | 42s 0c | steady | 4 of 13 | 1 |  |
 | Studded Gloves | 2469 | 97s 0c | 2026-12-09 09:37 UTC | 97s 0c | 97s 0c | volatile | 8 of 13 | 2 | -15% |
 | Studded Hat | 3890 | 1g 20s 99c | 2026-12-09 09:37 UTC | 1g 18s 49c | 1g 18s 49c | volatile | 6 of 13 | 2 | +7% |
@@ -11492,6 +11505,7 @@
 | Watchman Pauldrons | 7727 | 3g 90s 0c | 2026-12-09 09:37 UTC | 3g 90s 0c | 2g 59s 0c | volatile | 12 of 13 | 13 | +95% |
 | Waterlogged Shoulderpads | 287001 | 6g 25s 0c | 2026-12-09 09:37 UTC | 3g 99s 99c | 3g 98s 0c | volatile | 13 of 13 | 7 | +4% |
 | White Leather Jerkin | 2311 | 1g 0s 98c | 2026-12-09 09:37 UTC | 22s 98c | 18s 73c | volatile | 13 of 13 | 46 | +88% |
+| White Wolf Gloves | 1965 | 1g 50s 0c | 2026-12-05 17:01 UTC | 1g 74s 99c |  | too new | 2 of 13 | 2 |  |
 | Wicked Leather Armor | 15085 | 30g 99s 96c | 2026-12-09 09:37 UTC | 30g 49s 98c | 51g 99s 99c | volatile | 12 of 13 | 6 | -54% |
 | Wicked Leather Belt | 15088 | 1g 94s 0c | 2026-12-09 09:37 UTC | 1g 89s 18c | 1g 85s 45c | steady | 13 of 13 | 163 | +6% |
 | Wicked Leather Boots | 252479 | 1g 97s 0c | 2026-12-09 09:37 UTC | 1g 80s 95c | 1g 80s 95c | steady | 13 of 13 | 170 | +0% |

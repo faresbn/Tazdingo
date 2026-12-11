@@ -76,6 +76,7 @@
 | Aboriginal Rod of the Tiger | 15971 | 67s 21c | 2026-12-09 09:37 UTC | 67s 21c | 33s 69c | volatile | 12 of 13 | 2 | +460% |
 | Aboriginal Rod of the Whale | 15971 | 90s 0c | 2026-12-07 13:15 UTC | 12s 95c | 46s 47c | volatile | 8 of 13 | 1 | -84% |
 | Aboriginal Rod of the Wolf | 15971 | 11s 16c | 2026-12-09 09:37 UTC | 11s 40c | 11s 70c | steady | 8 of 13 | 2 | -6% |
+| Acolyte's Shirt | 6097 | 8g 50s 0c | 2026-12-09 09:37 UTC | 6g 81s 62c | 6g 81s 62c | volatile | 4 of 13 | 1 |  |
 | Airy Windseeker's Shirt | 273815 | 14s 0c | 2026-12-09 09:37 UTC | 13s 98c | 10s 0c | volatile | 13 of 13 | 37 | +64% |
 | Amber Hoop | 11968 | 37s 0c | 2026-12-09 09:37 UTC | 37s 0c | 32s 90c | moving | 13 of 13 | 68 | +23% |
 | Amber Hoop of Agility | 11968 | 2g 20s 0c | 2026-12-09 09:37 UTC | 2g 9s 50c | 1g 99s 49c | moving | 10 of 13 | 2 | +27% |
@@ -1060,6 +1061,7 @@
 | Disciple's Stein of the Tiger | 15932 | 12s 0c | 2026-12-08 13:05 UTC | 13s 0c | 14s 0c | volatile | 10 of 13 | 1 | -81% |
 | Disciple's Stein of the Whale | 15932 | 1g 95s 95c | 2026-12-09 09:37 UTC | 1g 55s 80c | 1g 55s 80c | volatile | 9 of 13 | 1 | -24% |
 | Disciple's Stein of the Wolf | 15932 | 8s 45c | 2026-12-09 09:37 UTC | 39s 50c | 15s 0c | volatile | 7 of 13 | 2 | +163% |
+| Dissolved Locket | 282653 | 15g 0s 0c | 2026-12-05 17:01 UTC | 15g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Dragonscale Band | 12057 | 1g 94s 98c | 2026-12-09 09:37 UTC | 1g 93s 99c | 1g 90s 0c | steady | 13 of 13 | 31 | +5% |
 | Durable Rod | 15935 | 33s 29c | 2026-12-09 09:37 UTC | 33s 33c | 33s 33c | steady | 13 of 13 | 23 | -7% |
 | Durable Rod of Agility | 15935 | 33s 30c | 2026-12-08 13:05 UTC | 45s 20c | 45s 20c | volatile | 7 of 13 | 1 | +15% |
@@ -1299,6 +1301,7 @@
 | Fen Ring of the Wolf | 12010 | 1g 99s 80c | 2026-12-09 09:37 UTC | 98s 50c | 88s 0c | volatile | 12 of 13 | 2 | +32% |
 | Fireproof Orb | 4836 | 78s 0c | 2026-12-09 09:37 UTC | 31s 0c | 30s 75c | volatile | 13 of 13 | 4 | +2% |
 | Flame Seared Signet | 282080 | 17g 59s 92c | 2026-12-09 09:37 UTC | 2g 25s 88c | 2g 20s 0c | volatile | 13 of 13 | 9 | +3% |
+| Flawless Diamond Solitaire | 7340 | 44g 0s 0c | 2026-12-04 | 44g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Footpad's Shirt | 49 | 5g 0s 0c | 2026-12-09 09:37 UTC | 5g 0s 0c | 5g 0s 0c | volatile | 7 of 13 | 1 |  |
 | Forest Hoop | 12011 | 52s 60c | 2026-12-09 09:37 UTC | 49s 0c | 48s 99c | steady | 13 of 13 | 69 | +4% |
 | Forest Hoop of Agility | 12011 | 5g 0s 98c | 2026-12-08 13:05 UTC | 2g 44s 97c | 2g 43s 98c | volatile | 10 of 13 | 3 | +22% |
@@ -3098,6 +3101,7 @@
 | Red Linen Shirt | 2575 | 11s 74c | 2026-12-09 09:37 UTC | 2s 90c | 2s 0c | volatile | 13 of 13 | 43 | +69% |
 | Red Rose | 3419 | 1s 25c | 2026-12-09 09:37 UTC | 1s 25c | 1s 25c | steady | 13 of 13 | 43 | -4% |
 | Red Swashbuckler's Shirt | 6796 | 8s 80c | 2026-12-09 09:37 UTC | 8s 80c | 7s 80c | moving | 13 of 13 | 37 | +14% |
+| Red Traditional Hanbok | 13899 | 25g 53s 0c | 2026-12-04 | 25g 53s 0c | 25g 53s 0c | steady | 3 of 13 | 1 |  |
 | Regal Star | 7555 | 1g 7s 0c | 2026-12-09 09:37 UTC | 74s 50c | 74s 85c | steady | 13 of 13 | 22 | -4% |
 | Regal Star of Agility | 7555 | 74s 50c | 2026-12-06 | 82s 40c | 82s 40c | steady | 4 of 13 | 1 |  |
 | Regal Star of Arcane Protection | 7555 | 2g 74s 85c | 2026-12-08 13:05 UTC | 1g 78s 92c | 1g 58s 0c | volatile | 3 of 13 | 1 |  |
@@ -3166,6 +3170,7 @@
 | Ring of Saviors | 1447 | 12g 0s 0c | 2026-12-09 09:37 UTC | 14g 78s 0c | 14g 78s 0c | moving | 13 of 13 | 19 | -1% |
 | Ring of the Heavens | 12056 | 1g 95s 0c | 2026-12-09 09:37 UTC | 1g 83s 54c | 1g 80s 3c | steady | 13 of 13 | 43 | +2% |
 | Ring of the Moon | 12052 | 99s 0c | 2026-12-09 09:37 UTC | 90s 99c | 90s 0c | moving | 13 of 13 | 15 | +17% |
+| Ring of the Shadow | 1462 | 20s 0c | 2026-12-04 | 20s 0c | 20s 0c | steady | 3 of 13 | 1 |  |
 | Ring of the Underwood | 2951 | 7g 90s 0c | 2026-12-09 09:37 UTC | 6g 89s 0c | 6g 33s 99c | moving | 13 of 13 | 18 | +12% |
 | Ritual Stein | 15972 | 11s 79c | 2026-12-09 09:37 UTC | 11s 80c | 11s 89c | steady | 13 of 13 | 15 | -2% |
 | Ritual Stein of Agility | 15972 | 27s 0c | 2026-12-08 13:05 UTC | 66s 99c | 1g 0s 0c | volatile | 9 of 13 | 2 | -66% |
@@ -3197,6 +3202,7 @@
 | Ritual Stein of the Wolf | 15972 | 24s 99c | 2026-12-09 09:37 UTC | 12s 0c | 12s 0c | moving | 7 of 13 | 2 | -2% |
 | River Pride Choker | 13087 | 4g 0s 96c | 2026-12-09 09:37 UTC | 4g 69s 99c | 4g 59s 99c | moving | 13 of 13 | 19 | +8% |
 | Rod of Molten Fire | 2565 | 87s 48c | 2026-12-09 09:37 UTC | 49s 99c | 43s 99c | volatile | 13 of 13 | 19 | +21% |
+| Royal Dangui | 13898 | 35g 67s 0c | 2026-12-08 13:05 UTC | 33g 17s 0c | 33g 17s 0c | moving | 4 of 13 | 1 |  |
 | Royal Scepter | 9914 | 2g 45s 84c | 2026-12-09 09:37 UTC | 99s 0c | 95s 0c | steady | 13 of 13 | 15 | +10% |
 | Royal Scepter of Agility | 9914 | 1g 51s 14c | 2026-12-07 13:15 UTC | 1g 51s 14c | 1g 51s 14c | volatile | 7 of 13 | 1 | +11% |
 | Royal Scepter of Arcane Protection | 9914 | 99s 99c | 2026-11-29 | 93s 59c |  | too new | 2 of 13 | 1 |  |
@@ -3648,6 +3654,7 @@
 | Squire's Shirt | 45 | 3g 0s 0c | 2026-12-09 09:37 UTC | 5g 0s 0c | 5g 0s 0c | moving | 3 of 13 | 1 |  |
 | Squire's Shirt | 6117 | 97g 15s 0c | 2026-12-08 13:05 UTC | 97g 15s 0c |  | too new | 2 of 13 | 1 |  |
 | Stardust Band | 12055 | 1g 19s 98c | 2026-12-09 09:37 UTC | 99s 75c | 98s 92c | steady | 13 of 13 | 22 | +2% |
+| Still Water Band | 284699 | 4g 80s 0c | 2026-12-01 | 4g 80s 0c |  | too new | 1 of 13 | 1 |  |
 | Stonecloth Branch | 15963 | 60s 0c | 2026-12-09 09:37 UTC | 60s 0c | 59s 99c | steady | 12 of 13 | 6 | +20% |
 | Strength of Will | 4837 | 65s 0c | 2026-12-09 09:37 UTC | 31s 0c | 30s 90c | volatile | 13 of 13 | 2 | +19% |
 | Stylish Black Shirt | 3427 | 3g 46s 48c | 2026-12-09 09:37 UTC | 3g 99s 99c | 3g 99s 99c | moving | 13 of 13 | 19 | -10% |
@@ -3894,6 +3901,7 @@
 | The 1 Ring | 8350 | 9g 0s 0c | 2026-12-09 09:37 UTC | 7g 75s 0c | 7g 75s 0c | moving | 13 of 13 | 14 | +5% |
 | The Lion Horn of Stormwind | 14557 | 769g 99s 88c | 2026-12-09 09:37 UTC | 589g 50s 0c | 580g 0s 0c | moving | 11 of 13 | 3 | +4% |
 | The Queen's Jewel | 13094 | 7g 93s 80c | 2026-12-09 09:37 UTC | 1g 16s 54c | 1g 5s 50c | volatile | 13 of 13 | 17 | +11% |
+| The Rock | 7337 | 190g 0s 0c | 2026-12-03 | 190g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Thendal Apprentice's Shirt | 271655 | 6g 0s 0c | 2026-12-09 09:37 UTC | 6g 0s 0c | 6g 0s 0c | steady | 13 of 13 | 1 | +0% |
 | Thendal Novice's Shirt | 271663 | 69s 57c | 2026-12-08 13:05 UTC | 94s 0c | 94s 0c | volatile | 12 of 13 | 6 | +86% |
 | Thendal Survivalist's Shirt | 271668 | 42s 41c | 2026-12-09 09:37 UTC | 42s 41c | 20s 99c | volatile | 13 of 13 | 11 | +107% |

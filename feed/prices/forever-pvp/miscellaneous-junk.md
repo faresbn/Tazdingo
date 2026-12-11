@@ -224,6 +224,8 @@
 | Municipal Proclamation | 13363 | 21s 0c | 2026-11-18 13:03 UTC | 21s 0c |  | too new | 1 of 13 | 1 |  |
 | Mysterious Unhatched Egg | 11419 | 20s 1c | 2026-11-18 13:03 UTC | 24s 0c | 24s 0c | steady | 4 of 13 | 24 |  |
 | Ogre Tooth Cleaner | 271648 | 9s 0c | 2026-11-18 13:03 UTC | 13s 99c | 17s 99c | volatile | 7 of 13 | 6 |  |
+| Old Skull | 6297 | 10c | 2026-11-18 16:01 UTC | 10c | 10c | moving | 12 of 13 | 168 | -9% |
+| Old Teamster's Skull | 6301 | 1s 0c | 2026-11-18 16:01 UTC | 1s 0c | 1s 0c | steady | 12 of 13 | 8 | +0% |
 | Once Used Shoe | 271647 | 10s 0c | 2026-11-18 13:03 UTC | 14s 49c | 18s 99c | volatile | 7 of 13 | 5 |  |
 | Padded Lining | 16748 | 33c | 2026-11-18 16:01 UTC | 35c | 99c | moving | 10 of 13 | 19 | -65% |
 | Partially Digested Meat | 3181 | 29c | 2026-11-18 16:01 UTC | 32c | 60c | volatile | 11 of 13 | 122 | -49% |

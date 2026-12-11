@@ -107,6 +107,7 @@
 | Nobles Brand | 15214 | 1g 18s 0c | 2026-11-18 16:01 UTC | 1g 14s 0c | 1g 15s 49c | steady | 11 of 13 | 32 | -6% |
 | Northern Shortsword | 2078 | 10s 80c | 2026-11-18 16:01 UTC | 10s 75c | 11s 0c | moving | 13 of 13 | 108 | -2% |
 | Notched Shortsword | 727 | 4s 3c | 2026-11-18 16:01 UTC | 3s 55c | 3s 0c | moving | 13 of 13 | 125 | +18% |
+| Old Greatsword | 1513 | 2s 94c | 2026-11-18 13:03 UTC | 2s 94c | 2s 99c | steady | 12 of 13 | 36 | -2% |
 | Onyx Claymore | 3417 | 1g 19s 0c | 2026-11-18 16:01 UTC | 1g 29s 37c | 1g 0s 0c | volatile | 11 of 13 | 17 | +29% |
 | Phantom Blade | 7961 | 11g 49s 99c | 2026-11-18 16:01 UTC | 15g 82s 47c | 15g 82s 47c | volatile | 6 of 13 | 22 |  |
 | Pitted Defias Shortsword | 2057 | 2s 0c | 2026-11-08 16:27 UTC | 2s 0c |  | too new | 1 of 13 | 1 |  |

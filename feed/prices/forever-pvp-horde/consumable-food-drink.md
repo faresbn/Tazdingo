@@ -21,6 +21,7 @@
 | Bloodbelly Fish | 13546 | 3s 93c | 2026-12-09 09:37 UTC | 2s 95c | 2s 50c | volatile | 13 of 13 | 522 | +29% |
 | Boiled Clams | 5525 | 30c | 2026-12-09 09:37 UTC | 44c | 44c | volatile | 13 of 13 | 1115 | +5% |
 | Bottle of Dalaran Noir | 2723 | 1s 50c | 2026-12-09 09:37 UTC | 1s 37c | 1s 29c | moving | 13 of 13 | 1303 | +9% |
+| Bottled Winterspring Water | 19300 | 19s 90c | 2026-12-09 09:37 UTC | 58s 44c |  | too new | 2 of 13 | 173 |  |
 | Brilliant Smallfish | 6290 | 66c | 2026-12-09 09:37 UTC | 50c | 50c | volatile | 13 of 13 | 2660 | -12% |
 | Briny Seafood Stew | 274971 | 13s 77c | 2026-12-09 09:37 UTC | 12s 94c | 10s 83c | moving | 13 of 13 | 3514 | +33% |
 | Bristle Whisker Catfish | 4593 | 8c | 2026-12-09 09:37 UTC | 9c | 9c | volatile | 13 of 13 | 4374 | +0% |
@@ -30,6 +31,7 @@
 | Calcified Smoothie | 249874 | 5s 0c | 2026-12-09 09:37 UTC | 5s 85c | 5s 89c | moving | 13 of 13 | 897 | -1% |
 | Carrion Surprise | 12213 | 2s 99c | 2026-12-09 09:37 UTC | 3s 6c | 3s 8c | moving | 13 of 13 | 347 | -6% |
 | Charred Wolf Meat | 2679 | 8c | 2026-12-09 09:37 UTC | 5c | 5c | steady | 13 of 13 | 800 | +0% |
+| Cheap Beer | 19222 | 1s 0c | 2026-12-09 09:37 UTC | 1s 0c | 1s 0c | volatile | 3 of 13 | 103 |  |
 | Cherry Grog | 4600 | 2s 70c | 2026-12-09 09:37 UTC | 3s 86c | 4s 22c | volatile | 13 of 13 | 198 | -41% |
 | Clam Chowder | 5526 | 1s 99c | 2026-12-09 09:37 UTC | 1s 95c | 1s 95c | moving | 9 of 13 | 220 | -1% |
 | Clam Linguine | 250081 | 9s 71c | 2026-12-09 09:37 UTC | 9s 84c | 9s 86c | steady | 13 of 13 | 2682 | -1% |
@@ -48,9 +50,12 @@
 | Cured Ham Steak | 4599 | 1s 0c | 2026-12-09 09:37 UTC | 1s 0c | 1s 0c | steady | 13 of 13 | 1573 | +0% |
 | Curiously Tasty Omelet | 3665 | 1s 50c | 2026-12-09 09:37 UTC | 1s 50c | 1s 50c | steady | 13 of 13 | 572 | +0% |
 | Dalaran Sharp | 414 | 6c | 2026-12-09 09:37 UTC | 6c | 6c | volatile | 13 of 13 | 101 | +0% |
+| Dark Dwarven Lager | 12003 | 50s 77c | 2026-12-09 09:37 UTC | 1g 43s 42c | 1g 43s 42c | volatile | 6 of 13 | 84 |  |
+| Darkmoon Dog | 19223 | 12s 10c | 2026-12-09 09:37 UTC | 15s 54c |  | too new | 2 of 13 | 22 |  |
 | Darkmoon Special Reserve | 19221 | 1s 0c | 2026-12-09 09:37 UTC | 1s 99c | 1s 0c | volatile | 5 of 13 | 211 | +99% |
 | Darkshore Grouper | 12238 | 99c | 2026-12-09 09:37 UTC | 52c | 52c | volatile | 13 of 13 | 152 | -4% |
 | Darnassian Bleu | 2070 | 1c | 2026-12-09 09:37 UTC | 3c | 3c | volatile | 13 of 13 | 133 | -75% |
+| Deep Fried Candybar | 19225 | 15s 0c | 2026-12-09 09:37 UTC | 15s 0c | 15s 0c | moving | 3 of 13 | 155 |  |
 | Deep Fried Plantains | 8953 | 2s 0c | 2026-12-09 09:37 UTC | 2s 19c | 2s 25c | moving | 13 of 13 | 183 | -5% |
 | Delicious Cave Mold | 4607 | 64c | 2026-12-09 09:37 UTC | 50c | 50c | moving | 13 of 13 | 282 | +0% |
 | Deviate Fish | 6522 | 10s 0c | 2026-12-09 09:37 UTC | 6s 29c | 5s 10c | moving | 13 of 13 | 3693 | +45% |
@@ -132,6 +137,7 @@
 | Poached Sunscale Salmon | 13932 | 7s 48c | 2026-12-09 09:37 UTC | 4s 20c | 4s 19c | moving | 13 of 13 | 8106 | +11% |
 | Prehistoric Pulled Raptor | 250075 | 21s 55c | 2026-12-09 09:37 UTC | 17s 39c | 17s 96c | moving | 13 of 13 | 1641 | -8% |
 | Pungent Skycheddar | 252030 | 7c | 2026-12-09 09:37 UTC | 20c | 7c | volatile | 13 of 13 | 136 | +186% |
+| Radish Kimchi | 21033 | 15s 0c | 2026-12-02 | 18s 50c |  | too new | 2 of 13 | 8 |  |
 | Raging Raptor Ribs | 250073 | 7s 94c | 2026-12-09 09:37 UTC | 5s 50c | 5s 50c | moving | 13 of 13 | 452 | -4% |
 | Rainbow Fin Albacore | 5095 | 50c | 2026-12-09 09:37 UTC | 50c | 49c | moving | 13 of 13 | 2545 | +9% |
 | Raptor Punch | 5342 | 90c | 2026-12-09 09:37 UTC | 88c | 88c | steady | 13 of 13 | 443 | +0% |
@@ -139,6 +145,7 @@
 | Raw Black Truffle | 4608 | 1s 0c | 2026-12-09 09:37 UTC | 1s 0c | 1s 0c | steady | 13 of 13 | 215 | +0% |
 | Raw Winter Squid | 13755 | 3s 94c | 2026-12-09 09:37 UTC | 3s 94c | 3s 94c | moving | 13 of 13 | 9492 | +18% |
 | Red Delicious Stormapple | 252032 | 30c | 2026-12-09 09:37 UTC | 30c | 30c | steady | 13 of 13 | 224 | +0% |
+| Red Hot Wings | 19224 | 12s 0c | 2026-12-09 09:37 UTC | 19s 99c | 19s 99c | volatile | 3 of 13 | 236 |  |
 | Red-speckled Mushroom | 4605 | 6c | 2026-12-09 09:37 UTC | 6c | 6c | steady | 13 of 13 | 200 | +0% |
 | Redridge Goulash | 1082 | 10s 99c | 2026-12-09 09:37 UTC | 15s 4c | 15s 4c | volatile | 13 of 13 | 123 | -23% |
 | Refreshing Spring Water | 159 | 12c | 2026-12-09 09:37 UTC | 12c | 12c | moving | 13 of 13 | 12515 | +9% |
@@ -181,6 +188,7 @@
 | Southshore Stout | 3703 | 1s 0c | 2026-12-09 09:37 UTC | 75c | 99c | moving | 13 of 13 | 22 | -24% |
 | Special Chicken Feed | 11109 | 36s 65c | 2026-12-09 09:37 UTC | 40s 64c | 40s 64c | volatile | 13 of 13 | 13 | -26% |
 | Spectral Spirits | 260629 | 2s 68c | 2026-12-09 09:37 UTC | 1s 92c | 1s 92c | moving | 13 of 13 | 35 | -6% |
+| Spiced Beef Jerky | 19304 | 6s 95c | 2026-12-09 09:37 UTC | 6s 95c |  | too new | 2 of 13 | 144 |  |
 | Spiced Chili Crab | 12216 | 5s 28c | 2026-12-09 09:37 UTC | 4s 89c | 4s 88c | moving | 13 of 13 | 695 | +16% |
 | Spiced Wolf Meat | 2680 | 95c | 2026-12-09 09:37 UTC | 95c | 93c | steady | 13 of 13 | 698 | +8% |
 | Spicy Smoothie | 249875 | 35s 62c | 2026-12-09 09:37 UTC | 36s 48c | 36s 48c | moving | 12 of 13 | 707 | +29% |
@@ -212,6 +220,8 @@
 | Westfall Stew | 733 | 4s 50c | 2026-12-09 09:37 UTC | 6s 69c | 7s 99c | volatile | 13 of 13 | 161 | -32% |
 | Wicked Smoothie | 249876 | 33s 33c | 2026-12-09 09:37 UTC | 15s 64c | 16s 74c | moving | 13 of 13 | 2755 | -15% |
 | Wild Hog Shank | 3771 | 50c | 2026-12-09 09:37 UTC | 50c | 50c | steady | 13 of 13 | 611 | +0% |
+| Wild Ricecake | 16169 | 1s 0c | 2026-11-29 | 1s 0c |  | too new | 1 of 13 | 14 |  |
+| Winter Kimchi | 22324 | 40s 0c | 2026-12-09 09:37 UTC | 40s 0c | 4s 0c | volatile | 5 of 13 | 18 | +1043% |
 | Zaalanarr Sharp | 252023 | 1s 0c | 2026-11-13 | 1s 0c |  | steady | 0 of 13 |  |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

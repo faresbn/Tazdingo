@@ -302,8 +302,11 @@
 | Archon Chestpiece | 7759 | 30g 2s 0c | 2026-12-09 09:37 UTC | 18g 0s 0c | 15g 0s 0c | moving | 13 of 13 | 5 | +32% |
 | Arena Bands | 18711 | 17g 99s 99c | 2026-12-09 09:37 UTC | 10g 44s 74c | 9g 44s 0c | volatile | 13 of 13 | 6 | +22% |
 | Augmented Chain Belt | 2419 | 1g 0s 0c | 2026-12-07 13:15 UTC | 1g 24s 0c | 1g 24s 0c | steady | 7 of 13 | 1 |  |
+| Augmented Chain Boots | 2420 | 36s 0c | 2026-12-06 12:49 UTC | 4g 12s 99c | 4g 12s 99c | volatile | 6 of 13 | 2 |  |
 | Augmented Chain Bracers | 2421 | 1g 50s 0c | 2026-12-07 13:15 UTC | 1g 24s 0c | 1g 24s 0c | steady | 6 of 13 | 1 |  |
 | Augmented Chain Gloves | 2422 | 1g 24s 0c | 2026-12-05 17:01 UTC | 1g 24s 0c | 1g 24s 0c | steady | 5 of 13 | 1 |  |
+| Augmented Chain Helm | 3891 | 2g 10s 0c | 2026-12-07 13:15 UTC | 1g 73s 50c | 1g 73s 50c | volatile | 6 of 13 | 2 |  |
+| Augmented Chain Leggings | 2418 | 48s 0c | 2026-12-06 12:49 UTC | 2g 48s 0c | 2g 48s 0c | volatile | 7 of 13 | 1 |  |
 | Augmented Chain Vest | 2417 | 99s 0c | 2026-12-08 13:05 UTC | 2g 33s 0c | 2g 86s 50c | volatile | 10 of 13 | 1 | -31% |
 | Avenger's Armor | 1488 | 19g 99s 99c | 2026-12-09 09:37 UTC | 9g 2s 0c | 8g 49s 98c | volatile | 12 of 13 | 7 | +22% |
 | Azure Skyforged Chain | 277019 | 98s 99c | 2026-12-09 09:37 UTC | 49s 98c | 49s 0c | steady | 13 of 13 | 16 | +2% |
@@ -878,6 +881,7 @@
 | Blackforge Leggings | 4084 | 1g 9s 97c | 2026-12-09 09:37 UTC | 1g 13s 0c | 1g 10s 0c | steady | 13 of 13 | 9 | +4% |
 | Blackforge Pauldrons | 4733 | 1g 6s 80c | 2026-12-09 09:37 UTC | 99s 0c | 99s 0c | steady | 13 of 13 | 18 | +8% |
 | Blackmaw Bindings | 287030 | 3g 55s 99c | 2026-12-09 09:37 UTC | 3g 33s 51c | 3g 55s 99c | volatile | 13 of 13 | 8 | -23% |
+| Blackrock Boots | 1446 | 19s 80c | 2026-12-02 | 19s 80c |  | too new | 1 of 13 | 1 |  |
 | Blackrock Gauntlets | 1448 | 60s 80c | 2026-12-09 09:37 UTC | 77s 0c | 78s 0c | steady | 13 of 13 | 8 | -3% |
 | Blackrock Pauldrons | 1445 | 99s 0c | 2026-12-07 13:15 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 7 of 13 | 1 |  |
 | Bloodlust Belt | 14803 | 1g 10s 0c | 2026-12-09 09:37 UTC | 1g 10s 0c | 1g 0s 0c | steady | 13 of 13 | 10 | +10% |
@@ -2853,6 +2857,7 @@
 | Defender Tunic of the Tiger | 6580 | 1g 99s 99c | 2026-12-09 09:37 UTC | 57s 48c | 59s 94c | volatile | 12 of 13 | 4 | -54% |
 | Defender Tunic of the Whale | 6580 | 39s 98c | 2026-12-08 13:05 UTC | 34s 44c | 39s 99c | volatile | 6 of 13 | 2 | -69% |
 | Defender Tunic of the Wolf | 6580 | 1g 57s 44c | 2026-12-09 09:37 UTC | 13s 65c | 13s 41c | steady | 11 of 13 | 2 | +2% |
+| Dissolved Link Legguards | 284043 | 1g 19s 0c | 2026-12-05 17:01 UTC | 1g 19s 0c |  | too new | 1 of 13 | 1 |  |
 | Double Link Tunic | 1717 | 1g 0s 0c | 2026-12-09 09:37 UTC | 74s 99c | 69s 99c | moving | 13 of 13 | 17 | +19% |
 | Double Mail Belt | 3808 | 7s 77c | 2026-12-09 09:37 UTC | 7s 78c | 7s 90c | steady | 13 of 13 | 7 | -2% |
 | Double Mail Boots | 3809 | 9s 75c | 2026-12-09 09:37 UTC | 9s 89c | 9s 99c | steady | 13 of 13 | 9 | -1% |
@@ -9032,6 +9037,7 @@
 | Skeletal Gauntlets | 4676 | 1g 0s 0c | 2026-12-09 09:37 UTC | 1g 20s 94c | 1g 20s 94c | volatile | 9 of 13 | 2 | -19% |
 | Skeletal Shoulders | 13132 | 15g 75s 0c | 2026-12-09 09:37 UTC | 2g 0s 99c | 1g 99s 0c | volatile | 13 of 13 | 21 | +6% |
 | Skullsplitter Helm | 1624 | 77s 0c | 2026-12-09 09:37 UTC | 66s 90c | 72s 0c | steady | 13 of 13 | 15 | -9% |
+| Slarkskin | 6180 | 4g 99s 99c | 2026-12-09 09:37 UTC | 4g 99s 99c | 4g 99s 99c | moving | 5 of 13 | 1 |  |
 | Slayer's Cuffs | 14750 | 18s 50c | 2026-12-09 09:37 UTC | 21s 55c | 18s 33c | volatile | 13 of 13 | 19 | +28% |
 | Slayer's Gloves | 14754 | 18s 0c | 2026-12-08 13:05 UTC | 16s 0c | 15s 50c | moving | 12 of 13 | 12 | -6% |
 | Slayer's Pants | 14757 | 49s 88c | 2026-12-09 09:37 UTC | 55s 60c | 46s 79c | moving | 13 of 13 | 11 | +29% |
@@ -10827,6 +10833,7 @@
 | Warstrike Legguards | 14816 | 8g 0s 0c | 2026-12-09 09:37 UTC | 4g 1s 88c | 3g 88s 44c | moving | 12 of 13 | 2 | +12% |
 | Warstrike Sabatons | 14809 | 3g 0s 72c | 2026-12-09 09:37 UTC | 3g 3s 95c | 3g 5s 9c | steady | 13 of 13 | 3 | -8% |
 | Warstrike Shoulder Pads | 14817 | 3g 1s 51c | 2026-12-09 09:37 UTC | 3g 1s 51c | 3g 14s 0c | moving | 13 of 13 | 3 | -20% |
+| Wax-polished Armor | 6195 | 5g 0s 0c | 2026-12-02 | 5g 0s 0c | 5g 0s 0c | steady | 4 of 13 | 1 |  |
 | Wicked Chain Boots | 15534 | 37s 61c | 2026-12-09 09:37 UTC | 31s 0c | 30s 88c | moving | 13 of 13 | 13 | +2% |
 | Wicked Chain Boots of Agility | 15534 | 33s 50c | 2026-11-23 15:16 UTC | 49s 80c |  | moving | 1 of 13 | 1 |  |
 | Wicked Chain Boots of Arcane Protection | 15534 | 31s 0c | 2026-12-06 12:49 UTC | 39s 78c | 39s 78c | steady | 5 of 13 | 1 |  |

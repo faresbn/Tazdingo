@@ -43,6 +43,7 @@
 | 9 Pound Lobster | 13908 | 13s 98c | 2026-12-09 09:37 UTC | 13s 99c | 15s 89c | volatile | 13 of 13 | 10 | -59% |
 | 92 Pound Mightfish | 13916 | 5g 0s 0c | 2026-12-09 09:37 UTC | 5g 0s 0c | 5g 0s 0c | moving | 8 of 13 | 2 | -21% |
 | A Chewed Bone | 15793 | 79c | 2026-12-09 09:37 UTC | 79c | 80c | moving | 13 of 13 | 13 | -21% |
+| A Footman's Copper Coin | 286304 | 100g 1s 0c | 2026-11-30 | 100g 1s 0c |  | too new | 1 of 13 | 1 |  |
 | A Frayed Knot | 6150 | 1s 0c | 2026-12-05 17:01 UTC | 1s 0c |  | too new | 2 of 13 | 2 |  |
 | A Head Rag | 9358 | 14s 99c | 2026-12-09 09:37 UTC | 3s 86c | 3s 84c | moving | 12 of 13 | 13 | +29% |
 | A Parrot Skeleton | 9357 | 9s 0c | 2026-12-09 09:37 UTC | 3s 86c | 3s 87c | moving | 13 of 13 | 10 | -2% |
@@ -173,7 +174,10 @@
 | Extinguished Torch | 7296 | 1s 0c | 2026-12-08 13:05 UTC | 1s 0c | 1s 0c | steady | 11 of 13 | 5 | +0% |
 | Ezra Grimm's Advertisement | 13364 | 45s 45c | 2026-12-09 09:37 UTC | 60s 0c | 1g 5s 0c | volatile | 10 of 13 | 8 | -82% |
 | Fading Echo | 275895 | 1s 0c | 2026-12-09 09:37 UTC | 1s 0c | 99c | moving | 12 of 13 | 6 | +52% |
+| Fallen Adventurer's Femur | 282559 | 10s 0c | 2026-12-04 | 10s 0c |  | too new | 1 of 13 | 1 |  |
 | False Documents | 11941 | 59s 79c | 2026-12-09 09:37 UTC | 60s 0c | 63s 99c | steady | 13 of 13 | 8 | -6% |
+| Falstad Wildhammer's Copper Coin | 286311 | 100g 1s 0c | 2026-11-30 | 100g 1s 0c |  | too new | 1 of 13 | 1 |  |
+| Fandral Staghelm's Silver Coin | 286268 | 100g 1s 0c | 2026-11-30 | 100g 1s 0c |  | too new | 1 of 13 | 1 |  |
 | Feathery Wing | 11417 | 12s 4c | 2026-12-09 09:37 UTC | 12s 4c | 12s 5c | steady | 13 of 13 | 51 | +0% |
 | Fel Tainted Journal | 277533 | 1c | 2026-12-09 09:37 UTC | 11c | 99c | volatile | 13 of 13 | 19 | -93% |
 | Fiery Gland | 4557 | 17s 0c | 2026-12-09 09:37 UTC | 2s 30c | 2s 47c | steady | 13 of 13 | 25 | -16% |
@@ -231,6 +235,7 @@
 | Lead Ore | 9261 | 11s 0c | 2026-12-09 09:37 UTC | 12s 99c | 3s 6c | volatile | 13 of 13 | 11 | +356% |
 | Legal Documents | 11942 | 1g 3s 80c | 2026-12-09 09:37 UTC | 70s 0c | 70s 0c | moving | 13 of 13 | 7 | -6% |
 | Lesser Essence of the Four Winds | 257226 | 99c | 2026-12-09 09:37 UTC | 1s 0c | 70c | volatile | 13 of 13 | 12 | +67% |
+| Letter from the Front | 13362 | 39s 0c | 2026-12-09 09:37 UTC | 49s 0c | 48s 50c | volatile | 10 of 13 | 2 | +58% |
 | Lifeless Skull | 3671 | 2s 1c | 2026-12-09 09:37 UTC | 2s 2c | 2s 2c | steady | 13 of 13 | 33 | +0% |
 | Lifeless Stone | 4784 | 3s 60c | 2026-12-09 09:37 UTC | 3s 60c | 3s 60c | steady | 13 of 13 | 478 | +0% |
 | Long Soft Tail | 1688 | 8s 7c | 2026-12-09 09:37 UTC | 8s 5c | 8s 5c | steady | 12 of 13 | 196 | +0% |
@@ -242,10 +247,13 @@
 | Mastiff Jawbone | 18237 | 17s 80c | 2026-12-09 09:37 UTC | 17s 80c | 19s 0c | steady | 13 of 13 | 14 | -11% |
 | Minor Essence of the Four Winds | 251930 | 1s 0c | 2026-12-01 | 1s 0c |  | too new | 1 of 13 | 3 |  |
 | Municipal Proclamation | 13363 | 44s 45c | 2026-12-09 09:37 UTC | 62s 68c | 62s 65c | volatile | 9 of 13 | 3 | +102% |
+| Muradin Bronzebeard's Silver Coin | 286263 | 100g 1s 0c | 2026-11-30 | 100g 1s 0c |  | too new | 1 of 13 | 1 |  |
 | Mysterious Unhatched Egg | 11419 | 20s 0c | 2026-12-09 09:37 UTC | 19s 0c | 19s 0c | steady | 13 of 13 | 49 | +0% |
 | Nat Pagle's Guide to Extreme Anglin' | 18229 | 2g 79s 99c | 2026-12-09 09:37 UTC | 89s 0c | 1g 25s 0c | volatile | 13 of 13 | 6 | -44% |
 | Nubless Pacifier | 18227 | 25s 52c | 2026-12-09 09:37 UTC | 25s 98c | 30s 98c | volatile | 13 of 13 | 9 | -54% |
 | Ogre Tooth Cleaner | 271648 | 26s 34c | 2026-12-09 09:37 UTC | 89c | 5s 0c | volatile | 13 of 13 | 13 | -91% |
+| Old Skull | 6297 | 9c | 2026-12-09 09:37 UTC | 9c | 9c | volatile | 13 of 13 | 85 | +12% |
+| Old Teamster's Skull | 6301 | 15s 91c | 2026-12-09 09:37 UTC | 50c | 73c | volatile | 13 of 13 | 6 | -32% |
 | Once Used Shoe | 271647 | 1s 0c | 2026-12-09 09:37 UTC | 1s 50c | 4s 98c | volatile | 13 of 13 | 10 | -94% |
 | Padded Lining | 16748 | 60c | 2026-12-09 09:37 UTC | 64c | 75c | volatile | 13 of 13 | 10 | -35% |
 | Partially Digested Meat | 3181 | 49c | 2026-12-09 09:37 UTC | 89c | 58c | volatile | 13 of 13 | 39 | +98% |
@@ -278,6 +286,7 @@
 | Ruffled Feather | 4776 | 69c | 2026-12-09 09:37 UTC | 41c | 41c | moving | 13 of 13 | 39 | +0% |
 | Ruined Dragonhide | 3175 | 2s 0c | 2026-12-08 13:05 UTC | 2s 0c | 2s 0c | moving | 10 of 13 | 3 | +39% |
 | Ruined Gyrostabilizer | 255154 | 50g 0s 0c | 2026-12-09 09:37 UTC | 5g 50s 50c | 3g 2s 40c | volatile | 8 of 13 | 1 | +172% |
+| Ruined Herb Seeds | 291874 | 99c | 2026-12-05 17:01 UTC | 99c |  | too new | 2 of 13 | 22 |  |
 | Ruined Pelt | 4865 | 7c | 2026-12-09 09:37 UTC | 13c | 20c | volatile | 13 of 13 | 72 | -70% |
 | Rusted Construct Parts | 260927 | 99c | 2026-12-09 09:37 UTC | 1s 0c | 1s 0c | volatile | 12 of 13 | 4 | -67% |
 | Rusted Engineering Parts | 6457 | 77c | 2026-12-09 09:37 UTC | 1s 97c | 88c | volatile | 13 of 13 | 45 | +2089% |
@@ -319,6 +328,7 @@
 | Smooth Stone Chip | 4552 | 5s 30c | 2026-12-09 09:37 UTC | 5s 30c | 5s 30c | steady | 13 of 13 | 269 | -3% |
 | Snapped Spider Limb | 1476 | 10c | 2026-12-09 09:37 UTC | 22c | 10c | volatile | 13 of 13 | 35 | +214% |
 | Soft Patch of Fur | 3402 | 6s 3c | 2026-12-09 09:37 UTC | 6s 2c | 6s 2c | steady | 13 of 13 | 79 | +0% |
+| Sonya Darkhallow's Gold Coin | 286300 | 100g 1s 0c | 2026-11-30 | 100g 1s 0c |  | too new | 1 of 13 | 1 |  |
 | Sparkly Necklace | 11940 | 6s 0c | 2026-12-09 09:37 UTC | 5s 0c | 5s 90c | moving | 13 of 13 | 8 | -15% |
 | Speckled Shell Fragment | 4556 | 10s 48c | 2026-12-09 09:37 UTC | 9s 3c | 9s 3c | steady | 13 of 13 | 311 | +0% |
 | Spider Palp | 4428 | 3s 31c | 2026-12-09 09:37 UTC | 3s 31c | 3s 32c | steady | 13 of 13 | 46 | -1% |
@@ -344,7 +354,9 @@
 | Tirion Fordring's Gold Coin | 286292 | 100g 1s 0c | 2026-11-23 15:16 UTC | 100g 1s 0c |  | too new | 0 of 13 |  |  |
 | Tomb Dust | 5529 | 19s 99c | 2026-12-09 09:37 UTC | 19s 99c | 19s 99c | volatile | 3 of 13 | 2 |  |
 | Torn Furry Ear | 5136 | 1s 80c | 2026-12-09 09:37 UTC | 1s 77c | 1s 77c | steady | 13 of 13 | 123 | +1% |
+| Torn Insect Wing | 251928 | 1s 0c | 2026-12-07 13:15 UTC | 1s 0c | 1s 0c | volatile | 5 of 13 | 7 |  |
 | Torn Note | 4102 | 5s 0c | 2026-12-09 09:37 UTC | 1s 0c | 1s 10c | moving | 12 of 13 | 4 | -33% |
+| Town Meeting Notice | 13365 | 1g 9s 90c | 2026-12-09 09:37 UTC | 3g 39s 0c | 2g 59s 45c | volatile | 6 of 13 | 4 |  |
 | Translated Tale of I'lalai | 270312 | 1c | 2026-12-09 09:37 UTC | 1c | 1c | steady | 13 of 13 | 47 | +0% |
 | Translated Tale of I'lalai | 272124 | 1s 22c | 2026-11-22 | 1s 22c |  | too new | 0 of 13 |  |  |
 | Tribal Raptor Feathers | 4587 | 8s 7c | 2026-12-09 09:37 UTC | 8s 7c | 8s 7c | steady | 13 of 13 | 138 | +0% |
