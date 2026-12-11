@@ -52,7 +52,7 @@
 | Raw Spotted Yellowtail | 4603 | 31c | 2026-12-11 07:44 UTC | 46c | 55c | moving | 13 of 13 | 7882 | -21% |
 | Raw Sunscale Salmon | 13760 | 4s 19c | 2026-12-11 07:44 UTC | 4s 14c | 3s 68c | moving | 13 of 13 | 6456 | +15% |
 | Raw Whitescale Salmon | 13889 | 7s 85c | 2026-12-11 07:44 UTC | 8s 74c | 8s 49c | moving | 13 of 13 | 7741 | +9% |
-| Red Wolf Meat | 12203 | 3s 0c | 2026-12-11 07:44 UTC | 3s 11c | 2s 97c | moving | 13 of 13 | 3146 | +11% |
+| Red Wolf Meat | 12203 | 3s 42c | 2026-12-11 07:44 UTC | 3s 11c | 2s 97c | moving | 13 of 13 | 3146 | +11% |
 | Sandworm Meat | 20424 | 31s 55c | 2026-12-11 07:44 UTC | 21s 90c | 18s 89c | moving | 13 of 13 | 1856 | +39% |
 | Scorpid Stinger | 5466 | 20c | 2026-12-11 07:44 UTC | 32c | 35c | volatile | 13 of 13 | 892 | -18% |
 | Seasonal Fish Steaks | 273295 | 6s 0c | 2026-12-11 07:44 UTC | 6s 18c | 6s 0c | moving | 13 of 13 | 946 | +13% |
@@ -68,7 +68,7 @@
 | Tangy Clam Meat | 5504 | 63c | 2026-12-11 07:44 UTC | 69c | 69c | moving | 13 of 13 | 2719 | +6% |
 | Tender Crab Meat | 12206 | 3s 80c | 2026-12-11 07:44 UTC | 4s 4c | 3s 99c | moving | 13 of 13 | 2084 | +1% |
 | Tender Crocolisk Meat | 3667 | 1s 10c | 2026-12-11 07:44 UTC | 1s 18c | 1s 15c | moving | 13 of 13 | 1557 | +3% |
-| Tender Wolf Meat | 12208 | 1s 99c | 2026-12-11 07:44 UTC | 2s 24c | 2s 38c | steady | 13 of 13 | 2733 | -6% |
+| Tender Wolf Meat | 12208 | 2s 92c | 2026-12-11 07:44 UTC | 2s 24c | 2s 38c | steady | 13 of 13 | 2733 | -6% |
 | Thunder Lizard Tail | 5470 | 2s 27c | 2026-12-11 07:44 UTC | 2s 6c | 2s 10c | moving | 13 of 13 | 783 | -2% |
 | Tiger Meat | 12202 | 11s 91c | 2026-12-11 07:44 UTC | 9s 69c | 7s 94c | moving | 13 of 13 | 2315 | +44% |
 | Tough Condor Meat | 1080 | 17s 0c | 2026-12-11 07:44 UTC | 13s 76c | 17s 0c | moving | 13 of 13 | 298 | -28% |

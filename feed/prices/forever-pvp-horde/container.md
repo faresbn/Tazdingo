@@ -16,7 +16,7 @@
 | Enchanted Mageweave Pouch | 22246 | 1g 38s 0c | 2026-12-11 07:44 UTC | 1g 44s 0c | 1g 50s 0c | moving | 13 of 13 | 68 | -7% |
 | Enchanted Runecloth Bag | 22248 | 8g 99s 90c | 2026-12-11 07:44 UTC | 5g 57s 50c | 5g 65s 0c | moving | 13 of 13 | 47 | -4% |
 | Felblood Soul Bag | 279271 | 12g 49s 98c | 2026-12-11 07:44 UTC | 12g 49s 98c |  | too new | 1 of 13 | 29 |  |
-| Felcloth Bag | 21341 | 34g 0s 0c | 2026-12-11 07:44 UTC | 34g 49s 97c | 34g 0s 0c | moving | 13 of 13 | 29 | +1% |
+| Felcloth Bag | 21341 | 34g 0s 0c | 2026-12-11 07:44 UTC | 34g 44s 37c | 33g 99s 98c | moving | 13 of 13 | 29 | +1% |
 | Gnoll Hide Sack | 3233 | 4s 0c | 2026-12-11 07:44 UTC | 6s 72c | 7s 6c | volatile | 13 of 13 | 13 | -5% |
 | Green Leather Bag | 5573 | 8s 68c | 2026-12-11 07:44 UTC | 8s 69c | 8s 70c | steady | 13 of 13 | 50 | +0% |
 | Green Silk Pack | 5764 | 59s 98c | 2026-12-11 07:44 UTC | 59s 63c | 58s 0c | steady | 13 of 13 | 184 | +5% |

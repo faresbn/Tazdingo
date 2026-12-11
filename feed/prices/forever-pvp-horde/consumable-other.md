@@ -262,7 +262,7 @@
 | Solid Sharpening Stone | 7964 | 2s 91c | 2026-12-11 07:44 UTC | 3s 8c | 2s 19c | moving | 13 of 13 | 2772 | +54% |
 | Solid Weightstone | 7965 | 2s 84c | 2026-12-11 07:44 UTC | 2s 75c | 2s 0c | moving | 13 of 13 | 1290 | +39% |
 | Spinning Wheel | 279943 | 54s 97c | 2026-12-11 07:44 UTC | 58s 99c | 54s 97c | steady | 13 of 13 | 462 | +11% |
-| Strong Anti-Venom | 6453 | 1s 28c | 2026-12-11 07:44 UTC | 79c | 79c | volatile | 13 of 13 | 1037 | +0% |
+| Strong Anti-Venom | 6453 | 1s 28c | 2026-12-11 07:44 UTC | 79c | 79c | moving | 13 of 13 | 1037 | +0% |
 | Tanning Rack | 279941 | 22s 40c | 2026-12-11 07:44 UTC | 18s 83c | 16s 99c | moving | 13 of 13 | 1176 | +18% |
 | Thundering Charm | 4480 | 5s 53c | 2026-12-11 07:44 UTC | 5s 26c | 6s 49c | volatile | 13 of 13 | 794 | -23% |
 | Toxin Study | 279940 | 22s 75c | 2026-12-11 07:44 UTC | 12s 37c | 12s 40c | moving | 13 of 13 | 107 | +0% |
