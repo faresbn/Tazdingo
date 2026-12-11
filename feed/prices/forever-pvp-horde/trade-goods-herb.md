@@ -44,7 +44,7 @@
 | Uncommon Herb Seeds | 268416 | 87c | 2026-12-11 15:28 UTC | 85c | 73c | volatile | 13 of 13 | 634 | +33% |
 | Unusual Herb Seeds | 268417 | 2s 65c | 2026-12-11 15:28 UTC | 2s 87c | 2s 65c | volatile | 13 of 13 | 640 | +15% |
 | Wild Steelbloom | 3355 | 78c | 2026-12-11 15:28 UTC | 98c | 1s 0c | moving | 13 of 13 | 6328 | -2% |
-| Wildvine | 8153 | 27c | 2026-12-11 15:28 UTC | 35c | 48c | moving | 13 of 13 | 9740 | -42% |
+| Wildvine | 8153 | 27c | 2026-12-11 15:28 UTC | 35c | 48c | volatile | 13 of 13 | 9740 | -42% |
 | Wintersbite | 3819 | 34s 95c | 2026-12-11 15:28 UTC | 31s 33c | 20s 98c | volatile | 13 of 13 | 1899 | +65% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

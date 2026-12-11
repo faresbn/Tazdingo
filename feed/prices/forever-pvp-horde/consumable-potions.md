@@ -41,9 +41,9 @@
 | Lesser Stoneshield Potion | 4623 | 5s 94c | 2026-12-11 15:28 UTC | 4s 77c | 4s 77c | volatile | 13 of 13 | 800 | -27% |
 | Limited Invulnerability Potion | 3387 | 1g 79s 99c | 2026-12-11 15:28 UTC | 1g 72s 43c | 1g 40s 91c | moving | 13 of 13 | 885 | +61% |
 | Magic Resistance Potion | 9036 | 25s 0c | 2026-12-11 15:28 UTC | 24s 85c | 13s 38c | volatile | 13 of 13 | 906 | +255% |
-| Major Discolored Healing Potion | 241650 | 37s 50c | 2026-12-11 15:28 UTC | 38s 75c | 37s 50c | moving | 13 of 13 | 960 | +13% |
+| Major Discolored Healing Potion | 241650 | 38s 85c | 2026-12-11 15:28 UTC | 38s 74c | 37s 48c | moving | 13 of 13 | 960 | +12% |
 | Major Frenzy Potion | 250943 | 2g 44s 98c | 2026-12-11 15:28 UTC | 2g 48s 99c | 2g 40s 92c | moving | 13 of 13 | 834 | +9% |
-| Major Healing Potion | 13446 | 39s 30c | 2026-12-11 15:28 UTC | 35s 54c | 33s 27c | steady | 13 of 13 | 2691 | +18% |
+| Major Healing Potion | 13446 | 48s 15c | 2026-12-11 15:28 UTC | 35s 54c | 33s 27c | steady | 13 of 13 | 2691 | +18% |
 | Major Mana Potion | 13444 | 2g 78s 78c | 2026-12-11 15:28 UTC | 1g 95s 48c | 1g 40s 0c | volatile | 13 of 13 | 923 | +40% |
 | Major Mender's Potion | 250949 | 2g 0s 97c | 2026-12-11 15:28 UTC | 2g 1s 59c | 2g 0s 0c | moving | 13 of 13 | 251 | +16% |
 | Major Rejuvenation Potion | 18253 | 1g 99s 0c | 2026-12-11 15:28 UTC | 1g 72s 73c | 1g 60s 39c | moving | 13 of 13 | 109 | +15% |
@@ -66,9 +66,9 @@
 | Rage Potion | 5631 | 1s 26c | 2026-12-11 15:28 UTC | 31c | 41c | volatile | 13 of 13 | 2939 | -30% |
 | Shadow Protection Potion | 6048 | 28s 97c | 2026-12-11 15:28 UTC | 29s 98c | 22s 89c | volatile | 13 of 13 | 654 | +80% |
 | Spellblasting Potion | 250934 | 32s 50c | 2026-12-11 15:28 UTC | 22s 93c | 17s 9c | volatile | 13 of 13 | 317 | +130% |
-| Superior Discolored Healing Potion | 247242 | 38s 85c | 2026-12-11 15:28 UTC | 33s 56c | 30s 0c | volatile | 13 of 13 | 419 | +42% |
+| Superior Discolored Healing Potion | 247242 | 38s 89c | 2026-12-11 15:28 UTC | 33s 56c | 30s 0c | volatile | 13 of 13 | 419 | +42% |
 | Superior Frenzy Potion | 250942 | 1g 90s 0c | 2026-12-11 15:28 UTC | 1g 69s 50c | 1g 34s 99c | volatile | 13 of 13 | 326 | +35% |
-| Superior Healing Potion | 3928 | 3s 75c | 2026-12-11 15:28 UTC | 2s 94c | 2s 99c | steady | 13 of 13 | 2491 | -15% |
+| Superior Healing Potion | 3928 | 3s 87c | 2026-12-11 15:28 UTC | 2s 94c | 2s 99c | steady | 13 of 13 | 2491 | -15% |
 | Superior Mana Potion | 13443 | 1g 20s 83c | 2026-12-11 15:28 UTC | 85s 85c | 72s 0c | moving | 13 of 13 | 939 | +24% |
 | Superior Mender's Potion | 250948 | 90s 93c | 2026-12-11 15:28 UTC | 81s 97c | 62s 99c | volatile | 13 of 13 | 269 | +61% |
 | Superior Spellblasting Potion | 250936 | 99s 96c | 2026-12-11 15:28 UTC | 82s 28c | 70s 73c | moving | 13 of 13 | 572 | +35% |

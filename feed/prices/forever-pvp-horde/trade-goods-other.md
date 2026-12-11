@@ -32,7 +32,7 @@
 | Fist-sized Spinneret | 878 | 57c | 2026-12-11 15:28 UTC | 58c | 56c | steady | 13 of 13 | 117 | +4% |
 | Flask of Big Mojo | 8152 | 5s 99c | 2026-12-11 15:28 UTC | 5s 75c | 5s 90c | steady | 13 of 13 | 1664 | -3% |
 | Flask of Mojo | 8151 | 2s 54c | 2026-12-11 15:28 UTC | 2s 55c | 2s 60c | steady | 13 of 13 | 1088 | -2% |
-| Flint and Tinder | 4471 | 35c | 2026-12-11 15:28 UTC | 40c | 41c | moving | 13 of 13 | 102 | -5% |
+| Flint and Tinder | 4471 | 1s 41c | 2026-12-11 15:28 UTC | 40c | 41c | moving | 13 of 13 | 102 | -5% |
 | Ghost Dye | 9210 | 1g 10s 0c | 2026-12-11 15:28 UTC | 88s 33c | 80s 0c | moving | 13 of 13 | 948 | +12% |
 | Golden Pearl | 13926 | 1g 45s 6c | 2026-12-11 15:28 UTC | 1g 30s 64c | 1g 29s 90c | steady | 13 of 13 | 463 | +1% |
 | Gray Dye | 4340 | 3s 48c | 2026-12-11 15:28 UTC | 3s 71c | 3s 67c | steady | 13 of 13 | 485 | +4% |
