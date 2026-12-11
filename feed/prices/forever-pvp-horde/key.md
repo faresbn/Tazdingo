@@ -1,22 +1,22 @@
 # PvP Horde: Key
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-09 09:37 UTC. Uploads in the 30-day window: 16.
+- **Latest scan:** 2026-12-11 07:44 UTC. Uploads in the 30-day window: 17.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Benedict's Key | 4882 | 9c | 2026-12-09 09:37 UTC | 9c | 9c | volatile | 13 of 13 | 12 | -69% |
-| Captain's Key | 9249 | 15s 98c | 2026-12-09 09:37 UTC | 15s 39c | 15s 48c | steady | 13 of 13 | 54 | -1% |
-| Crusaders' Square Postbox Key | 13303 | 14s 80c | 2026-12-09 09:37 UTC | 2s 12c | 4s 15c | volatile | 13 of 13 | 119 | -72% |
-| Dark Keeper Key | 11197 | 1g 94s 8c | 2026-12-09 09:37 UTC | 1g 94s 8c | 1g 89s 77c | moving | 13 of 13 | 25 | +14% |
-| Elders' Square Postbox Key | 13305 | 3s 0c | 2026-12-09 09:37 UTC | 3s 0c | 2s 98c | volatile | 13 of 13 | 71 | +20% |
-| Ezra Grimm's Postbox Key | 13307 | 5s 70c | 2026-12-09 09:37 UTC | 3s 78c | 3s 95c | volatile | 13 of 13 | 95 | -42% |
-| Festival Lane Postbox Key | 13304 | 11s 21c | 2026-12-09 09:37 UTC | 79c | 98c | volatile | 13 of 13 | 71 | -68% |
-| Grim Guzzler Key | 11602 | 98c | 2026-12-09 09:37 UTC | 3s 0c | 4s 63c | volatile | 13 of 13 | 39 | -84% |
-| King's Square Postbox Key | 13306 | 1s 31c | 2026-12-09 09:37 UTC | 1s 76c | 2s 0c | volatile | 13 of 13 | 78 | -84% |
-| Kolkar Booty Key | 5020 | 3c | 2026-12-09 09:37 UTC | 10c | 10c | volatile | 13 of 13 | 34 | +11% |
-| Market Row Postbox Key | 13302 | 37c | 2026-12-09 09:37 UTC | 1s 81c | 2s 48c | volatile | 13 of 13 | 69 | -51% |
-| Relic Coffer Key | 11078 | 58s 0c | 2026-12-09 09:37 UTC | 52s 1c | 41s 79c | volatile | 13 of 13 | 808 | +49% |
+| Benedict's Key | 4882 | 2c | 2026-12-11 07:44 UTC | 9c | 9c | volatile | 13 of 13 | 12 | +0% |
+| Captain's Key | 9249 | 15s 33c | 2026-12-11 07:44 UTC | 15s 39c | 15s 46c | steady | 13 of 13 | 63 | -1% |
+| Crusaders' Square Postbox Key | 13303 | 1s 93c | 2026-12-11 07:44 UTC | 2s 2c | 3s 0c | volatile | 13 of 13 | 119 | -51% |
+| Dark Keeper Key | 11197 | 2g 43s 0c | 2026-12-11 07:44 UTC | 1g 87s 4c | 1g 94s 8c | moving | 13 of 13 | 25 | -6% |
+| Elders' Square Postbox Key | 13305 | 2s 80c | 2026-12-11 07:44 UTC | 2s 14c | 2s 1c | volatile | 13 of 13 | 99 | +6% |
+| Ezra Grimm's Postbox Key | 13307 | 99c | 2026-12-11 07:44 UTC | 99c | 3s 78c | volatile | 13 of 13 | 95 | -89% |
+| Festival Lane Postbox Key | 13304 | 2s 88c | 2026-12-11 07:44 UTC | 1s 17c | 98c | volatile | 13 of 13 | 71 | +19% |
+| Grim Guzzler Key | 11602 | 88c | 2026-12-11 07:44 UTC | 1s 77c | 3s 24c | volatile | 13 of 13 | 39 | -89% |
+| King's Square Postbox Key | 13306 | 11c | 2026-12-11 07:44 UTC | 1s 38c | 1s 76c | volatile | 13 of 13 | 78 | -72% |
+| Kolkar Booty Key | 5020 | 10c | 2026-12-11 07:44 UTC | 10c | 10c | volatile | 13 of 13 | 34 | +0% |
+| Market Row Postbox Key | 13302 | 9c | 2026-12-11 07:44 UTC | 70c | 1s 90c | volatile | 13 of 13 | 69 | -80% |
+| Relic Coffer Key | 11078 | 47s 0c | 2026-12-11 07:44 UTC | 50s 28c | 43s 0c | moving | 13 of 13 | 835 | +29% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

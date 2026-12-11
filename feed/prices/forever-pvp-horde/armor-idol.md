@@ -1,11 +1,12 @@
 # PvP Horde: Armor: Idol
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-09 09:37 UTC. Uploads in the 30-day window: 16.
+- **Latest scan:** 2026-12-11 07:44 UTC. Uploads in the 30-day window: 17.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Idol of the Moon | 23197 | 5g 85s 88c | 2026-12-09 09:37 UTC | 6g 45s 98c | 6g 60s 0c | volatile | 13 of 13 | 22 | -27% |
+| Idol of Swiftness | 279250 | 235g 0s 0c | 2026-12-11 07:44 UTC | 235g 0s 0c |  | too new | 1 of 13 | 5 |  |
+| Idol of the Moon | 23197 | 10g 0s 97c | 2026-12-11 07:44 UTC | 8g 23s 47c | 6g 60s 0c | volatile | 13 of 13 | 22 | +25% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
