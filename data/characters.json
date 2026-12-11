@@ -11,9 +11,9 @@
    "class": "Warlock",
    "race": "Orc",
    "faction": "Horde",
-   "level": 48,
-   "item_level": 43.9,
-   "recorded_at": "2026-12-09T20:04:31Z",
+   "level": 49,
+   "item_level": 44.9,
+   "recorded_at": "2026-12-11T10:18:54Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -97,9 +97,9 @@
     },
     {
      "slot": "Trinket",
-     "item": 280766,
-     "name": "Satchel of Potions",
-     "item_level": 33
+     "item": 17774,
+     "name": "Mark of the Chosen",
+     "item_level": 48
     },
     {
      "slot": "Back",
@@ -109,9 +109,9 @@
     },
     {
      "slot": "Main hand",
-     "item": 274647,
-     "name": "Farraki Kris",
-     "item_level": 47
+     "item": 17719,
+     "name": "Inventor's Focal Sword",
+     "item_level": 53
     },
     {
      "slot": "Off hand",
@@ -142,7 +142,7 @@
     },
     {
      "name": "Tailoring",
-     "skill": 225,
+     "skill": 230,
      "max": 300
     },
     {
@@ -152,7 +152,7 @@
     },
     {
      "name": "First Aid",
-     "skill": 277,
+     "skill": 282,
      "max": 300
     },
     {
@@ -176,7 +176,7 @@
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 236,
+     "skill": 237,
      "max": 245
     },
     {
@@ -220,25 +220,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 2556,
+     "progress": 2756,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 4858,
+     "progress": 4946,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 500,
+     "progress": 737,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1303,
+     "progress": 1391,
      "needed": 12000
     },
     {
@@ -304,7 +304,7 @@
     {
      "name": "Earthen Ring",
      "standing": "Neutral",
-     "progress": 1800,
+     "progress": 2100,
      "needed": 3000
     },
     {
@@ -318,21 +318,27 @@
      "standing": "Neutral",
      "progress": 1800,
      "needed": 3000
+    },
+    {
+     "name": "Timbermaw Hold",
+     "standing": "Hostile",
+     "progress": 2600,
+     "needed": 3000
     }
    ],
    "stats": {
-    "Health": 3031,
-    "Mana or energy": 4735,
-    "Strength": 46,
-    "Agility": 44,
-    "Stamina": 158,
-    "Intellect": 217,
-    "Spirit": 133,
-    "Armour": 1109
+    "Health": 3106,
+    "Mana or energy": 4407,
+    "Strength": 42,
+    "Agility": 40,
+    "Stamina": 143,
+    "Intellect": 198,
+    "Spirit": 121,
+    "Armour": 595
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 34,
+    "Dishonourable kills": -14,
     "Honour points": 124,
     "Renown": 0
    },
@@ -342,7 +348,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-09T20:03:52Z",
+    "last_played": "2026-12-11T10:06:09Z",
     "quests": [
      23,
      24,
@@ -626,11 +632,15 @@
      6921,
      6922,
      6981,
+     7028,
      7044,
      7046,
      7064,
      7065,
+     7067,
+     7068,
      7069,
+     7070,
      7321,
      8365,
      8366,
@@ -664,12 +674,18 @@
      93341,
      93362,
      93394,
+     93404,
+     93568,
      93594,
+     93601,
      93644,
      93653,
      93654,
      93655,
+     93656,
      93657,
+     93658,
+     93659,
      93680,
      93786,
      93787,
@@ -813,6 +829,7 @@
      96661,
      96774,
      96775,
+     96776,
      96822,
      96825,
      96873,
@@ -937,12 +954,18 @@
      982,
      983,
      1108,
+     1113,
+     1114,
+     1119,
      1235,
      1236,
      1237,
      1336,
+     1761,
      1939,
+     2407,
      2408,
+     2479,
      2577,
      2657,
      16651,
@@ -963,6 +986,7 @@
      64243,
      64244,
      64246,
+     64249,
      64251,
      64252,
      64257,
@@ -1238,7 +1262,7 @@
    "faction": "Horde",
    "level": 33,
    "item_level": 32.8,
-   "recorded_at": "2026-12-09T17:03:14Z",
+   "recorded_at": "2026-12-11T07:43:19Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -1552,7 +1576,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 60,
+    "Dishonourable kills": 31,
     "Honour points": 6,
     "Renown": 0
    },
@@ -1562,7 +1586,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-09T17:03:08Z",
+    "last_played": "2026-12-11T07:41:28Z",
     "quests": [
      2,
      23,
@@ -2143,9 +2167,9 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-08T18:11:28Z",
+   "recorded_at": "2026-12-11T10:50:05Z",
    "recorded_on": "logout",
-   "build": "71309",
+   "build": "71346",
    "gear": [
     {
      "slot": "Chest",
@@ -2368,7 +2392,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -105,
+    "Dishonourable kills": -66,
     "Honour points": 0,
     "Renown": 0
    },
@@ -2378,7 +2402,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-08T18:11:08Z",
+    "last_played": "2026-12-11T10:49:52Z",
     "quests": [
      784,
      788,
@@ -3746,6 +3770,10 @@
     163400,
     163403,
     163404,
+    163409,
+    163410,
+    163411,
+    163413,
     163741,
     163926,
     164381,
@@ -3867,6 +3895,8 @@
     307683,
     307693,
     307694,
+    307854,
+    307855,
     308379,
     308380,
     308383,
