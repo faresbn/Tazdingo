@@ -26,7 +26,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Plain Ol' Paletusk | 185 | 274976 | 1 | 4s 52c | 4s 2c | 50c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 3s 98c | 3s 49c | 49c | Auctionator |
 | Barbecued Buzzard Wing | 175 | 4457 | 1 | 4s 24c | 3s 79c | 45c | Auctionator |
-| Venomous Smoothie | 25 | 249871 | 1 | 3s 47c | 3s 6c | 41c | Auctionator |
 | Smoked Bear Meat | 40 | 6890 | 1 | 64c | 24c | 40c | Auctionator |
 | Poached Sunscale Salmon | 250 | 13932 | 1 | 4s 27c | 3s 88c | 39c | Auctionator |
 | Tasty Raptor Bites | 25 | 250079 | 1 | 2s 4c | 1s 71c | 33c | Auctionator |

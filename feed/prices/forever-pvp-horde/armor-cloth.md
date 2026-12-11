@@ -11979,15 +11979,15 @@
 | Royal Trousers of the Whale | 9911 | 1g 47s 0c | 2026-12-11 07:44 UTC | 99s 95c | 99s 90c | steady | 11 of 13 | 3 | +5% |
 | Rugged Trapper's Boots | 129 | 19g 99s 99c | 2026-12-08 13:05 UTC | 99s 99c | 99s 99c | volatile | 6 of 13 | 2 |  |
 | Rugged Trapper's Pants | 147 | 99s 0c | 2026-12-09 09:37 UTC | 99s 0c | 99s 0c | steady | 6 of 13 | 1 |  |
-| Runecloth Belt | 13856 | 1g 35s 32c | 2026-12-11 07:44 UTC | 97s 96c | 92s 80c | steady | 13 of 13 | 293 | +9% |
-| Runecloth Boots | 13864 | 2g 30s 0c | 2026-12-11 07:44 UTC | 2g 52s 97c | 2g 25s 98c | moving | 13 of 13 | 96 | +33% |
-| Runecloth Cloak | 13860 | 1g 43s 99c | 2026-12-11 07:44 UTC | 1g 0s 84c | 97s 88c | steady | 13 of 13 | 133 | +4% |
-| Runecloth Cuffs | 254123 | 1g 94s 87c | 2026-12-11 07:44 UTC | 1g 83s 82c | 1g 75s 66c | steady | 13 of 13 | 404 | +6% |
-| Runecloth Gloves | 13863 | 1g 42s 50c | 2026-12-11 07:44 UTC | 99s 23c | 94s 98c | steady | 13 of 13 | 241 | +6% |
+| Runecloth Belt | 13856 | 1g 40s 34c | 2026-12-11 07:44 UTC | 97s 96c | 92s 80c | steady | 13 of 13 | 293 | +9% |
+| Runecloth Boots | 13864 | 2g 30s 0c | 2026-12-11 07:44 UTC | 2g 52s 47c | 2g 25s 98c | moving | 13 of 13 | 96 | +32% |
+| Runecloth Cloak | 13860 | 1g 43s 99c | 2026-12-11 07:44 UTC | 1g 0s 84c | 97s 88c | steady | 13 of 13 | 134 | +4% |
+| Runecloth Cuffs | 254123 | 2g 0s 0c | 2026-12-11 07:44 UTC | 1g 83s 82c | 1g 75s 66c | steady | 13 of 13 | 404 | +6% |
+| Runecloth Gloves | 13863 | 1g 42s 50c | 2026-12-11 07:44 UTC | 99s 23c | 94s 98c | steady | 13 of 13 | 262 | +6% |
 | Runecloth Headband | 13866 | 1g 99s 50c | 2026-12-11 07:44 UTC | 1g 84s 88c | 1g 80s 99c | steady | 13 of 13 | 217 | +4% |
 | Runecloth Pants | 13865 | 2g 0s 79c | 2026-12-11 07:44 UTC | 1g 85s 95c | 1g 85s 95c | steady | 13 of 13 | 50 | +4% |
 | Runecloth Robe | 13858 | 2g 99s 0c | 2026-12-11 07:44 UTC | 1g 90s 0c | 1g 72s 0c | moving | 12 of 13 | 8 | +27% |
-| Runecloth Shoulders | 13867 | 3g 8s 67c | 2026-12-11 07:44 UTC | 2g 76s 67c | 2g 70s 97c | steady | 13 of 13 | 238 | +2% |
+| Runecloth Shoulders | 13867 | 3g 19s 67c | 2026-12-11 07:44 UTC | 2g 76s 67c | 2g 70s 97c | steady | 13 of 13 | 238 | +2% |
 | Runecloth Tunic | 13857 | 1g 65s 0c | 2026-12-11 07:44 UTC | 1g 38s 22c | 1g 38s 97c | moving | 13 of 13 | 25 | -1% |
 | Runed Stygian Belt | 20539 | 75g 75s 0c | 2026-12-11 07:44 UTC | 6g 27s 16c | 12g 0s 0c | volatile | 13 of 13 | 18 | -48% |
 | Runed Stygian Boots | 20537 | 9g 99s 0c | 2026-12-11 07:44 UTC | 15g 44s 60c | 16g 94s 60c | volatile | 12 of 13 | 8 | -39% |

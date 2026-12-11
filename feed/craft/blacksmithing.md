@@ -9,10 +9,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Stalwart Helm | 300 | 250599 | 1 | 544g 99s 62c | 485g 18s 50c | 59g 81s 12c | Auctionator |
 | Masterwork Stormhammer | 300 | 12794 | 1 | 74g 87s 44c | 44g 47s 84c | 30g 39s 60c | Auctionator |
 | Darkrune Breastplate | 300 | 20550 | 1 | 44g 49s 99c | 32g 90s 60c | 11g 59s 39c | Auctionator |
-| Dark Iron Pulverizer | 240 | 11608 | 1 | 62g 60s 93c | 54g 32s 60c | 8g 28s 33c | Auctionator |
 | Blessed Plate Helm | 275 | 250593 | 1 | 19g 98s 49c | 13g 7s 86c | 6g 90s 63c | Auctionator |
 | Whitesoul Helm | 290 | 12633 | 1 | 13g 96s 30c | 10g 36s 24c | 3g 60s 6c | Auctionator |
-| Shining Mithril Pauldrons | 195 | 250541 | 1 | 4g 12s 46c | 1g 80s 1c | 2g 32s 45c | Auctionator |
 | Shining Mithril Boots | 200 | 250542 | 1 | 3g 74s 98c | 1g 79s 77c | 1g 95s 21c | Auctionator |
 | Blessed Plate Chest | 280 | 250594 | 1 | 15g 74s 49c | 14g 3s 50c | 1g 70s 99c | Auctionator |
 | Shining Mithril Breastplate | 195 | 250540 | 1 | 5g 9s 77c | 3g 40s 79c | 1g 68s 98c | Auctionator |
@@ -22,7 +20,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Brass Knuckles | 80 | 250602 | 1 | 1g 3s 11c | 32s 6c | 71s 5c | Auctionator |
 | Cloudy Skyforged Legguards | 60 | 276996 | 1 | 89s 97c | 26s 28c | 63s 69c | Auctionator |
 | Truesilver Breastplate | 240 | 7939 | 1 | 10g 22s 14c | 9g 62s 26c | 59s 88c | Auctionator |
-| Cloudy Skyforged Pauldrons | 175 | 277041 | 1 | 1g 47s 99c | 88s 81c | 59s 18c | Auctionator |
 | Hard Gold Boots | 150 | 250534 | 1 | 1g 95s 60c | 1g 36s 52c | 59s 8c | Auctionator |
 | Blessed Plate Bracers | 255 | 250590 | 1 | 7g 20s 0c | 6g 69s 87c | 50s 13c | Auctionator |
 | Azure Skyforged Greaves | 55 | 277021 | 1 | 69s 93c | 22s 12c | 47s 81c | Auctionator |

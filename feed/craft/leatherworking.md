@@ -32,7 +32,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Gustwoven Bracers | 50 | 276999 | 1 | 34s 95c | 5s 18c | 29s 77c | Auctionator |
 | Cloudy Windraveled Footwraps | 55 | 277009 | 1 | 36s 44c | 7s 62c | 28s 82c | Auctionator |
 | Azure Windraveled Strap | 50 | 277031 | 1 | 34s 89c | 6s 40c | 28s 49c | Auctionator |
-| Azure Windraveled Armguards | 50 | 277029 | 1 | 33s 43c | 5s 18c | 28s 25c | Auctionator |
 | Red Whelp Gloves | 95 | 7284 | 1 | 78s 68c | 51s 24c | 27s 44c | Auctionator |
 | Cloudy Gustwoven Boots | 55 | 277003 | 1 | 34s 98c | 7s 62c | 27s 36c | Auctionator |
 | Azure Windraveled Footwraps | 55 | 277033 | 1 | 34s 96c | 7s 62c | 27s 34c | Auctionator |

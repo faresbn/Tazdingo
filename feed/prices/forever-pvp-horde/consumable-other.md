@@ -231,7 +231,7 @@
 | Mind-numbing Poison II | 6951 | 6s 0c | 2026-11-24 16:00 UTC | 3s 70c |  | volatile | 0 of 13 |  |  |
 | Mind-numbing Poison III | 9186 | 4s 90c | 2026-11-24 16:00 UTC | 6s 99c |  | volatile | 0 of 13 |  |  |
 | Minor Mana Oil | 20745 | 7s 45c | 2026-12-11 07:44 UTC | 6s 67c | 5s 10c | moving | 13 of 13 | 326 | +33% |
-| Minor Wizard Oil | 20744 | 3s 96c | 2026-12-11 07:44 UTC | 4s 10c | 4s 25c | moving | 13 of 13 | 434 | -9% |
+| Minor Wizard Oil | 20744 | 3s 98c | 2026-12-11 07:44 UTC | 4s 10c | 4s 25c | moving | 13 of 13 | 434 | -9% |
 | Molten Foundry | 279952 | 2g 20s 76c | 2026-12-11 07:44 UTC | 1g 27s 55c | 1g 24s 97c | moving | 13 of 13 | 141 | +3% |
 | Nightcrawlers | 6530 | 73c | 2026-12-11 07:44 UTC | 36c | 43c | volatile | 13 of 13 | 1459 | -39% |
 | Oil Covered Fish | 6458 | 32c | 2026-12-11 07:44 UTC | 18c | 22c | volatile | 13 of 13 | 215 | -25% |

@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | Heavy Linen Bandage | 2581 | 20c | 2026-12-11 07:44 UTC | 20c | 20c | steady | 13 of 13 | 5468 | +0% |
 | Heavy Mageweave Bandage | 8545 | 6s 0c | 2026-12-11 07:44 UTC | 6s 0c | 6s 0c | steady | 13 of 13 | 1886 | +0% |
-| Heavy Runecloth Bandage | 14530 | 10s 79c | 2026-12-11 07:44 UTC | 10s 79c | 10s 86c | steady | 13 of 13 | 1075 | -2% |
+| Heavy Runecloth Bandage | 14530 | 10s 79c | 2026-12-11 07:44 UTC | 10s 78c | 10s 86c | steady | 13 of 13 | 1213 | -2% |
 | Heavy Silk Bandage | 6451 | 4s 0c | 2026-12-11 07:44 UTC | 4s 0c | 4s 0c | steady | 13 of 13 | 4153 | +0% |
 | Heavy Wool Bandage | 3531 | 57c | 2026-12-11 07:44 UTC | 57c | 57c | steady | 13 of 13 | 3255 | +0% |
 | Linen Bandage | 1251 | 22c | 2026-12-11 07:44 UTC | 14c | 16c | volatile | 13 of 13 | 1858 | -30% |

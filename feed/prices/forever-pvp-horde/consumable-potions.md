@@ -41,9 +41,9 @@
 | Lesser Stoneshield Potion | 4623 | 11s 0c | 2026-12-11 07:44 UTC | 4s 77c | 4s 77c | volatile | 13 of 13 | 724 | -27% |
 | Limited Invulnerability Potion | 3387 | 2g 25s 83c | 2026-12-11 07:44 UTC | 1g 81s 42c | 1g 40s 91c | volatile | 13 of 13 | 885 | +70% |
 | Magic Resistance Potion | 9036 | 29s 87c | 2026-12-11 07:44 UTC | 27s 28c | 13s 38c | volatile | 13 of 13 | 906 | +290% |
-| Major Discolored Healing Potion | 241650 | 39s 99c | 2026-12-11 07:44 UTC | 39s 99c | 39s 99c | moving | 13 of 13 | 879 | +16% |
+| Major Discolored Healing Potion | 241650 | 39s 99c | 2026-12-11 07:44 UTC | 39s 99c | 39s 98c | moving | 13 of 13 | 919 | +16% |
 | Major Frenzy Potion | 250943 | 2g 50s 40c | 2026-12-11 07:44 UTC | 2g 51s 70c | 2g 40s 92c | moving | 13 of 13 | 834 | +10% |
-| Major Healing Potion | 13446 | 39s 40c | 2026-12-11 07:44 UTC | 35s 54c | 33s 27c | steady | 13 of 13 | 2638 | +18% |
+| Major Healing Potion | 13446 | 39s 40c | 2026-12-11 07:44 UTC | 35s 54c | 33s 27c | steady | 13 of 13 | 2691 | +18% |
 | Major Mana Potion | 13444 | 2g 39s 89c | 2026-12-11 07:44 UTC | 1g 95s 48c | 1g 40s 0c | volatile | 13 of 13 | 923 | +40% |
 | Major Mender's Potion | 250949 | 2g 50s 78c | 2026-12-11 07:44 UTC | 2g 26s 50c | 2g 0s 0c | moving | 13 of 13 | 251 | +30% |
 | Major Rejuvenation Potion | 18253 | 2g 8s 57c | 2026-12-11 07:44 UTC | 1g 72s 73c | 1g 60s 39c | moving | 13 of 13 | 105 | +15% |

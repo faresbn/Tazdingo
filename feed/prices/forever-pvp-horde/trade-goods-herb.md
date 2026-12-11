@@ -18,7 +18,7 @@
 | Earthroot | 2449 | 1s 50c | 2026-12-11 07:44 UTC | 1s 80c | 2s 49c | moving | 13 of 13 | 11172 | -40% |
 | Fadeleaf | 3818 | 14s 74c | 2026-12-11 07:44 UTC | 9s 75c | 8s 97c | volatile | 13 of 13 | 3319 | +15% |
 | Firebloom | 4625 | 23s 94c | 2026-12-11 07:44 UTC | 23s 94c | 19s 86c | moving | 13 of 13 | 3539 | +21% |
-| Frilled Lichen | 249399 | 99s 99c | 2026-12-11 07:44 UTC | 90s 97c | 69s 97c | moving | 13 of 13 | 1512 | +39% |
+| Frilled Lichen | 249399 | 1g 0s 99c | 2026-12-11 07:44 UTC | 90s 97c | 69s 97c | moving | 13 of 13 | 1512 | +39% |
 | Ghost Mushroom | 8845 | 90s 95c | 2026-12-11 07:44 UTC | 75s 60c | 65s 0c | moving | 13 of 13 | 2778 | +38% |
 | Golden Sansam | 13464 | 28s 42c | 2026-12-11 07:44 UTC | 23s 2c | 20s 9c | moving | 13 of 13 | 3737 | +30% |
 | Goldthorn | 3821 | 11s 31c | 2026-12-11 07:44 UTC | 10s 0c | 9s 60c | moving | 13 of 13 | 4859 | +10% |
