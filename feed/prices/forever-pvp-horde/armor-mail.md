@@ -7218,7 +7218,7 @@
 | Myrmidon's Leggings | 8132 | 1g 59s 0c | 2026-12-11 15:28 UTC | 1g 48s 92c | 1g 48s 99c | steady | 13 of 13 | 11 | -7% |
 | Myrmidon's Pauldrons | 8133 | 1g 29s 86c | 2026-12-11 15:28 UTC | 1g 7s 98c | 1g 5s 99c | steady | 13 of 13 | 8 | +2% |
 | Onyx Shredder Plate | 5755 | 94s 98c | 2026-12-11 15:28 UTC | 97s 49c | 80s 0c | moving | 10 of 13 | 2 | +30% |
-| Orcish War Leggings | 7929 | 2g 10s 51c | 2026-12-11 15:28 UTC | 2g 10s 25c | 2g 10s 0c | moving | 13 of 13 | 66 | +5% |
+| Orcish War Leggings | 7929 | 2g 10s 51c | 2026-12-11 15:28 UTC | 2g 10s 0c | 2g 8s 99c | moving | 13 of 13 | 66 | +5% |
 | Ornate Bracers | 10126 | 1g 39s 0c | 2026-12-11 15:28 UTC | 1g 15s 0c | 1g 0s 0c | moving | 13 of 13 | 27 | +15% |
 | Ornate Bracers of Agility | 10126 | 2g 99s 0c | 2026-12-09 09:37 UTC | 3g 15s 12c | 2g 99s 0c | moving | 7 of 13 | 1 | +57% |
 | Ornate Bracers of Arcane Protection | 10126 | 2g 97s 19c | 2026-12-11 07:44 UTC | 1g 50s 49c | 1g 99s 99c | volatile | 11 of 13 | 1 | -73% |

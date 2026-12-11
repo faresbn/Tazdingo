@@ -64,7 +64,7 @@
 | Formula: Enchant Weapon - Superior Striking | 16250 | 10g 97s 84c | 2026-12-11 15:28 UTC | 5g 92s 99c | 7g 50s 0c | volatile | 13 of 13 | 27 | -21% |
 | Formula: Enchant Weapon - Unholy Weapon | 16248 | 10g 99s 81c | 2026-12-11 15:28 UTC | 6g 0s 0c | 6g 0s 0c | volatile | 13 of 13 | 17 | +0% |
 | Formula: Lesser Mana Oil | 20754 | 2g 30s 97c | 2026-12-11 15:28 UTC | 2g 4s 41c | 1g 99s 86c | moving | 13 of 13 | 71 | +2% |
-| Formula: Lesser Wizard Oil | 20753 | 72s 44c | 2026-12-11 15:28 UTC | 62s 16c | 51s 89c | moving | 13 of 13 | 36 | +27% |
+| Formula: Lesser Wizard Oil | 20753 | 72s 44c | 2026-12-11 15:28 UTC | 51s 40c | 50s 91c | moving | 13 of 13 | 36 | +5% |
 | Formula: Minor Mana Oil | 20752 | 34s 95c | 2026-12-11 15:28 UTC | 34s 95c | 35s 14c | volatile | 13 of 13 | 43 | -1% |
 | Formula: Minor Wizard Oil | 20758 | 4s 50c | 2026-12-11 15:28 UTC | 5s 38c | 5s 76c | volatile | 13 of 13 | 53 | -9% |
 | Formula: Smoking Heart of the Mountain | 11813 | 31s 96c | 2026-12-11 07:44 UTC | 33s 31c | 43s 50c | volatile | 13 of 13 | 21 | -25% |

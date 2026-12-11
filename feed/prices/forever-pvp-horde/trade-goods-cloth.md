@@ -17,7 +17,7 @@
 | Heavy Silken Thread | 8343 | 17s 94c | 2026-12-11 15:28 UTC | 17s 67c | 17s 30c | steady | 13 of 13 | 1873 | +2% |
 | Ironweb Spider Silk | 14227 | 53s 0c | 2026-12-11 15:28 UTC | 71s 45c | 73s 96c | moving | 13 of 13 | 1641 | -10% |
 | Linen Cloth | 2589 | 28c | 2026-12-11 15:28 UTC | 26c | 27c | moving | 13 of 13 | 26764 | -16% |
-| Mageweave Cloth | 4338 | 4s 18c | 2026-12-11 15:28 UTC | 4s 36c | 4s 18c | steady | 13 of 13 | 13140 | +5% |
+| Mageweave Cloth | 4338 | 4s 18c | 2026-12-11 15:28 UTC | 4s 29c | 4s 15c | steady | 13 of 13 | 13140 | +3% |
 | Mooncloth | 14342 | 46g 98s 93c | 2026-12-11 15:28 UTC | 64g 30s 38c | 68g 79s 98c | moving | 13 of 13 | 166 | -8% |
 | Rune Thread | 14341 | 44s 44c | 2026-12-11 15:28 UTC | 43s 27c | 43s 42c | steady | 13 of 13 | 2174 | +0% |
 | Runecloth | 14047 | 4s 86c | 2026-12-11 15:28 UTC | 4s 87c | 4s 89c | moving | 13 of 13 | 21255 | +0% |

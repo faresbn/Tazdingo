@@ -25,8 +25,8 @@
 | Recipe: Major Rejuvenation Potion | 18257 | 399g 99s 99c | 2026-12-11 15:28 UTC | 399g 99s 99c |  | too new | 1 of 13 | 6 |  |
 | Recruit's Shirt | 6120 | 5g 59s 69c | 2026-12-11 15:28 UTC | 5g 59s 69c |  | too new | 1 of 13 | 1 |  |
 | Red Wine Glass | 285362 | 6g 2s 0c | 2026-12-11 07:44 UTC | 6g 2s 0c |  | too new | 1 of 13 | 1 |  |
-| Runed Ring | 862 | 150g 69s 0c | 2026-12-11 15:28 UTC | 150g 69s 0c |  | too new | 1 of 13 | 1 |  |
-| Runed Ring of Intellect (2) | 862 | 150g 69s 0c | 2026-12-11 15:28 UTC | 150g 69s 0c |  | too new | 1 of 13 | 1 |  |
+| Runed Ring | 862 | 150g 69s 0c | 2026-12-11 15:28 UTC | 99g 69s 0c |  | too new | 1 of 13 | 1 |  |
+| Runed Ring of Intellect (2) | 862 | 150g 69s 0c | 2026-12-11 15:28 UTC | 99g 69s 0c |  | too new | 1 of 13 | 1 |  |
 | Shadowhide Mace | 1457 | 1g 22s 0c | 2026-12-11 07:44 UTC | 1g 72s 0c |  | too new | 2 of 13 | 2 |  |
 | Solidified Mana Shard | 275940 | 5g 42s 0c | 2026-12-11 15:28 UTC | 5g 42s 0c |  | too new | 1 of 13 | 3 |  |
 | Squire Rowan's Copper Coin | 286314 | 3g 1s 0c | 2026-12-11 07:44 UTC | 3g 1s 0c |  | too new | 1 of 13 | 1 |  |

@@ -281,7 +281,7 @@
 | Waylaid Crate: Artisan Ingots | 248712 | 32s 0c | 2026-12-11 15:28 UTC | 4s 96c | 5s 0c | volatile | 13 of 13 | 1948 | -16% |
 | Waylaid Crate: Artisan Ore | 248697 | 12c | 2026-12-11 15:28 UTC | 34c | 59c | volatile | 13 of 13 | 2425 | -63% |
 | Waylaid Crate: Artisan Parts | 248713 | 2s 99c | 2026-12-11 15:28 UTC | 3s 46c | 3s 92c | volatile | 13 of 13 | 1371 | -14% |
-| Waylaid Crate: Artisan Textiles | 248698 | 99c | 2026-12-11 15:28 UTC | 99c | 87c | volatile | 13 of 13 | 3847 | +16% |
+| Waylaid Crate: Artisan Textiles | 248698 | 1s 41c | 2026-12-11 15:28 UTC | 99c | 87c | volatile | 13 of 13 | 3847 | +16% |
 | Waylaid Crate: Earthly Artisan Herbs | 248695 | 9c | 2026-12-11 15:28 UTC | 19c | 44c | volatile | 13 of 13 | 1903 | -65% |
 | Waylaid Crate: Earthly Expert Herbs | 248690 | 4s 95c | 2026-12-11 15:28 UTC | 3s 83c | 1s 99c | volatile | 13 of 13 | 3566 | +131% |
 | Waylaid Crate: Expert Curiosities | 248694 | 13c | 2026-12-11 15:28 UTC | 72c | 73c | volatile | 13 of 13 | 2881 | -1% |
@@ -289,7 +289,7 @@
 | Waylaid Crate: Expert Ingots | 248709 | 18s 9c | 2026-12-11 15:28 UTC | 14s 85c | 11s 50c | volatile | 13 of 13 | 1592 | +129% |
 | Waylaid Crate: Expert Ore | 248692 | 5c | 2026-12-11 15:28 UTC | 35c | 49c | volatile | 13 of 13 | 2237 | -47% |
 | Waylaid Crate: Expert Parts | 248710 | 70s 99c | 2026-12-11 15:28 UTC | 69s 50c | 69s 0c | moving | 13 of 13 | 491 | +14% |
-| Waylaid Crate: Expert Textiles | 248693 | 95c | 2026-12-11 15:28 UTC | 2s 92c | 2s 60c | volatile | 13 of 13 | 2828 | +28% |
+| Waylaid Crate: Expert Textiles | 248693 | 1s 84c | 2026-12-11 15:28 UTC | 2s 92c | 2s 60c | volatile | 13 of 13 | 2828 | +28% |
 | Waylaid Crate: Flowering Artisan Herbs | 248696 | 5c | 2026-12-11 15:28 UTC | 21c | 38c | volatile | 13 of 13 | 2188 | -57% |
 | Waylaid Crate: Flowering Expert Herbs | 248691 | 6c | 2026-12-11 15:28 UTC | 39c | 50c | volatile | 13 of 13 | 3053 | -41% |
 | Waylaid Crate: Journeyman Curiosities | 248689 | 49c | 2026-12-11 15:28 UTC | 52c | 54c | volatile | 13 of 13 | 3807 | -31% |
@@ -301,7 +301,7 @@
 | Waylaid Crate: Journeyman Textiles | 248688 | 18s 36c | 2026-12-11 15:28 UTC | 15s 0c | 14s 50c | moving | 13 of 13 | 878 | +59% |
 | Windstone | 255663 | 4c | 2026-12-11 15:28 UTC | 5c | 10c | volatile | 13 of 13 | 628 | -72% |
 | Witherbark Mallet | 216483 | 59c | 2026-12-11 15:28 UTC | 1c | 1c | steady | 13 of 13 | 53 | +0% |
-| Wizard Oil | 20750 | 79s 49c | 2026-12-11 15:28 UTC | 54s 18c | 45s 68c | volatile | 13 of 13 | 841 | +39% |
+| Wizard Oil | 20750 | 1g 1s 49c | 2026-12-11 15:28 UTC | 54s 18c | 45s 68c | volatile | 13 of 13 | 841 | +39% |
 | Wound Poison | 10918 | 1s 30c | 2026-11-24 16:00 UTC | 2s 90c |  | volatile | 0 of 13 |  |  |
 | Wound Poison II | 10920 | 1s 0c | 2026-11-24 16:00 UTC | 7s 10c |  | volatile | 0 of 13 |  |  |
 | Wound Poison III | 10921 | 3s 90c | 2026-11-24 16:00 UTC | 15s 49c |  | volatile | 0 of 13 |  |  |

@@ -105,7 +105,7 @@
 | Kravel's Scheme | 5826 | 1s 0c | 2026-12-11 15:28 UTC | 2s 8c | 3s 24c | volatile | 13 of 13 | 21 | -86% |
 | Lesser Bloodstone Ore | 4278 | 2s 89c | 2026-12-11 15:28 UTC | 55c | 32c | volatile | 13 of 13 | 1283 | +112% |
 | Lower Map Fragment | 9252 | 88s 99c | 2026-12-11 15:28 UTC | 80s 43c | 75s 87c | volatile | 13 of 13 | 103 | +58% |
-| Mason's Note | 274077 | 8c | 2026-12-11 07:44 UTC | 23c | 35c | volatile | 13 of 13 | 50 | -34% |
+| Mason's Note | 274077 | 7c | 2026-12-11 15:28 UTC | 23c | 35c | volatile | 13 of 13 | 50 | -34% |
 | Medallion of Faith | 12845 | 99c | 2026-12-11 15:28 UTC | 3s 45c | 4s 99c | volatile | 13 of 13 | 107 | -77% |
 | Middle Map Fragment | 9253 | 57s 98c | 2026-12-11 15:28 UTC | 46s 71c | 44s 98c | moving | 13 of 13 | 248 | +14% |
 | Morrowgrain | 11040 | 22s 98c | 2026-12-11 15:28 UTC | 16s 65c | 15s 60c | moving | 13 of 13 | 2855 | +7% |

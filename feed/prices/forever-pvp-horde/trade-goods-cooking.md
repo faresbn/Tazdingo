@@ -52,7 +52,7 @@
 | Raw Spotted Yellowtail | 4603 | 38c | 2026-12-11 15:28 UTC | 46c | 55c | moving | 13 of 13 | 7882 | -21% |
 | Raw Sunscale Salmon | 13760 | 3s 30c | 2026-12-11 15:28 UTC | 3s 88c | 3s 66c | moving | 13 of 13 | 7305 | +8% |
 | Raw Whitescale Salmon | 13889 | 6s 95c | 2026-12-11 15:28 UTC | 8s 74c | 8s 49c | moving | 13 of 13 | 7741 | +9% |
-| Red Wolf Meat | 12203 | 3s 79c | 2026-12-11 15:28 UTC | 3s 11c | 2s 97c | moving | 13 of 13 | 3146 | +11% |
+| Red Wolf Meat | 12203 | 3s 79c | 2026-12-11 15:28 UTC | 3s 9c | 2s 90c | moving | 13 of 13 | 3146 | +10% |
 | Sandworm Meat | 20424 | 29s 20c | 2026-12-11 15:28 UTC | 21s 90c | 18s 89c | moving | 13 of 13 | 1856 | +39% |
 | Scorpid Stinger | 5466 | 19c | 2026-12-11 15:28 UTC | 32c | 35c | volatile | 13 of 13 | 892 | -18% |
 | Seasonal Fish Steaks | 273295 | 5s 98c | 2026-12-11 15:28 UTC | 6s 17c | 5s 98c | moving | 13 of 13 | 1010 | +13% |
@@ -68,12 +68,12 @@
 | Tangy Clam Meat | 5504 | 86c | 2026-12-11 15:28 UTC | 69c | 69c | moving | 13 of 13 | 2719 | +6% |
 | Tender Crab Meat | 12206 | 6s 25c | 2026-12-11 15:28 UTC | 4s 4c | 3s 99c | moving | 13 of 13 | 2084 | +1% |
 | Tender Crocolisk Meat | 3667 | 1s 18c | 2026-12-11 15:28 UTC | 1s 18c | 1s 15c | moving | 13 of 13 | 1583 | +3% |
-| Tender Wolf Meat | 12208 | 2s 20c | 2026-12-11 15:28 UTC | 2s 24c | 2s 38c | steady | 13 of 13 | 2819 | -6% |
+| Tender Wolf Meat | 12208 | 2s 39c | 2026-12-11 15:28 UTC | 2s 24c | 2s 38c | steady | 13 of 13 | 2819 | -6% |
 | Thunder Lizard Tail | 5470 | 2s 15c | 2026-12-11 15:28 UTC | 2s 6c | 2s 10c | moving | 13 of 13 | 819 | -2% |
 | Tiger Meat | 12202 | 9s 33c | 2026-12-11 15:28 UTC | 8s 86c | 7s 94c | moving | 13 of 13 | 2523 | +31% |
 | Tough Condor Meat | 1080 | 16s 0c | 2026-12-11 15:28 UTC | 13s 76c | 16s 0c | moving | 13 of 13 | 298 | -28% |
-| Turtle Meat | 3712 | 2s 59c | 2026-12-11 15:28 UTC | 2s 89c | 2s 59c | moving | 13 of 13 | 3357 | +16% |
+| Turtle Meat | 3712 | 3s 9c | 2026-12-11 15:28 UTC | 2s 89c | 2s 59c | moving | 13 of 13 | 3357 | +16% |
 | White Spider Meat | 12205 | 2s 0c | 2026-12-11 15:28 UTC | 1s 97c | 1s 95c | moving | 13 of 13 | 2477 | +1% |
-| Zesty Clam Meat | 7974 | 72c | 2026-12-11 15:28 UTC | 78c | 73c | moving | 13 of 13 | 6825 | +7% |
+| Zesty Clam Meat | 7974 | 1s 48c | 2026-12-11 15:28 UTC | 78c | 73c | moving | 13 of 13 | 6825 | +7% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

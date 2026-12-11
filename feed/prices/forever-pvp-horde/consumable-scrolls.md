@@ -61,7 +61,7 @@
 | Scroll: KWYJIBO | 211780 | 96c | 2026-12-11 15:28 UTC | 36c | 37c | moving | 13 of 13 | 160 | -8% |
 | Scroll: LOWER PING WHOMEVER | 211787 | 1s 16c | 2026-12-11 15:28 UTC | 32c | 34c | volatile | 13 of 13 | 181 | -6% |
 | Scroll: OMIT KESA | 211854 | 3s 0c | 2026-12-11 15:28 UTC | 4s 46c | 5s 20c | moving | 13 of 13 | 262 | -24% |
-| Scroll: PEATCHY ATTAX | 213545 | 8s 58c | 2026-12-11 15:28 UTC | 5s 49c | 5s 75c | moving | 13 of 13 | 301 | -5% |
+| Scroll: PEATCHY ATTAX | 213545 | 9s 9c | 2026-12-11 15:28 UTC | 5s 49c | 5s 75c | moving | 13 of 13 | 301 | -5% |
 | Scroll: RARE SERVICHI RADAR | 281018 | 7s 89c | 2026-12-11 15:28 UTC | 8s 44c | 9s 80c | volatile | 13 of 13 | 341 | -27% |
 | Scroll: SHOOBEEDOOP | 213546 | 8s 75c | 2026-12-11 15:28 UTC | 5s 28c | 5s 0c | volatile | 13 of 13 | 278 | +21% |
 | Scroll: STHENIC LUNATE | 211855 | 3s 0c | 2026-12-11 15:28 UTC | 4s 99c | 5s 8c | moving | 13 of 13 | 217 | -15% |

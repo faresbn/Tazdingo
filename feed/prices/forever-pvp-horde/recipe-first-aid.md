@@ -18,7 +18,7 @@
 | Manual: Potent Anti-Venom | 255728 | 20s 99c | 2026-12-11 15:28 UTC | 20s 71c | 20s 99c | volatile | 13 of 13 | 57 | -20% |
 | Manual: Powerful Poultice | 255731 | 7g 0s 0c | 2026-12-11 15:28 UTC | 2g 90s 43c | 2g 99s 99c | volatile | 13 of 13 | 30 | -17% |
 | Manual: Strong Anti-Venom | 6454 | 1g 0s 0c | 2026-12-11 15:28 UTC | 93s 49c | 91s 0c | moving | 13 of 13 | 18 | +16% |
-| Manual: Superior Healing Potion | 255725 | 14s 99c | 2026-12-11 15:28 UTC | 14s 99c | 15s 0c | moving | 13 of 13 | 93 | -1% |
+| Manual: Superior Healing Potion | 255725 | 14s 99c | 2026-12-11 15:28 UTC | 14s 92c | 15s 0c | moving | 13 of 13 | 93 | -2% |
 | Manual: Superior Poultice | 255727 | 30s 99c | 2026-12-11 15:28 UTC | 36s 43c | 34s 99c | volatile | 13 of 13 | 39 | +4% |
 | Manual: Surgical Tourniquet | 255730 | 2g 44s 98c | 2026-12-11 15:28 UTC | 2g 41s 21c | 2g 38s 99c | steady | 13 of 13 | 25 | +1% |
 
