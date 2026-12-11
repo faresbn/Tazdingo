@@ -1,25 +1,25 @@
 # PvP Horde: Recipe: First Aid
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-09 09:37 UTC. Uploads in the 30-day window: 16.
+- **Latest scan:** 2026-12-11 07:44 UTC. Uploads in the 30-day window: 17.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Blueprint: Plague Doctor's Laboratory | 273118 | 13g 5s 0c | 2026-12-09 09:37 UTC | 13g 5s 0c | 13g 80s 79c | steady | 13 of 13 | 25 | -6% |
-| Blueprint: Toxin Study | 273105 | 4g 99s 99c | 2026-12-09 09:37 UTC | 3g 0s 0c | 3g 0s 1c | moving | 13 of 13 | 25 | -12% |
-| Expert First Aid - Under Wraps | 16084 | 90s 41c | 2026-12-09 09:37 UTC | 98s 0c | 98s 0c | steady | 13 of 13 | 169 | +0% |
-| Manual: Clever Poultice | 255724 | 2g 68s 53c | 2026-12-09 09:37 UTC | 2g 5s 95c | 2g 26s 77c | moving | 13 of 13 | 16 | -31% |
-| Manual: Greater Healing Potion | 255723 | 3s 99c | 2026-12-09 09:37 UTC | 3s 98c | 3s 99c | steady | 13 of 13 | 130 | +0% |
-| Manual: Heavy Silk Bandage | 16112 | 28s 52c | 2026-12-09 09:37 UTC | 28s 92c | 28s 74c | steady | 13 of 13 | 209 | +3% |
-| Manual: Leather Tourniquet | 255726 | 1g 98s 0c | 2026-12-09 09:37 UTC | 1g 46s 0c | 1g 50s 99c | moving | 13 of 13 | 28 | -11% |
-| Manual: Mageweave Bandage | 16113 | 55s 53c | 2026-12-09 09:37 UTC | 50s 72c | 51s 50c | steady | 13 of 13 | 159 | -5% |
-| Manual: Major Healing Potion | 255729 | 3g 0s 99c | 2026-12-09 09:37 UTC | 2g 75s 0c | 2g 88s 0c | moving | 13 of 13 | 74 | -5% |
-| Manual: Potent Anti-Venom | 255728 | 20s 44c | 2026-12-09 09:37 UTC | 21s 20c | 21s 20c | volatile | 13 of 13 | 57 | -38% |
-| Manual: Powerful Poultice | 255731 | 4g 38s 69c | 2026-12-09 09:37 UTC | 2g 80s 87c | 2g 99s 0c | volatile | 13 of 13 | 26 | -13% |
-| Manual: Strong Anti-Venom | 6454 | 99s 0c | 2026-12-09 09:37 UTC | 87s 0c | 87s 0c | moving | 13 of 13 | 17 | +5% |
-| Manual: Superior Healing Potion | 255725 | 14s 65c | 2026-12-09 09:37 UTC | 14s 84c | 15s 10c | moving | 13 of 13 | 88 | -11% |
-| Manual: Superior Poultice | 255727 | 40s 99c | 2026-12-09 09:37 UTC | 35s 99c | 34s 99c | volatile | 13 of 13 | 34 | +24% |
-| Manual: Surgical Tourniquet | 255730 | 3g 23s 0c | 2026-12-09 09:37 UTC | 2g 37s 44c | 2g 38s 99c | steady | 13 of 13 | 25 | -1% |
+| Blueprint: Plague Doctor's Laboratory | 273118 | 12g 95s 0c | 2026-12-11 07:44 UTC | 12g 99s 49c | 13g 80s 79c | steady | 13 of 13 | 25 | -7% |
+| Blueprint: Toxin Study | 273105 | 6g 0s 0c | 2026-12-11 07:44 UTC | 3g 37s 99c | 3g 0s 1c | volatile | 13 of 13 | 27 | +13% |
+| Expert First Aid - Under Wraps | 16084 | 90s 95c | 2026-12-11 07:44 UTC | 95s 38c | 98s 0c | steady | 13 of 13 | 148 | -4% |
+| Manual: Clever Poultice | 255724 | 1g 50s 54c | 2026-12-11 07:44 UTC | 2g 3s 96c | 2g 25s 0c | moving | 13 of 13 | 15 | -18% |
+| Manual: Greater Healing Potion | 255723 | 3s 97c | 2026-12-11 07:44 UTC | 3s 97c | 3s 98c | steady | 13 of 13 | 130 | -1% |
+| Manual: Heavy Silk Bandage | 16112 | 29s 0c | 2026-12-11 07:44 UTC | 28s 87c | 28s 92c | steady | 13 of 13 | 185 | +0% |
+| Manual: Leather Tourniquet | 255726 | 3g 99s 99c | 2026-12-11 07:44 UTC | 1g 94s 24c | 1g 50s 99c | moving | 13 of 13 | 31 | +59% |
+| Manual: Mageweave Bandage | 16113 | 59s 98c | 2026-12-11 07:44 UTC | 53s 50c | 51s 94c | steady | 13 of 13 | 159 | +3% |
+| Manual: Major Healing Potion | 255729 | 2g 31s 99c | 2026-12-11 07:44 UTC | 2g 62s 50c | 2g 75s 0c | moving | 13 of 13 | 74 | -9% |
+| Manual: Potent Anti-Venom | 255728 | 55s 27c | 2026-12-11 07:44 UTC | 20s 82c | 21s 20c | volatile | 13 of 13 | 57 | -20% |
+| Manual: Powerful Poultice | 255731 | 25g 99s 99c | 2026-12-11 07:44 UTC | 2g 90s 43c | 2g 99s 99c | volatile | 13 of 13 | 27 | -17% |
+| Manual: Strong Anti-Venom | 6454 | 1g 0s 0c | 2026-12-11 07:44 UTC | 93s 49c | 91s 0c | moving | 13 of 13 | 18 | +16% |
+| Manual: Superior Healing Potion | 255725 | 18s 50c | 2026-12-11 07:44 UTC | 16s 75c | 15s 19c | moving | 13 of 13 | 93 | +10% |
+| Manual: Superior Poultice | 255727 | 36s 99c | 2026-12-11 07:44 UTC | 38s 99c | 35s 99c | volatile | 13 of 13 | 39 | +11% |
+| Manual: Surgical Tourniquet | 255730 | 2g 44s 98c | 2026-12-11 07:44 UTC | 2g 41s 21c | 2g 38s 99c | steady | 13 of 13 | 25 | +1% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

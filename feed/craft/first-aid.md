@@ -4,9 +4,9 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Plague Doctor's Laboratory | 300 | 279951 | 1 | 69s 49c | 56s 49c | 13s 0c | Auctionator |
+| Plague Doctor's Laboratory | 300 | 279951 | 1 | 67s 48c | 56s 49c | 10s 99c | Auctionator |
 | Toxin Study | 140 | 279940 | 1 | 12s 32c | 9s 4c | 3s 28c | Auctionator |
-| Major Healing Potion | 275 | 13446 | 1 | 35s 44c | 33s 80c | 1s 64c | Auctionator |
+| Major Healing Potion | 275 | 13446 | 1 | 35s 10c | 33s 80c | 1s 30c | Auctionator |
 | Heavy Runecloth Bandage | 290 | 14530 | 1 | 10s 83c | 9s 74c | 1s 9c | Auctionator |
 | First Aid Kit | 0 | 279968 | 1 | 1s 49c | 67c | 82c | Auctionator |
 | Heavy Silk Bandage | 180 | 6451 | 1 | 4s 0c | 3s 44c | 56c | Auctionator |
