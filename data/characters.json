@@ -11,9 +11,9 @@
    "class": "Warlock",
    "race": "Orc",
    "faction": "Horde",
-   "level": 51,
-   "item_level": 48.5,
-   "recorded_at": "2026-12-12T10:26:21Z",
+   "level": 53,
+   "item_level": 52.4,
+   "recorded_at": "2026-12-12T16:39:22Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -49,9 +49,9 @@
     },
     {
      "slot": "Waist",
-     "item": 273039,
-     "name": "Blightleaf Rope",
-     "item_level": 34
+     "item": 16702,
+     "name": "Dreadmist Belt",
+     "item_level": 58
     },
     {
      "slot": "Legs",
@@ -61,9 +61,9 @@
     },
     {
      "slot": "Feet",
-     "item": 10026,
-     "name": "Black Mageweave Boots",
-     "item_level": 46
+     "item": 14310,
+     "name": "Celestial Slippers of the Sorcerer",
+     "item_level": 58
     },
     {
      "slot": "Wrist",
@@ -85,9 +85,9 @@
     },
     {
      "slot": "Finger",
-     "item": 270081,
-     "name": "Purified Ring",
-     "item_level": 44
+     "item": 12038,
+     "name": "Lagrave's Seal",
+     "item_level": 54
     },
     {
      "slot": "Trinket",
@@ -103,9 +103,9 @@
     },
     {
      "slot": "Back",
-     "item": 277206,
-     "name": "Brilliant Cloak",
-     "item_level": 41
+     "item": 10148,
+     "name": "Mighty Cloak of the Sorcerer",
+     "item_level": 58
     },
     {
      "slot": "Main hand",
@@ -124,9 +124,9 @@
     "points": {
      "Affliction": 35,
      "Demonology": 11,
-     "Destruction": 2
+     "Destruction": 3
     },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgLAAGzgxMzYMmhZ+gB"
+    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgPAAGzgxMzYMmhZ+gB"
    },
    "professions": [
     {
@@ -141,12 +141,12 @@
     },
     {
      "name": "Cooking",
-     "skill": 286,
+     "skill": 293,
      "max": 300
     },
     {
      "name": "First Aid",
-     "skill": 283,
+     "skill": 288,
      "max": 300
     },
     {
@@ -165,37 +165,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 23,
-     "max": 260
+     "max": 265
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 254,
-     "max": 260
+     "skill": 257,
+     "max": 265
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 4,
-     "max": 260
+     "max": 265
     },
     {
      "name": "Swords",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 260
+     "max": 265
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 13,
-     "max": 260
+     "max": 265
     },
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 222,
-     "max": 260
+     "skill": 227,
+     "max": 265
     },
     {
      "name": "Cloth",
@@ -214,25 +214,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 3040,
+     "progress": 3202,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 6081,
+     "progress": 6468,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 1021,
+     "progress": 1371,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1700,
+     "progress": 1937,
      "needed": 12000
     },
     {
@@ -327,18 +327,18 @@
     }
    ],
    "stats": {
-    "Health": 3718,
-    "Mana or energy": 5256,
-    "Strength": 43,
-    "Agility": 41,
-    "Stamina": 196,
-    "Intellect": 243,
-    "Spirit": 120,
-    "Armour": 1256
+    "Health": 4344,
+    "Mana or energy": 5504,
+    "Strength": 0,
+    "Agility": 0,
+    "Stamina": 0,
+    "Intellect": 0,
+    "Spirit": 0,
+    "Armour": 0
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -45,
+    "Dishonourable kills": -128,
     "Honour points": 161,
     "Renown": 0
    },
@@ -348,7 +348,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-12T10:22:11Z",
+    "last_played": "2026-12-12T16:23:31Z",
     "quests": [
      23,
      24,
@@ -508,6 +508,7 @@
      1432,
      1433,
      1444,
+     1446,
      1472,
      1478,
      1483,
@@ -579,13 +580,26 @@
      3369,
      3373,
      3380,
+     3421,
      3441,
      3444,
      3446,
+     3503,
      3523,
      3525,
+     3801,
+     3802,
+     3906,
+     3907,
      3911,
+     3981,
+     3982,
+     4081,
+     4123,
+     4134,
+     4136,
      4402,
+     4449,
      4451,
      4490,
      4601,
@@ -658,6 +672,7 @@
      7068,
      7069,
      7070,
+     7201,
      7321,
      7601,
      7701,
@@ -700,6 +715,15 @@
      79980,
      81949,
      81952,
+     81953,
+     81955,
+     83940,
+     83942,
+     83943,
+     83944,
+     83945,
+     83946,
+     84396,
      84397,
      86577,
      86611,
@@ -1021,6 +1045,7 @@
      317,
      321,
      333,
+     340,
      348,
      350,
      353,
@@ -1048,6 +1073,7 @@
      1113,
      1114,
      1119,
+     1221,
      1235,
      1236,
      1237,
@@ -1091,6 +1117,7 @@
      64199,
      64200,
      64202,
+     64237,
      64241,
      64242,
      64243,
@@ -2281,7 +2308,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-12T10:31:35Z",
+   "recorded_at": "2026-12-12T17:21:05Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -2506,7 +2533,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -36,
+    "Dishonourable kills": 64,
     "Honour points": 0,
     "Renown": 0
    },
@@ -2516,7 +2543,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-12T10:26:30Z",
+    "last_played": "2026-12-12T17:16:04Z",
     "quests": [
      784,
      788,
@@ -3467,12 +3494,15 @@
     157527,
     157529,
     157530,
+    157533,
     157547,
     157548,
     157549,
     157551,
     157552,
     157553,
+    157562,
+    157583,
     157588,
     157589,
     157591,
@@ -3747,6 +3777,8 @@
     159748,
     159762,
     159796,
+    159856,
+    159897,
     160036,
     160044,
     160045,
@@ -3777,13 +3809,41 @@
     160204,
     160209,
     160218,
+    160219,
+    160220,
     160241,
     160242,
     160251,
     160265,
+    160290,
+    160292,
+    160305,
+    160322,
+    160324,
+    160328,
+    160329,
+    160335,
+    160339,
+    160350,
+    160352,
+    160354,
+    160356,
+    160375,
+    160419,
+    160420,
+    160421,
+    160425,
+    160443,
+    160444,
+    160445,
+    160446,
     160531,
     160536,
+    160640,
     160906,
+    161126,
+    161130,
+    161132,
     161143,
     161222,
     161233,
@@ -3799,6 +3859,7 @@
     161301,
     161335,
     161369,
+    161439,
     161468,
     161480,
     161587,
@@ -3831,6 +3892,7 @@
     162179,
     162187,
     162188,
+    162197,
     162216,
     162224,
     162227,
@@ -3874,6 +3936,7 @@
     162978,
     162979,
     162980,
+    163017,
     163018,
     163053,
     163054,
@@ -3923,6 +3986,11 @@
     164382,
     164491,
     164492,
+    164850,
+    164864,
+    164865,
+    164866,
+    164881,
     196765,
     196766,
     196767,
@@ -4016,6 +4084,8 @@
     304948,
     304949,
     304953,
+    304955,
+    304962,
     305044,
     306402,
     306404,
@@ -4135,10 +4205,12 @@
     309762,
     309765,
     309768,
+    309905,
     309906,
     309907,
     309908,
     309909,
+    309918,
     309920,
     309921,
     309922,
