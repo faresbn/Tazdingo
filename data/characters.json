@@ -11,9 +11,9 @@
    "class": "Warlock",
    "race": "Orc",
    "faction": "Horde",
-   "level": 49,
-   "item_level": 44.9,
-   "recorded_at": "2026-12-11T12:26:02Z",
+   "level": 50,
+   "item_level": 46,
+   "recorded_at": "2026-12-11T21:30:46Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -25,9 +25,9 @@
     },
     {
      "slot": "Neck",
-     "item": 12040,
-     "name": "Forest Pendant of the Sorcerer",
-     "item_level": 38
+     "item": 279833,
+     "name": "Courier's Clasp",
+     "item_level": 55
     },
     {
      "slot": "Shoulder",
@@ -121,18 +121,18 @@
     },
     {
      "slot": "Ranged",
-     "item": 17745,
-     "name": "Noxious Shooter",
-     "item_level": 51
+     "item": 276735,
+     "name": "Tidesong Wand",
+     "item_level": 52
     }
    ],
    "talents": {
     "points": {
-     "Affliction": 33,
+     "Affliction": 34,
      "Demonology": 11,
      "Destruction": 2
     },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgLAAGzgxMzYMmhHY+gTA"
+    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgLAAGzgxMzYMmhHY+gB"
    },
    "professions": [
     {
@@ -171,37 +171,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 23,
-     "max": 250
+     "max": 255
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 239,
-     "max": 250
+     "skill": 251,
+     "max": 255
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 4,
-     "max": 250
+     "max": 255
     },
     {
      "name": "Swords",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 250
+     "max": 255
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 13,
-     "max": 250
+     "max": 255
     },
     {
      "name": "Wands",
      "category": "Weapon Skills",
      "skill": 221,
-     "max": 250
+     "max": 255
     },
     {
      "name": "Cloth",
@@ -220,25 +220,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 2758,
+     "progress": 3002,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 4956,
+     "progress": 5931,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 740,
+     "progress": 983,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1393,
+     "progress": 1637,
      "needed": 12000
     },
     {
@@ -322,24 +322,24 @@
     {
      "name": "Timbermaw Hold",
      "standing": "Unfriendly",
-     "progress": 110,
+     "progress": 130,
      "needed": 3000
     }
    ],
    "stats": {
-    "Health": 3879,
-    "Mana or energy": 4707,
-    "Strength": 56,
-    "Agility": 54,
-    "Stamina": 212,
-    "Intellect": 214,
-    "Spirit": 137,
-    "Armour": 1453
+    "Health": 3393,
+    "Mana or energy": 4921,
+    "Strength": 58,
+    "Agility": 56,
+    "Stamina": 157,
+    "Intellect": 225,
+    "Spirit": 147,
+    "Armour": 627
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -95,
-    "Honour points": 124,
+    "Dishonourable kills": 44,
+    "Honour points": 132,
     "Renown": 0
    },
    "collected": {
@@ -348,7 +348,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-11T12:03:35Z",
+    "last_played": "2026-12-11T21:12:15Z",
     "quests": [
      23,
      24,
@@ -431,6 +431,7 @@
      628,
      629,
      649,
+     650,
      655,
      703,
      709,
@@ -500,6 +501,8 @@
      1361,
      1362,
      1420,
+     1424,
+     1429,
      1431,
      1432,
      1433,
@@ -594,6 +597,7 @@
      4969,
      5041,
      5052,
+     5156,
      5361,
      5441,
      5535,
@@ -611,6 +615,7 @@
      5763,
      5863,
      5881,
+     6162,
      6284,
      6365,
      6382,
@@ -645,11 +650,19 @@
      7069,
      7070,
      7321,
+     7601,
+     7815,
+     7816,
+     7840,
+     7845,
+     7849,
+     7850,
      8365,
      8366,
+     8419,
+     8421,
      8460,
      8462,
-     8466,
      65593,
      65597,
      78127,
@@ -663,10 +676,17 @@
      79097,
      79192,
      79624,
+     79952,
      79974,
      79975,
      79976,
      79980,
+     81949,
+     81952,
+     84397,
+     86577,
+     86611,
+     86612,
      91734,
      91735,
      91737,
@@ -756,11 +776,14 @@
      95267,
      95278,
      95283,
+     95284,
+     95285,
      95288,
      95293,
      95294,
      95295,
      95296,
+     95309,
      95312,
      95314,
      95321,
@@ -777,7 +800,9 @@
      95431,
      95432,
      95433,
+     95454,
      95472,
+     95483,
      95534,
      95601,
      95602,
@@ -824,6 +849,9 @@
      96260,
      96261,
      96294,
+     96334,
+     96335,
+     96369,
      96604,
      96605,
      96606,
@@ -944,20 +972,32 @@
      58,
      61,
      69,
+     76,
      77,
      80,
      3203
     ],
     "explored_areas": [
+     74,
      117,
+     307,
      314,
      316,
      317,
      321,
      333,
+     348,
+     350,
+     353,
+     354,
+     355,
      392,
      439,
      493,
+     502,
+     504,
+     516,
+     518,
      604,
      607,
      656,
@@ -975,10 +1015,16 @@
      1237,
      1336,
      1761,
+     1763,
      1765,
      1766,
+     1767,
      1769,
+     1883,
+     1885,
+     1886,
      1939,
+     2079,
      2361,
      2362,
      2407,
@@ -1009,6 +1055,8 @@
      64249,
      64251,
      64252,
+     64253,
+     64255,
      64257,
      64259,
      64260,
@@ -3648,6 +3696,7 @@
     159741,
     159748,
     159762,
+    159796,
     160036,
     160044,
     160045,
@@ -3719,6 +3768,7 @@
     162161,
     162162,
     162169,
+    162171,
     162179,
     162187,
     162188,
@@ -3758,6 +3808,7 @@
     162457,
     162648,
     162653,
+    162658,
     162678,
     162687,
     162977,
@@ -3796,6 +3847,10 @@
     163411,
     163413,
     163741,
+    163748,
+    163799,
+    163800,
+    163801,
     163926,
     164381,
     164382,
@@ -3890,6 +3945,9 @@
     304918,
     304939,
     304940,
+    304947,
+    304948,
+    304949,
     305044,
     306402,
     306404,
@@ -4005,6 +4063,10 @@
     309750,
     309753,
     309754,
+    309758,
+    309762,
+    309765,
+    309768,
     309906,
     309907,
     309908,
@@ -4026,7 +4088,11 @@
     310904,
     310905,
     311073,
+    311095,
+    311102,
+    311103,
     311104,
+    311361,
     311493,
     311495,
     311496,
@@ -4082,7 +4148,8 @@
     317484,
     317824,
     317942,
-    317945
+    317945,
+    317947
    ]
   }
  }
