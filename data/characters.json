@@ -12,16 +12,16 @@
    "race": "Orc",
    "faction": "Horde",
    "level": 53,
-   "item_level": 52.4,
-   "recorded_at": "2026-12-12T16:39:22Z",
+   "item_level": 54.1,
+   "recorded_at": "2026-12-12T20:36:51Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
     {
      "slot": "Head",
-     "item": 10033,
-     "name": "Red Mageweave Headband",
-     "item_level": 48
+     "item": 14111,
+     "name": "Felcloth Hood",
+     "item_level": 58
     },
     {
      "slot": "Neck",
@@ -55,9 +55,9 @@
     },
     {
      "slot": "Legs",
-     "item": 274999,
-     "name": "Shadecaster's Leggings",
-     "item_level": 45
+     "item": 14107,
+     "name": "Felcloth Pants",
+     "item_level": 55
     },
     {
      "slot": "Feet",
@@ -73,9 +73,9 @@
     },
     {
      "slot": "Hands",
-     "item": 10787,
-     "name": "Atal'ai Gloves of the Channeler",
-     "item_level": 52
+     "item": 16705,
+     "name": "Dreadmist Wraps",
+     "item_level": 59
     },
     {
      "slot": "Finger",
@@ -115,23 +115,23 @@
     },
     {
      "slot": "Ranged",
-     "item": 276735,
-     "name": "Tidesong Wand",
-     "item_level": 52
+     "item": 287036,
+     "name": "Satyr's Touch",
+     "item_level": 59
     }
    ],
    "talents": {
     "points": {
      "Affliction": 35,
      "Demonology": 11,
-     "Destruction": 3
+     "Destruction": 4
     },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgPAAGzgxMzYMmhZ+gB"
+    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAgTAAGzgxMzYMmhZ+gB"
    },
    "professions": [
     {
      "name": "Enchanting",
-     "skill": 253,
+     "skill": 255,
      "max": 300
     },
     {
@@ -146,7 +146,7 @@
     },
     {
      "name": "First Aid",
-     "skill": 288,
+     "skill": 290,
      "max": 300
     },
     {
@@ -165,37 +165,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 23,
-     "max": 265
+     "max": 270
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 257,
-     "max": 265
+     "skill": 262,
+     "max": 270
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 4,
-     "max": 265
+     "max": 270
     },
     {
      "name": "Swords",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 265
+     "max": 270
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 13,
-     "max": 265
+     "max": 270
     },
     {
      "name": "Wands",
      "category": "Weapon Skills",
      "skill": 227,
-     "max": 265
+     "max": 270
     },
     {
      "name": "Cloth",
@@ -214,55 +214,55 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 3202,
+     "progress": 3451,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 6468,
+     "progress": 7463,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 1371,
+     "progress": 1620,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 1937,
+     "progress": 2186,
      "needed": 12000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
-     "progress": 1446,
+     "progress": 1596,
      "needed": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
-     "progress": 986,
+     "progress": 1061,
      "needed": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
-     "progress": 2134,
+     "progress": 2209,
      "needed": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
-     "progress": 2089,
+     "progress": 2164,
      "needed": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
-     "progress": 1563,
+     "progress": 1638,
      "needed": 6000
     },
     {
@@ -274,7 +274,7 @@
     {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
-     "progress": 31875,
+     "progress": 31125,
      "needed": 36000
     },
     {
@@ -287,6 +287,12 @@
      "name": "Cenarion Circle",
      "standing": "Neutral",
      "progress": 300,
+     "needed": 3000
+    },
+    {
+     "name": "Darkmoon Faire",
+     "standing": "Neutral",
+     "progress": 0,
      "needed": 3000
     },
     {
@@ -322,24 +328,24 @@
     {
      "name": "Timbermaw Hold",
      "standing": "Unfriendly",
-     "progress": 130,
+     "progress": 530,
      "needed": 3000
     }
    ],
    "stats": {
-    "Health": 4344,
-    "Mana or energy": 5504,
-    "Strength": 0,
-    "Agility": 0,
-    "Stamina": 0,
-    "Intellect": 0,
-    "Spirit": 0,
-    "Armour": 0
+    "Health": 4086,
+    "Mana or energy": 5511,
+    "Strength": 45,
+    "Agility": 43,
+    "Stamina": 215,
+    "Intellect": 255,
+    "Spirit": 147,
+    "Armour": 1300
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -128,
-    "Honour points": 161,
+    "Dishonourable kills": 11,
+    "Honour points": 164,
     "Renown": 0
    },
    "collected": {
@@ -348,7 +354,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-12T16:23:31Z",
+    "last_played": "2026-12-12T20:33:19Z",
     "quests": [
      23,
      24,
@@ -585,8 +591,19 @@
      3444,
      3446,
      3503,
+     3505,
+     3517,
+     3518,
      3523,
      3525,
+     3541,
+     3542,
+     3561,
+     3562,
+     3563,
+     3564,
+     3565,
+     3601,
      3801,
      3802,
      3906,
@@ -594,6 +611,8 @@
      3911,
      3981,
      3982,
+     4001,
+     4002,
      4081,
      4123,
      4134,
@@ -716,6 +735,7 @@
      81949,
      81952,
      81953,
+     81954,
      81955,
      83940,
      83942,
@@ -728,10 +748,25 @@
      86577,
      86611,
      86612,
+     86746,
+     86747,
+     89001,
+     89013,
+     91488,
+     91497,
+     91500,
+     91531,
+     91538,
+     91547,
+     91568,
+     91569,
+     91608,
      91734,
      91735,
      91737,
      91920,
+     92345,
+     92346,
      92401,
      92421,
      92422,
@@ -1073,7 +1108,13 @@
      1113,
      1114,
      1119,
+     1216,
+     1219,
+     1220,
      1221,
+     1225,
+     1228,
+     1231,
      1235,
      1236,
      1237,
@@ -1099,6 +1140,7 @@
      2407,
      2408,
      2479,
+     2497,
      2577,
      2618,
      2657,
@@ -3503,6 +3545,7 @@
     157553,
     157562,
     157583,
+    157585,
     157588,
     157589,
     157591,
@@ -3763,6 +3806,7 @@
     159608,
     159627,
     159638,
+    159709,
     159716,
     159721,
     159722,
@@ -3787,6 +3831,7 @@
     160112,
     160118,
     160119,
+    160134,
     160153,
     160157,
     160158,
@@ -3808,6 +3853,7 @@
     160201,
     160204,
     160209,
+    160217,
     160218,
     160219,
     160220,
@@ -3841,12 +3887,16 @@
     160536,
     160640,
     160906,
+    161124,
+    161125,
     161126,
     161130,
     161132,
     161143,
     161222,
     161233,
+    161241,
+    161245,
     161250,
     161251,
     161254,
@@ -3938,6 +3988,7 @@
     162980,
     163017,
     163018,
+    163020,
     163053,
     163054,
     163139,
@@ -4287,9 +4338,12 @@
     317483,
     317484,
     317824,
+    317855,
     317942,
     317945,
-    317947
+    317947,
+    317949,
+    318434
    ]
   }
  }
