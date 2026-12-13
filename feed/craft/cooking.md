@@ -15,7 +15,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mystery Stew | 175 | 12214 | 1 | 6s 75c | 4s 61c | 2s 14c | Auctionator |
 | Tasty Lion Steak | 150 | 3728 | 1 | 6s 0c | 4s 8c | 1s 92c | Auctionator |
 | Briny Seafood Stew | 200 | 274971 | 1 | 13s 43c | 11s 59c | 1s 84c | Auctionator |
-| Slimy Smoothie | 100 | 249872 | 1 | 3s 48c | 1s 85c | 1s 63c | Auctionator |
 | Crocolisk Gumbo | 120 | 3664 | 1 | 2s 89c | 1s 66c | 1s 23c | Auctionator |
 | Lean Wolf Steak | 125 | 12209 | 1 | 2s 70c | 1s 58c | 1s 12c | Auctionator |
 | Gooey Spider Cake | 110 | 3666 | 1 | 2s 0c | 1s 2c | 98c | Auctionator |
@@ -34,7 +33,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Nightfin Soup | 250 | 13931 | 1 | 2s 16c | 2s 4c | 12c | Auctionator |
 | Heavy Crocolisk Stew | 150 | 20074 | 1 | 4s 22c | 4s 12c | 10c | Auctionator |
 | Plated Armorfish | 225 | 286152 | 1 | 2s 37c | 2s 29c | 8c | Auctionator |
-| Savory Stag Sliders | 225 | 250065 | 1 | 8s 98c | 8s 92c | 6c | Auctionator |
 | Spotted Yellowtail | 225 | 6887 | 1 | 82c | 80c | 2c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

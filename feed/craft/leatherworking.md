@@ -6,7 +6,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 |---|---|---|---|---|---|---|---|
 | Azure Gustwoven Hood | 175 | 277050 | 1 | 77g 50s 0c | 1g 85s 65c | 75g 64s 35c | Auctionator |
 | Stormshroud Gloves | 290 | 21278 | 1 | 121g 31s 77c | 82g 4s 62c | 39g 27s 15c | Auctionator |
-| Hivethrasher's Claws | 285 | 275613 | 1 | 31g 13s 50c | 13g 49s 94c | 17g 63s 56c | Auctionator |
 | Storm Gauntlets | 270 | 12632 | 1 | 62g 0s 0c | 45g 50s 28c | 16g 49s 72c | Auctionator |
 | Chromatic Cloak | 300 | 18509 | 1 | 165g 0s 0c | 154g 50s 71c | 10g 49s 29c | Auctionator |
 | Stormshroud Shoulders | 270 | 15058 | 1 | 35g 99s 2c | 26g 87s 73c | 9g 11s 29c | Auctionator |
@@ -15,7 +14,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 17g 88s 92c | 13g 26s 40c | 4g 62s 52c | Auctionator |
 | Stormshroud Armor | 260 | 15056 | 1 | 55g 87s 97c | 51g 27s 72c | 4g 60s 25c | Auctionator |
 | Dawn Treaders | 265 | 19052 | 1 | 91g 0s 0c | 86g 99s 96c | 4g 0s 4c | Auctionator |
-| Black Dragonscale Shoulders | 270 | 15051 | 1 | 51g 98s 99c | 48g 39s 69c | 3g 59s 30c | Auctionator |
 | Cured Rugged Hide | 225 | 15407 | 2 | 47g 99s 98c | 44g 93s 94c | 3g 6s 4c | Auctionator |
 | Scalegut Clenchers | 285 | 275616 | 1 | 10g 0s 0c | 7g 3s 40c | 2g 96s 60c | Auctionator |
 | Volcanic Breastplate | 260 | 15053 | 1 | 8g 20s 86c | 5g 53s 98c | 2g 66s 88c | Auctionator |
@@ -29,7 +27,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Barbaric Bracers | 130 | 18948 | 1 | 1g 65s 24c | 1g 13s 30c | 51s 94c | Auctionator |
 | Moonglow Vest | 65 | 6709 | 1 | 63s 91c | 12s 50c | 51s 41c | Auctionator |
 | Deviate Scale Belt | 90 | 6468 | 1 | 2g 39s 0c | 2g 5s 80c | 33s 20c | Auctionator |
-| Azure Gustwoven Boots | 55 | 277027 | 1 | 39s 98c | 8s 58c | 31s 40c | Auctionator |
 | Azure Gustwoven Bracers | 50 | 277023 | 1 | 36s 95c | 5s 82c | 31s 13c | Auctionator |
 | Murloc Scale Breastplate | 70 | 5781 | 1 | 59s 88c | 29s 14c | 30s 74c | Auctionator |
 | Azure Windraveled Pants | 60 | 277032 | 1 | 39s 96c | 9s 86c | 30s 10c | Auctionator |
@@ -37,7 +34,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Windraveled Pants | 60 | 277008 | 1 | 39s 62c | 9s 86c | 29s 76c | Auctionator |
 | Cloudy Windraveled Armguards | 50 | 277005 | 1 | 34s 98c | 5s 82c | 29s 16c | Auctionator |
 | Cloudy Gustwoven Bracers | 50 | 276999 | 1 | 34s 96c | 5s 82c | 29s 14c | Auctionator |
-| Azure Windraveled Mitts | 55 | 277030 | 1 | 37s 78c | 8s 68c | 29s 10c | Auctionator |
 | Azure Windraveled Armguards | 50 | 277029 | 1 | 34s 87c | 5s 82c | 29s 5c | Auctionator |
 | Azure Windraveled Jerkin | 60 | 277028 | 1 | 39s 99c | 11s 60c | 28s 39c | Auctionator |
 | Cloudy Gustwoven Harness | 60 | 276998 | 1 | 39s 92c | 11s 60c | 28s 32c | Auctionator |
@@ -46,9 +42,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Azure Windraveled Strap | 50 | 277031 | 1 | 34s 79c | 7s 20c | 27s 59c | Auctionator |
 | Cloudy Windraveled Drapes | 175 | 277045 | 1 | 1g 70s 0c | 1g 42s 60c | 27s 40c | Auctionator |
 | Red Whelp Gloves | 95 | 7284 | 1 | 78s 87c | 51s 84c | 27s 3c | Auctionator |
-| Cloudy Windraveled Footwraps | 55 | 277009 | 1 | 35s 0c | 8s 58c | 26s 42c | Auctionator |
-| Cloudy Gustwoven Boots | 55 | 277003 | 1 | 34s 99c | 8s 58c | 26s 41c | Auctionator |
-| Azure Windraveled Footwraps | 55 | 277033 | 1 | 34s 96c | 8s 58c | 26s 38c | Auctionator |
 | Azure Gustwoven Gloves | 55 | 277024 | 1 | 35s 0c | 8s 68c | 26s 32c | Auctionator |
 | Cloudy Gustwoven Gloves | 55 | 277000 | 1 | 34s 87c | 8s 68c | 26s 19c | Auctionator |
 | Azure Gustwoven Trousers | 60 | 277026 | 1 | 35s 80c | 9s 86c | 25s 94c | Auctionator |
@@ -68,7 +61,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mystic Thick Armor Kit | 185 | 252462 | 1 | 54s 57c | 46s 30c | 8s 27c | Auctionator |
 | Light Leather Reagent Bag | 30 | 277715 | 1 | 19s 0c | 13s 8c | 5s 92c | Auctionator |
 | Fine Leather Gloves | 50 | 2312 | 1 | 12s 40c | 7s 46c | 4s 94c | Auctionator |
-| Sewing Machine | 300 | 279945 | 1 | 2g 65s 89c | 2g 60s 95c | 4s 94c | Auctionator |
 | Tanning Rack | 125 | 279941 | 1 | 18s 20c | 13s 76c | 4s 44c | Auctionator |
 | Rugged Leather Pants | 30 | 7280 | 1 | 11s 24c | 7s 40c | 3s 84c | Auctionator |
 | Cured Thick Hide | 175 | 8172 | 1 | 11s 4c | 7s 93c | 3s 11c | Auctionator |
@@ -77,7 +69,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cured Medium Hide | 90 | 4233 | 1 | 14s 10c | 13s 32c | 78c | Auctionator |
 | Camp Tent | 0 | 279978 | 1 | 7s 55c | 6s 90c | 65c | Auctionator |
 | Embossed Leather Boots | 55 | 2309 | 1 | 11s 99c | 11s 54c | 45c | Auctionator |
-| Handstitched Leather Pants | 15 | 2303 | 1 | 6s 0c | 5s 62c | 38c | Auctionator |
 | Raptor Hide Harness | 140 | 4455 | 1 | 38s 49c | 38s 24c | 25c | Auctionator |
 | Wild Leather Armor Kit | 300 | 279258 | 1 | 16g 99s 83c | 4g 3s 0c | 12g 96s 83c | Auctionator snapshot |
 | Frostsaber Tunic | 290 | 15068 | 1 | 39g 75s 0c | 29g 1s 63c | 10g 73s 37c | Auctionator snapshot |

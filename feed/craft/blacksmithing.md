@@ -24,19 +24,15 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Skyforged Chainmail | 60 | 276992 | 1 | 99s 98c | 28s 20c | 71s 78c | Auctionator |
 | Cloudy Skyforged Helm | 175 | 277040 | 1 | 1g 99s 85c | 1g 28s 80c | 71s 5c | Auctionator |
 | Cloudy Skyforged Legguards | 60 | 276996 | 1 | 98s 80c | 28s 20c | 70s 60c | Auctionator |
-| Brass Knuckles | 80 | 250602 | 1 | 99s 0c | 33s 88c | 65s 12c | Auctionator |
 | Blessed Plate Bracers | 255 | 250590 | 1 | 7g 20s 0c | 6g 56s 11c | 63s 89c | Auctionator |
 | Cloudy Skyforged Pauldrons | 175 | 277041 | 1 | 1g 47s 99c | 92s 64c | 55s 35c | Auctionator |
 | Iridescent Hammer | 115 | 5541 | 1 | 1g 25s 69c | 73s 56c | 52s 13c | Auctionator |
 | Azure Skyforged Wristguards | 50 | 277017 | 1 | 68s 99c | 17s 0c | 51s 99c | Auctionator |
 | Steel Spear | 160 | 250605 | 1 | 3g 0s 0c | 2g 48s 80c | 51s 20c | Auctionator |
 | Hard Gold Boots | 150 | 250534 | 1 | 1g 90s 23c | 1g 40s 84c | 49s 39c | Auctionator |
-| Azure Skyforged Greaves | 55 | 277021 | 1 | 69s 95c | 23s 80c | 46s 15c | Auctionator |
 | Truesilver Breastplate | 240 | 7939 | 1 | 10g 0s 0c | 9g 56s 90c | 43s 10c | Auctionator |
 | Moonsteel Broadsword | 155 | 3853 | 1 | 2g 17s 92c | 1g 75s 20c | 42s 72c | Auctionator |
 | Azure Skyforged Chainmail | 60 | 277016 | 1 | 69s 99c | 28s 20c | 41s 79c | Auctionator |
-| Cloudy Skyforged Chain | 50 | 276995 | 1 | 59s 90c | 20s 40c | 39s 50c | Auctionator |
-| Azure Skyforged Chain | 50 | 277019 | 1 | 58s 98c | 20s 40c | 38s 58c | Auctionator |
 | Massive Iron Axe | 160 | 3855 | 1 | 2g 28s 72c | 1g 94s 12c | 34s 60c | Auctionator |
 | Dazzling Mithril Rapier | 215 | 7944 | 1 | 2g 66s 0c | 2g 31s 75c | 34s 25c | Auctionator |
 | Ornate Mithril Helm | 0 | 7937 | 1 | 2g 89s 0c | 2g 56s 68c | 32s 32c | Auctionator |
@@ -62,7 +58,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mithril Shortsword | 180 | 250607 | 1 | 1g 98s 0c | 1g 90s 40c | 7s 60c | Auctionator |
 | Bronze Battle Axe | 135 | 7958 | 1 | 79s 99c | 72s 44c | 7s 55c | Auctionator |
 | Truesilver Rod | 180 | 11144 | 1 | 37s 65c | 31s 10c | 6s 55c | Auctionator |
-| Radiant Circlet | 270 | 12417 | 1 | 5g 43s 97c | 5g 38s 42c | 5s 55c | Auctionator |
 | Barbaric Iron Boots | 155 | 7916 | 1 | 88s 50c | 83s 16c | 5s 34c | Auctionator |
 | Truesilver Gauntlets | 220 | 7938 | 1 | 4g 0s 0c | 3g 94s 94c | 5s 6c | Auctionator |
 | Inlaid Mithril Cylinder | 200 | 9060 | 1 | 99s 90c | 96s 49c | 3s 41c | Auctionator |

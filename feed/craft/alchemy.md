@@ -19,7 +19,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Transmute: Fire to Earth | 275 | 7076 | 1 | 2g 49s 98c | 94s 0c | 1g 55s 98c | Auctionator |
 | Major Spellblasting Potion | 285 | 250937 | 1 | 2g 4s 98c | 51s 0c | 1g 53s 98c | Auctionator |
 | Major Mana Potion | 295 | 13444 | 1 | 2g 3s 0c | 53s 40c | 1g 49s 60c | Auctionator |
-| Potion of Venomous Blood | 275 | 250950 | 1 | 2g 49s 99c | 1g 11s 0c | 1g 38s 99c | Auctionator |
 | Major Mender's Potion | 280 | 250949 | 1 | 2g 2s 22c | 64s 88c | 1g 37s 34c | Auctionator |
 | Distilled Firewater | 250 | 246948 | 1 | 2g 85s 88c | 1g 51s 20c | 1g 34s 68c | Auctionator |
 | Potion of Demon Slaying | 250 | 9224 | 1 | 1g 65s 0c | 50s 0c | 1g 15s 0c | Auctionator |

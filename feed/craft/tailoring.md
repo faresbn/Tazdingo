@@ -13,7 +13,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Runecloth Bag | 215 | 14046 | 1 | 7g 50s 0c | 2g 27s 50c | 5g 22s 50c | Auctionator |
 | Cenarion Herb Bag | 230 | 22251 | 1 | 8g 99s 98c | 4g 74s 40c | 4g 25s 58c | Auctionator |
 | Inferno Gloves | 280 | 18408 | 1 | 18g 0s 0c | 14g 75s 38c | 3g 24s 62c | Auctionator |
-| Bright Yellow Shirt | 110 | 4332 | 1 | 1g 98s 0c | 14s 80c | 1g 83s 20c | Auctionator |
 | Shadoweave Mask | 200 | 10025 | 1 | 2g 60s 82c | 1g 68s 28c | 92s 54c | Auctionator |
 | Big Bag of Enchantment | 255 | 22249 | 1 | 17g 15s 0c | 16g 35s 4c | 79s 96c | Auctionator |
 | Crimson Silk Robe | 170 | 7063 | 1 | 4g 70s 99c | 3g 97s 0c | 73s 99c | Auctionator |
@@ -28,12 +27,10 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Dreamweave Vest | 205 | 10021 | 1 | 2g 37s 94c | 1g 95s 30c | 42s 64c | Auctionator |
 | Azure Stormsewn Cord | 50 | 277037 | 1 | 43s 69c | 2s 55c | 41s 14c | Auctionator |
 | Cloudy Stormsewn Shoes | 55 | 277015 | 1 | 44s 36c | 3s 30c | 41s 6c | Auctionator |
-| Black Swashbuckler's Shirt | 165 | 4336 | 1 | 98s 98c | 59s 0c | 39s 98c | Auctionator |
 | Azure Stormsewn Shoes | 55 | 277039 | 1 | 40s 61c | 3s 30c | 37s 31c | Auctionator |
 | Cloudy Stormsewn Handwraps | 55 | 277012 | 1 | 39s 98c | 3s 40c | 36s 58c | Auctionator |
 | Dreamweave Gloves | 205 | 10019 | 1 | 1g 78s 84c | 1g 46s 20c | 32s 64c | Auctionator |
 | Dreamweave Circlet | 220 | 10041 | 1 | 3g 32s 0c | 2g 99s 86c | 32s 14c | Auctionator |
-| Robes of Arcana | 125 | 5770 | 1 | 90s 29c | 63s 92c | 26s 37c | Auctionator |
 | Colorful Kilt | 70 | 10048 | 1 | 74s 46c | 48s 50c | 25s 96c | Auctionator |
 | Orange Martial Shirt | 185 | 10052 | 1 | 1g 14s 0c | 88s 28c | 25s 72c | Auctionator |
 | Rich Purple Silk Shirt | 150 | 4335 | 1 | 88s 88c | 65s 20c | 23s 68c | Auctionator |
@@ -53,14 +50,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Red Woolen Boots | 75 | 4313 | 1 | 49s 36c | 41s 56c | 7s 80c | Auctionator |
 | Red Mageweave Bag | 210 | 10051 | 1 | 1g 69s 0c | 1g 61s 70c | 7s 30c | Auctionator |
 | White Bandit Mask | 180 | 10008 | 1 | 50s 0c | 44s 39c | 5s 61c | Auctionator |
-| Red Linen Robe | 25 | 2572 | 1 | 8s 83c | 3s 45c | 5s 38c | Auctionator |
 | Gray Woolen Robe | 80 | 2585 | 1 | 47s 5c | 43s 30c | 3s 75c | Auctionator |
 | Heavy Woolen Cloak | 80 | 4311 | 1 | 37s 0c | 33s 76c | 3s 24c | Auctionator |
 | Bolt of Runecloth | 210 | 14048 | 1 | 27s 50c | 24s 45c | 3s 5c | Auctionator |
 | Linen Reagent Bag | 5 | 253664 | 1 | 7s 50c | 5s 10c | 2s 40c | Auctionator |
 | Green Linen Bracers | 60 | 4308 | 1 | 5s 25c | 3s 45c | 1s 80c | Auctionator |
 | Brown Linen Pants | 30 | 4343 | 1 | 3s 21c | 1s 60c | 1s 61c | Auctionator |
-| Brown Linen Robe | 30 | 6238 | 1 | 3s 88c | 2s 35c | 1s 53c | Auctionator |
 | Bolt of Mageweave | 145 | 4339 | 1 | 24s 14c | 22s 70c | 1s 44c | Auctionator |
 | Heavy Linen Gloves | 35 | 4307 | 1 | 3s 0c | 1s 60c | 1s 40c | Auctionator |
 | Bolt of Silk Cloth | 110 | 4305 | 1 | 8s 80c | 7s 60c | 1s 20c | Auctionator |
