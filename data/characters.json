@@ -11,9 +11,9 @@
    "class": "Warlock",
    "race": "Orc",
    "faction": "Horde",
-   "level": 54,
-   "item_level": 54.6,
-   "recorded_at": "2026-12-13T22:22:40Z",
+   "level": 55,
+   "item_level": 53.9,
+   "recorded_at": "2026-12-14T15:15:06Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -91,21 +91,21 @@
     },
     {
      "slot": "Trinket",
+     "item": 270225,
+     "name": "Jewel of the Guard Captain",
+     "item_level": 51
+    },
+    {
+     "slot": "Trinket",
      "item": 20534,
      "name": "Abyss Shard",
      "item_level": 52
     },
     {
-     "slot": "Trinket",
-     "item": 276744,
-     "name": "Zarla's Snack Pouch",
-     "item_level": 55
-    },
-    {
      "slot": "Back",
-     "item": 10148,
-     "name": "Mighty Cloak of the Sorcerer",
-     "item_level": 58
+     "item": 19121,
+     "name": "Deep Woodlands Cloak",
+     "item_level": 51
     },
     {
      "slot": "Main hand",
@@ -170,7 +170,7 @@
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 268,
+     "skill": 271,
      "max": 275
     },
     {
@@ -214,25 +214,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 3475,
+     "progress": 3500,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 7551,
+     "progress": 7576,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 1643,
+     "progress": 1668,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 2217,
+     "progress": 2317,
      "needed": 12000
     },
     {
@@ -322,24 +322,24 @@
     {
      "name": "Timbermaw Hold",
      "standing": "Unfriendly",
-     "progress": 2155,
+     "progress": 2815,
      "needed": 3000
     }
    ],
    "stats": {
-    "Health": 4324,
-    "Mana or energy": 5535,
-    "Strength": 45,
-    "Agility": 43,
-    "Stamina": 208,
-    "Intellect": 255,
-    "Spirit": 149,
-    "Armour": 690
+    "Health": 4024,
+    "Mana or energy": 5518,
+    "Strength": 0,
+    "Agility": 0,
+    "Stamina": 0,
+    "Intellect": 0,
+    "Spirit": 0,
+    "Armour": 0
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 71,
-    "Honour points": 180,
+    "Dishonourable kills": 17,
+    "Honour points": 188,
     "Renown": 0
    },
    "collected": {
@@ -348,7 +348,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-13T22:22:27Z",
+    "last_played": "2026-12-14T15:09:41Z",
     "quests": [
      23,
      24,
@@ -609,6 +609,7 @@
      4123,
      4134,
      4136,
+     4293,
      4402,
      4449,
      4451,
@@ -700,8 +701,12 @@
      7816,
      7840,
      7845,
+     7846,
+     7847,
      7849,
      7850,
+     7861,
+     7862,
      8365,
      8366,
      8419,
@@ -736,11 +741,6 @@
      81953,
      81954,
      81955,
-     83939,
-     83941,
-     83942,
-     83943,
-     83944,
      84396,
      84397,
      84399,
@@ -1509,6 +1509,7 @@
      18442,
      18560,
      18629,
+     18630,
      18647,
      18879,
      18880,
@@ -2545,7 +2546,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-13T17:49:06Z",
+   "recorded_at": "2026-12-14T13:49:34Z",
    "recorded_on": "logout",
    "build": "71346",
    "gear": [
@@ -2770,7 +2771,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 101,
+    "Dishonourable kills": 30,
     "Honour points": 0,
     "Renown": 0
    },
@@ -2780,7 +2781,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-13T17:48:27Z",
+    "last_played": "2026-12-14T13:48:49Z",
     "quests": [
      784,
      788,
@@ -3749,6 +3750,7 @@
     157553,
     157562,
     157576,
+    157582,
     157583,
     157585,
     157588,
@@ -4237,9 +4239,12 @@
     163413,
     163741,
     163748,
+    163797,
+    163798,
     163799,
     163800,
     163801,
+    163803,
     163804,
     163805,
     163807,
@@ -4352,6 +4357,7 @@
     304947,
     304948,
     304949,
+    304951,
     304953,
     304955,
     304962,

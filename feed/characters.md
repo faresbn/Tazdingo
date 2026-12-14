@@ -4,9 +4,9 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 54 | 54.6 | Affliction 35, Demonology 11, Destruction 5 | Enchanting 255/300, Tailoring 246/300, Cooking 297/300, First Aid 290/300, Fishing 1/75, Riding 75/75 | 2026-12-13 22:22:40 UTC |
+| Orc Warlock | 55 | 53.9 | Affliction 35, Demonology 11, Destruction 5 | Enchanting 255/300, Tailoring 246/300, Cooking 297/300, First Aid 290/300, Fishing 1/75, Riding 75/75 | 2026-12-14 15:15:06 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-13 17:48:15 UTC |
-| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-13 17:49:06 UTC |
+| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-14 13:49:34 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -17,15 +17,15 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 683 | 29 | 92 | 38 | 370 | 2026-12-13 22:22:27 UTC |
+| Orc Warlock | 683 | 29 | 92 | 38 | 371 | 2026-12-14 15:09:41 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 127 | 2026-12-13 17:48:13 UTC |
-| Troll Rogue | 96 | 0 | 0 | 7 | 70 | 2026-12-13 17:48:27 UTC |
+| Troll Rogue | 96 | 0 | 0 | 7 | 70 | 2026-12-14 13:48:49 UTC |
 
-Account-wide collections: 3 mounts, 4 pets, 1 toys, 0 titles, 1110 appearances.
+Account-wide collections: 3 mounts, 4 pets, 1 toys, 0 titles, 1115 appearances.
 
 ## Orc Warlock
 
-Horde, level 54, item level 54.6; recorded 2026-12-13 22:22:40 UTC on logout, build 71346.
+Horde, level 55, item level 53.9; recorded 2026-12-14 15:15:06 UTC on logout, build 71346.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -41,9 +41,9 @@ Horde, level 54, item level 54.6; recorded 2026-12-13 22:22:40 UTC on logout, bu
 | Hands | Dreadmist Wraps | 16705 | 59 |
 | Finger | Bloodmaster's Ring | 275043 | 45 |
 | Finger | Lagrave's Seal | 12038 | 54 |
+| Trinket | Jewel of the Guard Captain | 270225 | 51 |
 | Trinket | Abyss Shard | 20534 | 52 |
-| Trinket | Zarla's Snack Pouch | 276744 | 55 |
-| Back | Mighty Cloak of the Sorcerer | 10148 | 58 |
+| Back | Deep Woodlands Cloak | 19121 | 51 |
 | Main hand | Soul Harvester | 20536 | 52 |
 | Ranged | Satyr's Touch | 287036 | 59 |
 
@@ -58,7 +58,7 @@ Talents: Affliction 35, Demonology 11, Destruction 5. Loadout code: `CIdBa0K/6fj
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
 | Daggers | Weapon Skills | 23 | 275 |
-| Defense | Weapon Skills | 268 | 275 |
+| Defense | Weapon Skills | 271 | 275 |
 | Staves | Weapon Skills | 4 | 275 |
 | Swords | Weapon Skills | 1 | 275 |
 | Unarmed | Weapon Skills | 13 | 275 |
@@ -68,10 +68,10 @@ Talents: Affliction 35, Demonology 11, Destruction 5. Loadout code: `CIdBa0K/6fj
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 3475/12000 |
-| Orgrimmar | Honored | 7551/12000 |
-| Thunder Bluff | Honored | 1643/12000 |
-| Undercity | Honored | 2217/12000 |
+| Darkspear Trolls | Honored | 3500/12000 |
+| Orgrimmar | Honored | 7576/12000 |
+| Thunder Bluff | Honored | 1668/12000 |
+| Undercity | Honored | 2317/12000 |
 | Booty Bay | Friendly | 1746/6000 |
 | Everlook | Friendly | 1361/6000 |
 | Gadgetzan | Friendly | 2359/6000 |
@@ -86,9 +86,9 @@ Talents: Affliction 35, Demonology 11, Destruction 5. Loadout code: `CIdBa0K/6fj
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
 | Thorium Brotherhood | Neutral | 500/3000 |
-| Timbermaw Hold | Unfriendly | 2155/3000 |
+| Timbermaw Hold | Unfriendly | 2815/3000 |
 
-Stats: Health 4324, Mana or energy 5535, Strength 45, Agility 43, Stamina 208, Intellect 255, Spirit 149, Armour 690. PvP: Honourable kills 0, Dishonourable kills 71, Honour points 180, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 4024, Mana or energy 5518, Strength 0, Agility 0, Stamina 0, Intellect 0, Spirit 0, Armour 0. PvP: Honourable kills 0, Dishonourable kills 17, Honour points 188, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 
@@ -157,7 +157,7 @@ Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 114, Stamina 91, I
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-13 17:49:06 UTC on logout, build 71346.
+Horde, level 12, item level 9; recorded 2026-12-14 13:49:34 UTC on logout, build 71346.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -203,7 +203,7 @@ Talents: Assassination 0, Combat 6, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 101, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 30, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
