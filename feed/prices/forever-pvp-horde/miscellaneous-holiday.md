@@ -6,6 +6,6 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Snowball | 17202 | 2s 98c | 2026-12-14 19:00 UTC | 2s 30c | 2s 30c | moving | 4 of 13 | 558 |  |
+| Snowball | 17202 | 2s 98c | 2026-12-14 19:00 UTC | 2s 30c | 2s 30c | moving | 4 of 12 | 558 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
