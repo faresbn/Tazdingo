@@ -12,10 +12,10 @@
    "race": "Orc",
    "faction": "Horde",
    "level": 56,
-   "item_level": 53.8,
-   "recorded_at": "2026-12-14T20:27:46Z",
+   "item_level": 54.3,
+   "recorded_at": "2026-12-15T15:39:48Z",
    "recorded_on": "logout",
-   "build": "71346",
+   "build": "71427",
    "gear": [
     {
      "slot": "Head",
@@ -55,9 +55,9 @@
     },
     {
      "slot": "Legs",
-     "item": 14107,
-     "name": "Felcloth Pants",
-     "item_level": 55
+     "item": 280066,
+     "name": "Trousers of the Ebon Giant",
+     "item_level": 61
     },
     {
      "slot": "Feet",
@@ -91,9 +91,9 @@
     },
     {
      "slot": "Trinket",
-     "item": 11122,
-     "name": "Carrot on a Stick",
-     "item_level": 50
+     "item": 20534,
+     "name": "Abyss Shard",
+     "item_level": 52
     },
     {
      "slot": "Trinket",
@@ -136,12 +136,12 @@
     },
     {
      "name": "Tailoring",
-     "skill": 265,
+     "skill": 270,
      "max": 300
     },
     {
      "name": "Cooking",
-     "skill": 297,
+     "skill": 300,
      "max": 300
     },
     {
@@ -170,7 +170,7 @@
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 273,
+     "skill": 274,
      "max": 280
     },
     {
@@ -194,7 +194,7 @@
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 251,
+     "skill": 252,
      "max": 280
     },
     {
@@ -238,31 +238,31 @@
     {
      "name": "Booty Bay",
      "standing": "Friendly",
-     "progress": 1746,
+     "progress": 1896,
      "needed": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
-     "progress": 1361,
+     "progress": 1436,
      "needed": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
-     "progress": 2359,
+     "progress": 2434,
      "needed": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
-     "progress": 2314,
+     "progress": 2389,
      "needed": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
-     "progress": 1788,
+     "progress": 1863,
      "needed": 6000
     },
     {
@@ -274,7 +274,7 @@
     {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
-     "progress": 31125,
+     "progress": 30375,
      "needed": 36000
     },
     {
@@ -321,25 +321,25 @@
     },
     {
      "name": "Timbermaw Hold",
-     "standing": "Neutral",
-     "progress": 1340,
-     "needed": 3000
+     "standing": "Friendly",
+     "progress": 130,
+     "needed": 6000
     }
    ],
    "stats": {
-    "Health": 4848,
-    "Mana or energy": 6146,
-    "Strength": 62,
-    "Agility": 60,
-    "Stamina": 240,
-    "Intellect": 289,
-    "Spirit": 176,
-    "Armour": 983
+    "Health": 4398,
+    "Mana or energy": 5438,
+    "Strength": 0,
+    "Agility": 0,
+    "Stamina": 0,
+    "Intellect": 0,
+    "Spirit": 0,
+    "Armour": 0
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 77,
-    "Honour points": 188,
+    "Dishonourable kills": 108,
+    "Honour points": 192,
     "Renown": 0
    },
    "collected": {
@@ -348,7 +348,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-14T20:03:29Z",
+    "last_played": "2026-12-15T15:39:07Z",
     "quests": [
      23,
      24,
@@ -639,6 +639,7 @@
      5156,
      5361,
      5441,
+     5534,
      5535,
      5536,
      5722,
@@ -678,7 +679,11 @@
      6626,
      6921,
      6922,
+     6961,
+     6964,
      6981,
+     7021,
+     7024,
      7028,
      7044,
      7046,
@@ -716,6 +721,8 @@
      8461,
      8462,
      8465,
+     8470,
+     8471,
      65593,
      65597,
      78127,
@@ -936,6 +943,13 @@
      96107,
      96108,
      96109,
+     96191,
+     96192,
+     96193,
+     96194,
+     96195,
+     96196,
+     96197,
      96241,
      96259,
      96260,
@@ -1364,6 +1378,8 @@
      7620,
      7623,
      7624,
+     7630,
+     7639,
      7641,
      7646,
      7648,
@@ -1542,6 +1558,8 @@
      18402,
      18417,
      18418,
+     18419,
+     18423,
      18441,
      18442,
      18444,
@@ -3503,7 +3521,8 @@
     5138,
     5159,
     5160,
-    5161
+    5161,
+    5179
    ],
    "toys": [
     280740
@@ -4159,6 +4178,7 @@
     161124,
     161125,
     161126,
+    161127,
     161130,
     161131,
     161132,
@@ -4201,6 +4221,7 @@
     161968,
     161971,
     162044,
+    162085,
     162097,
     162130,
     162131,
@@ -4575,6 +4596,13 @@
     311356,
     311358,
     311361,
+    311398,
+    311403,
+    311406,
+    311409,
+    311413,
+    311416,
+    311420,
     311493,
     311495,
     311496,

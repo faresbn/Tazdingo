@@ -1,31 +1,31 @@
 # PvP Horde: Trade Goods: Cloth
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-14 19:00 UTC. Uploads in the 30-day window: 19.
+- **Latest scan:** 2026-12-15 20:23 UTC. Uploads in the 30-day window: 20.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Bolt of Linen Cloth | 2996 | 1s 64c | 2026-12-14 19:00 UTC | 67c | 76c | moving | 12 of 12 | 5858 | -15% |
-| Bolt of Mageweave | 4339 | 19s 97c | 2026-12-14 19:00 UTC | 22s 98c | 23s 49c | steady | 12 of 12 | 2339 | -4% |
-| Bolt of Runecloth | 14048 | 27s 19c | 2026-12-14 19:00 UTC | 27s 20c | 27s 44c | steady | 12 of 12 | 5318 | -2% |
-| Bolt of Silk Cloth | 4305 | 8s 70c | 2026-12-14 19:00 UTC | 8s 76c | 8s 77c | steady | 12 of 12 | 3137 | +0% |
-| Bolt of Woolen Cloth | 2997 | 8s 94c | 2026-12-14 19:00 UTC | 9s 7c | 8s 80c | steady | 12 of 12 | 2830 | +7% |
-| Coarse Thread | 2320 | 18c | 2026-12-14 19:00 UTC | 14c | 13c | moving | 12 of 12 | 4955 | +17% |
-| Felcloth | 14256 | 41s 44c | 2026-12-14 19:00 UTC | 41s 71c | 93s 13c | volatile | 12 of 12 | 2345 | -59% |
-| Fine Thread | 2321 | 1s 0c | 2026-12-14 19:00 UTC | 1s 1c | 97c | moving | 12 of 12 | 6764 | +7% |
-| Heavy Silken Thread | 8343 | 17s 28c | 2026-12-14 19:00 UTC | 17s 71c | 17s 35c | steady | 12 of 12 | 2040 | +3% |
-| Ironweb Spider Silk | 14227 | 59s 93c | 2026-12-14 19:00 UTC | 56s 46c | 69s 17c | moving | 12 of 12 | 1726 | -24% |
-| Linen Cloth | 2589 | 15c | 2026-12-14 19:00 UTC | 24c | 26c | moving | 12 of 12 | 34062 | -25% |
-| Mageweave Cloth | 4338 | 94c | 2026-12-14 19:00 UTC | 3s 46c | 4s 6c | volatile | 12 of 12 | 18312 | -17% |
-| Mooncloth | 14342 | 42g 75s 90c | 2026-12-14 19:00 UTC | 46g 44s 48c | 64g 30s 38c | moving | 12 of 12 | 334 | -32% |
-| Rune Thread | 14341 | 43s 99c | 2026-12-14 19:00 UTC | 43s 69c | 43s 40c | steady | 12 of 12 | 2255 | +1% |
-| Runecloth | 14047 | 4s 95c | 2026-12-14 19:00 UTC | 4s 67c | 4s 86c | moving | 12 of 12 | 24696 | -4% |
-| Shadow Silk | 10285 | 9s 99c | 2026-12-14 19:00 UTC | 9s 97c | 9s 99c | steady | 12 of 12 | 1570 | +0% |
-| Silk Cloth | 4306 | 28c | 2026-12-14 19:00 UTC | 1s 88c | 1s 81c | volatile | 12 of 12 | 21490 | +7% |
-| Silken Thread | 4291 | 5s 99c | 2026-12-14 19:00 UTC | 5s 45c | 4s 75c | moving | 12 of 12 | 3371 | +23% |
-| Spider's Silk | 3182 | 14s 19c | 2026-12-14 19:00 UTC | 12s 99c | 13s 95c | moving | 12 of 12 | 1088 | -10% |
-| Thick Spider's Silk | 4337 | 7s 48c | 2026-12-14 19:00 UTC | 7s 46c | 7s 48c | steady | 12 of 12 | 1452 | +0% |
-| Wool Cloth | 2592 | 2s 40c | 2026-12-14 19:00 UTC | 2s 58c | 2s 50c | volatile | 12 of 12 | 18341 | +4% |
+| Bolt of Linen Cloth | 2996 | 42c | 2026-12-15 20:23 UTC | 59c | 75c | moving | 13 of 13 | 6308 | -25% |
+| Bolt of Mageweave | 4339 | 20s 25c | 2026-12-15 20:23 UTC | 22s 83c | 22s 98c | steady | 13 of 13 | 2196 | -8% |
+| Bolt of Runecloth | 14048 | 29s 86c | 2026-12-15 20:23 UTC | 27s 20c | 27s 38c | steady | 13 of 13 | 4875 | -2% |
+| Bolt of Silk Cloth | 4305 | 8s 90c | 2026-12-15 20:23 UTC | 8s 76c | 8s 78c | steady | 13 of 13 | 3155 | +0% |
+| Bolt of Woolen Cloth | 2997 | 8s 67c | 2026-12-15 20:23 UTC | 8s 80c | 8s 67c | steady | 13 of 13 | 3146 | +3% |
+| Coarse Thread | 2320 | 19c | 2026-12-15 20:23 UTC | 16c | 14c | moving | 13 of 13 | 5181 | +33% |
+| Felcloth | 14256 | 39s 55c | 2026-12-15 20:23 UTC | 40s 99c | 87s 31c | volatile | 13 of 13 | 2101 | -60% |
+| Fine Thread | 2321 | 1s 15c | 2026-12-15 20:23 UTC | 1s 1c | 99c | steady | 13 of 13 | 6417 | +6% |
+| Heavy Silken Thread | 8343 | 17s 99c | 2026-12-15 20:23 UTC | 17s 71c | 17s 40c | steady | 13 of 13 | 1873 | +3% |
+| Ironweb Spider Silk | 14227 | 56s 0c | 2026-12-15 20:23 UTC | 54s 50c | 67s 85c | moving | 13 of 13 | 1740 | -26% |
+| Linen Cloth | 2589 | 19c | 2026-12-15 20:23 UTC | 22c | 26c | moving | 13 of 13 | 36092 | -29% |
+| Mageweave Cloth | 4338 | 3s 72c | 2026-12-15 20:23 UTC | 3s 43c | 4s 4c | volatile | 13 of 13 | 18930 | -17% |
+| Mooncloth | 14342 | 40g 55s 49c | 2026-12-15 20:23 UTC | 46g 44s 48c | 61g 90s 0c | moving | 13 of 13 | 330 | -32% |
+| Rune Thread | 14341 | 43s 50c | 2026-12-15 20:23 UTC | 43s 74c | 43s 42c | steady | 13 of 13 | 2336 | +1% |
+| Runecloth | 14047 | 4s 0c | 2026-12-15 20:23 UTC | 4s 39c | 4s 86c | moving | 13 of 13 | 24121 | -10% |
+| Shadow Silk | 10285 | 9s 78c | 2026-12-15 20:23 UTC | 9s 94c | 9s 99c | steady | 13 of 13 | 1562 | -1% |
+| Silk Cloth | 4306 | 1s 64c | 2026-12-15 20:23 UTC | 1s 75c | 1s 75c | volatile | 13 of 13 | 21740 | +0% |
+| Silken Thread | 4291 | 5s 38c | 2026-12-15 20:23 UTC | 5s 45c | 4s 95c | steady | 13 of 13 | 3114 | +22% |
+| Spider's Silk | 3182 | 11s 49c | 2026-12-15 20:23 UTC | 12s 24c | 13s 85c | moving | 13 of 13 | 1082 | -14% |
+| Thick Spider's Silk | 4337 | 7s 45c | 2026-12-15 20:23 UTC | 7s 45c | 7s 48c | steady | 13 of 13 | 1454 | -1% |
+| Wool Cloth | 2592 | 2s 51c | 2026-12-15 20:23 UTC | 2s 51c | 2s 51c | volatile | 13 of 13 | 18727 | +1% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

@@ -4,16 +4,13 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Arcanite Dragonling | 300 | 16022 | 1 | 469g 0s 0c | 282g 63s 39c | 186g 36s 61c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 52g 34s 71c | 36g 14s 5c | 16g 20s 66c | Auctionator |
 | Tranquil Mechanical Yeti | 0 | 21277 | 1 | 30g 73s 47c | 22g 86s 38c | 7g 87s 9c | Auctionator |
 | Gyrofreeze Ice Reflector | 260 | 18634 | 1 | 29g 11s 2c | 21g 76s 12c | 7g 34s 90c | Auctionator |
-| Hyper-Radiant Flame Reflector | 290 | 18638 | 1 | 51g 72s 88c | 45g 76s 58c | 5g 96s 30c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 32g 24s 50c | 29g 13s 97c | 3g 10s 53c | Auctionator |
 | Mithril Mechanical Dragonling | 250 | 10576 | 1 | 11g 11s 65c | 8g 38s 76c | 2g 72s 89c | Auctionator |
 | Compact Critter Carrier | 225 | 260807 | 1 | 8g 95s 0c | 6g 82s 27c | 2g 12s 73c | Auctionator |
-| SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 14g 24s 99c | 12g 15s 65c | 2g 9s 34c | Auctionator |
-| Dimensional Ripper - Everlook | 0 | 18984 | 1 | 10g 28s 89c | 8g 21s 98c | 2g 6s 91c | Auctionator |
-| EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 16g 62s 49c | 14g 58s 0c | 2g 4s 49c | Auctionator |
 | World Enlarger | 260 | 18660 | 1 | 3g 70s 47c | 1g 78s 41c | 1g 92s 6c | Auctionator |
 | Unsanctified Grenade | 260 | 284869 | 3 | 5g 51s 46c | 3g 88s 19c | 1g 63s 27c | Auctionator |
 | Fire Goggles | 205 | 10500 | 1 | 2g 88s 99c | 1g 75s 61c | 1g 13s 38c | Auctionator |
@@ -70,5 +67,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Crafted Solid Shot | 125 | 8069 | 200 | 8s 0c | 7s 9c | 91c | Auctionator |
 | Heavy Blasting Powder | 125 | 4377 | 1 | 3s 54c | 2s 81c | 73c | Auctionator |
 | Rough Dynamite | 1 | 4358 | 2 | 60c | 40c | 20c | Auctionator |
+| Snowmaster 9000 | 190 | 17716 | 1 | 3g 90s 86c | 2g 66s 34c | 1g 24s 52c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
