@@ -12,6 +12,14 @@ Asked for by Fares on 30 October ("I want to very quickly notice there's nothing
 - **Professions overview leads with the gold-making pages** (What to craft, Materials, Camping, Waylaid Crates); the professions follow as a compact grid.
 - **Oxblood is used** as the design decision below always said: for the open tab, the menu rule and the cheatsheet's margin line only.
 
+## Keeping the repository small (15 December)
+
+Fares asked for avoidable failures to be found and for bloat to be eliminated and avoided over time; the plan was approved ("Yes, all of it").
+
+- **One original Auctionator.lua a day, the first of each UTC day** (reconsiders 30 October, which kept every upload). Each is about 13 MB and holds 21 days of history, so a copy per scan made up about 70% of the repository's growth; every scan's prices are still in its scan record. Other addons' files are still kept every time. The history already written stays: removing it would mean force-pushing `main`.
+- **The daily archive is one file per day** (`data/market/<market>/daily/<YYYY-MM-DD>.json`), written when the day is finished and rewritten only if a later upload changes it. The month files were rewritten whole by every import (20 MB on 15 December, about 53 MB by the month's end), which iCloud uploaded again each time and which hit a size cap on 13 December. `market_store.py split-months` converted them; all 48 days came out identical.
+- **Limits get room to grow:** Auctionator.lua up to 64 MiB in the parser; 30 minutes for the publish build and the older ingest workflow. The inbox Site's 25 MB upload limit stays until it is redeployed (through Codex, `inbox-site/README.md`); the Mac watcher doesn't use it.
+
 ## AllTheThings (8 December)
 
 - **The 8-hourly job adds AllTheThings' progress to the character snapshots** (Fares: "I want to add AllTheThings to the update scripts"; plan approved "Yes, build it"). Per character: the IDs of quests completed, flight paths, areas explored, achievements and spells known; for the account, mounts, pets, toys, titles and appearances. `feed/characters.md` shows the counts; `data/characters.json` keeps the ID lists.

@@ -36,7 +36,7 @@ python3 scripts/ingest.py --push
 
 It finds Forever's `Auctionator.lua`, turns it into a scan record (the scan's
 time and every item's latest price, plus that day's low, high and most listed),
-merges its daily history into the archive, refreshes item names, runs the tests,
+merges its daily history into the archive (a file per finished day), refreshes item names, runs the tests,
 builds, checks, commits and pushes. Run it after every scan: each upload is kept
 for the last 30 scans or 30 days (whichever reaches further back), then folded
 into the daily archive. Uploads that include a full scan, at different times of

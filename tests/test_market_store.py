@@ -62,6 +62,42 @@ class Store(unittest.TestCase):
         self.assertEqual(store["daily"][DAY - 1]["2589"], [125, 125, 6, 0, None])  # from the upload's own history
         self.assertNotIn(DAY + 1, store["daily"])  # the newest day isn't finished yet
 
+    def test_each_finished_day_is_one_file_written_once(self):
+        self.add(DAY, BASE, {"2589": (100, 90, 120, 4)})
+        self.add(DAY + 1, BASE + 86400, {"2589": (110, 110, 110, 3)})
+        folder = self.root / "data/market/forever-realm-horde"
+        first = ms.day_path(folder, DAY)
+        self.assertEqual(sorted(p.name for p in (folder / "daily").iterdir()),
+                         sorted(ms.day_path(folder, d).name for d in (DAY - 1, DAY)))
+        before = first.stat().st_mtime_ns
+        self.add(DAY + 2, BASE + 2 * 86400, {"2589": (120, 120, 120, 3)})  # carries DAY in its history again
+        self.assertEqual(first.stat().st_mtime_ns, before, "an unchanged day isn't rewritten")
+        self.assertTrue(ms.day_path(folder, DAY + 1).exists())
+        self.assertEqual(set(self.registry()["archives"]),
+                         {ms.day_path(folder, d).relative_to(self.root).as_posix() for d in (DAY - 1, DAY, DAY + 1)})
+
+    def test_month_files_split_into_the_same_days(self):
+        for n in range(4):
+            self.add(DAY + n, BASE + n * 86400, {"2589": (100 + n, 90 + n, 120 + n, 4)})
+        folder = self.root / "data/market/forever-realm-horde"
+        before = ms.load(self.root)["forever-realm-horde"]["daily"]
+        # Rebuild the store as it was before 15 December: one month file in place of the day files.
+        registry = self.registry()
+        months = {}
+        for day, items in before.items():
+            months.setdefault(ms.month_of(day), {})[str(day)] = items
+            ms.day_path(folder, day).unlink()
+        registry["archives"] = {}
+        for month, days in months.items():
+            body = ms.dump({"format": ms.MONTH_FORMAT, "month": month, "days": days})
+            (folder / "daily" / f"{month}.json").write_text(body)
+            registry["archives"][f"data/market/forever-realm-horde/daily/{month}.json"] = ms.fingerprint(body)
+        (self.root / "data/captures.json").write_text(json.dumps(registry))
+        self.assertEqual(sorted(ms.split_months(self.root)), sorted(registry["archives"]))
+        self.assertEqual(ms.load(self.root)["forever-realm-horde"]["daily"], before)
+        self.assertFalse(any(p.name.count("-") == 1 for p in (folder / "daily").iterdir()), "no month file is left")
+        self.assertEqual(ms.split_months(self.root), [], "a second run finds nothing to do")
+
     def test_retention_keeps_thirty_days_or_thirty_scans(self):
         # 40 scans, one a day: only the last 30 days stay as records.
         for n in range(40):
@@ -89,8 +125,8 @@ class Store(unittest.TestCase):
     def test_an_unlisted_archive_file_stops_the_build(self):
         self.add(DAY, BASE, {"2589": (100, 90, 120, 4)})
         self.add(DAY + 1, BASE + 86400, {"2589": (100, 90, 120, 4)})
-        extra = self.root / "data/market/forever-realm-horde/daily/1999-01.json"
-        extra.write_text(json.dumps({"format": ms.ARCHIVE_FORMAT, "month": "1999-01", "days": {}}))
+        extra = ms.day_path(self.root / "data/market/forever-realm-horde", DAY - 400)
+        extra.write_text(ms.dump({"format": ms.ARCHIVE_FORMAT, "day": DAY - 400, "items": {}}))
         with self.assertRaises(InvalidCapture):
             ms.load(self.root)
 
@@ -123,12 +159,12 @@ class StoreSafety(Store):
 
 
 class ArchiveSize(unittest.TestCase):
-    """A month of the archive may outgrow the cap on incoming scan records (December 2026 did, in nine days)."""
+    """Archive files are read against their own cap, not the scan records' (a month file outgrew that in December 2026)."""
 
     def write_month(self, folder):
         (folder / "daily").mkdir(parents=True)
-        days = {str(DAY): {str(2589 + n): [100, 120, 110, 1, 105] for n in range(2000)}}
-        (folder / "daily" / "2026-11.json").write_text(json.dumps({"format": ms.ARCHIVE_FORMAT, "month": "2026-11", "days": days}))
+        items = {str(2589 + n): [100, 120, 110, 1, 105] for n in range(2000)}
+        ms.day_path(folder, DAY).write_text(ms.dump({"format": ms.ARCHIVE_FORMAT, "day": DAY, "items": items}))
 
     def test_the_archive_has_its_own_cap(self):
         archive = ms.MAX_ARCHIVE
@@ -143,7 +179,7 @@ class ArchiveSize(unittest.TestCase):
                 ms.MAX_ARCHIVE = archive
 
     def test_the_cap_fits_a_full_month(self):
-        # December 2026 grew about 1.7 MB a day: a 31-day month is about 53 MB.
+        # The old month files, which split_months still reads: December 2026 would have reached about 53 MB.
         self.assertGreaterEqual(ms.MAX_ARCHIVE, 64 * 1024 * 1024)
         self.assertLess(ms.MAX_ARCHIVE, 100 * 1000 * 1000, "GitHub refuses files over 100 MB")
 

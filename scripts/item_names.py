@@ -86,9 +86,8 @@ def wanted_ids(root: Path = ROOT) -> set[int]:
             ids.update(item_id(key) for key in market["items"])
     for record in (root / "data/market").glob("*/scans/*.json"):  # scan records (scripts/market_store.py)
         ids.update(item_id(key) for key in json.loads(record.read_text())["items"])
-    for month in (root / "data/market").glob("*/daily/*.json"):
-        for items in json.loads(month.read_text())["days"].values():
-            ids.update(item_id(key) for key in items)
+    for day in (root / "data/market").glob("*/daily/*.json"):  # one file per archived day
+        ids.update(item_id(key) for key in json.loads(day.read_text())["items"])
     fdb_path = root / "data/foreverdb.json"
     if fdb_path.exists():
         fdb = json.loads(fdb_path.read_text())

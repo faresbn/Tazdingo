@@ -6,9 +6,12 @@ lowest and highest minimum price (`l`, `h`) and the most units seen listed (`a`)
 
 - a scan record, data/market/<market>/scans/<UTC time>.json: the scan's time and, for every
   item seen on the scan's day, [latest price, that day's low, high, most listed];
-- the upload's earlier days merged into a monthly daily archive,
-  data/market/<market>/daily/<YYYY-MM>.json: per item per finished day
-  [low, high, most listed, scans that day, median scan price].
+- the upload's earlier days merged into the daily archive, one file per finished day,
+  data/market/<market>/daily/<YYYY-MM-DD>.json: per item
+  [low, high, most listed, scans that day, median scan price]. A day's file is written when
+  the day is finished and rewritten only if a later upload changes it (none has so far), so
+  each import adds a few small files. Until 15 December 2026 the archive was one file per
+  month, rewritten whole by every import (20 MB and growing); `split-months` converted it.
 
 Scan records are kept for the last 30 days or the last 30 scans, whichever reaches further
 back; older ones are folded (their day is already in the archive) and their files removed.
@@ -27,16 +30,17 @@ from pathlib import Path
 from auctionator import ITEM_KEY, InvalidCapture, day_date, parse_capture
 
 RECORD_FORMAT = "scan-record-v1"
-ARCHIVE_FORMAT = "daily-archive-v1"
+ARCHIVE_FORMAT = "daily-archive-v2"  # one day per file
+MONTH_FORMAT = "daily-archive-v1"    # the old month files, read only to convert them
 WINDOW_DAYS = 30
 WINDOW_SCANS = 30
 INBOX_HISTORY_DAYS = 21  # an inbox record carries all of Auctionator's daily history (it keeps 21 days)
 STORE = "data/market"
 INBOX = "data/market/inbox"
 MAX_RECORD = 16 * 1024 * 1024
-# A month of the daily archive is written here and fingerprinted, so it needs no tight cap; this one stays under
-# GitHub's 100 MB file limit so an oversized month fails here, clearly, rather than at the push. December 2026
-# reached 16 MiB after nine days (about 40,000 items a scan), which stopped every import from 13 December.
+# Archive files are written here and fingerprinted, so they need no tight cap; this one stays under GitHub's
+# 100 MB file limit so an oversized file fails here, clearly, rather than at the push. A day is about 2 MB; the old
+# month files reached 16 MiB after nine days of December 2026, which stopped every import from 13 December.
 MAX_ARCHIVE = 90 * 1024 * 1024
 
 
@@ -204,20 +208,26 @@ def month_of(day: int) -> str:
     return day_date(day)[:7]
 
 
+def day_path(folder: Path, day: int) -> Path:
+    return folder / "daily" / f"{day_date(day)}.json"
+
+
+def check_rows(items: dict, name: str) -> None:
+    for key, row in items.items():
+        if not ITEM_KEY.fullmatch(key) or not isinstance(row, list) or len(row) != 5:
+            raise InvalidCapture(f"Invalid archive row in {name}")
+
+
 def load_archive(folder: Path) -> dict:
-    """{day: {item key: [low, high, most listed, scans, median scan price]}} from every month file."""
+    """{day: {item key: [low, high, most listed, scans, median scan price]}} from every day file."""
     days = {}
     for path in sorted((folder / "daily").glob("*.json")):
         data = read_json(path, MAX_ARCHIVE)
-        if set(data) != {"format", "month", "days"} or data["format"] != ARCHIVE_FORMAT or path.stem != data["month"]:
-            raise InvalidCapture(f"{path.name} is not a daily archive")
-        for code, items in data["days"].items():
-            if not code.isdigit() or month_of(int(code)) != data["month"]:
-                raise InvalidCapture(f"{path.name} holds a day from another month")
-            for key, row in items.items():
-                if not ITEM_KEY.fullmatch(key) or not isinstance(row, list) or len(row) != 5:
-                    raise InvalidCapture(f"Invalid archive row in {path.name}")
-            days[int(code)] = items
+        if set(data) != {"format", "day", "items"} or data["format"] != ARCHIVE_FORMAT \
+                or type(data["day"]) is not int or path.stem != day_date(data["day"]):
+            raise InvalidCapture(f"{path.name} is not a day of the daily archive")
+        check_rows(data["items"], path.name)
+        days[data["day"]] = data["items"]
     return days
 
 
@@ -263,17 +273,15 @@ def archive_scan_stats(archive: dict, records: list[dict], before: int, complete
     return set(by_day)
 
 
-def write_archive(folder: Path, archive: dict, months: set[str]) -> dict[str, str]:
-    """Rewrite the given months; returns {relative path: fingerprint}."""
-    written = {}
-    for month in sorted(months):
-        days = {str(d): dict(sorted(items.items())) for d, items in sorted(archive.items()) if month_of(d) == month}
-        path = folder / "daily" / f"{month}.json"
-        path.parent.mkdir(parents=True, exist_ok=True)
-        body = dump({"format": ARCHIVE_FORMAT, "month": month, "days": days})
-        write_whole(path, body)
-        written[path.as_posix()] = fingerprint(body)
-    return written
+def archive_changes(folder: Path, archive: dict, days: set[int]) -> dict[Path, str]:
+    """{path: new body} for the given days whose file is missing or differs; unchanged days aren't rewritten."""
+    changes = {}
+    for day in sorted(days):
+        path = day_path(folder, day)
+        body = dump({"format": ARCHIVE_FORMAT, "day": day, "items": dict(sorted(archive[day].items()))})
+        if not path.exists() or path.read_text() != body:
+            changes[path] = body
+    return changes
 
 
 def write_whole(path: Path, text: str) -> None:
@@ -389,19 +397,19 @@ def add_record(root: Path, record: dict, rows: dict, receipt_extra: dict) -> dic
 
     # The archive (already holding the folded days' figures) and the registry are written
     # first; the folded records' files are removed only once both are in place.
-    months = {month_of(d) for d in touched}
-    for month in months:
-        existing = folder / "daily" / f"{month}.json"
+    changes = archive_changes(folder, archive, touched)
+    for existing in changes:
         relative = existing.relative_to(root).as_posix()
         if existing.exists():
             journal["saved"][relative] = existing.read_text()
         else:
             journal["created"].append(relative)
     write_whole(root / JOURNAL, json.dumps(journal))
-    written = write_archive(folder, archive, months)
     archives = registry.setdefault("archives", {})
-    for absolute, sha in written.items():
-        archives[Path(absolute).relative_to(root).as_posix()] = sha
+    for path, body in changes.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        write_whole(path, body)
+        archives[path.relative_to(root).as_posix()] = fingerprint(body)
     write_whole(registry_path, json.dumps(registry, indent=2) + "\n")
     (root / JOURNAL).unlink()  # committed: from here on the new state stands
     for retired_path in retired:
@@ -456,3 +464,52 @@ def load(root: Path) -> dict:
         if folder.name not in markets and any(f.is_file() for f in folder.rglob("*")):
             raise InvalidCapture(f"{folder.name} has no receipts")
     return markets
+
+
+# --- Converting the old month files (15 December 2026) ---------------------------------------
+
+def split_months(root: Path) -> list[str]:
+    """Turn every month file of the archive into day files, with their fingerprints, and remove it.
+    Each month must match its fingerprint first; a day file that already exists stops the conversion."""
+    if (root / JOURNAL).exists():
+        raise InvalidCapture("An import was cut off part-way; run scripts/ingest.py again to undo it first.")
+    registry_path = root / "data/captures.json"
+    registry = json.loads(registry_path.read_text())
+    archives = registry.get("archives", {})
+    converted, added = [], {}
+    for relative, sha in sorted(archives.items()):
+        path = root / relative
+        text = path.read_text()
+        data = read_json(path, MAX_ARCHIVE)
+        if data.get("format") != MONTH_FORMAT:
+            continue
+        if fingerprint(text) != sha:
+            raise InvalidCapture(f"{path.name} differs from its archive fingerprint")
+        if set(data) != {"format", "month", "days"} or path.stem != data["month"]:
+            raise InvalidCapture(f"{path.name} is not a month of the daily archive")
+        for code, items in sorted(data["days"].items()):
+            if not code.isdigit() or month_of(int(code)) != data["month"]:
+                raise InvalidCapture(f"{path.name} holds a day from another month")
+            check_rows(items, path.name)
+            target = day_path(path.parent.parent, int(code))
+            if target.exists():
+                raise InvalidCapture(f"{target.name} already exists")
+            body = dump({"format": ARCHIVE_FORMAT, "day": int(code), "items": items})
+            write_whole(target, body)
+            added[target.relative_to(root).as_posix()] = fingerprint(body)
+        converted.append(relative)
+    for relative in converted:
+        del archives[relative]
+        (root / relative).unlink()
+    archives.update(added)
+    write_whole(registry_path, json.dumps(registry, indent=2) + "\n")
+    return converted
+
+
+if __name__ == "__main__":
+    import sys
+    if sys.argv[1:] != ["split-months"]:
+        raise SystemExit("Use: python3 scripts/market_store.py split-months")
+    ROOT = Path(__file__).resolve().parents[1]
+    for month in split_months(ROOT):
+        print(f"Split {month} into day files")
