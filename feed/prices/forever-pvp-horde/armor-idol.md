@@ -6,8 +6,8 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Idol of Swiftness | 279250 | 249g 99s 98c | 2026-12-14 19:00 UTC | 225g 48s 98c | 225g 48s 98c | steady | 4 of 13 | 14 |  |
-| Idol of the Moon | 23197 | 7g 99s 99c | 2026-12-14 19:00 UTC | 6g 50s 49c | 6g 60s 0c | volatile | 13 of 13 | 34 | -1% |
-| Idol of the Ursine Twins | 279251 | 250g 90s 91c | 2026-12-14 19:00 UTC | 297g 95s 44c | 297g 95s 44c | steady | 4 of 13 | 8 |  |
+| Idol of Swiftness | 279250 | 249g 99s 98c | 2026-12-14 19:00 UTC | 225g 48s 98c | 225g 48s 98c | steady | 4 of 12 | 14 |  |
+| Idol of the Moon | 23197 | 7g 99s 99c | 2026-12-14 19:00 UTC | 6g 50s 49c | 7g 22s 98c | volatile | 12 of 12 | 34 | -1% |
+| Idol of the Ursine Twins | 279251 | 250g 90s 91c | 2026-12-14 19:00 UTC | 297g 95s 44c | 297g 95s 44c | steady | 4 of 12 | 8 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
