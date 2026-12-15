@@ -1,36 +1,36 @@
 # PvP Horde: Consumable: Device
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-11 15:28 UTC. Uploads in the 30-day window: 18.
+- **Latest scan:** 2026-12-14 19:00 UTC. Uploads in the 30-day window: 19.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Accurate Scope | 4407 | 58s 45c | 2026-12-11 15:28 UTC | 59s 95c | 49s 98c | moving | 13 of 13 | 93 | +20% |
-| Advanced Target Dummy | 4392 | 75s 51c | 2026-12-11 15:28 UTC | 63s 95c | 65s 15c | moving | 13 of 13 | 305 | -2% |
-| Aquadynamic Fish Attractor | 6533 | 4s 20c | 2026-12-11 15:28 UTC | 3s 99c | 3s 59c | moving | 13 of 13 | 4047 | +19% |
-| Compact Harvest Reaper Kit | 4391 | 59s 99c | 2026-12-11 15:28 UTC | 57s 99c | 59s 99c | moving | 13 of 13 | 56 | -15% |
-| Crude Scope | 4405 | 1s 25c | 2026-12-11 15:28 UTC | 1s 25c | 1s 25c | moving | 13 of 13 | 182 | +0% |
-| Deadly Scope | 10546 | 89s 11c | 2026-12-11 15:28 UTC | 88s 41c | 95s 38c | moving | 13 of 13 | 104 | -11% |
-| Discombobulator Ray | 4388 | 10s 0c | 2026-12-11 15:28 UTC | 9s 98c | 9s 99c | steady | 13 of 13 | 137 | +0% |
-| Field Repair Bot 74A | 18232 | 8g 99s 97c | 2026-12-11 15:28 UTC | 5g 99s 42c | 5g 98s 94c | moving | 13 of 13 | 77 | +1% |
-| Flame Deflector | 4376 | 99s 87c | 2026-12-11 15:28 UTC | 1g 6s 94c | 1g 0s 63c | volatile | 13 of 13 | 27 | +81% |
-| Gnomish Alarm-O-Bot | 18645 | 12g 23s 0c | 2026-12-11 15:28 UTC | 5g 30s 0c | 5g 0s 0c | steady | 13 of 13 | 35 | +6% |
-| Hoof-Shaped Foot Pedal | 269902 | 1g 27s 64c | 2026-12-11 07:44 UTC | 1g 27s 71c | 99s 0c | moving | 13 of 13 | 13 | +37% |
-| Ice Deflector | 4386 | 1g 0s 0c | 2026-12-11 15:28 UTC | 22s 40c | 28s 0c | volatile | 13 of 13 | 44 | -37% |
-| Lil' Smoky | 11826 | 4g 99s 55c | 2026-12-11 15:28 UTC | 3g 99s 99c | 15g 49s 97c | volatile | 12 of 13 | 8 | -85% |
-| Masterwork Target Dummy | 16023 | 4g 0s 0c | 2026-12-11 15:28 UTC | 4g 1s 99c | 4g 0s 0c | moving | 13 of 13 | 63 | +24% |
-| Mechanical Repair Kit | 11590 | 26s 78c | 2026-12-11 07:44 UTC | 28s 17c | 26s 69c | moving | 13 of 13 | 393 | +17% |
-| Ornate Spyglass | 5507 | 86s 98c | 2026-12-11 15:28 UTC | 51s 23c | 36s 0c | volatile | 13 of 13 | 76 | +45% |
-| Pet Bombling | 11825 | 10g 45s 19c | 2026-12-11 15:28 UTC | 13g 95s 20c | 22g 61s 59c | moving | 12 of 13 | 4 | -44% |
-| Portable Bronze Mortar | 4403 | 79s 0c | 2026-12-11 15:28 UTC | 31s 0c | 47s 0c | volatile | 13 of 13 | 26 | -37% |
-| SAF-T Ultra Precision Scope | 279272 | 90g 99s 99c | 2026-12-11 15:28 UTC | 56g 69s 0c |  | too new | 1 of 13 | 14 |  |
-| Salt Shaker | 15846 | 1g 97s 0c | 2026-12-11 15:28 UTC | 2g 14s 72c | 2g 37s 95c | moving | 13 of 13 | 247 | -13% |
-| Sniper Scope | 10548 | 1g 49s 97c | 2026-12-11 15:28 UTC | 1g 48s 97c | 1g 47s 80c | steady | 13 of 13 | 280 | +5% |
-| Standard Scope | 4406 | 14s 98c | 2026-12-11 15:28 UTC | 5s 99c | 6s 0c | steady | 13 of 13 | 265 | +0% |
-| Stealthman 52 | 260827 | 4g 55s 97c | 2026-12-11 15:28 UTC | 104g 63s 48c | 149g 95s 0c | volatile | 11 of 13 | 2 | -31% |
-| Target Dummy | 4366 | 29s 40c | 2026-12-11 15:28 UTC | 17s 75c | 10s 87c | volatile | 13 of 13 | 266 | +63% |
-| Ultrasafe Rechargeable Battery | 260822 | 9g 98s 91c | 2026-12-11 15:28 UTC | 11g 44s 58c | 10g 98s 98c | moving | 13 of 13 | 10 | +4% |
-| World Enlarger | 18660 | 2g 49s 99c | 2026-12-11 15:28 UTC | 4g 0s 50c | 3g 25s 96c | volatile | 13 of 13 | 13 | +89% |
+| Accurate Scope | 4407 | 1g 95s 0c | 2026-12-14 19:00 UTC | 59s 21c | 58s 45c | moving | 13 of 13 | 147 | +18% |
+| Advanced Target Dummy | 4392 | 75s 55c | 2026-12-14 19:00 UTC | 72s 98c | 65s 91c | moving | 13 of 13 | 305 | +25% |
+| Aquadynamic Fish Attractor | 6533 | 3s 99c | 2026-12-14 19:00 UTC | 4s 19c | 3s 99c | moving | 13 of 13 | 4481 | +25% |
+| Compact Harvest Reaper Kit | 4391 | 96s 99c | 2026-12-14 19:00 UTC | 70s 99c | 68s 40c | volatile | 13 of 13 | 33 | +4% |
+| Crude Scope | 4405 | 1s 25c | 2026-12-14 19:00 UTC | 1s 25c | 1s 25c | steady | 13 of 13 | 159 | +0% |
+| Deadly Scope | 10546 | 85s 66c | 2026-12-14 19:00 UTC | 84s 2c | 90s 0c | moving | 13 of 13 | 105 | -16% |
+| Discombobulator Ray | 4388 | 9s 89c | 2026-12-14 19:00 UTC | 9s 97c | 9s 99c | steady | 13 of 13 | 143 | +0% |
+| Field Repair Bot 74A | 18232 | 9g 90s 89c | 2026-12-14 19:00 UTC | 8g 28s 5c | 6g 49s 85c | moving | 13 of 13 | 83 | +39% |
+| Flame Deflector | 4376 | 70s 0c | 2026-12-14 19:00 UTC | 99s 87c | 1g 0s 63c | moving | 13 of 13 | 39 | -20% |
+| Gnomish Alarm-O-Bot | 18645 | 11g 79s 68c | 2026-12-14 19:00 UTC | 9g 26s 44c | 5g 30s 0c | volatile | 13 of 13 | 34 | +85% |
+| Hoof-Shaped Foot Pedal | 269902 | 2g 29s 82c | 2026-12-14 19:00 UTC | 1g 81s 40c | 1g 27s 64c | volatile | 13 of 13 | 13 | +87% |
+| Ice Deflector | 4386 | 55s 0c | 2026-12-14 19:00 UTC | 67s 49c | 35s 79c | volatile | 13 of 13 | 33 | +125% |
+| Lil' Smoky | 11826 | 13g 31s 31c | 2026-12-14 19:00 UTC | 4g 94s 54c | 5g 49s 76c | volatile | 12 of 13 | 10 | -68% |
+| Masterwork Target Dummy | 16023 | 3g 50s 99c | 2026-12-14 19:00 UTC | 4g 3s 99c | 4g 0s 0c | moving | 13 of 13 | 77 | +1% |
+| Mechanical Repair Kit | 11590 | 28s 0c | 2026-12-14 19:00 UTC | 27s 39c | 26s 23c | moving | 13 of 13 | 393 | +10% |
+| Ornate Spyglass | 5507 | 99s 38c | 2026-12-14 19:00 UTC | 56s 80c | 50s 0c | volatile | 13 of 13 | 76 | +58% |
+| Pet Bombling | 11825 | 14g 29s 20c | 2026-12-14 19:00 UTC | 12g 45s 20c | 15g 45s 21c | volatile | 13 of 13 | 5 | -46% |
+| Portable Bronze Mortar | 4403 | 38s 99c | 2026-12-14 19:00 UTC | 49s 49c | 42s 0c | volatile | 13 of 13 | 30 | +18% |
+| SAF-T Ultra Precision Scope | 279272 | 55g 69s 49c | 2026-12-14 19:00 UTC | 52g 34s 71c | 52g 34s 71c | steady | 4 of 13 | 18 |  |
+| Salt Shaker | 15846 | 1g 50s 0c | 2026-12-14 19:00 UTC | 1g 98s 98c | 2g 15s 0c | moving | 13 of 13 | 204 | -10% |
+| Sniper Scope | 10548 | 1g 35s 0c | 2026-12-14 19:00 UTC | 1g 47s 85c | 1g 47s 73c | steady | 13 of 13 | 377 | +4% |
+| Standard Scope | 4406 | 6s 0c | 2026-12-14 19:00 UTC | 6s 0c | 6s 0c | steady | 13 of 13 | 265 | +0% |
+| Stealthman 52 | 260827 | 1g 88s 92c | 2026-12-14 19:00 UTC | 4g 27s 97c | 143g 26s 97c | volatile | 13 of 13 | 5 | -97% |
+| Target Dummy | 4366 | 35s 98c | 2026-12-14 19:00 UTC | 29s 12c | 22s 20c | volatile | 13 of 13 | 289 | +177% |
+| Ultrasafe Rechargeable Battery | 260822 | 6g 49s 76c | 2026-12-14 19:00 UTC | 9g 94s 34c | 10g 98s 83c | moving | 13 of 13 | 14 | -10% |
+| World Enlarger | 18660 | 5g 99s 96c | 2026-12-14 19:00 UTC | 3g 70s 47c | 3g 49s 99c | volatile | 13 of 13 | 17 | +6% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

@@ -1,20 +1,20 @@
 # PvP Horde: Miscellaneous: Other
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-11 15:28 UTC. Uploads in the 30-day window: 18.
+- **Latest scan:** 2026-12-14 19:00 UTC. Uploads in the 30-day window: 19.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Broken Blade of Heroes | 9719 | 1g 50s 0c | 2026-12-11 15:28 UTC | 1g 82s 50c | 1g 94s 0c | volatile | 13 of 13 | 13 | -6% |
-| Centaur Banner Deployment Device | 269900 | 6g 41s 94c | 2026-12-11 15:28 UTC | 2g 94s 0c | 2g 94s 0c | volatile | 13 of 13 | 11 | +1% |
-| Dimensional Ripper - Everlook | 18984 | 11g 0s 56c | 2026-12-11 15:28 UTC | 9g 99s 48c | 10g 0s 49c | moving | 13 of 13 | 35 | -9% |
-| Dimensional Transporter - Mt. Hyjal | 260823 | 89g 59s 99c | 2026-12-11 15:28 UTC | 99g 0s 0c | 99g 99s 0c | steady | 13 of 13 | 5 | -2% |
-| Fractured Insignia | 279450 | 20g 87s 99c | 2026-12-11 15:28 UTC | 16g 93s 99c | 16g 99s 98c | steady | 13 of 13 | 58 | +0% |
+| Broken Blade of Heroes | 9719 | 2g 15s 99c | 2026-12-14 19:00 UTC | 1g 82s 50c | 2g 15s 0c | moving | 13 of 13 | 13 | -15% |
+| Centaur Banner Deployment Device | 269900 | 5g 0s 0c | 2026-12-14 19:00 UTC | 4g 47s 93c | 2g 96s 0c | volatile | 13 of 13 | 11 | +52% |
+| Dimensional Ripper - Everlook | 18984 | 10g 58s 81c | 2026-12-14 19:00 UTC | 10g 28s 89c | 10g 0s 49c | moving | 13 of 13 | 41 | +3% |
+| Dimensional Transporter - Mt. Hyjal | 260823 | 89g 96s 80c | 2026-12-14 19:00 UTC | 89g 97s 89c | 99g 0s 0c | steady | 13 of 13 | 4 | -10% |
+| Fractured Insignia | 279450 | 16g 99s 0c | 2026-12-14 19:00 UTC | 16g 93s 50c | 16g 99s 0c | steady | 13 of 13 | 75 | +0% |
 | Mote of Unstable Magic | 274964 | 7s 8c | 2026-11-19 18:23 UTC | 8s 82c |  | moving | 0 of 13 |  |  |
-| Rotheap Innards | 279537 | 78s 97c | 2026-12-11 15:28 UTC | 5s 0c | 9s 44c | volatile | 12 of 13 | 25 | -47% |
-| Steam Tonk Controller | 22728 | 2g 33s 0c | 2026-12-11 15:28 UTC | 2g 33s 0c | 2g 33s 0c | moving | 5 of 13 | 32 |  |
-| Ultralight Goblin Glider | 260825 | 5g 50s 0c | 2026-12-11 15:28 UTC | 7g 49s 40c | 6g 95s 29c | moving | 13 of 13 | 35 | +24% |
-| Ultrasafe Transporter: Gadgetzan | 18986 | 15g 96s 88c | 2026-12-11 15:28 UTC | 12g 4s 48c | 12g 24s 0c | moving | 13 of 13 | 21 | -7% |
+| Rotheap Innards | 279537 | 7s 0c | 2026-12-14 19:00 UTC | 8s 85c | 9s 27c | volatile | 12 of 13 | 25 | -9% |
+| Steam Tonk Controller | 22728 | 3g 11s 11c | 2026-12-14 19:00 UTC | 2g 16s 49c | 2g 49s 33c | moving | 8 of 13 | 28 | -43% |
+| Ultralight Goblin Glider | 260825 | 14g 0s 86c | 2026-12-14 19:00 UTC | 7g 73s 88c | 7g 48s 95c | moving | 13 of 13 | 35 | +3% |
+| Ultrasafe Transporter: Gadgetzan | 18986 | 13g 31s 0c | 2026-12-14 19:00 UTC | 13g 40s 0c | 12g 95s 95c | moving | 13 of 13 | 21 | +9% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
