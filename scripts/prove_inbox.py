@@ -75,7 +75,9 @@ def main() -> None:
             script = ("import sys,json;sys.path.insert(0,'scripts');import inbox;"
                       "inbox.refresh_names=lambda root:None;"
                       "print(json.dumps(inbox.run()))")
-            output = command(root, sys.executable, "-c", script)
+            # An applied edit runs the full tests, build and site check (about 9 minutes on
+            # GitHub in December 2026, and growing with the site), so allow it 30.
+            output = command(root, sys.executable, "-c", script, timeout=1800)
             outcomes = json.loads(output.splitlines()[-1])
             require(len(outcomes) == 1 and outcomes[0]["outcome"] == expected, f"Expected {expected}: {outcomes}")
             require(not git(root, "status", "--porcelain", "--untracked-files=no"), "Processor left tracked changes")
