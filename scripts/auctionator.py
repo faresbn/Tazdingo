@@ -12,7 +12,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 PARSER_VERSION = "1.3.0"
-MAX_FILE = 32 * 1024 * 1024
+MAX_FILE = 64 * 1024 * 1024  # Auctionator.lua: 13 MB on 15 December 2026, growing as scans see more items
 
 # Item keys Auctionator writes (Source/Utilities/DBKeyFromLink.lua): a plain item ID,
 # "gr:<id>:<suffix>" for random-suffix gear on the legacy AH, "g:<id>:<item level>" and

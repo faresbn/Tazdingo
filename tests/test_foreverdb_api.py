@@ -51,5 +51,22 @@ class ReuseOnABuildChange(unittest.TestCase):
             foreverdb_api.get("/items/123", "key")
 
 
+
+class RefusedKey(unittest.TestCase):
+    """A refused key stops at once with exit 3 and ForeverDB's own reason, so the watcher can say what to do."""
+
+    def test_a_refused_key_says_why(self):
+        import io, contextlib, urllib.error
+        body = io.BytesIO(json.dumps({"error": {"code": "website_unverified", "message": "This key's website isn't verified."}}).encode())
+        refused = urllib.error.HTTPError(foreverdb_api.API + "/meta", 403, "Forbidden", {}, body)
+        err = io.StringIO()
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(foreverdb_api, "CACHE", Path(tmp)), \
+                mock.patch("urllib.request.urlopen", side_effect=refused) as opened, mock.patch("time.sleep"), \
+                contextlib.redirect_stderr(err), self.assertRaises(SystemExit) as stop:
+            foreverdb_api.get("/meta", "key", fresh=True)
+        self.assertEqual(stop.exception.code, 3)
+        self.assertEqual(opened.call_count, 1, "no retries")
+        self.assertIn("refused the key (HTTP 403): This key's website isn't verified.", err.getvalue())
+
 if __name__ == "__main__":
     unittest.main()

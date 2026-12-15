@@ -76,6 +76,13 @@ def get(path: str, key: str, fresh: bool = False) -> dict:
             if error.code == 404:
                 body = {"data": None, "error": 404}
                 break
+            if error.code in (401, 403):  # the key itself was refused: retrying won't help, a person must act
+                try:
+                    reason = json.loads(error.read()).get("error", {}).get("message", "")
+                except (ValueError, AttributeError, OSError):
+                    reason = ""
+                print(f"ForeverDB API refused the key (HTTP {error.code}): {reason or error.reason}", file=sys.stderr)
+                raise SystemExit(3)
             if error.code in (500, 502, 503, 504):  # a busy server (launch day): wait and try again
                 time.sleep(15 * (attempt + 1))
                 continue
