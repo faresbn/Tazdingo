@@ -1,30 +1,30 @@
 # PvP Horde: Consumable: Permanent
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-14 19:00 UTC. Uploads in the 30-day window: 19.
+- **Latest scan:** 2026-12-15 20:23 UTC. Uploads in the 30-day window: 20.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Forceful Heavy Armor Kit | 252453 | 44s 98c | 2026-12-14 19:00 UTC | 39s 65c | 35s 49c | moving | 12 of 12 | 432 | +14% |
-| Forceful Medium Armor Kit | 252437 | 20s 94c | 2026-12-14 19:00 UTC | 22s 21c | 20s 51c | moving | 12 of 12 | 578 | +18% |
-| Forceful Rugged Armor Kit | 252488 | 8g 98s 93c | 2026-12-14 19:00 UTC | 9g 24s 46c | 8g 29s 97c | moving | 12 of 12 | 218 | +24% |
-| Forceful Thick Armor Kit | 252463 | 77s 71c | 2026-12-14 19:00 UTC | 74s 91c | 66s 22c | moving | 12 of 12 | 1096 | +26% |
-| Heavy Armor Kit | 4265 | 6s 90c | 2026-12-14 19:00 UTC | 6s 85c | 6s 82c | moving | 12 of 12 | 617 | +1% |
-| Iron Counterweight | 6043 | 9s 98c | 2026-12-14 19:00 UTC | 15s 48c | 13s 91c | volatile | 12 of 12 | 138 | +36% |
-| Iron Shield Spike | 6042 | 20s 0c | 2026-12-14 19:00 UTC | 26s 40c | 28s 49c | moving | 12 of 12 | 116 | -12% |
-| Light Armor Kit | 2304 | 1s 0c | 2026-12-14 19:00 UTC | 14c | 15c | steady | 12 of 12 | 1833 | -7% |
-| Medium Armor Kit | 2313 | 8s 54c | 2026-12-14 19:00 UTC | 8s 76c | 8s 10c | moving | 12 of 12 | 390 | +35% |
-| Mithril Shield Spike | 7967 | 99s 99c | 2026-12-14 19:00 UTC | 1g 12s 40c | 1g 11s 0c | steady | 12 of 12 | 108 | +7% |
-| Mithril Spurs | 7969 | 9s 46c | 2026-12-14 19:00 UTC | 4s 55c | 2s 94c | volatile | 12 of 12 | 1528 | +78% |
-| Mystic Heavy Armor Kit | 252452 | 14s 3c | 2026-12-14 19:00 UTC | 4s 7c | 3s 56c | volatile | 12 of 12 | 934 | +22% |
-| Mystic Medium Armor Kit | 252436 | 16s 22c | 2026-12-14 19:00 UTC | 18s 55c | 17s 42c | moving | 12 of 12 | 402 | +38% |
-| Mystic Rugged Armor Kit | 252487 | 12g 33s 80c | 2026-12-14 19:00 UTC | 12g 22s 24c | 10g 38s 70c | moving | 12 of 12 | 348 | +29% |
-| Mystic Thick Armor Kit | 252462 | 57s 71c | 2026-12-14 19:00 UTC | 58s 79c | 53s 28c | moving | 12 of 12 | 2032 | +25% |
-| Rugged Armor Kit | 15564 | 59s 98c | 2026-12-14 19:00 UTC | 74s 77c | 65s 87c | moving | 12 of 12 | 1617 | +47% |
-| Steel Weapon Chain | 6041 | 1g 20s 80c | 2026-12-14 19:00 UTC | 1g 46s 28c | 1g 41s 28c | moving | 12 of 12 | 216 | +5% |
-| Thick Armor Kit | 8173 | 28s 70c | 2026-12-14 19:00 UTC | 29s 10c | 21s 80c | volatile | 12 of 12 | 1098 | +73% |
-| Thorium Shield Spike | 12645 | 4g 85s 99c | 2026-12-14 19:00 UTC | 5g 30s 49c | 7g 55s 16c | moving | 12 of 12 | 217 | -34% |
-| Wild Leather Armor Kit | 279258 | 8g 0s 0c | 2026-12-14 19:00 UTC | 9g 65s 18c | 9g 65s 18c | steady | 4 of 12 | 208 |  |
+| Forceful Heavy Armor Kit | 252453 | 40s 0c | 2026-12-15 20:23 UTC | 39s 24c | 35s 99c | moving | 13 of 13 | 415 | +13% |
+| Forceful Medium Armor Kit | 252437 | 28s 80c | 2026-12-15 20:23 UTC | 24s 6c | 20s 94c | moving | 13 of 13 | 648 | +28% |
+| Forceful Rugged Armor Kit | 252488 | 8g 69s 90c | 2026-12-15 20:23 UTC | 8g 84s 41c | 8g 39s 69c | moving | 13 of 13 | 233 | +19% |
+| Forceful Thick Armor Kit | 252463 | 74s 34c | 2026-12-15 20:23 UTC | 75s 57c | 66s 65c | moving | 13 of 13 | 1100 | +22% |
+| Heavy Armor Kit | 4265 | 6s 90c | 2026-12-15 20:23 UTC | 6s 85c | 6s 84c | moving | 13 of 13 | 598 | +0% |
+| Iron Counterweight | 6043 | 9s 93c | 2026-12-15 20:23 UTC | 13s 72c | 12s 87c | volatile | 13 of 13 | 138 | +7% |
+| Iron Shield Spike | 6042 | 18s 75c | 2026-12-15 20:23 UTC | 25s 45c | 27s 0c | moving | 13 of 13 | 114 | -16% |
+| Light Armor Kit | 2304 | 15c | 2026-12-15 20:23 UTC | 14c | 15c | steady | 13 of 13 | 1811 | -7% |
+| Medium Armor Kit | 2313 | 11s 76c | 2026-12-15 20:23 UTC | 8s 99c | 8s 20c | moving | 13 of 13 | 486 | +38% |
+| Mithril Shield Spike | 7967 | 99s 0c | 2026-12-15 20:23 UTC | 1g 7s 98c | 1g 10s 0c | steady | 13 of 13 | 110 | -2% |
+| Mithril Spurs | 7969 | 2s 50c | 2026-12-15 20:23 UTC | 4s 23c | 2s 80c | volatile | 13 of 13 | 1518 | +63% |
+| Mystic Heavy Armor Kit | 252452 | 5s 15c | 2026-12-15 20:23 UTC | 5s 8c | 3s 79c | volatile | 13 of 13 | 933 | +53% |
+| Mystic Medium Armor Kit | 252436 | 24s 96c | 2026-12-15 20:23 UTC | 19s 39c | 18s 28c | moving | 13 of 13 | 382 | +42% |
+| Mystic Rugged Armor Kit | 252487 | 11g 7s 96c | 2026-12-15 20:23 UTC | 11g 70s 88c | 10g 43s 79c | moving | 13 of 13 | 361 | +17% |
+| Mystic Thick Armor Kit | 252462 | 54s 95c | 2026-12-15 20:23 UTC | 58s 20c | 54s 57c | moving | 13 of 13 | 2113 | +24% |
+| Rugged Armor Kit | 15564 | 85s 12c | 2026-12-15 20:23 UTC | 75s 2c | 67s 0c | volatile | 13 of 13 | 1565 | +47% |
+| Steel Weapon Chain | 6041 | 1g 73s 98c | 2026-12-15 20:23 UTC | 1g 46s 28c | 1g 43s 56c | moving | 13 of 13 | 240 | +5% |
+| Thick Armor Kit | 8173 | 24s 0c | 2026-12-15 20:23 UTC | 26s 35c | 22s 90c | moving | 13 of 13 | 1073 | +52% |
+| Thorium Shield Spike | 12645 | 4g 69s 99c | 2026-12-15 20:23 UTC | 4g 84s 91c | 7g 44s 0c | moving | 13 of 13 | 217 | -39% |
+| Wild Leather Armor Kit | 279258 | 11g 47s 0c | 2026-12-15 20:23 UTC | 9g 99s 99c | 9g 99s 99c | moving | 5 of 13 | 227 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

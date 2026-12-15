@@ -7,7 +7,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Lean Venison | 110 | 5480 | 2 | 7s 74c | 3s 19c | 4s 55c | Auctionator |
 | Succulent Pork Ribs | 110 | 2685 | 1 | 11s 99c | 7s 72c | 4s 27c | Auctionator |
 | Giant Scrambled Eggs | 175 | 250078 | 1 | 8s 49c | 4s 70c | 3s 79c | Auctionator |
-| Seasoned Wolf Kabob | 100 | 1017 | 3 | 6s 18c | 3s 8c | 3s 10c | Auctionator |
 | Royal Tea | 100 | 249866 | 1 | 5s 89c | 2s 85c | 3s 4c | Auctionator |
 | Prehistoric Pulled Raptor | 275 | 250075 | 1 | 19s 33c | 16s 69c | 2s 64c | Auctionator |
 | Venomous Smoothie | 25 | 249871 | 1 | 4s 21c | 2s 47c | 1s 74c | Auctionator |
@@ -36,7 +35,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Heavy Crocolisk Stew | 150 | 20074 | 1 | 4s 30c | 4s 0c | 30c | Auctionator |
 | Plain Ol' Paletusk | 185 | 274976 | 1 | 3s 48c | 3s 20c | 28c | Auctionator |
 | Roast Raptor | 175 | 12210 | 1 | 4s 5c | 3s 83c | 22c | Auctionator |
-| Crispy Bat Wing | 1 | 12224 | 1 | 1s 85c | 1s 64c | 21c | Auctionator |
 | Spiced Chili Crab | 225 | 12216 | 1 | 5s 46c | 5s 26c | 20c | Auctionator |
 | Jungle Stew | 175 | 12212 | 2 | 10s 32c | 10s 14c | 18c | Auctionator |
 | Raptor Rouladen | 225 | 250076 | 1 | 8s 60c | 8s 46c | 14c | Auctionator |

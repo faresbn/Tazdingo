@@ -8,7 +8,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Belt of the Archmage | 295 | 18405 | 1 | 520g 47s 48c | 451g 91s 0c | 68g 56s 48c | Auctionator |
 | Mooncloth Shoulders | 275 | 14139 | 1 | 311g 25s 24c | 243g 51s 75c | 67g 73s 49c | Auctionator |
 | Mooncloth | 230 | 14342 | 1 | 48g 32s 99c | 1g 60s 0c | 46g 72s 99c | Auctionator |
-| Gloves of Spell Mastery | 295 | 14146 | 1 | 447g 49s 98c | 409g 56s 38c | 37g 93s 60c | Auctionator |
+| Azure Stormsewn Cowl | 175 | 277054 | 1 | 22g 33s 0c | 99s 10c | 21g 33s 90c | Auctionator |
 | Mooncloth Vest | 270 | 14138 | 1 | 215g 0s 50c | 195g 46s 12c | 19g 54s 38c | Auctionator |
 | Felcloth Bag | 0 | 21341 | 1 | 27g 24s 91c | 17g 98s 96c | 9g 25s 95c | Auctionator |
 | Felblood Soul Bag | 300 | 279271 | 1 | 12g 50s 47c | 8g 4s 16c | 4g 46s 31c | Auctionator |
@@ -18,8 +18,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Silk Reagent Bag | 125 | 253973 | 1 | 7g 99s 95c | 6g 38s 7c | 1g 61s 88c | Auctionator |
 | Ghostweave Pants | 245 | 14144 | 1 | 6g 84s 50c | 5g 64s 16c | 1g 20s 34c | Auctionator |
 | Crimson Silk Robe | 170 | 7063 | 1 | 3g 70s 37c | 2g 63s 44c | 1g 6s 93c | Auctionator |
-| Earthen Silk Shoulders | 170 | 254033 | 1 | 2g 97s 98c | 2g 0s 96c | 97s 2c | Auctionator |
-| Earthenweave Gloves | 215 | 254075 | 1 | 4g 4s 73c | 3g 31s 90c | 72s 83c | Auctionator |
 | Cloudy Stormsewn Vest | 60 | 277010 | 1 | 67s 97c | 3s 55c | 64s 42c | Auctionator |
 | Shadoweave Gloves | 205 | 10023 | 1 | 2g 62s 96c | 2g 4s 75c | 58s 21c | Auctionator |
 | Star Belt | 165 | 4329 | 1 | 1g 83s 78c | 1g 31s 1c | 52s 77c | Auctionator |
@@ -83,5 +81,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Hands of Darkness | 120 | 7047 | 1 | 1g 0s 52c | 1g 0s 24c | 28c | Auctionator |
 | Bolt of Linen Cloth | 1 | 2996 | 1 | 67c | 48c | 19c | Auctionator |
 | Blue Linen Shirt | 40 | 2577 | 1 | 2s 7c | 1s 94c | 13c | Auctionator |
+| Red Winter Clothes | 250 | 34085 | 1 | 2g 66s 4c | 1g 69s 51c | 96s 53c | Auctionator snapshot |
+| Green Holiday Shirt | 155 | 17723 | 1 | 1g 30s 30c | 52s 80c | 77s 50c | Auctionator snapshot |
+| Green Winter Clothes | 250 | 34087 | 1 | 1g 98s 39c | 1g 70s 51c | 27s 88c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

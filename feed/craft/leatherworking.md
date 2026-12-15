@@ -4,12 +4,10 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Outlaw's Collar | 300 | 279253 | 1 | 371g 83s 32c | 266g 2s 47c | 105g 80s 85c | Auctionator |
 | Stormshroud Gloves | 290 | 21278 | 1 | 102g 52s 99c | 49g 65s 18c | 52g 87s 81c | Auctionator |
 | Storm Gauntlets | 270 | 12632 | 1 | 54g 49s 99c | 36g 3s 12c | 18g 46s 87c | Auctionator |
 | Stormshroud Armor | 260 | 15056 | 1 | 46g 92s 89c | 31g 95s 15c | 14g 97s 74c | Auctionator |
 | Stormshroud Shoulders | 270 | 15058 | 1 | 26g 99s 49c | 17g 11s 68c | 9g 87s 81c | Auctionator |
-| Hivethrasher's Claws | 285 | 275613 | 1 | 19g 39s 98c | 9g 53s 22c | 9g 86s 76c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 18g 95s 85c | 13g 46s 20c | 5g 49s 65c | Auctionator |
 | Tooled Leather Epaulets | 275 | 252558 | 1 | 22g 89s 99c | 17g 43s 47c | 5g 46s 52c | Auctionator |
 | Devilsaur Leggings | 290 | 15062 | 1 | 36g 3s 96c | 30g 59s 19c | 5g 44s 77c | Auctionator |
@@ -72,5 +70,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Deviate Scale Gloves | 80 | 6467 | 1 | 49s 74c | 48s 2c | 1s 72c | Auctionator |
 | Handstitched Leather Pants | 15 | 2303 | 1 | 6s 0c | 4s 38c | 1s 62c | Auctionator |
 | Medium Armor Kit | 90 | 2313 | 1 | 8s 76c | 8s 10c | 66c | Auctionator |
+| Gloves of the Greatfather | 165 | 17721 | 1 | 4g 60s 0c | 3g 19s 80c | 1g 40s 20c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

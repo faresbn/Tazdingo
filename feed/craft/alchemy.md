@@ -79,5 +79,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Blackmouth Oil | 80 | 6370 | 1 | 7s 62c | 6s 84c | 78c | Auctionator |
 | Minor Troll's Blood Elixir | 15 | 3382 | 1 | 2s 69c | 2s 20c | 49c | Auctionator |
 | Elixir of Minor Strength | 0 | 2454 | 1 | 1s 73c | 1s 40c | 33c | Auctionator |
+| Elixir of Frost Power | 190 | 17708 | 1 | 80s 85c | 78s 74c | 2s 11c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
