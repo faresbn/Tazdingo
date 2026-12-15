@@ -34,6 +34,10 @@ INBOX_HISTORY_DAYS = 21  # an inbox record carries all of Auctionator's daily hi
 STORE = "data/market"
 INBOX = "data/market/inbox"
 MAX_RECORD = 16 * 1024 * 1024
+# A month of the daily archive is written here and fingerprinted, so it needs no tight cap; this one stays under
+# GitHub's 100 MB file limit so an oversized month fails here, clearly, rather than at the push. December 2026
+# reached 16 MiB after nine days (about 40,000 items a scan), which stopped every import from 13 December.
+MAX_ARCHIVE = 90 * 1024 * 1024
 
 
 def slugify(text: str) -> str:
@@ -204,7 +208,7 @@ def load_archive(folder: Path) -> dict:
     """{day: {item key: [low, high, most listed, scans, median scan price]}} from every month file."""
     days = {}
     for path in sorted((folder / "daily").glob("*.json")):
-        data = read_json(path)
+        data = read_json(path, MAX_ARCHIVE)
         if set(data) != {"format", "month", "days"} or data["format"] != ARCHIVE_FORMAT or path.stem != data["month"]:
             raise InvalidCapture(f"{path.name} is not a daily archive")
         for code, items in data["days"].items():

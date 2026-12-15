@@ -122,6 +122,32 @@ class StoreSafety(Store):
         self.assertEqual(len(self.registry()["scans"]), 1)
 
 
+class ArchiveSize(unittest.TestCase):
+    """A month of the archive may outgrow the cap on incoming scan records (December 2026 did, in nine days)."""
+
+    def write_month(self, folder):
+        (folder / "daily").mkdir(parents=True)
+        days = {str(DAY): {str(2589 + n): [100, 120, 110, 1, 105] for n in range(2000)}}
+        (folder / "daily" / "2026-11.json").write_text(json.dumps({"format": ms.ARCHIVE_FORMAT, "month": "2026-11", "days": days}))
+
+    def test_the_archive_has_its_own_cap(self):
+        archive = ms.MAX_ARCHIVE
+        with tempfile.TemporaryDirectory() as tmp:
+            self.write_month(Path(tmp))
+            self.assertEqual(len(ms.load_archive(Path(tmp))[DAY]), 2000)
+            try:
+                ms.MAX_ARCHIVE = 1024  # the archive is read against its own cap, not the scan records'
+                with self.assertRaisesRegex(InvalidCapture, "too large"):
+                    ms.load_archive(Path(tmp))
+            finally:
+                ms.MAX_ARCHIVE = archive
+
+    def test_the_cap_fits_a_full_month(self):
+        # December 2026 grew about 1.7 MB a day: a 31-day month is about 53 MB.
+        self.assertGreaterEqual(ms.MAX_ARCHIVE, 64 * 1024 * 1024)
+        self.assertLess(ms.MAX_ARCHIVE, 100 * 1000 * 1000, "GitHub refuses files over 100 MB")
+
+
 class Sightings(unittest.TestCase):
     def test_unchanged_items_in_a_later_upload_are_not_new_sightings(self):
         import build
