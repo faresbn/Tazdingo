@@ -268,9 +268,9 @@ def apply_lua(root: Path, sub: dict, folder: Path) -> dict:
         if result:
             refresh_names(root)
         stamp = result["original"][2] if result else received_at(sub)
-        kept = originals.keep(root, source, ENVIRONMENT, addon, stamp)
+        kept = originals.keep_daily(root, source, ENVIRONMENT, addon, stamp)
         detail = (f"scan of {result['scanned']} filed ({', '.join(f'{m}: {n:,} items' for m, n in result['items'].items())})"
-                  if result else "nothing new since the last scan; the file is kept")
+                  if result else "nothing new since the last scan") + ("; the file is kept" if kept else "; that day's file is already kept")
         message = f"Auction House scan of {result['scanned']}" if result else f"Keep an Auctionator file of {datetime.fromtimestamp(stamp, timezone.utc):%Y-%m-%d %H:%M} UTC"
     else:
         kept = originals.keep(root, source, ENVIRONMENT, addon, received_at(sub))

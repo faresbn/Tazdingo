@@ -242,7 +242,9 @@ def check_and_commit(result: dict, saved: dict, args, source: str) -> None:
                              "the journal is as it was before this import.")
     if result.get("original"):
         original_path, environment, stamp = result["original"]
-        print(f"Keeping the original as {originals.keep(ROOT, original_path, environment, 'Auctionator', stamp).relative_to(ROOT)}")
+        kept = originals.keep_daily(ROOT, original_path, environment, 'Auctionator', stamp)
+        print(f"Keeping the original as {kept.relative_to(ROOT)}" if kept
+              else "Today's original is already kept; this file isn't (one a day, scripts/originals.py)")
     if args.no_commit:
         return
     run("git", "add", "data", "feed")

@@ -2,7 +2,9 @@
 
 Every addon's file (Auctionator.lua, AllTheThings.lua, ...) is game data, published by decision
 (30 October 2026). Each is kept at data/captures/<environment>/<addon>/<time UTC>.lua, never
-edited. The website never serves a .lua (build.py refuses one); processors turn some of them into
+edited. Auctionator's is kept once a day, the first of each UTC day (decided 15 December 2026):
+each one is about 13 MB and holds 21 days of history, so a copy per scan only grew the repository;
+every scan's prices are still in its scan record. The website never serves a .lua (build.py refuses one); processors turn some of them into
 prices and the feed.
 """
 from __future__ import annotations
@@ -43,3 +45,11 @@ def keep(root: Path, source: Path, environment: str, addon: str, timestamp: int)
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(source, target)
     return target
+
+
+def keep_daily(root: Path, source: Path, environment: str, addon: str, timestamp: int) -> Path | None:
+    """Keep `source` unless this addon already has an original from the same UTC day; None if not kept."""
+    target = original_path(root, environment, addon, timestamp)
+    if any(target.parent.glob(target.name[:10] + "T*.lua")):
+        return None
+    return keep(root, source, environment, addon, timestamp)
