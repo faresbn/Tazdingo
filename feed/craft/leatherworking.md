@@ -4,13 +4,15 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Eternity Pauldrons | 300 | 279255 | 1 | 290g 38s 53c | 175g 8s 42c | 115g 30s 11c | Auctionator |
+| Outlaw's Collar | 300 | 279253 | 1 | 377g 77s 77c | 264g 89s 97c | 112g 87s 80c | Auctionator |
 | Golden Mantle of the Dawn | 295 | 19058 | 1 | 99g 61s 99c | 73g 65s 70c | 25g 96s 29c | Auctionator |
 | Hide of the Wild | 300 | 18510 | 1 | 178g 21s 82c | 161g 92s 67c | 16g 29s 15c | Auctionator |
 | Storm Gauntlets | 270 | 12632 | 1 | 52g 24s 0c | 36g 32s 76c | 15g 91s 24c | Auctionator |
 | Living Shoulders | 245 | 15061 | 1 | 36g 42s 50c | 26g 31s 68c | 10g 10s 82c | Auctionator |
+| Living Leggings | 260 | 15060 | 1 | 61g 70s 0c | 52g 82s 57c | 8g 87s 43c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 20s 48c | 13g 46s 20c | 5g 74s 28c | Auctionator |
 | Wild Leather Armor Kit | 300 | 279258 | 1 | 9g 99s 99c | 4g 56s 68c | 5g 43s 31c | Auctionator |
-| Helm of the Great Chief | 290 | 12636 | 1 | 21g 49s 92c | 16g 65s 58c | 4g 84s 34c | Auctionator |
 | Tooled Leather Epaulets | 275 | 252558 | 1 | 20g 95s 49c | 17g 0s 5c | 3g 95s 44c | Auctionator |
 | Dawn Treaders | 265 | 19052 | 1 | 62g 50s 39c | 59g 13s 66c | 3g 36s 73c | Auctionator |
 | Volcanic Breastplate | 260 | 15053 | 1 | 6g 94s 98c | 3g 69s 17c | 3g 25s 81c | Auctionator |
@@ -18,9 +20,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Devilsaur Leggings | 290 | 15062 | 1 | 32g 55s 47c | 30g 63s 37c | 1g 92s 10c | Auctionator |
 | Warbear Woolies | 260 | 15065 | 1 | 12g 79s 37c | 11g 15s 34c | 1g 64s 3c | Auctionator |
 | Cloudy Windraveled Drapes | 175 | 277045 | 1 | 2g 94s 30c | 1g 40s 42c | 1g 53s 88c | Auctionator |
-| Cloudy Gustwoven Hood | 175 | 277042 | 1 | 2g 90s 34c | 1g 82s 38c | 1g 7s 96c | Auctionator |
 | Wicked Leather Pants | 265 | 15087 | 1 | 18g 92s 85c | 18g 0s 5c | 92s 80c | Auctionator |
-| Warbear Harness | 250 | 15064 | 1 | 12g 3s 93c | 11g 11s 72c | 92s 21c | Auctionator |
 | Herbalist's Gloves | 110 | 7349 | 1 | 95s 20c | 22s 80c | 72s 40c | Auctionator |
 | Barbaric Bracers | 130 | 18948 | 1 | 1g 74s 5c | 1g 9s 49c | 64s 56c | Auctionator |
 | Cloudy Gustwoven Spaulders | 175 | 277043 | 1 | 1g 98s 89c | 1g 40s 42c | 58s 47c | Auctionator |
@@ -66,6 +66,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Camp Tent | 0 | 279978 | 1 | 6s 88c | 4s 95c | 1s 93c | Auctionator |
 | Medium Armor Kit | 90 | 2313 | 1 | 8s 99c | 8s 10c | 89c | Auctionator |
 | Handstitched Leather Vest | 1 | 5957 | 1 | 3s 44c | 3s 7c | 37c | Auctionator |
-| Gloves of the Greatfather | 165 | 17721 | 1 | 4g 60s 0c | 3g 30s 8c | 1g 29s 92c | Auctionator snapshot |
+| Gloves of the Greatfather | 165 | 17721 | 1 | 4g 0s 95c | 3g 30s 8c | 70s 87c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

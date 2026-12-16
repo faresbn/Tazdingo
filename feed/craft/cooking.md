@@ -6,6 +6,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 |---|---|---|---|---|---|---|---|
 | Lean Venison | 110 | 5480 | 2 | 7s 74c | 3s 19c | 4s 55c | Auctionator |
 | Giant Scrambled Eggs | 175 | 250078 | 1 | 8s 49c | 4s 72c | 3s 77c | Auctionator |
+| Seasoned Wolf Kabob | 100 | 1017 | 3 | 6s 78c | 3s 10c | 3s 68c | Auctionator |
 | Succulent Pork Ribs | 110 | 2685 | 1 | 10s 98c | 7s 72c | 3s 26c | Auctionator |
 | Prehistoric Pulled Raptor | 275 | 250075 | 1 | 19s 33c | 16s 45c | 2s 88c | Auctionator |
 | Clam Linguine | 275 | 250081 | 1 | 11s 74c | 9s 7c | 2s 67c | Auctionator |
@@ -17,8 +18,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Slimy Smoothie | 100 | 249872 | 1 | 3s 19c | 1s 77c | 1s 42c | Auctionator |
 | Tasty Raptor Bites | 25 | 250079 | 1 | 2s 94c | 1s 81c | 1s 13c | Auctionator |
 | Lean Wolf Steak | 125 | 12209 | 1 | 2s 67c | 1s 60c | 1s 7c | Auctionator |
-| Mystery Stew | 175 | 12214 | 1 | 5s 40c | 4s 39c | 1s 1c | Auctionator |
-| Gooey Spider Cake | 110 | 3666 | 1 | 2s 0c | 1s 0c | 1s 0c | Auctionator |
 | Tasty Lion Steak | 150 | 3728 | 1 | 4s 97c | 3s 98c | 99c | Auctionator |
 | Crocolisk Gumbo | 120 | 3664 | 1 | 2s 53c | 1s 59c | 94c | Auctionator |
 | Barbecued Buzzard Wing | 175 | 4457 | 1 | 4s 75c | 3s 82c | 93c | Auctionator |
@@ -29,6 +28,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Kaldorei Spider Kabob | 10 | 5472 | 1 | 81c | 4c | 77c | Auctionator |
 | Poached Sunscale Salmon | 250 | 13932 | 1 | 3s 84c | 3s 20c | 64c | Auctionator |
 | Smoked Bear Meat | 40 | 6890 | 1 | 80c | 22c | 58c | Auctionator |
+| Crispy Bat Wing | 1 | 12224 | 1 | 2s 0c | 1s 45c | 55c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 3s 89c | 3s 36c | 53c | Auctionator |
 | Iron Oven | 300 | 279982 | 1 | 28s 9c | 27s 65c | 44c | Auctionator |
 | Basic Campfire | 1 | 279981 | 1 | 72c | 38c | 34c | Auctionator |

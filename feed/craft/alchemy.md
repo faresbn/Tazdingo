@@ -76,6 +76,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Minor Troll's Blood Elixir | 15 | 3382 | 1 | 2s 69c | 2s 20c | 49c | Auctionator |
 | Free Action Potion | 150 | 5634 | 1 | 20s 80c | 20s 40c | 40c | Auctionator |
 | Elixir of Minor Strength | 0 | 2454 | 1 | 1s 73c | 1s 40c | 33c | Auctionator |
-| Elixir of Frost Power | 190 | 17708 | 1 | 80s 85c | 75s 94c | 4s 91c | Auctionator snapshot |
+| Elixir of Frost Power | 190 | 17708 | 1 | 76s 73c | 75s 94c | 79c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

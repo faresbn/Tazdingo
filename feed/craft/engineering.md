@@ -4,18 +4,16 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Arcanite Dragonling | 300 | 16022 | 1 | 468g 49s 99c | 280g 55s 31c | 187g 94s 68c | Auctionator |
+| Hyper Deluxe Sniper Rifle Mk XVII | 300 | 279273 | 1 | 599g 49s 88c | 407g 27s 72c | 192g 22s 16c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 48g 99s 93c | 35g 12s 44c | 13g 87s 49c | Auctionator |
-| Gyrofreeze Ice Reflector | 260 | 18634 | 1 | 30g 73s 24c | 21g 44s 62c | 9g 28s 62c | Auctionator |
-| Tranquil Mechanical Yeti | 0 | 21277 | 1 | 29g 92s 96c | 22g 31s 3c | 7g 61s 93c | Auctionator |
 | Swiftstrike Shot | 300 | 274388 | 200 | 8g 98s 0c | 3g 58s 87c | 5g 39s 13c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 31g 94s 83c | 28g 70s 98c | 3g 23s 85c | Auctionator |
 | Mithril Mechanical Dragonling | 250 | 10576 | 1 | 11g 11s 65c | 8g 17s 90c | 2g 93s 75c | Auctionator |
+| SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 14g 67s 16c | 12g 14s 58c | 2g 52s 58c | Auctionator |
 | SAF-T Disposable Parachute | 250 | 260810 | 1 | 4g 18s 45c | 1g 69s 37c | 2g 49s 8c | Auctionator |
 | World Enlarger | 260 | 18660 | 1 | 3g 97s 44c | 1g 71s 86c | 2g 25s 58c | Auctionator |
 | Compact Critter Carrier | 225 | 260807 | 1 | 8g 48s 0c | 6g 38s 36c | 2g 9s 64c | Auctionator |
 | Centaur Banner Deployment Device | 190 | 269900 | 1 | 4g 97s 33c | 3g 24s 40c | 1g 72s 93c | Auctionator |
-| Unsanctified Grenade | 260 | 284869 | 3 | 5g 37s 87c | 3g 83s 82c | 1g 54s 5c | Auctionator |
 | Lifelike Mechanical Toad | 265 | 15996 | 1 | 9g 61s 41c | 8g 35s 0c | 1g 26s 41c | Auctionator |
 | Steam Tonk Controller | 275 | 22728 | 1 | 2g 49s 33c | 1g 38s 78c | 1g 10s 55c | Auctionator |
 | Gnomish Mind Control Cap | 235 | 10726 | 1 | 4g 6s 80c | 3g 11s 68c | 95s 12c | Auctionator |
@@ -24,7 +22,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Masterwork Target Dummy | 275 | 16023 | 1 | 3g 75s 49c | 3g 18s 4c | 57s 45c | Auctionator |
 | Goblin Rocket Boots | 130 | 7189 | 1 | 3g 31s 98c | 2g 78s 86c | 53s 12c | Auctionator |
 | Minor Recombobulator | 140 | 4381 | 1 | 88s 89c | 40s 94c | 47s 95c | Auctionator |
-| Truesilver Transformer | 260 | 18631 | 1 | 2g 96s 70c | 2g 50s 19c | 46s 51c | Auctionator |
 | SAF-T Tube | 275 | 260813 | 1 | 93s 37c | 48s 29c | 45s 8c | Auctionator |
 | Moonsight Rifle | 145 | 4383 | 1 | 1g 26s 98c | 84s 10c | 42s 88c | Auctionator |
 | Thorium Rifle | 260 | 15995 | 1 | 3g 85s 55c | 3g 44s 98c | 40s 57c | Auctionator |
@@ -43,7 +40,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | SAF-T Casing | 215 | 260804 | 1 | 42s 40c | 28s 20c | 14s 20c | Auctionator |
 | Thorium Tube | 275 | 16000 | 1 | 1g 5s 45c | 93s 84c | 11s 61c | Auctionator |
 | Flash Bomb | 185 | 4852 | 1 | 43s 89c | 33s 2c | 10s 87c | Auctionator |
-| Mithril Heavy-bore Rifle | 220 | 10510 | 1 | 1g 77s 93c | 1g 68s 41c | 9s 52c | Auctionator |
 | EZ-Thro Grenade | 200 | 260803 | 1 | 34s 24c | 24s 82c | 9s 42c | Auctionator |
 | Dense Dynamite | 250 | 18641 | 2 | 64s 2c | 54s 97c | 9s 5c | Auctionator |
 | Deadly Blunderbuss | 105 | 4369 | 1 | 40s 75c | 32s 20c | 8s 55c | Auctionator |
@@ -68,6 +64,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Handful of Copper Bolts | 30 | 4359 | 1 | 4s 15c | 3s 32c | 83c | Auctionator |
 | Heavy Blasting Powder | 125 | 4377 | 1 | 3s 46c | 2s 81c | 65c | Auctionator |
 | Rough Dynamite | 1 | 4358 | 2 | 60c | 38c | 22c | Auctionator |
-| Snowmaster 9000 | 190 | 17716 | 1 | 3g 90s 86c | 2g 63s 70c | 1g 27s 16c | Auctionator snapshot |
+| Snowmaster 9000 | 190 | 17716 | 1 | 3g 59s 90c | 2g 63s 70c | 96s 20c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
