@@ -56,7 +56,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mystic Thick Armor Kit | 185 | 252462 | 1 | 58s 20c | 49s 21c | 8s 99c | Auctionator |
 | Green Leather Armor | 130 | 4255 | 1 | 66s 42c | 60s 0c | 6s 42c | Auctionator |
 | Tanning Rack | 125 | 279941 | 1 | 18s 57c | 13s 76c | 4s 81c | Auctionator |
-| Rugged Leather Pants | 30 | 7280 | 1 | 9s 69c | 5s 45c | 4s 24c | Auctionator |
 | Forceful Heavy Armor Kit | 135 | 252453 | 1 | 39s 24c | 35s 1c | 4s 23c | Auctionator |
 | Embossed Leather Boots | 55 | 2309 | 1 | 12s 46c | 8s 42c | 4s 4c | Auctionator |
 | Cured Thick Hide | 175 | 8172 | 1 | 11s 42c | 8s 6c | 3s 36c | Auctionator |

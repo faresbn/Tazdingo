@@ -70,7 +70,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Shining Silver Breastplate | 145 | 2870 | 1 | 1g 54s 99c | 1g 46s 78c | 8s 21c | Auctionator |
 | Inlaid Mithril Cylinder | 200 | 9060 | 1 | 98s 0c | 90s 17c | 7s 83c | Auctionator |
 | Orcish War Leggings | 205 | 7929 | 1 | 2g 9s 24c | 2g 1s 51c | 7s 73c | Auctionator |
-| Barbaric Iron Boots | 155 | 7916 | 1 | 88s 39c | 80s 86c | 7s 53c | Auctionator |
 | Truesilver Rod | 180 | 11144 | 1 | 36s 28c | 28s 88c | 7s 40c | Auctionator |
 | Heavy Mithril Axe | 210 | 7941 | 1 | 1g 87s 96c | 1g 80s 70c | 7s 26c | Auctionator |
 | Copper Dagger | 30 | 7166 | 1 | 27s 94c | 21s 97c | 5s 97c | Auctionator |

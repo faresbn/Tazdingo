@@ -12,8 +12,8 @@
    "race": "Orc",
    "faction": "Horde",
    "level": 56,
-   "item_level": 54.6,
-   "recorded_at": "2026-12-16T04:26:39Z",
+   "item_level": 54.4,
+   "recorded_at": "2026-12-16T15:01:47Z",
    "recorded_on": "logout",
    "build": "71427",
    "gear": [
@@ -91,9 +91,9 @@
     },
     {
      "slot": "Trinket",
-     "item": 20534,
-     "name": "Abyss Shard",
-     "item_level": 52
+     "item": 11122,
+     "name": "Carrot on a Stick",
+     "item_level": 50
     },
     {
      "slot": "Trinket",
@@ -272,6 +272,12 @@
      "needed": 3000
     },
     {
+     "name": "Barkskin Burrow",
+     "standing": "Hostile",
+     "progress": 2800,
+     "needed": 3000
+    },
+    {
      "name": "Bloodsail Buccaneers",
      "standing": "Hated",
      "progress": 30375,
@@ -338,7 +344,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -17,
+    "Dishonourable kills": 84,
     "Honour points": 192,
     "Renown": 0
    },
@@ -348,7 +354,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-16T04:22:27Z",
+    "last_played": "2026-12-16T14:58:11Z",
     "quests": [
      23,
      24,
@@ -826,6 +832,7 @@
      94275,
      94299,
      94311,
+     94479,
      94480,
      94481,
      94483,
@@ -892,6 +899,7 @@
      95309,
      95312,
      95314,
+     95320,
      95321,
      95322,
      95328,
@@ -977,6 +985,8 @@
      96776,
      96822,
      96825,
+     96830,
+     96833,
      96873,
      96895,
      96896,
@@ -1093,7 +1103,8 @@
      76,
      77,
      80,
-     3203
+     3203,
+     3242
     ],
     "explored_areas": [
      20,
@@ -1174,7 +1185,9 @@
      2079,
      2243,
      2246,
+     2247,
      2255,
+     2256,
      2361,
      2362,
      2407,
@@ -1189,7 +1202,10 @@
      16675,
      16677,
      16678,
-     16742
+     16742,
+     16848,
+     16853,
+     17050
     ],
     "achievements": [
      774,
