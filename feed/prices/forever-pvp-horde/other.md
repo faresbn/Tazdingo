@@ -6,7 +6,7 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Item 268605 | 268605 | 799g 99s 99c | 2026-12-14 19:00 UTC | 799g 99s 99c |  | too new | 1 of 13 | 1 |  |
-| Item 268609 | 268609 | 900g 0s 0c | 2026-12-15 20:23 UTC | 900g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Item 268605 | 268605 | 799g 99s 99c | 2026-12-14 19:00 UTC | 799g 99s 99c |  | too new | 1 of 12 | 1 |  |
+| Item 268609 | 268609 | 900g 0s 0c | 2026-12-15 20:23 UTC | 900g 0s 0c |  | too new | 1 of 12 | 1 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

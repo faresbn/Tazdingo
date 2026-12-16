@@ -7,9 +7,9 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mantle of the Timbermaw | 290 | 19050 | 1 | 350g 36s 48c | 268g 19s 85c | 82g 16s 63c | Auctionator |
 | Mooncloth | 230 | 14342 | 1 | 46g 44s 48c | 1g 60s 0c | 44g 84s 48c | Auctionator |
 | Belt of the Archmage | 295 | 18405 | 1 | 480g 49s 97c | 435g 77s 46c | 44g 72s 51c | Auctionator |
-| Mooncloth Shoulders | 275 | 14139 | 1 | 267g 74s 43c | 234g 8s 40c | 33g 66s 3c | Auctionator |
 | Mooncloth Circlet | 280 | 14140 | 1 | 304g 99s 50c | 282g 26s 60c | 22g 72s 90c | Auctionator |
 | Azure Stormsewn Cowl | 175 | 277054 | 1 | 22g 33s 0c | 98s 64c | 21g 34s 36c | Auctionator |
+| Azure Stormsewn Epaulets | 175 | 277055 | 1 | 19g 13s 98c | 72s 96c | 18g 41s 2c | Auctionator |
 | Cloak of Warding | 280 | 18413 | 1 | 67g 77s 0c | 52g 6s 80c | 15g 70s 20c | Auctionator |
 | Felcloth Bag | 0 | 21341 | 1 | 25g 24s 91c | 17g 28s 0c | 7g 96s 91c | Auctionator |
 | Wisdom of the Timbermaw | 255 | 19047 | 1 | 30g 28s 86c | 24g 19s 67c | 6g 9s 19c | Auctionator |
