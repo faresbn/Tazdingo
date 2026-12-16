@@ -632,8 +632,10 @@ def recipes_by_item(fdb: dict) -> dict:
 
 # --- Output -------------------------------------------------------------------
 
-def build(root: Path = ROOT, out: Path | None = None, base: str = "/Tazdingo/", feed: Path | None = None, use_external_market: bool = False) -> dict:
-    """Build the site into `out` (dist/), and the markdown feed into `feed` (the repository's feed/) when given."""
+def build(root: Path = ROOT, out: Path | None = None, base: str = "/Tazdingo/", feed: Path | None = None, use_external_market: bool = False,
+          site_pages: bool = True) -> dict:
+    """Build the site into `out` (dist/), and the markdown feed into `feed` (the repository's feed/) when given.
+    site_pages=False skips the pages, search and manifest (tests that need only the feed and data files)."""
     out = Path(out or root / "dist").resolve()  # follows the iCloud shield's dist -> dist.nosync link
     if out.resolve() in (root.resolve(), (root / "data").resolve()) or not out.resolve().is_relative_to(root.resolve()):
         raise ValueError("Output must be a dedicated directory inside the repository")
@@ -774,6 +776,24 @@ def build(root: Path = ROOT, out: Path | None = None, base: str = "/Tazdingo/", 
     ctx["events"] = game.get("market_events", [])
     ctx["api"] = api
     ctx["recipes_by_item"] = recipes_by_item(fdb)
+    if site_pages:
+        write_pages(write, page, site, ctx, catalogue, price_cache, names, revision, built, commit)
+
+    feed_files = feed_md.write(feed, root, markets, ctx, money) if feed else []
+
+    for path in out.rglob("*"):
+        if path.is_file() and path.suffix not in (".html", ".css", ".js", ".svg", ".webp", ".jpg", ".png", ".json", ".tsv", ".txt", ".xml", ".woff2", ""):
+            raise InvalidCapture(f"Unexpected public file type: {path.name}")
+    if any(out.rglob("*.lua")):
+        raise InvalidCapture("Raw Lua must not be published")
+    return {"revision": revision, "scans": len(captures), "markets": len(markets), "items": sum(len(m["items"]) for m in markets),
+            "content_pages": len(content), "log_entries": len(log), "craft_rows": len(ctx["craft"]), "output": str(out),
+            "feed_files": len(feed_files)}
+
+
+def write_pages(write, page, site, ctx: dict, catalogue: list, price_cache: dict, names: dict, revision: str, built: str, commit: str) -> None:
+    """Every page, the search index, llms files, sitemap and manifest."""
+    game, base, markets, blue = ctx["game"], ctx["base"], ctx["markets"], ctx["blue"]
     site.nav = pages.nav_html(site)
     for market in markets:
         page(f"prices/{market['slug']}/", pages.market_page(site, market, ctx))
@@ -826,21 +846,10 @@ def build(root: Path = ROOT, out: Path | None = None, base: str = "/Tazdingo/", 
         "read_first": base + "llms-full.txt",
         "blizzard_posts": {"fetched": blue.get("fetched"), "posts": len(blue.get("posts", [])),
                            "snapshot_sha256": hashlib.sha256(json.dumps(blue.get("posts", []), sort_keys=True).encode()).hexdigest()},
-        "markets": catalogue, "pages_with_notes": sorted(content),
+        "markets": catalogue, "pages_with_notes": sorted(ctx["content"]),
         "supplemental_auction_house": {"market": market_prices.HOUSE, "source": price_cache["source"],
                                        "timestamp": price_cache["timestamp"]} if price_cache else None,
-        "item_names": names.get("source"), "foreverdb": fdb_source}, indent=1) + "\n")
-
-    feed_files = feed_md.write(feed, root, markets, ctx, money) if feed else []
-
-    for path in out.rglob("*"):
-        if path.is_file() and path.suffix not in (".html", ".css", ".js", ".svg", ".webp", ".jpg", ".png", ".json", ".tsv", ".txt", ".xml", ".woff2", ""):
-            raise InvalidCapture(f"Unexpected public file type: {path.name}")
-    if any(out.rglob("*.lua")):
-        raise InvalidCapture("Raw Lua must not be published")
-    return {"revision": revision, "scans": len(captures), "markets": len(markets), "items": sum(len(m["items"]) for m in markets),
-            "content_pages": len(content), "log_entries": len(log), "craft_rows": len(ctx["craft"]), "output": str(out),
-            "feed_files": len(feed_files)}
+        "item_names": names.get("source"), "foreverdb": ctx["fdb_source"]}, indent=1) + "\n")
 
 
 if __name__ == "__main__":

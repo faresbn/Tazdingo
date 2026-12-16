@@ -264,14 +264,16 @@ class AddonFiles(InboxCase):
         inbox.run(self.root)
         self.assertIn("which market", self.held_reason(sub))
 
-    def test_auctionator_scan_is_filed_and_kept(self):
-        kept = self.root / "data/captures/forever/auctionator"
-        before = set(kept.glob("*.lua"))  # live scans already committed to the repository
+    def test_auctionator_scan_is_filed_and_its_original_not_kept(self):
+        # Auctionator originals stay off main (16 December 2026): the scan record holds the prices.
         self.submit("lua", "Auctionator.lua", BETA_LUA.read_bytes(), market="PvP")
         [outcome] = inbox.run(self.root)
         self.assertEqual(outcome["outcome"], "applied", outcome)
         self.assertTrue(list((self.root / "data/market").rglob("*.json")))
-        self.assertEqual(len(set(kept.glob("*.lua")) - before), 1)
+        self.assertIn("the original file isn't kept", outcome["detail"])
+        self.assertFalse(list((self.root / "data/captures/forever/auctionator").glob("*.lua")))
+        self.assertFalse([f for f in git(self.root, "show", "--name-only", "--format=", "HEAD").splitlines()
+                          if f.startswith("data/") and f.endswith(".lua")])
         self.assertTrue(any(line.startswith("Auction House scan of") for line in git(self.root, "log", "-2", "--format=%s").splitlines()))
 
 

@@ -11,7 +11,8 @@ here, one submission at a time, oldest first, each with its own rollback:
   provenance and change rules (scripts/provenance.py). It's applied, archived and published;
   or, if it needs the owner's eye (Live, a new recommendation, an outdated finding, a new site),
   sent as a pull request instead.
-- an addon file is always kept (scripts/originals.py); Auctionator's is filed as a scan.
+- an addon file is kept (scripts/originals.py), except Auctionator's, which is filed as a scan and
+  not kept: the originals branch keeps the Mac's imports instead.
 - anything that fails is moved to inbox/held/<id>/ with reason.txt. The workflow fails after
   pushing, so GitHub emails the owner.
 
@@ -267,11 +268,12 @@ def apply_lua(root: Path, sub: dict, folder: Path) -> dict:
             raise Held(f"the Auctionator file couldn't be read: {error}")
         if result:
             refresh_names(root)
-        stamp = result["original"][2] if result else received_at(sub)
-        kept = originals.keep_daily(root, source, ENVIRONMENT, addon, stamp)
+        # Auctionator's original isn't kept on main (decided 16 December 2026): its prices are in the scan record,
+        # and the originals branch keeps the Mac's imports for Tuesdays and Fridays (scripts/originals.py).
         detail = (f"scan of {result['scanned']} filed ({', '.join(f'{m}: {n:,} items' for m, n in result['items'].items())})"
-                  if result else "nothing new since the last scan") + ("; the file is kept" if kept else "; that day's file is already kept")
-        message = f"Auction House scan of {result['scanned']}" if result else f"Keep an Auctionator file of {datetime.fromtimestamp(stamp, timezone.utc):%Y-%m-%d %H:%M} UTC"
+                  if result else "nothing new since the last scan") + "; the original file isn't kept"
+        message = (f"Auction House scan of {result['scanned']}" if result
+                   else f"Nothing new in an Auctionator file received {datetime.fromtimestamp(received_at(sub), timezone.utc):%Y-%m-%d %H:%M} UTC")
     else:
         kept = originals.keep(root, source, ENVIRONMENT, addon, received_at(sub))
         detail = f"stored as {kept.relative_to(root).as_posix()}; no processor for {sub['file']} yet"

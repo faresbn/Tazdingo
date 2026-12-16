@@ -145,11 +145,11 @@ def main() -> None:
         process("applied")
         new_scans = set((root / "data/market").glob("*/scans/*.json")) - scans_before
         require(bool(new_scans), "Auctionator produced no new scan records")
-        require(any(p.read_bytes() == fixture.read_bytes() for p in (root / "data/captures/forever/auctionator").glob("*.lua")),
-                "Original Auctionator bytes were changed")
+        require(not list((root / "data/captures/forever/auctionator").glob("*.lua")),
+                "An Auctionator original was committed to main (it belongs on the originals branch)")
         require(all(len(list((root / "dist/prices" / p.parents[1].name).rglob("index.html"))) > 10 for p in new_scans),
                 "The imported market's item pages were not generated")
-        passed("Auctionator fixture ingested, retained and built into item pages")
+        passed("Auctionator fixture ingested and built into item pages; its original kept off main")
 
         before = git(root, "rev-parse", "HEAD")
         refused = submit({**fields, "key": "wrong-key"})

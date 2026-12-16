@@ -18,10 +18,17 @@ class Feed(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
+        """Two builds in all: the whole site once, then the feed alone into the same folder, which proves a rebuild
+        rewrites nothing unchanged and that the same data gives the same feed (the second build skips the pages)."""
         cls.dir = tempfile.TemporaryDirectory()
         cls.out = Path(cls.dir.name)
         build.build(ROOT, out=ROOT / "tmp/test-feed-dist", feed=cls.out / "feed")
         cls.files = {p.relative_to(cls.out).as_posix(): p.read_text() for p in (cls.out / "feed").rglob("*.md")}
+        cls.times = {p: p.stat().st_mtime_ns for p in (cls.out / "feed").rglob("*.md")}
+        cls.copy = cls.out / "feed/index 2.md"
+        cls.copy.write_text("an iCloud copy")   # iCloud copies a file it's still syncing when it changes again
+        build.build(ROOT, out=ROOT / "tmp/test-feed-dist", feed=cls.out / "feed", site_pages=False)
+        cls.again = {p.relative_to(cls.out).as_posix(): p.read_text() for p in (cls.out / "feed").rglob("*.md")}
 
     @classmethod
     def tearDownClass(cls):
@@ -31,14 +38,8 @@ class Feed(unittest.TestCase):
         return re.findall(r"`((?:feed|content)/[^`]+\.md)`", text)
 
     def test_a_rebuild_rewrites_nothing_unchanged_and_drops_copies(self):
-        # iCloud copies a file it's still syncing when it changes again; an unchanged rebuild touches nothing.
-        index = self.out / "feed/index.md"
-        before = index.stat().st_mtime_ns
-        copy = self.out / "feed/index 2.md"
-        copy.write_text("an iCloud copy")
-        build.build(ROOT, out=ROOT / "tmp/test-feed-dist", feed=self.out / "feed")
-        self.assertEqual(index.stat().st_mtime_ns, before)
-        self.assertFalse(copy.exists())
+        self.assertEqual({p: p.stat().st_mtime_ns for p in self.times}, self.times)
+        self.assertFalse(self.copy.exists())
 
     def test_index_is_only_a_map(self):
         index = self.files["feed/index.md"]
@@ -77,10 +78,7 @@ class Feed(unittest.TestCase):
             self.assertIsNone(build.PRIVATE.search(text), f"{name} names someone")
 
     def test_same_data_same_feed(self):
-        with tempfile.TemporaryDirectory() as again:
-            build.build(ROOT, out=ROOT / "tmp/test-feed-dist", feed=Path(again) / "feed")
-            second = {p.relative_to(again).as_posix(): p.read_text() for p in (Path(again) / "feed").rglob("*.md")}
-        self.assertEqual(self.files, second)
+        self.assertEqual(self.again, self.files)
 
     def test_only_a_feed_folder(self):
         with self.assertRaises(ValueError):
