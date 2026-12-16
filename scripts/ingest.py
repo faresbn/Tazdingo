@@ -8,8 +8,11 @@
 
 Each upload becomes a scan record (scripts/market_store.py): the scan's time and every
 item's latest price, kept for the last 30 scans or 30 days. Run it after every scan to
-keep each one. The original file is also committed, unchanged, under
-data/captures/<environment>/auctionator/ (scripts/originals.py).
+keep each one. Before committing it runs the import's own tests and the build (IMPORT_TESTS);
+GitHub's publish run repeats the full tests, build and site check and publishes nothing if one
+fails (decided 16 December 2026). The original file isn't committed: after the push,
+scripts/originals.py keeps it on the originals branch when it serves a Tuesday or Friday (and
+on the Mac until the next scan). A failure there is logged and doesn't touch the import.
 """
 from __future__ import annotations
 
@@ -30,6 +33,12 @@ ROOT = Path(__file__).resolve().parents[1]
 WOW = Path("/Applications/World of Warcraft")
 # WoW client folder for each environment we publish.
 FOLDERS = {"forever": "_forever_", "tbc": "_anniversary_", "era": "_classic_era_"}
+# The tests an import can break: the parser and archive (ingestion, market_store), the measures
+# (market_prices), the feed built from the new data (feed) and the originals rule. The rest test
+# code a scan doesn't change; GitHub's publish run still runs every test, the build and the site
+# check before anything is published (decided 16 December 2026).
+IMPORT_TESTS = ("tests.test_ingestion", "tests.test_market_store", "tests.test_market_prices", "tests.test_feed",
+                "tests.test_originals")
 
 
 def find_file(environment: str) -> Path:
@@ -218,7 +227,8 @@ def main() -> None:
 
 
 def check_and_commit(result: dict, saved: dict, args, source: str) -> None:
-    """Refresh names, test, build and check; undo the import if any step fails; then commit."""
+    """Refresh names, run the import's tests and the build; undo the import if either fails; then commit,
+    push, and keep the original on the originals branch."""
     if result["files"]:
         print(f"Added {', '.join(result['files'])}: scanned {result['scanned']}, "
               + ", ".join(f"{m} {n:,} items" for m, n in result["items"].items())
@@ -227,8 +237,7 @@ def check_and_commit(result: dict, saved: dict, args, source: str) -> None:
         run(sys.executable, "scripts/item_names.py")
     except subprocess.CalledProcessError:
         print("Item names could not be refreshed (ForeverDB unreachable?). New items show their ID until the next refresh.")
-    for step, command in (("tests", ("-m", "unittest", "discover", "-s", "tests")),
-                          ("build", ("scripts/build.py",)), ("site check", ("scripts/check_site.py",))):
+    for step, command in (("tests", ("-m", "unittest", *IMPORT_TESTS)), ("build", ("scripts/build.py",))):
         try:
             run(sys.executable, *command)
         except subprocess.CalledProcessError:
@@ -240,12 +249,9 @@ def check_and_commit(result: dict, saved: dict, args, source: str) -> None:
             subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, capture_output=True)  # local site matches again
             raise SystemExit(f"Import stopped: the {step} failed (details above). Nothing was kept; "
                              "the journal is as it was before this import.")
-    if result.get("original"):
-        original_path, environment, stamp = result["original"]
-        kept = originals.keep_daily(ROOT, original_path, environment, 'Auctionator', stamp)
-        print(f"Keeping the original as {kept.relative_to(ROOT)}" if kept
-              else "Today's original is already kept; this file isn't (one a day, scripts/originals.py)")
     if args.no_commit:
+        if result.get("original"):
+            print("The original isn't kept (--no-commit): only a committed import's original goes to the originals branch.")
         return
     run("git", "add", "data", "feed")
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode:
@@ -253,8 +259,29 @@ def check_and_commit(result: dict, saved: dict, args, source: str) -> None:
         message = (f"Add {source} Auctionator scan of {result['scanned']} ({summary})" if result["files"]
                    else "Remove duplicate scan records from the inbox" if result.get("removed") else "Finish an interrupted Auctionator import")
         run("git", "commit", "-m", message)
-    if args.push:
-        push()
+    try:
+        if args.push:
+            push()
+    finally:  # the import is committed (and pushed): the original's keeping can't undo or block it
+        if result.get("original"):
+            keep_original(*result["original"], push=args.push)
+
+
+def keep_original(path: Path, environment: str, stamp: int, push: bool = True, **where) -> dict | None:
+    """Keep the imported file on the originals branch when the rule wants it (scripts/originals.py).
+    Any failure is logged for the daily health check and swallowed: the scan import already stands."""
+    if environment != originals.ENVIRONMENT:
+        print(f"The {environment} original isn't kept: the originals branch holds {originals.ENVIRONMENT}'s only.")
+        return None
+    try:
+        report = originals.keep_scan(path, stamp, push=push, **where)
+    except Exception as error:  # noqa: BLE001 - logged, never fatal
+        print(f"ORIGINALS BRANCH NOT UPDATED: {type(error).__name__}: {error}. The scan import itself is unaffected; "
+              "the next import tries again with its own file.", file=sys.stderr, flush=True)
+        return None
+    print(f"Originals branch: {report['published']}; keeping {', '.join(report['kept'])}; "
+          f"newest held on the Mac until the next scan: {report['pending']}", flush=True)
+    return report
 
 
 if __name__ == "__main__":

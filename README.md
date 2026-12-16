@@ -8,7 +8,7 @@ Blizzard Entertainment; World of Warcraft and Warcraft are trademarks of Blizzar
 Entertainment, Inc.
 
 This repository is public. The website is the place for people; this repository holds
-what builds it, the original addon files our prices come from (`data/captures/`), and
+what builds it, other addons' original files (`data/captures/`), and
 `feed/`, the plain markdown map ChatGPT reads (start at `feed/index.md`). Data from
 ForeverDB.net is used with credit (`data/README.md`).
 
@@ -36,14 +36,18 @@ python3 scripts/ingest.py --push
 
 It finds Forever's `Auctionator.lua`, turns it into a scan record (the scan's
 time and every item's latest price, plus that day's low, high and most listed),
-merges its daily history into the archive (a file per finished day), refreshes item names, runs the tests,
-builds, checks, commits and pushes. Run it after every scan: each upload is kept
+merges its daily history into the archive (a file per finished day), refreshes item names, runs the
+import's tests, builds, commits and pushes (GitHub then runs every test and the site check before it
+publishes). Run it after every scan: each upload is kept
 for the last 30 scans or 30 days (whichever reaches further back), then folded
 into the daily archive. Uploads that include a full scan, at different times of
 day, are what the time-of-day patterns are built from. If
 anything fails it undoes itself and says which step stopped it. The first time,
 it asks which market to publish (`--market "Realm Faction"`), then remembers.
-`--list` shows the file's markets. The original file never leaves the Mac.
+`--list` shows the file's markets. The original `Auctionator.lua` isn't committed to `main`: for each
+Tuesday and Friday (UTC), the last one scanned on or before that day goes to the `originals` branch,
+one commit force-pushed each time, for the last 30 days (at least five files;
+`scripts/originals.py`). The newest waits on the Mac until a later scan settles it.
 
 ## Keeping ChatGPT in the loop
 

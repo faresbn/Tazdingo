@@ -270,7 +270,9 @@ def write(feed: Path, root: Path, markets: list[dict], ctx: dict, money) -> list
         *[f"- A co-player's characters and combat logs, on the `{p['branch']}` branch: "
           f"https://raw.githubusercontent.com/faresbn/Tazdingo/{p['branch']}/README.md (the guide and list) and its `characters.md`."
           for p in co_players(root)],
-        *(["", "Original addon files, as uploaded (large; open only when asked about that addon):", *addon_lines] if addon_lines else []), "",
+        *(["", "Original addon files, as uploaded (large; open only when asked about that addon):", *addon_lines] if addon_lines else []),
+        "- Auctionator's original files for Tuesdays and Fridays, on the `originals` branch: "
+        "https://raw.githubusercontent.com/faresbn/Tazdingo/originals/README.md (large; their prices are in the files above).", "",
         "## How the data stays current", "",
         "- **Auction House prices:** each time the game saves Auctionator's file (a `/reload` or logout after a scan), the "
         "scan is imported and published within minutes. A save with no new scan adds nothing. Times quoted are when the scan "

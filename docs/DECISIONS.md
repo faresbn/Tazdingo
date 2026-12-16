@@ -12,11 +12,25 @@ Asked for by Fares on 30 October ("I want to very quickly notice there's nothing
 - **Professions overview leads with the gold-making pages** (What to craft, Materials, Camping, Waylaid Crates); the professions follow as a compact grid.
 - **Oxblood is used** as the design decision below always said: for the open tab, the menu rule and the cheatsheet's margin line only.
 
+## Auctionator originals off main; faster imports (16 December)
+
+Approved by Fares on 16 December.
+
+- **Auctionator originals are no longer kept on `main`** (supersedes, for Auctionator, 30 October's "Original Lua files are committed" and 15 December's "one original a day"). Each file is about 13 MB, they grow, and nothing reads them: the extracts in `data/market/` hold every price and daily figure. A few are kept on the **`originals` branch**, rebuilt as one commit and force-pushed by each import, like the `logs` branch (`scripts/originals.py`):
+  - anchor days are every Tuesday and Friday (UTC days, as scan days are);
+  - for each anchor day D, the last original whose scan time is on or before the end of D is kept; it may be from an earlier day when D had no scan, and one file can serve two anchor days;
+  - a day's file is settled only once a scan from after D arrives;
+  - files are kept for the anchor days within the last 30 days, counting back from the newest scan; if that leaves fewer than 5 files, the last 5 anchor files are kept instead.
+
+  The Mac keeps the branch's clone (`~/Library/Application Support/Tazdingo/originals-branch`) and the newest original (`originals-pending/` beside it, so a later scan can settle the previous anchor day), both outside iCloud and created on first use. A failure there is logged (`ORIGINALS BRANCH NOT UPDATED`) and never blocks or undoes the scan import. Originals sent through the inbox are filed as scans and not kept. Other addons' files are still committed to `main` as they arrive. The old originals stay in `main`'s history until a one-time rewrite on the Mac.
+- **A scan import runs only the import's own tests and the build before it pushes** (an exception to "run what GitHub Actions runs before every push", for `ingest.py` only): `IMPORT_TESTS` in `scripts/ingest.py` (ingestion, the market store, market prices, the feed, originals), then `build.py`; either failing still undoes the import. A scan changes data, not code, and GitHub's publish run (`pages.yml`) still runs every test, the build and the site check, and publishes nothing if one fails. Every other push still runs the full checks first.
+- **The ForeverDB API is refreshed every 56 hours** (three a week; was 3½ days, 84 hours). The timing lives in the watcher on the Mac.
+
 ## Keeping the repository small (15 December)
 
 Fares asked for avoidable failures to be found and for bloat to be eliminated and avoided over time; the plan was approved ("Yes, all of it").
 
-- **One original Auctionator.lua a day, the first of each UTC day** (reconsiders 30 October, which kept every upload). Each is about 13 MB and holds 21 days of history, so a copy per scan made up about 70% of the repository's growth; every scan's prices are still in its scan record. Other addons' files are still kept every time. The history already written stays: removing it would mean force-pushing `main`.
+- **One original Auctionator.lua a day, the first of each UTC day** (superseded on 16 December: Auctionator's originals moved to the `originals` branch; reconsiders 30 October, which kept every upload). Each is about 13 MB and holds 21 days of history, so a copy per scan made up about 70% of the repository's growth; every scan's prices are still in its scan record. Other addons' files are still kept every time. The history already written stays: removing it would mean force-pushing `main`.
 - **The daily archive is one file per day** (`data/market/<market>/daily/<YYYY-MM-DD>.json`), written when the day is finished and rewritten only if a later upload changes it. The month files were rewritten whole by every import (20 MB on 15 December, about 53 MB by the month's end), which iCloud uploaded again each time and which hit a size cap on 13 December. `market_store.py split-months` converted them; all 48 days came out identical.
 - **Limits get room to grow:** Auctionator.lua up to 64 MiB in the parser; 30 minutes for the publish build and the older ingest workflow. The inbox Site's 25 MB upload limit stays until it is redeployed (through Codex, `inbox-site/README.md`); the Mac watcher doesn't use it.
 
@@ -57,7 +71,7 @@ Decided by Fares on 9 November.
 
 Decided by Fares on 30 October; the plan, research and review are in `docs/sessions/2026-10-30-public-inbox/`.
 - **The repository is public** (was: private, only `dist/` published): "there's no actual added value in keeping the repo private". The site stays impersonal; the repository isn't. Commits from 30 October use the GitHub private address (`195290664+faresbn@users.noreply.github.com`); older commits keep the work address.
-- **Original Lua files are committed** (was: never commit SavedVariables): "lua files are not secrets ... They're just game data". Any addon's file, kept unchanged at `data/captures/<environment>/<addon>/`.
+- **Original Lua files are committed** (for Auctionator's, superseded on 16 December by the `originals` branch; was: never commit SavedVariables): "lua files are not secrets ... They're just game data". Any addon's file, kept unchanged at `data/captures/<environment>/<addon>/`.
 - **ChatGPT reads the repository, visitors read the website.** `feed/index.md` is a map only ("a guide that sends ChatGPT into each file as needed"); prices are small committed markdown files in `feed/`; guide pages are read straight from `content/`. "I still want the website to be the main place that faresbn.github.io/Tazdingo/ takes visitors."
 - **ChatGPT writes through the inbox** (was: ChatGPT commits directly). Codex and Claude still commit to `main`; Fares can override either on request.
 - **A route for anyone without GitHub exists** (was: parked), for Fares and any co-player: a hidden form at `inbox/` on the site, a personal key each, and the instructions in `docs/chatgpt/TAZDINGO_INBOX.md`.
