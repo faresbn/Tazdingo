@@ -17,6 +17,7 @@
 | Arcanite Skeleton Key | 15872 | 12g 48s 90c | 2026-12-15 20:23 UTC | 14g 1s 49c | 16g 0s 50c | moving | 13 of 13 | 33 | -20% |
 | Basic Campfire Kit | 279981 | 60c | 2026-12-15 20:23 UTC | 72c | 69c | moving | 13 of 13 | 6819 | +9% |
 | Blue Firework | 9312 | 19s 99c | 2026-12-14 19:00 UTC | 19s 99c | 4s 0c | volatile | 11 of 13 | 66 | +1899% |
+| Blue Ribboned Wrapping Paper | 17303 | 1s 50c | 2026-12-15 20:23 UTC | 1s 50c |  | too new | 1 of 13 | 632 |  |
 | Blue Ribboned Wrapping Paper | 5048 | 1s 12c | 2026-12-15 20:23 UTC | 99c | 1s 0c | volatile | 13 of 13 | 169 | -1% |
 | Bogling Root | 5206 | 9s 29c | 2026-12-15 20:23 UTC | 9s 90c | 18s 59c | volatile | 13 of 13 | 1158 | -63% |
 | Bright Baubles | 6532 | 3s 50c | 2026-12-15 20:23 UTC | 2s 99c | 2s 79c | moving | 13 of 13 | 851 | +20% |
@@ -205,6 +206,7 @@
 | Frost Oil | 3829 | 53s 45c | 2026-12-15 20:23 UTC | 55s 14c | 51s 58c | moving | 13 of 13 | 989 | +35% |
 | Golden Skeleton Key | 15870 | 3s 68c | 2026-12-15 20:23 UTC | 4s 16c | 4s 27c | volatile | 13 of 13 | 421 | -3% |
 | Green Firework | 9313 | 4s 44c | 2026-12-15 20:23 UTC | 4s 38c | 4s 50c | moving | 13 of 13 | 940 | -8% |
+| Green Ribboned Wrapping Paper | 17304 | 4s 99c | 2026-12-15 20:23 UTC | 4s 99c |  | too new | 1 of 13 | 1739 |  |
 | Greenhouse | 279964 | 80s 99c | 2026-12-15 20:23 UTC | 79s 99c | 55s 99c | moving | 13 of 13 | 82 | +63% |
 | Happy Fun Rock | 18640 | 1s 25c | 2026-12-15 20:23 UTC | 1s 0c | 97c | volatile | 13 of 13 | 112 | +8% |
 | Heavy Leather Ball | 18662 | 4s 80c | 2026-12-15 20:23 UTC | 4s 22c | 6s 99c | volatile | 13 of 13 | 276 | -54% |
@@ -239,6 +241,7 @@
 | Oil of Olaf | 1177 | 79c | 2026-12-15 20:23 UTC | 67c | 30c | volatile | 13 of 13 | 178 | +235% |
 | Plague Doctor's Laboratory | 279951 | 98s 98c | 2026-12-15 20:23 UTC | 57s 99c | 65s 5c | moving | 13 of 13 | 110 | -11% |
 | Powerful Anti-Venom | 19440 | 10s 0c | 2026-12-15 20:23 UTC | 8s 39c | 9s 97c | volatile | 13 of 13 | 1516 | -29% |
+| Purple Ribboned Wrapping Paper | 17307 | 4s 99c | 2026-12-15 20:23 UTC | 4s 99c |  | too new | 1 of 13 | 2058 |  |
 | Razorlash Root | 17747 | 1g 50s 31c | 2026-12-15 20:23 UTC | 47s 49c | 50s 0c | volatile | 13 of 13 | 27 | -21% |
 | Reagent Bot | 279950 | 2s 17c | 2026-12-15 20:23 UTC | 3s 10c | 5s 0c | volatile | 13 of 13 | 103 | -47% |
 | Red Firework | 9318 | 48c | 2026-12-15 20:23 UTC | 59c | 81c | volatile | 12 of 13 | 330 | -60% |

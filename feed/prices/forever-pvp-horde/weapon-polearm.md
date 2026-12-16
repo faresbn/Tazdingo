@@ -15,6 +15,7 @@
 | Gargoyle's Bite | 12989 | 88s 0c | 2026-12-15 20:23 UTC | 88s 74c | 74s 22c | moving | 13 of 13 | 26 | +64% |
 | Grim Reaper | 13054 | 2g 21s 0c | 2026-12-15 20:23 UTC | 2g 7s 50c | 2g 0s 0c | moving | 13 of 13 | 15 | +4% |
 | Headhunting Spear | 1522 | 1g 2s 20c | 2026-12-15 20:23 UTC | 1g 2s 10c | 1g 2s 23c | steady | 13 of 13 | 25 | -1% |
+| Heavy Spear | 15811 | 95s 0c | 2026-12-12 | 95s 0c |  | too new | 1 of 13 | 1 |  |
 | Khoo's Point | 13058 | 4g 80s 0c | 2026-12-15 20:23 UTC | 2g 72s 1c | 2g 40s 0c | moving | 13 of 13 | 12 | +16% |
 | Pearl-encrusted Spear | 1406 | 1g 25s 0c | 2026-12-02 | 1g 12s 50c |  | too new | 1 of 13 | 2 |  |
 | Pitchfork | 1485 | 14s 15c | 2026-12-15 20:23 UTC | 14s 24c | 14s 30c | steady | 13 of 13 | 18 | -4% |

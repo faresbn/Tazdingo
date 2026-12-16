@@ -1048,6 +1048,7 @@
 | Blue Suede Pants | 252478 | 9g 99s 0c | 2026-12-15 20:23 UTC | 9g 99s 0c | 12g 50s 0c | moving | 13 of 13 | 5 | -31% |
 | Blue Suede Shoes | 252467 | 1g 11s 96c | 2026-12-15 20:23 UTC | 1g 10s 98c | 1g 5s 0c | steady | 13 of 13 | 166 | +13% |
 | Blue Suede Shoulders | 252554 | 1g 59s 0c | 2026-12-15 20:23 UTC | 1g 75s 30c | 1g 80s 0c | steady | 13 of 13 | 126 | -4% |
+| Bluegill Breeches | 3022 | 4g 17s 0c | 2026-12-15 20:23 UTC | 4g 17s 0c |  | too new | 1 of 13 | 1 |  |
 | Boulder Pads | 4810 | 85s 99c | 2026-12-15 20:23 UTC | 64s 50c | 50s 0c | moving | 13 of 13 | 7 | +29% |
 | Brambleweed Leggings | 5422 | 11s 0c | 2026-11-05 | 11s 0c |  | too new | 0 of 13 |  |  |
 | Brawler Gloves | 720 | 1g 85s 13c | 2026-12-15 20:23 UTC | 1g 59s 50c | 1g 32s 50c | volatile | 13 of 13 | 19 | +39% |
@@ -2923,6 +2924,7 @@
 | Glyphed Helm | 6422 | 37s 84c | 2026-12-15 20:23 UTC | 37s 88c | 37s 86c | steady | 13 of 13 | 17 | +0% |
 | Glyphed Leggings | 4060 | 56s 58c | 2026-12-15 20:23 UTC | 56s 64c | 56s 75c | steady | 13 of 13 | 33 | +0% |
 | Glyphed Mitts | 6419 | 25s 0c | 2026-12-15 20:23 UTC | 24s 95c | 24s 50c | steady | 13 of 13 | 27 | +4% |
+| Gnarlpine Leggings | 18611 | 2g 1s 0c | 2026-12-15 20:23 UTC | 2g 1s 0c |  | too new | 1 of 13 | 2 |  |
 | Gnoll Kindred Bracers | 1213 | 1g 19s 0c | 2026-12-15 20:23 UTC | 1g 34s 0c | 1g 9s 0c | volatile | 12 of 13 | 1 | +35% |
 | Gnoll War Harness | 1211 | 2g 76s 12c | 2026-12-15 20:23 UTC | 2g 97s 49c | 2g 95s 0c | moving | 9 of 13 | 4 | +98% |
 | Gnomish Harm Prevention Belt | 10721 | 3g 3s 1c | 2026-12-15 20:23 UTC | 2g 46s 20c | 2g 11s 43c | volatile | 13 of 13 | 8 | +30% |

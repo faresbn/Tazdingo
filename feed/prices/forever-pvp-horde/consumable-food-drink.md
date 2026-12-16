@@ -17,6 +17,7 @@
 | Bear Bruscitti | 250070 | 16s 19c | 2026-12-15 20:23 UTC | 12s 61c | 12s 61c | moving | 13 of 13 | 3752 | +0% |
 | Beer Basted Boar Ribs | 2888 | 15s 5c | 2026-12-15 20:23 UTC | 10s 38c | 10s 91c | volatile | 13 of 13 | 111 | -5% |
 | Big Bear Steak | 3726 | 2s 10c | 2026-12-15 20:23 UTC | 2s 4c | 1s 76c | volatile | 13 of 13 | 738 | +23% |
+| Blended Bean Brew | 17404 | 18c | 2026-12-15 20:23 UTC | 18c |  | too new | 1 of 13 | 416 |  |
 | Blood Sausage | 3220 | 98c | 2026-12-15 20:23 UTC | 2s 6c | 1s 48c | volatile | 13 of 13 | 1064 | +42% |
 | Bloodbelly Fish | 13546 | 6s 0c | 2026-12-15 20:23 UTC | 4s 45c | 3s 40c | volatile | 13 of 13 | 365 | +54% |
 | Boiled Clams | 5525 | 69c | 2026-12-15 20:23 UTC | 51c | 48c | volatile | 13 of 13 | 1380 | +16% |
@@ -29,7 +30,9 @@
 | Cabbage Kimchi | 21031 | 23s 99c | 2026-12-14 19:00 UTC | 16s 99c | 25s 28c | volatile | 6 of 13 | 18 | -56% |
 | Cactus Apple Surprise | 11584 | 1s 49c | 2026-12-15 20:23 UTC | 1s 15c | 1s 0c | volatile | 13 of 13 | 104 | +15% |
 | Calcified Smoothie | 249874 | 6s 30c | 2026-12-15 20:23 UTC | 6s 15c | 6s 0c | moving | 13 of 13 | 792 | +5% |
+| Candy Cane | 17344 | 20c | 2026-12-15 20:23 UTC | 20c |  | too new | 1 of 13 | 454 |  |
 | Carrion Surprise | 12213 | 6s 79c | 2026-12-15 20:23 UTC | 3s 10c | 3s 8c | steady | 13 of 13 | 347 | +1% |
+| Carrot Salad | 278122 | 1g 0s 0c | 2026-12-12 | 1g 0s 0c |  | too new | 1 of 13 | 20 |  |
 | Charred Wolf Meat | 2679 | 5c | 2026-12-15 20:23 UTC | 5c | 5c | steady | 13 of 13 | 800 | +0% |
 | Cheap Beer | 19222 | 63c | 2026-12-15 20:23 UTC | 71c | 79c | volatile | 8 of 13 | 113 | -63% |
 | Cherry Grog | 4600 | 3s 90c | 2026-12-15 20:23 UTC | 2s 22c | 3s 33c | volatile | 13 of 13 | 146 | -43% |
@@ -45,6 +48,7 @@
 | Crispy Lizard Tail | 5479 | 1s 39c | 2026-12-15 20:23 UTC | 1s 70c | 1s 45c | moving | 13 of 13 | 979 | +21% |
 | Crocolisk Gumbo | 3664 | 2s 73c | 2026-12-15 20:23 UTC | 2s 53c | 2s 79c | moving | 13 of 13 | 617 | -16% |
 | Crocolisk Steak | 3662 | 4s 48c | 2026-12-15 20:23 UTC | 4s 48c | 2s 50c | volatile | 13 of 13 | 766 | +80% |
+| Crunchy Frog | 19306 | 2s 0c | 2026-12-15 20:23 UTC | 2s 0c | 2s 0c | steady | 4 of 13 | 8 |  |
 | Cuergo's Gold | 9360 | 5s 96c | 2026-12-15 20:23 UTC | 3s 99c | 4s 0c | steady | 13 of 13 | 28 | -4% |
 | Cuergo's Gold with Worm | 9361 | 6s 50c | 2026-12-15 20:23 UTC | 21s 25c | 7s 0c | volatile | 13 of 13 | 17 | +204% |
 | Cured Ham Steak | 4599 | 1s 0c | 2026-12-15 20:23 UTC | 99c | 1s 0c | steady | 13 of 13 | 1184 | -1% |
@@ -55,6 +59,7 @@
 | Darkmoon Special Reserve | 19221 | 88c | 2026-12-15 20:23 UTC | 89c | 93c | volatile | 8 of 13 | 152 | -94% |
 | Darkshore Grouper | 12238 | 80c | 2026-12-15 20:23 UTC | 87c | 80c | moving | 13 of 13 | 131 | +67% |
 | Darnassian Bleu | 2070 | 1c | 2026-12-15 20:23 UTC | 1c | 2c | volatile | 13 of 13 | 102 | -67% |
+| Darnassus Kimchi Pie | 21030 | 10s 0c | 2026-12-13 | 6s 0c |  | too new | 2 of 13 | 40 |  |
 | Deep Fried Candybar | 19225 | 99s 99c | 2026-12-14 19:00 UTC | 15s 0c | 15s 0c | volatile | 7 of 13 | 170 |  |
 | Deep Fried Plantains | 8953 | 2s 21c | 2026-12-15 20:23 UTC | 2s 10c | 2s 18c | moving | 13 of 13 | 473 | -12% |
 | Delicious Cave Mold | 4607 | 85c | 2026-12-15 20:23 UTC | 50c | 50c | moving | 13 of 13 | 208 | +0% |
@@ -90,6 +95,8 @@
 | Goldthorn Tea | 10841 | 3s 24c | 2026-12-15 20:23 UTC | 4s 26c | 3s 9c | volatile | 13 of 13 | 1964 | +42% |
 | Gooey Spider Cake | 3666 | 2s 0c | 2026-12-15 20:23 UTC | 2s 0c | 2s 0c | moving | 12 of 13 | 205 | +3% |
 | Goretusk Liver Pie | 724 | 11s 53c | 2026-12-15 20:23 UTC | 5s 71c | 9s 96c | volatile | 11 of 13 | 735 | -81% |
+| Graccu's Homemade Meat Pie | 17407 | 50c | 2026-12-15 20:23 UTC | 50c |  | too new | 1 of 13 | 392 |  |
+| Greatfather's Winter Ale | 17402 | 28s 89c | 2026-12-15 20:23 UTC | 28s 89c |  | too new | 1 of 13 | 107 |  |
 | Green Tea Leaf | 1401 | 1s 0c | 2026-12-15 20:23 UTC | 1s 24c | 1s 0c | volatile | 13 of 13 | 48 | +38% |
 | Grilled King Crawler Legs | 9681 | 94c | 2026-12-15 20:23 UTC | 1s 14c | 1s 90c | volatile | 13 of 13 | 312 | -77% |
 | Grilled Squid | 13928 | 3s 0c | 2026-12-15 20:23 UTC | 3s 37c | 4s 87c | moving | 13 of 13 | 8081 | -33% |
@@ -99,6 +106,7 @@
 | Heavy Crocolisk Stew | 20074 | 4s 30c | 2026-12-15 20:23 UTC | 4s 26c | 4s 22c | moving | 13 of 13 | 1153 | +7% |
 | Heavy Kodo Stew | 12215 | 35s 86c | 2026-12-15 20:23 UTC | 13s 19c | 11s 0c | moving | 13 of 13 | 213 | +20% |
 | Herb Baked Egg | 6888 | 10s 0c | 2026-12-15 20:23 UTC | 5s 85c | 4s 69c | volatile | 13 of 13 | 677 | +69% |
+| Holiday Cheesewheel | 17406 | 6c | 2026-12-15 20:23 UTC | 6c |  | too new | 1 of 13 | 314 |  |
 | Holiday Spirits | 17196 | 50c | 2026-12-15 20:23 UTC | 50c |  | too new | 1 of 13 | 295 |  |
 | Homemade Cherry Pie | 8950 | 2s 10c | 2026-12-15 20:23 UTC | 2s 12c | 2s 18c | moving | 13 of 13 | 677 | -14% |
 | Hot Lion Chops | 3727 | 1s 50c | 2026-12-15 20:23 UTC | 1s 50c | 1s 50c | moving | 13 of 13 | 1135 | -6% |
@@ -134,6 +142,7 @@
 | Nightfin Soup | 13931 | 83c | 2026-12-15 20:23 UTC | 1s 5c | 2s 16c | volatile | 13 of 13 | 7280 | -61% |
 | Nutritious Slime Sludge | 278265 | 4c | 2026-12-15 20:23 UTC | 12c | 15c | volatile | 13 of 13 | 54 | -20% |
 | Peace Tea | 249865 | 10s 63c | 2026-12-15 20:23 UTC | 9s 31c | 10s 92c | volatile | 13 of 13 | 199 | -36% |
+| Pickled Kodo Foot | 19305 | 1s 0c | 2026-12-15 20:23 UTC | 88s 0c | 88s 0c | volatile | 4 of 13 | 4 |  |
 | Pincer Bites | 263512 | 1s 80c | 2026-12-15 20:23 UTC | 1s 93c | 1s 90c | steady | 13 of 13 | 107 | +2% |
 | Plain Ol' Paletusk | 274976 | 4s 23c | 2026-12-15 20:23 UTC | 3s 48c | 4s 30c | moving | 13 of 13 | 1506 | -27% |
 | Plated Armorfish | 286152 | 4s 64c | 2026-12-15 20:23 UTC | 1s 83c | 2s 38c | moving | 13 of 13 | 1175 | -23% |
@@ -173,6 +182,7 @@
 | Scorpid Surprise | 5473 | 60c | 2026-12-15 20:23 UTC | 32c | 16c | volatile | 13 of 13 | 554 | +129% |
 | Seasoned Wolf Kabob | 1017 | 3s 20c | 2026-12-15 20:23 UTC | 2s 26c | 2s 31c | moving | 13 of 13 | 728 | -2% |
 | Senggin Root | 3448 | 6c | 2026-12-15 20:23 UTC | 6c | 6c | steady | 13 of 13 | 2358 | +0% |
+| Shinsollo | 16171 | 1g 0s 0c | 2026-12-12 | 1g 0s 0c |  | too new | 1 of 13 | 20 |  |
 | Shiny Red Apple | 4536 | 9c | 2026-12-15 20:23 UTC | 9c | 14c | volatile | 13 of 13 | 6186 | -79% |
 | Sickly Looking Fish | 6299 | 3c | 2026-12-15 20:23 UTC | 1c | 1c | volatile | 13 of 13 | 434 | +0% |
 | Sip of Lemonale | 260633 | 25s 0c | 2026-12-15 20:23 UTC | 15s 0c | 15s 97c | moving | 13 of 13 | 36 | -14% |
@@ -185,6 +195,7 @@
 | Smoked Bear Meat | 6890 | 96c | 2026-12-15 20:23 UTC | 80c | 69c | volatile | 13 of 13 | 907 | +33% |
 | Smoked Desert Dumplings | 20452 | 25s 67c | 2026-12-15 20:23 UTC | 24s 46c | 23s 26c | moving | 13 of 13 | 3603 | +17% |
 | Smoked Sagefish | 21072 | 2s 5c | 2026-12-15 20:23 UTC | 2s 0c | 1s 45c | moving | 13 of 13 | 2578 | +69% |
+| Smoked Sausage | 278121 | 1g 0s 0c | 2026-12-12 | 1g 0s 0c |  | too new | 1 of 13 | 24 |  |
 | Snapvine Watermelon | 4538 | 25c | 2026-12-15 20:23 UTC | 25c | 25c | volatile | 13 of 13 | 411 | +0% |
 | Soft Banana Bread | 4601 | 1s 0c | 2026-12-15 20:23 UTC | 1s 0c | 1s 0c | steady | 13 of 13 | 194 | +0% |
 | Soothing Turtle Bisque | 3729 | 3s 0c | 2026-12-15 20:23 UTC | 2s 99c | 3s 0c | steady | 13 of 13 | 534 | +0% |
@@ -194,12 +205,15 @@
 | Spiced Beef Jerky | 19304 | 90c | 2026-12-15 20:23 UTC | 1s 84c | 2s 70c | volatile | 7 of 13 | 178 |  |
 | Spiced Chili Crab | 12216 | 3s 99c | 2026-12-15 20:23 UTC | 4s 95c | 4s 89c | moving | 13 of 13 | 695 | +1% |
 | Spiced Wolf Meat | 2680 | 82c | 2026-12-15 20:23 UTC | 92c | 95c | steady | 13 of 13 | 698 | -3% |
+| Spicy Beefstick | 17408 | 15s 95c | 2026-12-15 20:23 UTC | 15s 95c |  | too new | 1 of 13 | 766 |  |
 | Spicy Smoothie | 249875 | 60s 92c | 2026-12-15 20:23 UTC | 44s 50c | 40s 96c | moving | 12 of 13 | 700 | +19% |
 | Spider Sausage | 17222 | 4s 99c | 2026-12-15 20:23 UTC | 3s 42c | 3s 25c | steady | 13 of 13 | 838 | +5% |
 | Spinefin Halibut | 8957 | 55s 26c | 2026-12-15 20:23 UTC | 70s 0c | 75s 24c | volatile | 13 of 13 | 62 | -30% |
 | Spongy Morel | 4606 | 25c | 2026-12-15 20:23 UTC | 25c | 25c | steady | 13 of 13 | 149 | +0% |
 | Spotted Yellowtail | 6887 | 69c | 2026-12-15 20:23 UTC | 67c | 80c | moving | 13 of 13 | 10859 | -18% |
+| Steamed Mandu | 16170 | 1s 0c | 2026-12-15 20:23 UTC | 1s 0c |  | too new | 1 of 13 | 5 |  |
 | Steaming Stag Steak | 250071 | 17s 96c | 2026-12-15 20:23 UTC | 12s 40c | 13s 35c | moving | 13 of 13 | 5166 | -10% |
+| Steamwheedle Fizzy Spirits | 17403 | 2s 47c | 2026-12-15 20:23 UTC | 2s 47c |  | too new | 1 of 13 | 9 |  |
 | Stormwind Brie | 1707 | 62c | 2026-12-15 20:23 UTC | 62c | 62c | steady | 13 of 13 | 467 | +0% |
 | Strider Stew | 5477 | 1s 39c | 2026-12-15 20:23 UTC | 49c | 51c | volatile | 13 of 13 | 2269 | -16% |
 | Succulent Pork Ribs | 2685 | 7s 99c | 2026-12-15 20:23 UTC | 10s 98c | 8s 17c | moving | 12 of 13 | 626 | +55% |
@@ -213,6 +227,7 @@
 | Tender Wolf Steak | 18045 | 3s 30c | 2026-12-15 20:23 UTC | 3s 35c | 3s 30c | moving | 13 of 13 | 3771 | +2% |
 | Thistle Tea | 7676 | 15s 97c | 2026-12-15 20:23 UTC | 11s 97c | 14s 54c | moving | 13 of 13 | 8672 | -23% |
 | Thunder Ale | 2686 | 8s 0c | 2026-12-09 | 8s 0c |  | too new | 1 of 13 | 79 |  |
+| Thunder Applejack | 247824 | 9s 0c | 2026-12-15 20:23 UTC | 39s 0c | 39s 0c | volatile | 5 of 13 | 5 |  |
 | Tigule's Strawberry Ice Cream | 7228 | 2s 95c | 2026-12-15 20:23 UTC | 3s 97c | 3s 20c | volatile | 13 of 13 | 35 | +24% |
 | Tough Hunk of Bread | 4540 | 1c | 2026-12-15 20:23 UTC | 2c | 2c | volatile | 13 of 13 | 270 | +100% |
 | Tough Jerky | 117 | 2c | 2026-12-15 20:23 UTC | 2c | 2c | volatile | 13 of 13 | 289 | +0% |

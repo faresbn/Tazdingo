@@ -4,7 +4,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 56 | 54.3 | Affliction 35, Demonology 11, Destruction 5 | Enchanting 255/300, Tailoring 270/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-15 15:39:48 UTC |
+| Orc Warlock | 56 | 54.3 | Affliction 35, Demonology 11, Destruction 5 | Enchanting 255/300, Tailoring 270/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-15 20:25:44 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-14 19:54:25 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-14 13:49:34 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
@@ -17,15 +17,15 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 712 | 29 | 94 | 38 | 404 | 2026-12-15 15:39:07 UTC |
+| Orc Warlock | 718 | 29 | 94 | 38 | 404 | 2026-12-15 20:02:56 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 132 | 2026-12-14 19:53:20 UTC |
 | Troll Rogue | 96 | 0 | 0 | 7 | 70 | 2026-12-14 13:48:49 UTC |
 
-Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1134 appearances.
+Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1139 appearances.
 
 ## Orc Warlock
 
-Horde, level 56, item level 54.3; recorded 2026-12-15 15:39:48 UTC on logout, build 71427.
+Horde, level 56, item level 54.3; recorded 2026-12-15 20:25:44 UTC on logout, build 71427.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -68,10 +68,10 @@ Talents: Affliction 35, Demonology 11, Destruction 5. Loadout code: `CIdBa0K/6fj
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 3500/12000 |
-| Orgrimmar | Honored | 7576/12000 |
-| Thunder Bluff | Honored | 1668/12000 |
-| Undercity | Honored | 2317/12000 |
+| Darkspear Trolls | Honored | 3587/12000 |
+| Orgrimmar | Honored | 7663/12000 |
+| Thunder Bluff | Honored | 2018/12000 |
+| Undercity | Honored | 2405/12000 |
 | Booty Bay | Friendly | 1896/6000 |
 | Everlook | Friendly | 1436/6000 |
 | Gadgetzan | Friendly | 2434/6000 |
@@ -86,9 +86,9 @@ Talents: Affliction 35, Demonology 11, Destruction 5. Loadout code: `CIdBa0K/6fj
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
 | Thorium Brotherhood | Neutral | 500/3000 |
-| Timbermaw Hold | Friendly | 130/6000 |
+| Timbermaw Hold | Friendly | 680/6000 |
 
-Stats: Health 4398, Mana or energy 5438, Strength 0, Agility 0, Stamina 0, Intellect 0, Spirit 0, Armour 0. PvP: Honourable kills 0, Dishonourable kills 108, Honour points 192, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 3078, Mana or energy 3782, Strength 46, Agility 44, Stamina 142, Intellect 152, Spirit 139, Armour 201. PvP: Honourable kills 0, Dishonourable kills 22, Honour points 192, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 

@@ -9,6 +9,7 @@
 | Blackbone Wand | 5239 | 3g 17s 0c | 2026-12-15 20:23 UTC | 3g 17s 0c | 1g 96s 98c | volatile | 12 of 13 | 3 | +62% |
 | Blazing Wand | 5212 | 7s 18c | 2026-12-15 20:23 UTC | 7s 26c | 7s 40c | steady | 13 of 13 | 61 | -3% |
 | Burning Wand | 5210 | 1g 0s 0c | 2026-12-11 07:44 UTC | 95s 0c | 90s 0c | volatile | 9 of 13 | 1 | -5% |
+| Combustible Wand | 5236 | 1g 0s 0c | 2026-12-12 | 1g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Dire Wand | 8186 | 37s 90c | 2026-12-15 20:23 UTC | 32s 49c | 30s 0c | moving | 13 of 13 | 50 | +23% |
 | Dragon Finger | 15282 | 4g 85s 99c | 2026-12-15 20:23 UTC | 5g 19s 50c | 5g 50s 78c | steady | 13 of 13 | 103 | -9% |
 | Dragon Finger of Arcane Protection | 15282 | 5g 0s 11c | 2026-12-14 19:00 UTC | 5g 82s 86c | 5g 88s 0c | steady | 11 of 13 | 2 | -1% |
@@ -167,6 +168,7 @@
 | Novice's Practice Wand | 247789 | 6s 49c | 2026-12-15 20:23 UTC | 2s 20c | 98c | volatile | 13 of 13 | 91 | +132% |
 | Opaque Wand | 5207 | 11s 24c | 2026-12-15 20:23 UTC | 10s 78c | 10s 80c | steady | 13 of 13 | 44 | +0% |
 | Pestilent Wand | 5347 | 48s 0c | 2026-12-15 20:23 UTC | 70s 99c | 70s 99c | moving | 11 of 13 | 2 | -3% |
+| Pitchwood Wand | 5238 | 3g 50s 0c | 2026-12-11 15:28 UTC | 3g 50s 0c |  | too new | 1 of 13 | 1 |  |
 | Satyr's Touch | 287036 | 3g 93s 99c | 2026-12-15 20:23 UTC | 3g 80s 10c | 3g 74s 99c | steady | 13 of 13 | 26 | +3% |
 | Scorching Wand | 5213 | 52s 45c | 2026-12-15 20:23 UTC | 52s 0c | 52s 6c | steady | 13 of 13 | 55 | +0% |
 | Shadow Wand | 5071 | 4s 44c | 2026-12-15 20:23 UTC | 4s 42c | 4s 48c | steady | 13 of 13 | 39 | -2% |

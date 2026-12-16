@@ -466,6 +466,7 @@
 | Beaded Orb of the Whale | 15969 | 99s 0c | 2026-12-15 20:23 UTC | 1g 1s 0c | 1g 1s 0c | volatile | 11 of 13 | 2 | +0% |
 | Beaded Orb of the Wolf | 15969 | 69s 98c | 2026-12-15 20:23 UTC | 59s 98c | 25s 80c | volatile | 13 of 13 | 2 | +132% |
 | Beautiful Wildflowers | 3422 | 66s 0c | 2026-12-15 20:23 UTC | 66s 0c | 50s 0c | moving | 9 of 13 | 4 | +32% |
+| Black Pearl Ring | 6332 | 137g 97s 56c | 2026-12-15 20:23 UTC | 97g 67s 0c | 97g 67s 0c | volatile | 3 of 13 | 2 |  |
 | Black Rose | 3420 | 1g 19s 97c | 2026-12-15 20:23 UTC | 1g 34s 48c | 1g 19s 97c | volatile | 13 of 13 | 7 | +49% |
 | Black Swashbuckler's Shirt | 4336 | 50s 0c | 2026-12-15 20:23 UTC | 82s 96c | 80s 94c | moving | 13 of 13 | 20 | +2% |
 | Black Widow Band | 6199 | 1g 98s 0c | 2026-12-15 20:23 UTC | 1g 52s 0c | 1g 13s 49c | volatile | 8 of 13 | 4 | +34% |
@@ -548,6 +549,7 @@
 | Bonecaster's Star of the Whale | 15986 | 1g 90s 0c | 2026-12-14 19:00 UTC | 1g 90s 0c | 1g 90s 0c | steady | 3 of 13 | 2 |  |
 | Bonecaster's Star of the Wolf | 15986 | 1g 89s 0c | 2026-12-15 20:23 UTC | 7g 43s 78c | 1g 90s 0c | volatile | 7 of 13 | 1 | +291% |
 | Boulderheart Band | 281927 | 90s 40c | 2026-12-15 20:23 UTC | 1g 80s 50c | 1g 67s 0c | moving | 13 of 13 | 4 | +50% |
+| Bouquet of White Roses | 3423 | 1g 79s 0c | 2026-12-14 19:00 UTC | 1g 79s 0c |  | too new | 1 of 13 | 1 |  |
 | Braided Seer Stones | 282019 | 5g 99s 98c | 2026-12-14 19:00 UTC | 7g 97s 49c | 8g 86s 0c | volatile | 12 of 13 | 4 | -9% |
 | Brainlash | 6440 | 35g 99s 90c | 2026-12-15 20:23 UTC | 55g 49s 99c | 50g 0s 0c | volatile | 7 of 13 | 4 |  |
 | Brawler's Harness | 6125 | 1g 90s 0c | 2026-12-15 20:23 UTC | 9s 98c | 10s 0c | volatile | 13 of 13 | 15 | +0% |
@@ -3167,10 +3169,12 @@
 | Raincaller Scepter of the Whale | 15975 | 24s 98c | 2026-12-11 07:44 UTC | 24s 98c | 24s 98c | steady | 4 of 13 | 1 | -9% |
 | Raincaller Scepter of the Wolf | 15975 | 24s 98c | 2026-12-07 13:15 UTC | 96s 98c | 96s 98c | moving | 5 of 13 | 1 | +56% |
 | Recruit's Shirt | 38 | 15g 0s 0c | 2026-12-09 09:37 UTC | 5g 0s 0c | 5g 0s 0c | volatile | 4 of 13 | 1 |  |
+| Recruit's Shirt | 6120 | 49g 37s 0c | 2026-12-14 19:00 UTC | 5g 99s 99c | 5g 99s 99c | volatile | 3 of 13 | 1 |  |
 | Red Linen Shirt | 2575 | 2s 80c | 2026-12-15 20:23 UTC | 3s 59c | 2s 80c | volatile | 13 of 13 | 43 | +41% |
 | Red Rose | 3419 | 1s 38c | 2026-12-15 20:23 UTC | 1s 25c | 1s 25c | steady | 13 of 13 | 37 | +0% |
 | Red Swashbuckler's Shirt | 6796 | 7s 90c | 2026-12-15 20:23 UTC | 8s 4c | 7s 90c | moving | 13 of 13 | 46 | +3% |
 | Red Traditional Hanbok | 13899 | 25g 53s 0c | 2026-12-04 | 25g 53s 0c | 25g 53s 0c | steady | 3 of 13 | 1 |  |
+| Red Wine Glass | 285362 | 6g 2s 0c | 2026-12-11 07:44 UTC | 6g 2s 0c |  | too new | 1 of 13 | 1 |  |
 | Regal Star | 7555 | 72s 77c | 2026-12-15 20:23 UTC | 73s 49c | 74s 0c | steady | 13 of 13 | 19 | -1% |
 | Regal Star of Agility | 7555 | 1g 92s 49c | 2026-12-14 19:00 UTC | 1g 92s 49c | 85s 0c | volatile | 5 of 13 | 1 | +141% |
 | Regal Star of Arcane Protection | 7555 | 2g 74s 85c | 2026-12-08 13:05 UTC | 83s 0c | 83s 0c | moving | 3 of 13 | 1 |  |
@@ -3320,6 +3324,13 @@
 | Royal Scepter of the Whale | 9914 | 1g 20s 96c | 2026-12-11 15:28 UTC | 1g 2s 43c | 1g 2s 43c | moving | 6 of 13 | 2 | +2% |
 | Royal Scepter of the Wolf | 9914 | 1g 20s 0c | 2026-12-14 19:00 UTC | 1g 20s 0c |  | too new | 2 of 13 | 2 |  |
 | Rugged Trapper's Shirt | 148 | 5g 69s 69c | 2026-12-11 15:28 UTC | 8g 75s 31c | 7g 22s 50c | volatile | 6 of 13 | 1 |  |
+| Runed Ring | 862 | 74g 31s 5c | 2026-12-15 20:23 UTC | 100g 0s 0c | 100g 0s 0c | moving | 5 of 13 | 1 |  |
+| Runed Ring of Intellect (2) | 862 | 74g 31s 5c | 2026-12-15 20:23 UTC | 120g 69s 0c | 120g 69s 0c | moving | 5 of 13 | 1 |  |
+| Runed Ring of Nature Resistance | 862 | 80g 0s 0c | 2026-12-15 20:23 UTC | 90g 0s 0c |  | too new | 2 of 13 | 1 |  |
+| Runed Ring of the Channeler | 862 | 120g 0s 0c | 2026-12-15 20:23 UTC | 120g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Runed Ring of the Eagle | 862 | 77g 9s 29c | 2026-12-15 20:23 UTC | 77g 9s 29c |  | too new | 1 of 13 | 1 |  |
+| Runed Ring of the Prophet | 862 | 77g 9s 29c | 2026-12-15 20:23 UTC | 88g 54s 64c |  | too new | 2 of 13 | 2 |  |
+| Runed Ring of the Whale | 862 | 77g 9s 29c | 2026-12-15 20:23 UTC | 77g 9s 29c |  | too new | 1 of 13 | 1 |  |
 | Runic Cane | 7559 | 16s 50c | 2026-12-15 20:23 UTC | 15s 20c | 12s 0c | moving | 13 of 13 | 7 | +52% |
 | Runic Stave | 15945 | 13s 97c | 2026-12-15 20:23 UTC | 8s 86c | 8s 88c | steady | 13 of 13 | 27 | +0% |
 | Rusted Family Memento | 284067 | 5g 35s 24c | 2026-12-14 19:00 UTC | 5g 17s 62c | 5g 80s 7c | volatile | 12 of 13 | 4 | -49% |

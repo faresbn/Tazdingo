@@ -73,6 +73,7 @@
 | Pattern: Frostsaber Leggings | 15747 | 49s 80c | 2026-12-15 20:23 UTC | 49s 84c | 49s 88c | steady | 13 of 13 | 77 | +0% |
 | Pattern: Frostsaber Tunic | 15779 | 1g 49s 94c | 2026-12-15 20:23 UTC | 1g 49s 99c | 1g 49s 99c | steady | 13 of 13 | 45 | +0% |
 | Pattern: Gem-studded Leather Belt | 14635 | 70s 0c | 2026-12-15 20:23 UTC | 79s 48c | 88s 97c | volatile | 13 of 13 | 16 | -12% |
+| Pattern: Gloves of the Greatfather | 17722 | 15s 23c | 2026-12-15 20:23 UTC | 15s 23c |  | too new | 1 of 13 | 162 |  |
 | Pattern: Green Dragonscale Breastplate | 15726 | 30s 0c | 2026-12-15 20:23 UTC | 30s 0c | 30s 0c | steady | 13 of 13 | 50 | +0% |
 | Pattern: Green Dragonscale Leggings | 15733 | 36s 0c | 2026-12-15 20:23 UTC | 35s 50c | 36s 0c | volatile | 13 of 13 | 34 | -4% |
 | Pattern: Green Whelp Armor | 7450 | 8s 50c | 2026-12-15 20:23 UTC | 8s 24c | 7s 0c | moving | 13 of 13 | 26 | +31% |

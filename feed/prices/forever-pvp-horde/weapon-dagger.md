@@ -299,6 +299,7 @@
 | Dreadblade of the Tiger | 4088 | 3g 43s 0c | 2026-12-14 19:00 UTC | 3g 3s 50c | 2g 99s 99c | moving | 12 of 13 | 4 | +1% |
 | Dreadblade of the Whale | 4088 | 2g 53s 74c | 2026-12-15 20:23 UTC | 3g 17s 84c | 2g 79s 99c | moving | 13 of 13 | 3 | +14% |
 | Dreadblade of the Wolf | 4088 | 2g 66s 65c | 2026-12-15 20:23 UTC | 3g 9s 99c | 3g 0s 98c | moving | 9 of 13 | 3 | +26% |
+| Dream's Divide | 279513 | 692g 90s 97c | 2026-12-15 20:23 UTC | 890g 99s 99c | 890g 99s 99c | moving | 5 of 13 | 6 |  |
 | Ebon Shiv | 7947 | 2g 96s 0c | 2026-12-15 20:23 UTC | 3g 25s 49c | 3g 0s 98c | moving | 13 of 13 | 77 | +9% |
 | Evocator's Blade | 2567 | 20g 89s 0c | 2026-12-15 20:23 UTC | 7g 98s 74c | 7g 40s 0c | moving | 13 of 13 | 12 | +33% |
 | Fine Pointed Dagger | 4023 | 62s 70c | 2026-12-15 20:23 UTC | 62s 70c | 62s 79c | steady | 13 of 13 | 10 | +0% |
@@ -486,6 +487,7 @@
 | Small Hand Blade | 816 | 2g 83s 99c | 2026-12-15 20:23 UTC | 3g 0s 0c | 2g 90s 0c | volatile | 11 of 13 | 3 | +21% |
 | Snarling Fang | 285043 | 2g 77s 99c | 2026-12-15 20:23 UTC | 3g 10s 14c | 2g 78s 0c | moving | 13 of 13 | 5 | +12% |
 | Spiked Dagger | 13822 | 1g 14s 35c | 2026-12-15 20:23 UTC | 1g 15s 0c | 1g 14s 98c | steady | 13 of 13 | 14 | +0% |
+| Spikelash Dagger | 6333 | 14g 14s 66c | 2026-12-15 20:23 UTC | 14g 14s 66c | 14g 14s 66c | steady | 3 of 13 | 1 |  |
 | Stealthblade | 10625 | 18g 67s 0c | 2026-12-15 20:23 UTC | 18g 73s 50c | 18g 69s 98c | moving | 13 of 13 | 12 | +0% |
 | Stiletto | 2494 | 13s 76c | 2026-12-15 20:23 UTC | 18s 20c | 20s 43c | volatile | 13 of 13 | 43 | -43% |
 | Stonesplinter Dagger | 2266 | 1g 8s 0c | 2026-12-05 17:01 UTC | 1g 43s 66c |  | too new | 2 of 13 | 2 |  |

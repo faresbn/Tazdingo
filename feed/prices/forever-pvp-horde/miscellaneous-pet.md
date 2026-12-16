@@ -6,6 +6,7 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
+| A Jubling's Tiny Home | 19450 | 35g 98s 45c | 2026-12-15 20:23 UTC | 42g 99s 22c |  | too new | 2 of 13 | 6 |  |
 | Ancona Chicken | 11023 | 1g 30s 0c | 2026-12-15 20:23 UTC | 1g 40s 0c | 1g 25s 0c | moving | 13 of 13 | 8 | +39% |
 | Black Kingsnake | 10360 | 69s 99c | 2026-12-15 20:23 UTC | 82s 98c | 69s 99c | volatile | 13 of 13 | 13 | +19% |
 | Brown Ground Squirrel Whistle | 280794 | 89s 98c | 2026-12-15 20:23 UTC | 1g 1s 20c | 99s 98c | moving | 13 of 13 | 13 | +13% |

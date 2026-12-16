@@ -6,6 +6,7 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
+| Ancient Verdict | 278991 | 495g 0s 0c | 2026-12-15 20:23 UTC | 540g 0s 0c | 540g 0s 0c | steady | 5 of 13 | 5 |  |
 | Ardent Custodian | 868 | 10g 0s 0c | 2026-12-15 20:23 UTC | 10g 15s 49c | 10g 0s 99c | moving | 13 of 13 | 21 | +2% |
 | Backbreaker | 15264 | 4g 99s 0c | 2026-12-15 20:23 UTC | 5g 24s 50c | 5g 64s 99c | steady | 13 of 13 | 66 | -8% |
 | Backbreaker of Agility | 15264 | 5g 59s 0c | 2026-12-15 20:23 UTC | 5g 59s 0c | 5g 82s 50c | moving | 12 of 13 | 3 | -5% |
@@ -985,6 +986,7 @@
 | Sergeant's Warhammer of the Tiger | 2079 | 19s 44c | 2026-12-15 20:23 UTC | 18s 57c | 22s 93c | volatile | 13 of 13 | 5 | -19% |
 | Sergeant's Warhammer of the Whale | 2079 | 9s 44c | 2026-12-15 20:23 UTC | 9s 51c | 9s 50c | steady | 13 of 13 | 4 | +0% |
 | Sergeant's Warhammer of the Wolf | 2079 | 9s 44c | 2026-12-15 20:23 UTC | 11s 69c | 10s 17c | moving | 12 of 13 | 4 | +15% |
+| Shadowhide Mace | 1457 | 2g 22s 0c | 2026-12-15 20:23 UTC | 2g 22s 0c | 2g 22s 0c | moving | 6 of 13 | 2 |  |
 | Shadowhide Maul | 1458 | 40s 0c | 2026-11-23 15:16 UTC | 1g 0s 0c |  | volatile | 0 of 13 |  |  |
 | Silver Hand Training Hammer | 215373 | 12s 65c | 2026-12-15 20:23 UTC | 12s 67c | 12s 59c | steady | 13 of 13 | 37 | +1% |
 | Sinslayer's Smasher | 284177 | 20g 0s 0c | 2026-12-09 09:37 UTC | 20g 0s 0c |  | too new | 1 of 13 | 1 |  |
@@ -1207,6 +1209,7 @@
 | Thornstone Sledgehammer | 1722 | 6g 10s 99c | 2026-12-15 20:23 UTC | 5g 23s 99c | 5g 48s 99c | moving | 13 of 13 | 17 | -8% |
 | Thunderstomp's Horn | 286537 | 44s 6c | 2026-12-15 20:23 UTC | 44s 53c | 49s 0c | moving | 13 of 13 | 14 | -30% |
 | Trogg Beater | 3571 | 80s 0c | 2026-11-29 | 80s 0c |  | too new | 0 of 13 |  |  |
+| Truncheon | 2524 | 58s 0c | 2026-12-12 | 58s 0c |  | too new | 1 of 13 | 1 |  |
 | Twig of the World Tree | 13047 | 7g 89s 0c | 2026-12-15 20:23 UTC | 8g 14s 99c | 9g 40s 0c | volatile | 13 of 13 | 31 | -42% |
 | Viking Warhammer | 1721 | 4g 36s 99c | 2026-12-15 20:23 UTC | 3g 84s 50c | 3g 99s 99c | steady | 13 of 13 | 20 | -4% |
 | Viscous Hammer | 13045 | 10g 28s 0c | 2026-12-15 20:23 UTC | 8g 0s 48c | 7g 99s 97c | moving | 13 of 13 | 14 | +24% |

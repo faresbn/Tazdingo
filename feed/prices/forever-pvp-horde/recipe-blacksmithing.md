@@ -29,6 +29,7 @@
 | Plans: Dawn's Edge | 12821 | 35g 0s 94c | 2026-12-15 20:23 UTC | 29g 65s 83c | 40g 0s 97c | volatile | 13 of 13 | 4 | -54% |
 | Plans: Dazzling Mithril Rapier | 7993 | 27s 83c | 2026-12-15 20:23 UTC | 27s 84c | 29s 0c | steady | 13 of 13 | 33 | -10% |
 | Plans: Deadly Bronze Poniard | 2883 | 3s 76c | 2026-12-15 20:23 UTC | 3s 77c | 3s 80c | steady | 13 of 13 | 25 | -4% |
+| Plans: Edge of Winter | 17706 | 14s 0c | 2026-12-15 20:23 UTC | 14s 0c |  | too new | 1 of 13 | 183 |  |
 | Plans: Enchanted Battlehammer | 12824 | 9g 99s 99c | 2026-12-15 20:23 UTC | 11g 99s 39c | 31g 58s 66c | volatile | 13 of 13 | 6 | -73% |
 | Plans: Frost Tiger Blade | 3868 | 12s 50c | 2026-12-15 20:23 UTC | 12s 61c | 12s 50c | steady | 13 of 13 | 50 | +1% |
 | Plans: Frostguard | 12836 | 2g 0s 0c | 2026-12-15 20:23 UTC | 2g 0s 0c | 2g 0s 89c | steady | 13 of 13 | 15 | -3% |

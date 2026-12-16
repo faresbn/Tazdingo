@@ -14,6 +14,7 @@
 | Recipe: Elixir of Brute Force | 13481 | 45g 50s 30c | 2026-12-15 20:23 UTC | 51g 93s 99c | 40g 54s 0c | moving | 13 of 13 | 11 | +39% |
 | Recipe: Elixir of Detect Lesser Invisibility | 3832 | 35s 0c | 2026-12-15 20:23 UTC | 28s 37c | 19s 0c | volatile | 13 of 13 | 62 | +58% |
 | Recipe: Elixir of Fortitude | 250370 | 5g 50s 99c | 2026-12-15 20:23 UTC | 5g 49s 99c | 4g 99s 97c | moving | 13 of 13 | 16 | +37% |
+| Recipe: Elixir of Frost Power | 17709 | 2g 12s 48c | 2026-12-15 20:23 UTC | 2g 12s 48c |  | too new | 1 of 13 | 166 |  |
 | Recipe: Elixir of Giant Growth | 6663 | 4s 80c | 2026-12-15 20:23 UTC | 11s 37c | 18s 40c | volatile | 13 of 13 | 56 | -62% |
 | Recipe: Elixir of Giants | 9298 | 42s 0c | 2026-12-15 20:23 UTC | 53s 99c | 60s 0c | volatile | 13 of 13 | 57 | -19% |
 | Recipe: Elixir of Holy Power | 21547 | 28s 0c | 2026-12-15 20:23 UTC | 27s 50c | 27s 63c | moving | 13 of 13 | 101 | +0% |
@@ -52,6 +53,7 @@
 | Recipe: Lesser Stoneshield Potion | 4624 | 55s 98c | 2026-12-15 20:23 UTC | 50s 98c | 49s 95c | volatile | 13 of 13 | 46 | +2% |
 | Recipe: Limited Invulnerability Potion | 3395 | 25s 0c | 2026-12-15 20:23 UTC | 37s 50c | 45s 65c | volatile | 13 of 13 | 152 | -18% |
 | Recipe: Magic Resistance Potion | 9293 | 21s 0c | 2026-12-15 20:23 UTC | 42s 50c | 22s 50c | volatile | 13 of 13 | 83 | +89% |
+| Recipe: Major Rejuvenation Potion | 18257 | 240g 0s 0c | 2026-12-15 20:23 UTC | 150g 99s 98c | 150g 99s 98c | volatile | 5 of 13 | 6 |  |
 | Recipe: Mighty Rage Potion | 13476 | 2g 75s 95c | 2026-12-15 20:23 UTC | 3g 74s 49c | 4g 45s 38c | volatile | 13 of 13 | 50 | -16% |
 | Recipe: Minor Cleric's Elixir | 250366 | 65s 0c | 2026-12-15 20:23 UTC | 81s 50c | 71s 74c | moving | 12 of 13 | 22 | +17% |
 | Recipe: Minor Frenzy Potion | 250982 | 99s 99c | 2026-12-15 20:23 UTC | 99s 99c | 99s 99c | volatile | 13 of 13 | 16 | +10% |

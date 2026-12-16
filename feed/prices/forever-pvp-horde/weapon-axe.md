@@ -983,6 +983,7 @@
 | Ridge Cleaver of the Tiger | 15230 | 1g 4s 60c | 2026-12-15 20:23 UTC | 70s 50c | 60s 20c | volatile | 12 of 13 | 2 | +28% |
 | Ridge Cleaver of the Whale | 15230 | 27s 60c | 2026-12-15 20:23 UTC | 28s 32c | 27s 64c | moving | 13 of 13 | 2 | +3% |
 | Ridge Cleaver of the Wolf | 15230 | 27s 60c | 2026-12-15 20:23 UTC | 45s 61c | 47s 0c | volatile | 11 of 13 | 2 | -27% |
+| Rock Chipper | 6206 | 9g 0s 0c | 2026-12-15 20:23 UTC | 10g 50s 0c |  | too new | 2 of 13 | 1 |  |
 | Rodentia Flint Axe | 2281 | 6s 0c | 2026-11-11 | 6s 0c |  | too new | 0 of 13 |  |  |
 | Royal Satyr Slicer | 284717 | 88s 0c | 2026-12-15 20:23 UTC | 89s 0c | 95s 0c | moving | 13 of 13 | 8 | -11% |
 | Rusty Hatchet | 1416 | 1s 0c | 2026-12-15 20:23 UTC | 1s 0c | 1s 20c | volatile | 13 of 13 | 13 | -33% |
@@ -1089,6 +1090,7 @@
 | Short-handled Battle Axe | 1812 | 4s 51c | 2026-12-15 20:23 UTC | 4s 50c | 4s 52c | steady | 13 of 13 | 11 | +0% |
 | Shovelphlange's Mining Axe | 9378 | 35g 71s 65c | 2026-12-09 09:37 UTC | 35g 71s 65c |  | too new | 2 of 13 | 2 |  |
 | Sickle Axe | 1602 | 18g 50s 0c | 2026-12-15 20:23 UTC | 16g 50s 49c | 15g 0s 0c | moving | 13 of 13 | 5 | +10% |
+| Skull Hatchet | 2066 | 1g 99s 99c | 2026-12-13 | 1g 99s 99c |  | too new | 2 of 13 | 1 |  |
 | Splintering Battle Axe | 4020 | 1g 11s 90c | 2026-12-15 20:23 UTC | 1g 11s 94c | 1g 12s 0c | steady | 13 of 13 | 7 | +0% |
 | Splitting Hatchet | 15231 | 51s 98c | 2026-12-15 20:23 UTC | 51s 15c | 50s 30c | steady | 13 of 13 | 57 | +2% |
 | Splitting Hatchet of Agility | 15231 | 4g 50s 22c | 2026-12-14 19:00 UTC | 99s 0c | 99s 0c | volatile | 10 of 13 | 2 | -5% |
@@ -1138,6 +1140,7 @@
 | Thick War Axe | 3489 | 59s 99c | 2026-12-15 20:23 UTC | 48s 77c | 47s 58c | volatile | 13 of 13 | 33 | +4% |
 | Tomahawk | 2490 | 34s 99c | 2026-12-15 20:23 UTC | 44s 49c | 34s 99c | volatile | 13 of 13 | 18 | +27% |
 | Trogg Hand Axe | 2054 | 5g 0s 0c | 2026-12-07 13:15 UTC | 7g 50s 0c |  | too new | 2 of 13 | 1 |  |
+| Tunnel Pick | 756 | 196g 4s 14c | 2026-12-15 20:23 UTC | 197g 2s 7c | 197g 2s 7c | steady | 4 of 13 | 4 |  |
 | Twin-bladed Axe | 15268 | 10s 15c | 2026-12-15 20:23 UTC | 10s 32c | 10s 20c | steady | 13 of 13 | 100 | +1% |
 | Twin-bladed Axe of Agility | 15268 | 35s 20c | 2026-12-15 20:23 UTC | 36s 99c | 40s 0c | volatile | 13 of 13 | 3 | -8% |
 | Twin-bladed Axe of Arcane Protection | 15268 | 10s 15c | 2026-12-15 20:23 UTC | 12s 93c | 15s 36c | volatile | 13 of 13 | 3 | -31% |

@@ -1351,5 +1351,6 @@
 | Worn Greatsword | 258882 | 10s 0c | 2026-12-15 20:23 UTC | 1g 17s 50c | 1g 35s 0c | volatile | 13 of 13 | 9 | -20% |
 | Worn Shortsword | 25 | 99s 0c | 2026-12-15 20:23 UTC | 87s 50c | 99s 0c | moving | 11 of 13 | 2 | -12% |
 | Zealot Blade | 13033 | 12g 9s 0c | 2026-12-15 20:23 UTC | 2g 57s 34c | 2g 39s 99c | moving | 13 of 13 | 21 | +12% |
+| Zweihander | 2529 | 3g 96s 0c | 2026-12-14 19:00 UTC | 3g 96s 0c |  | too new | 1 of 13 | 1 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

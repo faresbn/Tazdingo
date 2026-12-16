@@ -68,6 +68,7 @@
 | Schematic: Shafety Sheep | 264210 | 1g 0s 0c | 2026-12-15 20:23 UTC | 91s 99c | 84s 99c | moving | 13 of 13 | 8 | +23% |
 | Schematic: Small Seaforium Charge | 4409 | 2s 92c | 2026-12-15 20:23 UTC | 2s 35c | 2s 48c | moving | 13 of 13 | 24 | -5% |
 | Schematic: Sniper Scope | 10608 | 8g 97s 50c | 2026-12-15 20:23 UTC | 12g 12s 63c | 12g 50s 17c | moving | 13 of 13 | 12 | -13% |
+| Schematic: Snowmaster 9000 | 17720 | 78s 0c | 2026-12-15 20:23 UTC | 78s 0c |  | too new | 1 of 13 | 228 |  |
 | Schematic: Spellpower Goggles Xtreme | 10605 | 19s 50c | 2026-12-15 20:23 UTC | 19s 25c | 20s 0c | volatile | 13 of 13 | 32 | -19% |
 | Schematic: Spellpower Goggles Xtreme Plus | 16045 | 40s 98c | 2026-12-15 20:23 UTC | 40s 49c | 40s 98c | moving | 13 of 13 | 22 | -11% |
 | Schematic: Thorium Grenade | 16041 | 1g 20s 98c | 2026-12-15 20:23 UTC | 1g 30s 52c | 1g 34s 89c | moving | 13 of 13 | 31 | -3% |

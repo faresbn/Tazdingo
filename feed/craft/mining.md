@@ -4,17 +4,17 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Smelt Dark Iron | 0 | 11371 | 1 | 2g 76s 76c | 2g 20s 88c | 55s 88c | Auctionator |
-| Smelt Heavy Thorium | 0 | 251291 | 1 | 31s 87c | 23s 10c | 8s 77c | Auctionator |
-| Smelt Truesilver | 230 | 6037 | 1 | 20s 84c | 19s 40c | 1s 44c | Auctionator |
-| Smelt Thorium | 250 | 12359 | 1 | 15s 64c | 14s 23c | 1s 41c | Auctionator |
-| Smelt Mithril | 175 | 3860 | 1 | 11s 35c | 9s 96c | 1s 39c | Auctionator |
-| Smelt Iron | 125 | 3575 | 1 | 4s 73c | 3s 84c | 89c | Auctionator |
-| Rock Garden | 140 | 279948 | 1 | 16s 44c | 15s 57c | 87c | Auctionator |
-| Smelt Bronze | 65 | 2841 | 2 | 7s 10c | 6s 29c | 81c | Auctionator |
-| Smelt Copper | 1 | 2840 | 1 | 3s 40c | 2s 96c | 44c | Auctionator |
-| Smelt Steel | 165 | 3859 | 1 | 9s 99c | 9s 73c | 26c | Auctionator |
+| Smelt Dark Iron | 0 | 11371 | 1 | 2g 79s 80c | 2g 20s 88c | 58s 92c | Auctionator |
+| Molten Foundry | 300 | 279952 | 1 | 1g 30s 5c | 1g 12s 71c | 17s 34c | Auctionator |
+| Smelt Heavy Thorium | 0 | 251291 | 1 | 28s 86c | 21s 90c | 6s 96c | Auctionator |
+| Smelt Thorium | 250 | 12359 | 1 | 15s 64c | 13s 99c | 1s 65c | Auctionator |
+| Smelt Mithril | 175 | 3860 | 1 | 11s 2c | 9s 65c | 1s 37c | Auctionator |
+| Smelt Bronze | 65 | 2841 | 2 | 7s 10c | 6s 21c | 89c | Auctionator |
+| Smelt Iron | 125 | 3575 | 1 | 4s 41c | 3s 55c | 86c | Auctionator |
+| Smelt Truesilver | 230 | 6037 | 1 | 19s 83c | 19s 20c | 63c | Auctionator |
+| Smelt Steel | 165 | 3859 | 1 | 9s 94c | 9s 41c | 53c | Auctionator |
+| Smelt Copper | 1 | 2840 | 1 | 3s 32c | 2s 91c | 41c | Auctionator |
+| Smelt Gold | 155 | 3577 | 1 | 15s 24c | 14s 83c | 41c | Auctionator |
 | Smelt Tin | 50 | 3576 | 1 | 2s 89c | 2s 69c | 20c | Auctionator |
-| Smelt Gold | 155 | 3577 | 1 | 16s 6c | 15s 93c | 13c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

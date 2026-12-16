@@ -844,6 +844,11 @@
 | Engraved Wall of the Whale | 10363 | 3g 49s 0c | 2026-12-14 19:00 UTC | 3g 49s 0c | 3g 49s 0c | steady | 8 of 13 | 1 | +0% |
 | Engraved Wall of the Wolf | 10363 | 15g 0s 0c | 2026-12-15 20:23 UTC | 8g 89s 0c | 2g 80s 0c | steady | 7 of 13 | 2 | +217% |
 | Evergreen Shield | 279262 | 340g 0s 0c | 2026-12-15 20:23 UTC | 309g 69s 67c | 309g 69s 67c | moving | 5 of 13 | 5 |  |
+| Exalted Shield | 14982 | 15g 12s 0c | 2026-12-15 20:23 UTC | 15g 12s 0c | 15g 12s 0c | volatile | 3 of 13 | 1 |  |
+| Exalted Shield of the Champion | 14982 | 40g 94s 28c | 2026-12-14 19:00 UTC | 40g 94s 28c |  | too new | 1 of 13 | 1 |  |
+| Exalted Shield of the Gorilla | 14982 | 5g 0s 0c | 2026-12-11 07:44 UTC | 5g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Shield of the Hierophant | 14982 | 39g 99s 0c | 2026-12-15 20:23 UTC | 39g 99s 0c |  | too new | 1 of 13 | 1 |  |
+| Exalted Shield of the Monkey | 14982 | 15g 12s 0c | 2026-12-15 20:23 UTC | 15g 12s 0c |  | too new | 1 of 13 | 1 |  |
 | Feral Buckler | 15307 | 11s 0c | 2026-12-15 20:23 UTC | 9s 46c | 10s 0c | moving | 13 of 13 | 19 | -20% |
 | Feral Buckler of Agility | 15307 | 9s 39c | 2026-12-14 19:00 UTC | 10s 96c | 15s 16c | moving | 8 of 13 | 1 | -29% |
 | Feral Buckler of Arcane Protection | 15307 | 15s 0c | 2026-12-02 | 15s 0c |  | too new | 1 of 13 | 1 |  |
@@ -1287,6 +1292,7 @@
 | Heavy Lamellar Shield of the Tiger | 10204 | 23g 86s 56c | 2026-12-15 20:23 UTC | 1g 99s 99c | 2g 0s 0c | steady | 9 of 13 | 1 | -7% |
 | Heavy Lamellar Shield of the Whale | 10204 | 2g 40s 0c | 2026-12-08 13:05 UTC | 2g 19s 49c | 2g 0s 0c | steady | 4 of 13 | 1 | +10% |
 | Heavy Lamellar Shield of the Wolf | 10204 | 2g 30s 0c | 2026-12-15 20:23 UTC | 3g 99s 96c | 2g 99s 99c | moving | 9 of 13 | 1 | +54% |
+| Heavy Pavise | 2448 | 2g 49s 98c | 2026-12-14 19:00 UTC | 2g 49s 99c | 2g 49s 99c | steady | 3 of 13 | 1 |  |
 | Hero's Buckler | 8313 | 4g 88s 0c | 2026-12-15 20:23 UTC | 4g 29s 48c | 3g 25s 33c | moving | 13 of 13 | 12 | +33% |
 | Heroic Guard | 15887 | 4g 40s 0c | 2026-12-15 20:23 UTC | 4g 34s 97c | 4g 40s 0c | moving | 11 of 13 | 3 | -2% |
 | Heroic Guard of Agility | 15887 | 3g 43s 0c | 2026-12-06 12:49 UTC | 3g 99s 99c | 3g 99s 99c | moving | 3 of 13 | 1 |  |
@@ -2837,6 +2843,10 @@
 | Trickster's Protector of the Tiger | 15367 | 65s 0c | 2026-12-14 19:00 UTC | 67s 98c | 68s 98c | steady | 4 of 13 | 1 |  |
 | Trickster's Protector of the Whale | 15367 | 63s 0c | 2026-11-30 | 63s 0c |  | too new | 0 of 13 |  |  |
 | Trickster's Protector of the Wolf | 15367 | 84s 89c | 2026-12-08 13:05 UTC | 98s 99c | 98s 99c | steady | 7 of 13 | 1 | +1% |
+| Triumphant Shield | 15687 | 18g 0s 0c | 2026-12-14 19:00 UTC | 11g 44s 0c |  | too new | 2 of 13 | 1 |  |
+| Triumphant Shield of Fire Protection | 15687 | 18g 0s 0c | 2026-12-14 19:00 UTC | 18g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Triumphant Shield of Nature Protection | 15687 | 4g 88s 0c | 2026-12-12 | 4g 88s 0c |  | too new | 1 of 13 | 1 |  |
+| Triumphant Shield of the Defender | 15687 | 35g 88s 0c | 2026-12-12 | 35g 88s 0c |  | too new | 1 of 13 | 1 |  |
 | Troll Protector | 2040 | 17g 99s 11c | 2026-12-15 20:23 UTC | 32g 59s 98c | 45g 71s 0c | volatile | 9 of 13 | 4 | -43% |
 | Tyrant's Shield | 14842 | 1g 31s 50c | 2026-12-15 20:23 UTC | 1g 35s 21c | 1g 34s 95c | steady | 13 of 13 | 9 | +0% |
 | Unearthed Barrier | 286982 | 43g 0s 0c | 2026-12-15 20:23 UTC | 49g 49s 99c | 55g 0s 0c | moving | 13 of 13 | 5 | -23% |

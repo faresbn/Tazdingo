@@ -63,6 +63,7 @@
 | Formula: Enchant Weapon - Minor Beastslayer | 6348 | 30s 0c | 2026-12-15 20:23 UTC | 3s 16c | 2s 50c | volatile | 13 of 13 | 41 | +33% |
 | Formula: Enchant Weapon - Superior Striking | 16250 | 10g 88s 88c | 2026-12-15 20:23 UTC | 5g 60s 0c | 6g 0s 0c | volatile | 13 of 13 | 27 | -7% |
 | Formula: Enchant Weapon - Unholy Weapon | 16248 | 3g 40s 0c | 2026-12-15 20:23 UTC | 4g 0s 48c | 4g 96s 94c | volatile | 13 of 13 | 19 | -43% |
+| Formula: Enchant Weapon - Winter's Might | 17725 | 1g 99s 97c | 2026-12-15 20:23 UTC | 1g 99s 97c |  | too new | 1 of 13 | 136 |  |
 | Formula: Lesser Mana Oil | 20754 | 1g 50s 99c | 2026-12-15 20:23 UTC | 2g 5s 48c | 1g 99s 86c | moving | 13 of 13 | 70 | +3% |
 | Formula: Lesser Wizard Oil | 20753 | 37s 90c | 2026-12-15 20:23 UTC | 45s 20c | 50s 91c | volatile | 13 of 13 | 36 | -25% |
 | Formula: Minor Mana Oil | 20752 | 29s 90c | 2026-12-15 20:23 UTC | 34s 95c | 35s 14c | moving | 13 of 13 | 36 | -30% |

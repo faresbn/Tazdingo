@@ -26,9 +26,11 @@
 | Recipe: Curiously Tasty Omelet | 3682 | 60s 94c | 2026-12-15 20:23 UTC | 28s 39c | 22s 75c | volatile | 13 of 13 | 39 | +25% |
 | Recipe: Dig Rat Stew | 5487 | 96s 67c | 2026-12-15 20:23 UTC | 65s 34c | 65s 68c | volatile | 13 of 13 | 19 | -1% |
 | Recipe: Dragonbreath Chili | 12239 | 5g 44s 0c | 2026-12-15 20:23 UTC | 4g 62s 42c | 3g 50s 0c | volatile | 13 of 13 | 40 | +66% |
+| Recipe: Egg Nog | 17201 | 6s 19c | 2026-12-15 20:23 UTC | 6s 19c |  | too new | 1 of 13 | 249 |  |
 | Recipe: Filet of Redgill | 13941 | 1g 92s 80c | 2026-12-15 20:23 UTC | 2g 15s 88c | 1g 97s 61c | moving | 13 of 13 | 48 | +9% |
 | Recipe: Fillet of Frenzy | 5485 | 3g 97s 99c | 2026-12-15 20:23 UTC | 1g 0s 0c | 1g 24s 0c | volatile | 13 of 13 | 16 | -49% |
 | Recipe: Giant Clam Scorcho | 6039 | 60s 49c | 2026-12-15 20:23 UTC | 66s 98c | 84s 30c | moving | 13 of 13 | 31 | -26% |
+| Recipe: Gingerbread Cookie | 17200 | 1s 18c | 2026-12-15 20:23 UTC | 1s 18c |  | too new | 1 of 13 | 1519 |  |
 | Recipe: Gooey Spider Cake | 3683 | 1g 4s 49c | 2026-12-15 20:23 UTC | 1g 4s 72c | 83s 99c | moving | 13 of 13 | 32 | +26% |
 | Recipe: Goretusk Liver Pie | 2697 | 1g 1s 0c | 2026-12-15 20:23 UTC | 98s 0c | 79s 84c | volatile | 13 of 13 | 44 | +24% |
 | Recipe: Grilled Squid | 13942 | 2g 9s 95c | 2026-12-15 20:23 UTC | 1g 85s 49c | 1g 77s 90c | moving | 13 of 13 | 40 | +4% |

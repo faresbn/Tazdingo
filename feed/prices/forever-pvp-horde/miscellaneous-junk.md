@@ -55,6 +55,7 @@
 | An Antique Gun | 24283 | 39g 72s 0c | 2026-12-15 20:23 UTC | 32g 72s 0c | 39g 72s 0c | moving | 7 of 13 | 1 | -37% |
 | An Exotic Cookbook | 5428 | 5s 0c | 2026-12-15 20:23 UTC | 3s 44c | 3s 45c | steady | 13 of 13 | 19 | -14% |
 | Ancient Tablet | 9242 | 25s 0c | 2026-12-15 20:23 UTC | 24s 89c | 24s 79c | steady | 13 of 13 | 10 | +0% |
+| Arcane Fragment | 275939 | 22s 99c | 2026-12-15 20:23 UTC | 25s 0c | 25s 0c | steady | 5 of 13 | 2 |  |
 | Autographed Picture of Tigule | 18228 | 59s 0c | 2026-12-15 20:23 UTC | 2g 30s 49c | 3g 20s 98c | volatile | 13 of 13 | 6 | -45% |
 | Azuredeep Shards | 1706 | 2s 0c | 2026-12-15 20:23 UTC | 2s 0c | 1s 85c | moving | 12 of 13 | 8 | +35% |
 | Bad Rock | 271893 | 5c | 2026-12-15 20:23 UTC | 12c | 15c | volatile | 13 of 13 | 99 | -70% |
@@ -151,6 +152,7 @@
 | Delicate Ribcage | 11416 | 3s 28c | 2026-12-15 20:23 UTC | 3s 28c | 3s 28c | steady | 13 of 13 | 46 | +0% |
 | Dire Wolf Fang | 893 | 3s 0c | 2026-12-15 20:23 UTC | 3s 0c |  | too new | 1 of 13 | 1 |  |
 | Dirty Kodo Scale | 5121 | 5s 0c | 2026-12-15 20:23 UTC | 2s 2c | 4s 89c | volatile | 13 of 13 | 8 | -77% |
+| Dirty Trogg Cloth | 2591 | 1s 0c | 2026-12-14 19:00 UTC | 1s 0c |  | too new | 1 of 13 | 2 |  |
 | Discolored Fang | 4814 | 7c | 2026-12-15 20:23 UTC | 8c | 8c | volatile | 13 of 13 | 44 | -77% |
 | Document Box | 274041 | 25g 98s 0c | 2026-12-08 13:05 UTC | 25g 98s 0c | 25g 98s 0c | steady | 7 of 13 | 25 | +1% |
 | Dried Bat Blood | 6293 | 39c | 2026-12-15 20:23 UTC | 39c | 60c | moving | 13 of 13 | 23 | -44% |
@@ -214,6 +216,7 @@
 | How to Make Friend | 271646 | 10g 10s 10c | 2026-12-15 20:23 UTC | 17s 49c | 16s 99c | volatile | 13 of 13 | 14 | +3% |
 | Huge Quartz Gem | 272015 | 21g 44s 90c | 2026-12-07 13:15 UTC | 21g 44s 98c | 21g 47s 49c | steady | 6 of 13 | 26 | -7% |
 | Husk Fragment | 6300 | 4s 43c | 2026-12-15 20:23 UTC | 4s 43c | 4s 43c | steady | 13 of 13 | 111 | +0% |
+| Ingenious Toy | 13366 | 46s 0c | 2026-12-09 | 46s 0c |  | too new | 1 of 13 | 1 |  |
 | Inigo's Copper Coin | 286312 | 9g 99s 99c | 2026-11-13 | 9g 99s 99c |  | too new | 0 of 13 |  |  |
 | Intact Basilisk Spine | 1702 | 3s 20c | 2026-12-15 20:23 UTC | 3s 20c | 3s 20c | steady | 13 of 13 | 93 | +0% |
 | Intricate Bauble | 5430 | 4s 0c | 2026-12-15 20:23 UTC | 4s 0c | 4s 51c | steady | 13 of 13 | 19 | -15% |
@@ -221,6 +224,7 @@
 | Jagged Piece of Stone | 4553 | 4s 12c | 2026-12-15 20:23 UTC | 4s 13c | 4s 11c | steady | 13 of 13 | 185 | +0% |
 | Journal Page | 5839 | 9g 0s 0c | 2026-12-15 20:23 UTC | 1g 50s 0c | 1g 50s 0c | volatile | 12 of 13 | 2 | -45% |
 | Keen Raptor Tooth | 1697 | 4s 45c | 2026-12-15 20:23 UTC | 4s 61c | 4s 55c | moving | 13 of 13 | 48 | +4% |
+| Kel'Thuzad's Gold Coin | 286287 | 5g 1s 0c | 2026-12-15 20:23 UTC | 5g 1s 0c | 5g 1s 0c | steady | 4 of 13 | 1 |  |
 | Kodo Horn Fragment | 4780 | 3s 40c | 2026-12-15 20:23 UTC | 5s 15c | 4s 0c | volatile | 13 of 13 | 22 | +415% |
 | Large Basilisk Tail | 4093 | 7s 14c | 2026-12-15 20:23 UTC | 7s 16c | 7s 17c | steady | 13 of 13 | 91 | +0% |
 | Large Bat Fang | 11403 | 15s 98c | 2026-12-15 20:23 UTC | 15s 99c | 15s 99c | steady | 13 of 13 | 56 | -7% |
@@ -271,6 +275,7 @@
 | Prince Magni Bronzebeard's Silver Coin | 286275 | 78s 31c | 2026-12-14 19:00 UTC | 3g 1s 0c | 3g 1s 0c | moving | 3 of 13 | 1 |  |
 | Prismatic Basilisk Scale | 4092 | 12s 96c | 2026-12-15 20:23 UTC | 12s 99c | 12s 99c | steady | 13 of 13 | 28 | +0% |
 | Pristine Raptor Skull | 4588 | 9s 99c | 2026-12-15 20:23 UTC | 9s 10c | 9s 0c | steady | 13 of 13 | 32 | +1% |
+| Pumice Chunk | 229056 | 70s 0c | 2026-12-15 20:23 UTC | 70s 0c | 70s 0c | steady | 5 of 13 | 5 |  |
 | Punctured Dew Gland | 8429 | 9s 0c | 2026-12-15 20:23 UTC | 9s 45c | 9s 0c | volatile | 13 of 13 | 22 | +845% |
 | Rabbit's Foot | 3300 | 9c | 2026-12-15 20:23 UTC | 10c | 10c | volatile | 13 of 13 | 53 | +0% |
 | Rag Doll | 5433 | 1g 3s 0c | 2026-12-15 20:23 UTC | 87s 50c | 9s 50c | volatile | 12 of 13 | 6 | +878% |
@@ -328,6 +333,7 @@
 | Smooth Stone Chip | 4552 | 5s 30c | 2026-12-15 20:23 UTC | 5s 29c | 5s 30c | steady | 13 of 13 | 269 | +0% |
 | Snapped Spider Limb | 1476 | 7c | 2026-12-15 20:23 UTC | 9c | 10c | volatile | 13 of 13 | 22 | -59% |
 | Soft Patch of Fur | 3402 | 6s 0c | 2026-12-15 20:23 UTC | 6s 1c | 6s 1c | steady | 13 of 13 | 72 | +0% |
+| Solidified Mana Shard | 275940 | 79s 0c | 2026-12-15 20:23 UTC | 99s 99c | 99s 99c | volatile | 5 of 13 | 9 |  |
 | Sonya Darkhallow's Gold Coin | 286300 | 100g 1s 0c | 2026-11-30 | 100g 1s 0c |  | too new | 0 of 13 |  |  |
 | Sparkly Necklace | 11940 | 4s 40c | 2026-12-15 20:23 UTC | 4s 49c | 5s 0c | moving | 13 of 13 | 17 | -10% |
 | Speckled Shell Fragment | 4556 | 9s 0c | 2026-12-15 20:23 UTC | 9s 1c | 9s 3c | steady | 13 of 13 | 272 | +0% |
@@ -336,6 +342,7 @@
 | Splintered Tusk | 7098 | 1s 0c | 2026-12-15 20:23 UTC | 1s 0c | 91c | volatile | 13 of 13 | 14 | +25% |
 | Sprite Darter Egg | 11474 | 5s 99c | 2026-12-15 20:23 UTC | 5s 49c | 5s 99c | volatile | 13 of 13 | 196 | -25% |
 | Squashed Rabbit Carcass | 4879 | 80c | 2026-12-15 20:23 UTC | 44c | 8c | volatile | 13 of 13 | 22 | +450% |
+| Squire Rowan's Copper Coin | 286314 | 3g 1s 0c | 2026-12-11 07:44 UTC | 3g 1s 0c |  | too new | 2 of 13 | 1 |  |
 | Squishy Basilisk Eye | 11386 | 6s 80c | 2026-12-15 20:23 UTC | 6s 79c | 6s 79c | steady | 13 of 13 | 84 | +0% |
 | Steel Arrowhead | 5123 | 1s 65c | 2026-12-15 20:23 UTC | 1s 18c | 1s 18c | moving | 13 of 13 | 19 | +0% |
 | Sticky Ichor | 7100 | 1s 0c | 2026-12-14 19:00 UTC | 57c | 60c | volatile | 12 of 13 | 18 | -5% |
@@ -364,7 +371,9 @@
 | Troll Tribal Necklace | 9259 | 64c | 2026-12-15 20:23 UTC | 64c | 64c | steady | 13 of 13 | 4015 | +0% |
 | Trophy Raptor Skull | 20016 | 60s 0c | 2026-12-15 20:23 UTC | 72s 0c | 55s 0c | volatile | 13 of 13 | 7 | +44% |
 | Tuft of Gorilla Hair | 4099 | 15s 0c | 2026-12-15 20:23 UTC | 11s 36c | 11s 37c | steady | 13 of 13 | 121 | +0% |
+| Vargoth's Copper Coin | 286306 | 1g 98s 0c | 2026-12-14 19:00 UTC | 3g 1s 0c | 3g 1s 0c | moving | 3 of 13 | 1 |  |
 | Vulture Talon | 3399 | 81c | 2026-12-15 20:23 UTC | 87c | 81c | steady | 13 of 13 | 21 | +7% |
+| White Tiger Cub | 23712 | 499g 0s 0c | 2026-12-15 20:23 UTC | 499g 0s 0c |  | too new | 2 of 13 | 1 |  |
 | Worg Carrier | 12264 | 15s 89c | 2026-12-15 20:23 UTC | 18s 48c | 18s 97c | volatile | 13 of 13 | 37 | -10% |
 | Worn Running Shoes | 18225 | 20s 0c | 2026-12-15 20:23 UTC | 78s 50c | 78s 0c | volatile | 13 of 13 | 5 | +2499% |
 

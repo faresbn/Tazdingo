@@ -560,6 +560,7 @@
 | Antiquated Cloak | 4799 | 44s 93c | 2026-12-15 20:23 UTC | 64s 49c | 49s 99c | volatile | 13 of 13 | 4 | +41% |
 | Apprentice's Boots | 55 | 80s 0c | 2026-12-15 20:23 UTC | 81s 50c | 80s 0c | moving | 12 of 13 | 5 | +2% |
 | Apprentice's Pants | 1395 | 1g 0s 0c | 2026-12-14 19:00 UTC | 1g 0s 0c | 1g 0s 0c | steady | 3 of 13 | 1 |  |
+| Apprentice's Robe | 56 | 9g 0s 0c | 2026-12-15 20:23 UTC | 9g 0s 0c |  | too new | 1 of 13 | 1 |  |
 | Apprentice's Robe | 6140 | 94s 0c | 2026-12-15 20:23 UTC | 96s 84c | 68s 22c | volatile | 13 of 13 | 5 | +56% |
 | Arachnidian Armor | 14288 | 1g 65s 40c | 2026-12-15 20:23 UTC | 1g 74s 49c | 1g 85s 84c | steady | 13 of 13 | 27 | -6% |
 | Arachnidian Armor of Arcane Protection | 14288 | 1g 99s 0c | 2026-11-23 15:16 UTC | 3g 1s 0c |  | too new | 1 of 13 | 1 |  |
@@ -5290,6 +5291,7 @@
 | Emblazoned Cloak | 4715 | 17s 55c | 2026-12-15 20:23 UTC | 18s 38c | 17s 0c | moving | 13 of 13 | 28 | +15% |
 | Embossed Leather Cloak | 2310 | 2s 20c | 2026-12-15 20:23 UTC | 2s 85c | 2s 80c | moving | 13 of 13 | 93 | +12% |
 | Embroidered Armor | 2435 | 2g 20s 0c | 2026-12-14 19:00 UTC | 2g 20s 0c | 2g 20s 0c | moving | 9 of 13 | 1 | -27% |
+| Embroidered Belt | 3587 | 1g 0s 0c | 2026-12-14 19:00 UTC | 1g 0s 0c |  | too new | 2 of 13 | 1 |  |
 | Embroidered Boots | 2438 | 2g 60s 0c | 2026-12-14 19:00 UTC | 2g 63s 0c | 3g 92s 9c | moving | 5 of 13 | 1 | -33% |
 | Embroidered Bracers | 3588 | 90s 0c | 2026-12-14 19:00 UTC | 95s 0c | 97s 43c | steady | 3 of 13 | 1 |  |
 | Embroidered Gloves | 2440 | 4g 0s 0c | 2026-12-14 19:00 UTC | 4g 0s 0c |  | too new | 2 of 13 | 1 |  |
@@ -5556,6 +5558,18 @@
 | Eternal Spaulders of the Physician | 14335 | 11g 99s 0c | 2026-12-08 13:05 UTC | 11g 99s 0c |  | too new | 1 of 13 | 1 |  |
 | Eternal Spaulders of the Sorcerer | 14335 | 7g 18s 1c | 2026-12-15 20:23 UTC | 7g 50s 24c | 8g 61s 74c | moving | 7 of 13 | 1 | -25% |
 | Eternal Spaulders of the Whale | 14335 | 7g 50s 24c | 2026-12-14 19:00 UTC | 4g 70s 0c | 7g 50s 24c | volatile | 11 of 13 | 1 | -53% |
+| Eternal Wraps | 14336 | 15g 0s 0c | 2026-12-15 20:23 UTC | 15g 0s 0c | 15g 0s 0c | volatile | 5 of 13 | 4 |  |
+| Eternal Wraps of Fiery Wrath | 14336 | 14g 11s 0c | 2026-12-14 19:00 UTC | 14g 11s 0c |  | too new | 1 of 13 | 1 |  |
+| Eternal Wraps of Healing | 14336 | 54g 90s 90c | 2026-12-11 07:44 UTC | 54g 90s 90c |  | too new | 1 of 13 | 1 |  |
+| Eternal Wraps of Holy Wrath | 14336 | 15g 0s 0c | 2026-12-15 20:23 UTC | 22g 50s 0c | 22g 50s 0c | moving | 4 of 13 | 1 |  |
+| Eternal Wraps of Intellect (2) | 14336 | 42g 0s 0c | 2026-12-11 07:44 UTC | 28g 50s 0c |  | too new | 2 of 13 | 2 |  |
+| Eternal Wraps of Magic | 14336 | 15g 0s 0c | 2026-12-15 20:23 UTC | 30g 0s 0c | 30g 0s 0c | moving | 3 of 13 | 1 |  |
+| Eternal Wraps of Stamina (2) | 14336 | 15g 0s 0c | 2026-12-15 20:23 UTC | 24g 0s 0c |  | too new | 2 of 13 | 1 |  |
+| Eternal Wraps of the Channeler | 14336 | 15g 0s 0c | 2026-12-15 20:23 UTC | 22g 50s 0c |  | too new | 2 of 13 | 1 |  |
+| Eternal Wraps of the Owl | 14336 | 40g 0s 0c | 2026-12-12 | 40g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Eternal Wraps of the Physician | 14336 | 14g 99s 0c | 2026-12-14 19:00 UTC | 24g 49s 50c |  | too new | 2 of 13 | 1 |  |
+| Eternal Wraps of the Prophet | 14336 | 15g 0s 0c | 2026-12-14 19:00 UTC | 15g 0s 0c |  | too new | 1 of 13 | 1 |  |
+| Eternal Wraps of the Sorcerer | 14336 | 35g 0s 0c | 2026-12-11 15:28 UTC | 30g 0s 0c |  | too new | 2 of 13 | 2 |  |
 | Eye of Flame | 3075 | 7g 98s 98c | 2026-12-15 20:23 UTC | 7g 25s 0c | 8g 10s 91c | moving | 13 of 13 | 40 | -24% |
 | Feathered Cape | 5971 | 74s 0c | 2026-11-28 10:37 UTC | 89s 0c |  | moving | 2 of 13 | 1 |  |
 | Fel Cape | 279269 | 205g 88s 0c | 2026-12-15 20:23 UTC | 197g 0s 0c | 197g 0s 0c | steady | 5 of 13 | 5 |  |
@@ -5611,6 +5625,8 @@
 | Flying Tiger Goggles | 4368 | 4s 90c | 2026-12-15 20:23 UTC | 5s 39c | 5s 88c | moving | 13 of 13 | 230 | -10% |
 | Footpad's Pants | 48 | 99s 0c | 2026-11-28 10:37 UTC | 99s 0c |  | steady | 1 of 13 | 1 | +0% |
 | Footpad's Shoes | 47 | 99s 0c | 2026-11-21 09:03 UTC | 99s 0c |  | steady | 1 of 13 | 2 |  |
+| Foreman Pants | 10554 | 10g 2s 0c | 2026-12-15 20:23 UTC | 15g 2s 0c |  | too new | 2 of 13 | 1 |  |
+| Foreman Vest | 10553 | 2g 0s 0c | 2026-12-14 19:00 UTC | 2g 2s 0c | 2g 2s 0c | moving | 3 of 13 | 1 |  |
 | Foreman's Boots | 2168 | 10s 0c | 2026-11-28 12:53 UTC | 10s 0c |  | too new | 0 of 13 |  |  |
 | Forest Cloak | 4710 | 8s 79c | 2026-12-15 20:23 UTC | 8s 79c | 8s 79c | moving | 13 of 13 | 32 | +3% |
 | Forgotten Wraps | 9433 | 1g 98s 0c | 2026-12-15 20:23 UTC | 1g 44s 8c | 1g 98s 0c | moving | 13 of 13 | 22 | -35% |
@@ -5704,6 +5720,7 @@
 | Frostweave Robe | 13868 | 1g 20s 79c | 2026-12-15 20:23 UTC | 1g 22s 99c | 1g 24s 98c | moving | 13 of 13 | 14 | -2% |
 | Frostweave Tunic | 13869 | 1g 39s 50c | 2026-12-15 20:23 UTC | 1g 40s 31c | 1g 39s 50c | moving | 13 of 13 | 38 | +15% |
 | Funeral Pyre Vestment | 12542 | 4g 71s 10c | 2026-12-15 20:23 UTC | 5g 35s 97c | 5g 33s 54c | volatile | 13 of 13 | 17 | +0% |
+| Furbolg Loincloth | 284192 | 1g 6s 50c | 2026-12-14 19:00 UTC | 1g 6s 50c | 1g 6s 50c | steady | 3 of 13 | 2 |  |
 | Furen's Boots | 13100 | 2g 99s 0c | 2026-12-15 20:23 UTC | 1g 11s 90c | 1g 5s 90c | steady | 13 of 13 | 26 | +11% |
 | Gaea's Amice | 14273 | 98s 98c | 2026-12-15 20:23 UTC | 99s 93c | 99s 0c | steady | 13 of 13 | 26 | +2% |
 | Gaea's Amice of Arcane Protection | 14273 | 2g 98s 99c | 2026-12-15 20:23 UTC | 99s 99c | 99s 93c | volatile | 6 of 13 | 2 |  |

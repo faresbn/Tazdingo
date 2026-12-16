@@ -95,5 +95,6 @@
 | Skypierce Javelin | 287070 | 8g 90s 0c | 2026-12-15 20:23 UTC | 4g 10s 48c | 3g 99s 0c | volatile | 13 of 13 | 19 | +3% |
 | Small Throwing Knife | 2947 | 4s 89c | 2026-12-15 20:23 UTC | 5s 50c | 1s 0c | volatile | 13 of 13 | 22 | +450% |
 | Weighted Throwing Axe | 3131 | 19s 99c | 2026-12-15 20:23 UTC | 26s 49c | 30s 0c | volatile | 13 of 13 | 10 | -42% |
+| Wicked Throwing Dagger | 15327 | 1g 75s 0c | 2026-12-09 | 1g 75s 0c |  | too new | 1 of 13 | 2 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

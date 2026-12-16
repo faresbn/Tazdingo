@@ -94,6 +94,7 @@
 | Pattern: Golden Gloves | 254104 | 39s 99c | 2026-12-15 20:23 UTC | 39s 99c | 40s 0c | steady | 13 of 13 | 44 | +0% |
 | Pattern: Gray Woolen Robe | 2601 | 14s 0c | 2026-12-15 20:23 UTC | 2s 0c | 2s 33c | volatile | 13 of 13 | 24 | -33% |
 | Pattern: Greater Adept's Robe | 6275 | 17s 88c | 2026-12-15 20:23 UTC | 14s 94c | 12s 0c | volatile | 13 of 13 | 16 | +36% |
+| Pattern: Green Holiday Shirt | 17724 | 10s 0c | 2026-12-15 20:23 UTC | 10s 0c |  | too new | 1 of 13 | 144 |  |
 | Pattern: Green Silk Armor | 7090 | 8s 78c | 2026-12-15 20:23 UTC | 9s 27c | 8s 78c | moving | 13 of 13 | 32 | +33% |
 | Pattern: Green Silk Pack | 5774 | 10s 89c | 2026-12-15 20:23 UTC | 13s 69c | 15s 98c | moving | 13 of 13 | 29 | -26% |
 | Pattern: Green Woolen Bag | 4292 | 2s 90c | 2026-12-15 20:23 UTC | 2s 11c | 2s 14c | steady | 13 of 13 | 31 | -1% |

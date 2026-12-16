@@ -1663,6 +1663,7 @@
 | Brigade Pauldrons of the Tiger | 9934 | 1g 0s 0c | 2026-12-15 20:23 UTC | 1g 92s 48c | 2g 0s 0c | volatile | 13 of 13 | 5 | -22% |
 | Brigade Pauldrons of the Whale | 9934 | 99s 99c | 2026-12-15 20:23 UTC | 99s 99c | 92s 99c | moving | 10 of 13 | 1 | +15% |
 | Brigade Pauldrons of the Wolf | 9934 | 2g 63s 0c | 2026-12-11 07:44 UTC | 2g 10s 0c | 2g 0s 0c | moving | 5 of 13 | 1 |  |
+| Brigandine Gloves | 2428 | 1g 45s 0c | 2026-12-12 | 1g 45s 0c |  | too new | 1 of 13 | 1 |  |
 | Broodwatcher's Clenchers | 275619 | 12g 50s 0c | 2026-11-28 10:37 UTC | 12g 74s 75c |  | moving | 0 of 13 |  |  |
 | Burnished Boots | 2991 | 18s 0c | 2026-12-15 20:23 UTC | 15s 99c | 12s 0c | volatile | 13 of 13 | 23 | +47% |
 | Burnished Bracers | 3211 | 8s 70c | 2026-12-15 20:23 UTC | 7s 46c | 5s 55c | volatile | 13 of 13 | 50 | +49% |
@@ -2699,6 +2700,7 @@
 | Crusader's Pauldrons of the Whale | 10200 | 1g 48s 0c | 2026-12-15 20:23 UTC | 1g 48s 0c | 1g 70s 98c | moving | 7 of 13 | 1 | -28% |
 | Crusader's Pauldrons of the Wolf | 10200 | 2g 10s 99c | 2026-12-14 19:00 UTC | 1g 69s 99c | 1g 69s 99c | volatile | 6 of 13 | 1 | -30% |
 | Crushridge Bindings | 13199 | 1g 55s 99c | 2026-12-15 20:23 UTC | 1g 50s 86c | 1g 80s 74c | moving | 13 of 13 | 21 | -32% |
+| Cutthroat Pauldrons | 3231 | 2g 56s 49c | 2026-12-15 20:23 UTC | 1g 90s 74c |  | too new | 2 of 13 | 2 |  |
 | Dargol's Hauberk | 3330 | 1g 0s 0c | 2026-12-15 20:23 UTC | 85s 0c | 82s 50c | moving | 10 of 13 | 3 | +6% |
 | Death Bindings | 286981 | 18s 0c | 2026-12-15 20:23 UTC | 23s 90c | 28s 87c | moving | 13 of 13 | 62 | -17% |
 | Defender Boots | 6573 | 9s 89c | 2026-12-15 20:23 UTC | 10s 18c | 10s 48c | moving | 13 of 13 | 32 | -3% |
@@ -10635,6 +10637,7 @@
 | Triumphant Skullcap of the Prophet | 15684 | 5g 55s 55c | 2026-12-15 20:23 UTC | 5g 55s 55c |  | too new | 1 of 13 | 1 |  |
 | Triumphant Skullcap of the Whale | 15684 | 9g 0s 36c | 2026-12-14 19:00 UTC | 7g 99s 99c | 7g 99s 99c | moving | 3 of 13 | 1 |  |
 | Triumphant Skullcap of the Wolf | 15684 | 9g 36s 80c | 2026-12-14 19:00 UTC | 8g 68s 39c |  | too new | 2 of 13 | 1 |  |
+| Trouncing Boots | 4464 | 2g 77s 0c | 2026-12-13 | 2g 77s 0c |  | too new | 1 of 13 | 1 |  |
 | Turtle Scale Bracers | 8198 | 99s 98c | 2026-12-15 20:23 UTC | 1g 35s 32c | 1g 45s 90c | moving | 13 of 13 | 90 | -9% |
 | Turtle Scale Breastplate | 8189 | 99s 90c | 2026-12-15 20:23 UTC | 1g 14s 90c | 1g 29s 90c | moving | 13 of 13 | 102 | -13% |
 | Turtle Scale Gloves | 8187 | 1g 10s 76c | 2026-12-15 20:23 UTC | 1g 12s 98c | 1g 19s 98c | moving | 13 of 13 | 134 | -8% |
@@ -10716,6 +10719,7 @@
 | War Torn Tunic of the Tiger | 15487 | 66s 0c | 2026-12-15 20:23 UTC | 82s 39c | 75s 50c | moving | 12 of 13 | 5 | +10% |
 | War Torn Tunic of the Whale | 15487 | 89s 99c | 2026-12-15 20:23 UTC | 25s 90c | 25s 90c | volatile | 13 of 13 | 3 | -11% |
 | War Torn Tunic of the Wolf | 15487 | 7s 49c | 2026-12-14 19:00 UTC | 8s 44c | 8s 44c | volatile | 10 of 13 | 1 | -40% |
+| Warchief's Girdle | 5750 | 80s 0c | 2026-12-13 | 80s 0c |  | too new | 1 of 13 | 1 |  |
 | Warmonger's Belt | 9961 | 98s 90c | 2026-12-15 20:23 UTC | 99s 40c | 98s 90c | steady | 13 of 13 | 33 | +1% |
 | Warmonger's Belt of Agility | 9961 | 5g 90s 0c | 2026-12-08 13:05 UTC | 2g 45s 97c | 2g 44s 48c | moving | 4 of 13 | 1 |  |
 | Warmonger's Belt of Arcane Protection | 9961 | 98s 90c | 2026-12-15 20:23 UTC | 98s 68c | 99s 45c | steady | 4 of 13 | 1 | -60% |

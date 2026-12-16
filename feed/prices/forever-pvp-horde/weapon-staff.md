@@ -144,6 +144,7 @@
 | Gnoll Shaman's Staff | 282721 | 39s 0c | 2026-12-15 20:23 UTC | 38s 44c | 34s 89c | moving | 13 of 13 | 18 | +33% |
 | Handcrafted Staff | 3661 | 80s 0c | 2026-12-15 20:23 UTC | 1g 12s 50c | 1g 0s 0c | volatile | 13 of 13 | 5 | +12% |
 | Heavy War Staff | 4024 | 99s 0c | 2026-12-15 20:23 UTC | 98s 79c | 98s 95c | steady | 13 of 13 | 11 | +0% |
+| Lesser Staff of the Spire | 1300 | 26g 92s 78c | 2026-12-15 20:23 UTC | 26g 92s 78c | 26g 92s 78c | steady | 4 of 13 | 2 |  |
 | Long Bo Staff | 767 | 1s 80c | 2026-12-15 20:23 UTC | 3s 11c | 3s 9c | volatile | 13 of 13 | 17 | +8% |
 | Long Staff | 928 | 90s 0c | 2026-12-15 20:23 UTC | 1g 40s 0c | 1g 15s 50c | volatile | 8 of 13 | 4 | +26% |
 | Magician Staff | 2077 | 50s 65c | 2026-12-15 20:23 UTC | 50s 72c | 50s 49c | steady | 13 of 13 | 71 | +1% |
