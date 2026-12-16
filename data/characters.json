@@ -12,8 +12,8 @@
    "race": "Orc",
    "faction": "Horde",
    "level": 56,
-   "item_level": 54.3,
-   "recorded_at": "2026-12-15T20:25:44Z",
+   "item_level": 54.6,
+   "recorded_at": "2026-12-16T04:26:39Z",
    "recorded_on": "logout",
    "build": "71427",
    "gear": [
@@ -97,9 +97,9 @@
     },
     {
      "slot": "Trinket",
-     "item": 270225,
-     "name": "Jewel of the Guard Captain",
-     "item_level": 51
+     "item": 276744,
+     "name": "Zarla's Snack Pouch",
+     "item_level": 55
     },
     {
      "slot": "Back",
@@ -136,7 +136,7 @@
     },
     {
      "name": "Tailoring",
-     "skill": 270,
+     "skill": 275,
      "max": 300
     },
     {
@@ -170,7 +170,7 @@
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 274,
+     "skill": 275,
      "max": 280
     },
     {
@@ -194,7 +194,7 @@
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 252,
+     "skill": 258,
      "max": 280
     },
     {
@@ -214,25 +214,25 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 3587,
+     "progress": 3612,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 7663,
+     "progress": 7688,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 2018,
+     "progress": 2118,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 2405,
+     "progress": 2430,
      "needed": 12000
     },
     {
@@ -327,18 +327,18 @@
     }
    ],
    "stats": {
-    "Health": 3078,
-    "Mana or energy": 3782,
+    "Health": 4338,
+    "Mana or energy": 5369,
     "Strength": 46,
     "Agility": 44,
-    "Stamina": 142,
-    "Intellect": 152,
-    "Spirit": 139,
-    "Armour": 201
+    "Stamina": 226,
+    "Intellect": 244,
+    "Spirit": 167,
+    "Armour": 1289
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 22,
+    "Dishonourable kills": -17,
     "Honour points": 192,
     "Renown": 0
    },
@@ -348,7 +348,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-15T20:02:56Z",
+    "last_played": "2026-12-16T04:22:27Z",
     "quests": [
      23,
      24,
@@ -632,6 +632,7 @@
      4969,
      5041,
      5052,
+     5054,
      5082,
      5083,
      5084,
@@ -799,6 +800,7 @@
      92458,
      92519,
      92706,
+     92859,
      92914,
      93016,
      93341,
@@ -948,13 +950,6 @@
      96107,
      96108,
      96109,
-     96191,
-     96192,
-     96193,
-     96194,
-     96195,
-     96196,
-     96197,
      96241,
      96259,
      96260,
@@ -2621,9 +2616,9 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-14T13:49:34Z",
+   "recorded_at": "2026-12-16T04:15:48Z",
    "recorded_on": "logout",
-   "build": "71346",
+   "build": "71427",
    "gear": [
     {
      "slot": "Chest",
@@ -2846,7 +2841,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 30,
+    "Dishonourable kills": -8,
     "Honour points": 0,
     "Renown": 0
    },
@@ -2856,7 +2851,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-14T13:48:49Z",
+    "last_played": "2026-12-16T04:14:14Z",
     "quests": [
      784,
      788,
