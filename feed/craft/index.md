@@ -4,17 +4,17 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/main/<path>
 
-- `feed/craft/alchemy.md`: Alchemy, 73 recipes with a margin.
-- `feed/craft/blacksmithing.md`: Blacksmithing, 86 recipes with a margin.
-- `feed/craft/cooking.md`: Cooking, 30 recipes with a margin.
-- `feed/craft/enchanting.md`: Enchanting, 7 recipes with a margin.
-- `feed/craft/engineering.md`: Engineering, 61 recipes with a margin.
+- `feed/craft/alchemy.md`: Alchemy, 71 recipes with a margin.
+- `feed/craft/blacksmithing.md`: Blacksmithing, 90 recipes with a margin.
+- `feed/craft/cooking.md`: Cooking, 31 recipes with a margin.
+- `feed/craft/enchanting.md`: Enchanting, 8 recipes with a margin.
+- `feed/craft/engineering.md`: Engineering, 53 recipes with a margin.
 - `feed/craft/first-aid.md`: First Aid, 8 recipes with a margin.
-- `feed/craft/fishing.md`: Fishing, 2 recipes with a margin.
+- `feed/craft/fishing.md`: Fishing, 1 recipes with a margin.
 - `feed/craft/herbalism.md`: Herbalism, 1 recipes with a margin.
-- `feed/craft/leatherworking.md`: Leatherworking, 62 recipes with a margin.
-- `feed/craft/mining.md`: Mining, 12 recipes with a margin.
+- `feed/craft/leatherworking.md`: Leatherworking, 65 recipes with a margin.
+- `feed/craft/mining.md`: Mining, 13 recipes with a margin.
 - `feed/craft/skinning.md`: Skinning, 2 recipes with a margin.
-- `feed/craft/tailoring.md`: Tailoring, 77 recipes with a margin.
+- `feed/craft/tailoring.md`: Tailoring, 78 recipes with a margin.
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
