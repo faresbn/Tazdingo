@@ -13,9 +13,9 @@
    "faction": "Horde",
    "level": 56,
    "item_level": 54.4,
-   "recorded_at": "2026-12-16T15:01:47Z",
+   "recorded_at": "2026-12-18T10:37:17Z",
    "recorded_on": "logout",
-   "build": "71427",
+   "build": "71542",
    "gear": [
     {
      "slot": "Head",
@@ -344,7 +344,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": 84,
+    "Dishonourable kills": 22,
     "Honour points": 192,
     "Renown": 0
    },
@@ -354,7 +354,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-16T14:58:11Z",
+    "last_played": "2026-12-18T10:36:28Z",
     "quests": [
      23,
      24,
@@ -1229,6 +1229,7 @@
      64252,
      64253,
      64255,
+     64256,
      64257,
      64259,
      64260,
@@ -1236,6 +1237,7 @@
      64263,
      64264,
      64266,
+     64269,
      64271,
      64272,
      64273,
@@ -2632,9 +2634,9 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-16T04:15:48Z",
+   "recorded_at": "2026-12-18T10:39:34Z",
    "recorded_on": "logout",
-   "build": "71427",
+   "build": "71542",
    "gear": [
     {
      "slot": "Chest",
@@ -2857,7 +2859,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -8,
+    "Dishonourable kills": 31,
     "Honour points": 0,
     "Renown": 0
    },
@@ -2867,7 +2869,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-16T04:14:14Z",
+    "last_played": "2026-12-18T10:37:33Z",
     "quests": [
      784,
      788,
