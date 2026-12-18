@@ -15,12 +15,12 @@
 | Felcloth | 14256 | 60s 68c | 2026-12-18 10:37 UTC | 40s 99c | 69s 33c | volatile | 12 of 12 | 2694 | -56% |
 | Fine Thread | 2321 | 1s 14c | 2026-12-18 10:37 UTC | 1s 1c | 1s 1c | steady | 12 of 12 | 5766 | +2% |
 | Heavy Silken Thread | 8343 | 18s 17c | 2026-12-18 10:37 UTC | 18s 7c | 17s 96c | steady | 12 of 12 | 1612 | +2% |
-| Ironweb Spider Silk | 14227 | 59s 57c | 2026-12-18 10:37 UTC | 53s 12c | 61s 28c | moving | 12 of 12 | 2056 | -26% |
+| Ironweb Spider Silk | 14227 | 64s 88c | 2026-12-18 10:37 UTC | 53s 12c | 61s 28c | moving | 12 of 12 | 2056 | -26% |
 | Linen Cloth | 2589 | 20c | 2026-12-18 10:37 UTC | 19c | 23c | moving | 12 of 12 | 29631 | -27% |
 | Mageweave Cloth | 4338 | 3s 90c | 2026-12-18 10:37 UTC | 3s 43c | 3s 89c | volatile | 12 of 12 | 18708 | -20% |
 | Mooncloth | 14342 | 40g 35s 85c | 2026-12-18 10:37 UTC | 40g 87s 86c | 48g 32s 99c | moving | 12 of 12 | 334 | -36% |
-| Rune Thread | 14341 | 44s 97c | 2026-12-18 10:37 UTC | 43s 74c | 43s 41c | steady | 12 of 12 | 2783 | +1% |
-| Runecloth | 14047 | 4s 39c | 2026-12-18 10:37 UTC | 4s 34c | 4s 44c | moving | 12 of 12 | 19418 | -11% |
+| Rune Thread | 14341 | 44s 97c | 2026-12-18 10:37 UTC | 43s 50c | 43s 41c | steady | 12 of 12 | 2783 | +1% |
+| Runecloth | 14047 | 4s 93c | 2026-12-18 10:37 UTC | 4s 34c | 4s 44c | moving | 12 of 12 | 22516 | -11% |
 | Shadow Silk | 10285 | 10s 32c | 2026-12-18 10:37 UTC | 9s 97c | 9s 99c | steady | 12 of 12 | 1439 | +0% |
 | Silk Cloth | 4306 | 1s 98c | 2026-12-18 10:37 UTC | 1s 75c | 1s 81c | volatile | 12 of 12 | 23226 | -4% |
 | Silken Thread | 4291 | 4s 50c | 2026-12-18 10:37 UTC | 5s 41c | 4s 96c | steady | 12 of 12 | 3222 | +14% |

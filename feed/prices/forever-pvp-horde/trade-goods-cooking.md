@@ -7,7 +7,7 @@
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
 | Bear Meat | 3173 | 20c | 2026-12-18 10:37 UTC | 30c | 26c | volatile | 12 of 12 | 2229 | +15% |
-| Big Bear Meat | 3730 | 3s 9c | 2026-12-18 10:37 UTC | 3s 14c | 3s 32c | volatile | 12 of 12 | 2544 | -24% |
+| Big Bear Meat | 3730 | 3s 9c | 2026-12-18 10:37 UTC | 3s 13c | 3s 32c | volatile | 12 of 12 | 2544 | -24% |
 | Boar Intestines | 3172 | 18c | 2026-12-18 10:37 UTC | 18c | 18c | moving | 12 of 12 | 1500 | +0% |
 | Boar Ribs | 2677 | 2s 87c | 2026-12-18 10:37 UTC | 4s 5c | 3s 35c | volatile | 12 of 12 | 1890 | +44% |
 | Buzzard Wing | 3404 | 3s 73c | 2026-12-18 10:37 UTC | 3s 48c | 3s 46c | steady | 12 of 12 | 1150 | +3% |
@@ -72,7 +72,7 @@
 | Thunder Lizard Tail | 5470 | 2s 73c | 2026-12-18 10:37 UTC | 2s 51c | 2s 18c | moving | 12 of 12 | 802 | +22% |
 | Tiger Meat | 12202 | 13s 48c | 2026-12-18 10:37 UTC | 12s 49c | 10s 22c | moving | 12 of 12 | 2740 | +41% |
 | Tough Condor Meat | 1080 | 38s 34c | 2026-12-18 10:37 UTC | 19s 33c | 15s 42c | moving | 12 of 12 | 286 | +40% |
-| Turtle Meat | 3712 | 3s 10c | 2026-12-18 10:37 UTC | 3s 5c | 3s 5c | moving | 12 of 12 | 4748 | +6% |
+| Turtle Meat | 3712 | 3s 15c | 2026-12-18 10:37 UTC | 3s 5c | 3s 5c | moving | 12 of 12 | 4748 | +6% |
 | White Spider Meat | 12205 | 2s 17c | 2026-12-18 10:37 UTC | 1s 95c | 1s 97c | steady | 12 of 12 | 1437 | -1% |
 | Zesty Clam Meat | 7974 | 1s 28c | 2026-12-18 10:37 UTC | 1s 13c | 96c | volatile | 12 of 12 | 6139 | +45% |
 

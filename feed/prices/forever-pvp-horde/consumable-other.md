@@ -143,7 +143,7 @@
 | Craftsman's Writ: Red Woolen Boots | 264052 | 25s 83c | 2026-12-18 10:37 UTC | 31s 99c | 94s 0c | volatile | 12 of 12 | 38 | -76% |
 | Craftsman's Writ: Rough Bronze Leggings | 264025 | 71s 54c | 2026-12-18 10:37 UTC | 80s 0c | 1g 10s 94c | volatile | 12 of 12 | 28 | -48% |
 | Craftsman's Writ: Runecloth Bag | 264153 | 22c | 2026-12-18 10:37 UTC | 42c | 42c | volatile | 12 of 12 | 212 | +5% |
-| Craftsman's Writ: Runecloth Boots | 264154 | 48c | 2026-12-18 10:37 UTC | 44c | 3s 44c | volatile | 12 of 12 | 262 | -99% |
+| Craftsman's Writ: Runecloth Boots | 264154 | 48c | 2026-12-18 10:37 UTC | 40c | 3s 44c | volatile | 12 of 12 | 262 | -99% |
 | Craftsman's Writ: Runic Leather Bracers | 264150 | 1s 43c | 2026-12-18 10:37 UTC | 13s 39c | 24s 58c | volatile | 12 of 12 | 171 | -78% |
 | Craftsman's Writ: Runic Leather Headband | 264146 | 50s 11c | 2026-12-18 10:37 UTC | 3s 92c | 13s 72c | volatile | 12 of 12 | 188 | -81% |
 | Craftsman's Writ: Shadow Goggles | 264034 | 30s 71c | 2026-12-18 10:37 UTC | 47s 65c | 78s 73c | volatile | 12 of 12 | 32 | -59% |
