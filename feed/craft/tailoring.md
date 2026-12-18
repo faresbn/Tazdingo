@@ -14,6 +14,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloak of Warding | 280 | 18413 | 1 | 63g 56s 50c | 51g 7s 20c | 12g 49s 30c | Auctionator |
 | Mooncloth Circlet | 280 | 14140 | 1 | 276g 49s 45c | 265g 22s 38c | 11g 27s 7c | Auctionator |
 | Felcloth Bag | 0 | 21341 | 1 | 24g 74s 44c | 17g 16s 48c | 7g 57s 96c | Auctionator |
+| Mooncloth Robe | 275 | 18486 | 1 | 184g 0s 0c | 179g 65s 44c | 4g 34s 56c | Auctionator |
 | Big Bag of Enchantment | 255 | 22249 | 1 | 16g 25s 0c | 12g 4s 88c | 4g 20s 12c | Auctionator |
 | Felblood Soul Bag | 300 | 279271 | 1 | 11g 74s 80c | 8g 3s 20c | 3g 71s 60c | Auctionator |
 | Cenarion Herb Bag | 230 | 22251 | 1 | 8g 3s 97c | 4g 98s 20c | 3g 5s 77c | Auctionator |
@@ -43,6 +44,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Stormcloth Gloves | 185 | 10011 | 1 | 1g 44s 0c | 1g 12s 44c | 31s 56c | Auctionator |
 | Azure Stormsewn Handwraps | 55 | 277036 | 1 | 33s 63c | 2s 64c | 30s 99c | Auctionator |
 | Cloudy Stormsewn Handwraps | 55 | 277012 | 1 | 32s 35c | 2s 64c | 29s 71c | Auctionator |
+| Cindercloth Robe | 205 | 10042 | 1 | 2g 99s 99c | 2g 70s 38c | 29s 61c | Auctionator |
+| Ghostweave Cord | 215 | 254073 | 1 | 3g 35s 74c | 3g 9s 11c | 26s 63c | Auctionator |
 | Orange Martial Shirt | 185 | 10052 | 1 | 1g 7s 26c | 82s 96c | 24s 30c | Auctionator |
 | Shadoweave Pants | 190 | 10002 | 1 | 1g 27s 94c | 1g 4s 38c | 23s 56c | Auctionator |
 | Black Swashbuckler's Shirt | 165 | 4336 | 1 | 77s 92c | 58s 80c | 19s 12c | Auctionator |
@@ -50,6 +53,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Spidersilk Boots | 125 | 4320 | 1 | 98s 98c | 82s 31c | 16s 67c | Auctionator |
 | Reinforced Woolen Shoulders | 95 | 4315 | 1 | 74s 52c | 58s 2c | 16s 50c | Auctionator |
 | Colorful Kilt | 70 | 10048 | 1 | 61s 94c | 45s 85c | 16s 9c | Auctionator |
+| Black Mageweave Boots | 205 | 10026 | 1 | 1g 44s 48c | 1g 28s 44c | 16s 4c | Auctionator |
 | Invoker's Cord | 150 | 215366 | 1 | 49s 99c | 34s 53c | 15s 46c | Auctionator |
 | Tuxedo Jacket | 140 | 10036 | 1 | 1g 82s 67c | 1g 67s 40c | 15s 27c | Auctionator |
 | Phoenix Pants | 100 | 4317 | 1 | 77s 61c | 62s 85c | 14s 76c | Auctionator |
@@ -66,6 +70,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Bolt of Runecloth | 210 | 14048 | 1 | 27s 20c | 21s 95c | 5s 25c | Auctionator |
 | Blue Overalls | 75 | 6263 | 1 | 42s 22c | 37s 68c | 4s 54c | Auctionator |
 | Bolt of Mageweave | 145 | 4339 | 1 | 21s 48c | 17s 15c | 4s 33c | Auctionator |
+| Gray Woolen Robe | 80 | 2585 | 1 | 45s 5c | 41s 18c | 3s 87c | Auctionator |
 | Tuxedo Shirt | 200 | 10034 | 1 | 1g 29s 51c | 1g 25s 92c | 3s 59c | Auctionator |
 | Stormcloth Shoulders | 200 | 10038 | 1 | 1g 94s 96c | 1g 91s 40c | 3s 56c | Auctionator |
 | Red Linen Vest | 35 | 6239 | 1 | 5s 82c | 2s 28c | 3s 54c | Auctionator |
@@ -82,11 +87,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Bolt of Woolen Cloth | 70 | 2997 | 1 | 8s 67c | 7s 35c | 1s 32c | Auctionator |
 | Red Linen Shirt | 40 | 2575 | 1 | 2s 78c | 1s 72c | 1s 6c | Auctionator |
 | Blue Linen Vest | 35 | 6240 | 1 | 3s 21c | 2s 28c | 93c | Auctionator |
+| Barbaric Linen Vest | 65 | 2578 | 1 | 4s 75c | 4s 19c | 56c | Auctionator |
 | Blue Linen Shirt | 40 | 2577 | 1 | 2s 7c | 1s 72c | 35c | Auctionator |
 | Brown Linen Vest | 10 | 2568 | 1 | 95c | 66c | 29c | Auctionator |
 | Bolt of Linen Cloth | 1 | 2996 | 1 | 56c | 40c | 16c | Auctionator |
 | Hands of Darkness | 120 | 7047 | 1 | 1g 4s 36c | 1g 4s 34c | 2c | Auctionator |
-| Cloak of Earth and Sky | 300 | 279270 | 1 | 185g 0s 0c | 130g 45s 59c | 54g 54s 41c | Auctionator snapshot |
-| Red Winter Clothes | 250 | 34085 | 1 | 2g 29s 89c | 1g 68s 47c | 61s 42c | Auctionator snapshot |
+| Cloak of Earth and Sky | 300 | 279270 | 1 | 165g 0s 0c | 130g 45s 59c | 34g 54s 41c | Auctionator snapshot |
+| Red Winter Clothes | 250 | 34085 | 1 | 2g 9s 96c | 1g 68s 47c | 41s 49c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
