@@ -6,8 +6,8 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Libram of Fervor | 23203 | 195g 0s 0c | 2026-12-18 20:18 UTC | 162g 47s 50c | 143g 62s 99c | moving | 12 of 12 | 11 | +28% |
-| Libram of Infusion | 279248 | 250g 74s 0c | 2026-12-18 20:18 UTC | 265g 98s 96c | 265g 98s 97c | moving | 7 of 12 | 4 |  |
-| Steadfast Libram | 279247 | 169g 0s 0c | 2026-12-18 20:18 UTC | 248g 49s 99c | 275g 99s 99c | moving | 7 of 12 | 7 |  |
+| Libram of Fervor | 23203 | 195g 0s 0c | 2026-12-18 20:18 UTC | 162g 47s 50c | 148g 50s 0c | moving | 11 of 11 | 11 | +28% |
+| Libram of Infusion | 279248 | 250g 74s 0c | 2026-12-18 20:18 UTC | 265g 98s 96c | 265g 98s 97c | moving | 7 of 11 | 4 |  |
+| Steadfast Libram | 279247 | 169g 0s 0c | 2026-12-18 20:18 UTC | 248g 49s 99c | 275g 99s 99c | moving | 7 of 11 | 7 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
