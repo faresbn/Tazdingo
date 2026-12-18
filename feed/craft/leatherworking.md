@@ -6,20 +6,21 @@ Estimated listing margins compare the product’s asking value with its reagent 
 |---|---|---|---|---|---|---|---|
 | Outlaw's Collar | 300 | 279253 | 1 | 383g 88s 87c | 266g 77s 74c | 117g 11s 13c | Auctionator |
 | Eternity Pauldrons | 300 | 279255 | 1 | 280g 77s 7c | 176g 30s 11c | 104g 46s 96c | Auctionator |
-| Stormshroud Gloves | 290 | 21278 | 1 | 77g 41s 91c | 46g 29s 88c | 31g 12s 3c | Auctionator |
+| Onyxia Scale Cloak | 0 | 15138 | 1 | 38g 2s 99c | 10g 95s 69c | 27g 7s 30c | Auctionator |
 | Golden Mantle of the Dawn | 295 | 19058 | 1 | 97g 48s 48c | 71g 80s 44c | 25g 68s 4c | Auctionator |
+| Timbermaw Brawlers | 295 | 19049 | 1 | 89g 70s 0c | 65g 40s 50c | 24g 29s 50c | Auctionator |
+| Girdle of Insight | 290 | 18504 | 1 | 55g 12s 49c | 35g 10s 80c | 20g 1s 69c | Auctionator |
 | Hide of the Wild | 300 | 18510 | 1 | 176g 39s 31c | 157g 97s 66c | 18g 41s 65c | Auctionator |
 | Storm Gauntlets | 270 | 12632 | 1 | 47g 70s 99c | 36g 43s 36c | 11g 27s 63c | Auctionator |
+| Black Dragonscale Leggings | 290 | 15052 | 1 | 48g 99s 96c | 37g 87s 46c | 11g 12s 50c | Auctionator |
 | Living Shoulders | 245 | 15061 | 1 | 36g 42s 50c | 25g 53s 60c | 10g 88s 90c | Auctionator |
 | Living Leggings | 260 | 15060 | 1 | 61g 70s 0c | 51g 11s 86c | 10g 58s 14c | Auctionator |
-| Stormshroud Shoulders | 270 | 15058 | 1 | 24g 99s 50c | 16g 15s 29c | 8g 84s 21c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 44s 7c | 13g 46s 20c | 5g 97s 87c | Auctionator |
+| Black Dragonscale Shoulders | 270 | 15051 | 1 | 39g 44s 50c | 34g 12s 21c | 5g 32s 29c | Auctionator |
 | Wild Leather Armor Kit | 300 | 279258 | 1 | 9g 88s 93c | 5g 13s 0c | 4g 75s 93c | Auctionator |
-| Volcanic Breastplate | 260 | 15053 | 1 | 6g 89s 99c | 3g 64s 46c | 3g 25s 53c | Auctionator |
 | Tooled Leather Epaulets | 275 | 252558 | 1 | 19g 0s 99c | 16g 46s 46c | 2g 54s 53c | Auctionator |
 | Cured Rugged Hide | 225 | 15407 | 2 | 26g 92s 92c | 24g 66s 0c | 2g 26s 92c | Auctionator |
 | Warbear Woolies | 260 | 15065 | 1 | 12g 51s 74c | 10g 65s 92c | 1g 85s 82c | Auctionator |
-| Stormshroud Pants | 250 | 15057 | 1 | 13g 99s 49c | 12g 26s 86c | 1g 72s 63c | Auctionator |
 | Cloudy Windraveled Drapes | 175 | 277045 | 1 | 2g 94s 30c | 1g 37s 48c | 1g 56s 82c | Auctionator |
 | Devilsaur Leggings | 290 | 15062 | 1 | 31g 89s 94c | 30g 70s 12c | 1g 19s 82c | Auctionator |
 | Wicked Leather Pants | 265 | 15087 | 1 | 18g 29s 34c | 17g 46s 46c | 82s 88c | Auctionator |
@@ -39,8 +40,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Windraveled Footwraps | 55 | 277009 | 1 | 41s 98c | 6s 0c | 35s 98c | Auctionator |
 | Cloudy Windraveled Armguards | 50 | 277005 | 1 | 39s 84c | 4s 10c | 35s 74c | Auctionator |
 | Azure Windraveled Footwraps | 55 | 277033 | 1 | 41s 47c | 6s 0c | 35s 47c | Auctionator |
-| Cloudy Windraveled Strap | 50 | 277007 | 1 | 39s 93c | 5s 5c | 34s 88c | Auctionator |
-| Cloudy Gustwoven Boots | 55 | 277003 | 1 | 40s 55c | 6s 0c | 34s 55c | Auctionator |
 | Deviate Scale Belt | 90 | 6468 | 1 | 2g 31s 44c | 1g 98s 0c | 33s 44c | Auctionator |
 | Azure Gustwoven Belt | 50 | 277025 | 1 | 37s 99c | 5s 5c | 32s 94c | Auctionator |
 | Cloudy Windraveled Cover | 175 | 277044 | 1 | 2g 10s 29c | 1g 77s 97c | 32s 32c | Auctionator |
@@ -53,6 +52,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Green Leather Armor | 130 | 4255 | 1 | 76s 23c | 60s 0c | 16s 23c | Auctionator |
 | Forceful Thick Armor Kit | 185 | 252463 | 1 | 75s 57c | 60s 35c | 15s 22c | Auctionator |
 | Fine Leather Pants | 80 | 5958 | 1 | 38s 99c | 25s 67c | 13s 32c | Auctionator |
+| Toughened Leather Gloves | 135 | 4253 | 1 | 86s 15c | 73s 8c | 13s 7c | Auctionator |
 | Murloc Scale Belt | 65 | 5780 | 1 | 29s 48c | 17s 34c | 12s 14c | Auctionator |
 | Mystic Thick Armor Kit | 185 | 252462 | 1 | 58s 20c | 49s 21c | 8s 99c | Auctionator |
 | Handstitched Leather Belt | 25 | 4237 | 1 | 10s 32c | 5s 80c | 4s 52c | Auctionator |
@@ -65,6 +65,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Embossed Leather Boots | 55 | 2309 | 1 | 10s 54c | 8s 10c | 2s 44c | Auctionator |
 | Camp Tent | 0 | 279978 | 1 | 6s 80c | 4s 75c | 2s 5c | Auctionator |
 | Comfortable Leather Hat | 175 | 8174 | 1 | 1g 27s 87c | 1g 25s 98c | 1s 89c | Auctionator |
+| Handstitched Leather Pants | 15 | 2303 | 1 | 5s 67c | 3s 90c | 1s 77c | Auctionator |
 | Medium Armor Kit | 90 | 2313 | 1 | 9s 43c | 8s 10c | 1s 33c | Auctionator |
 | Handstitched Leather Vest | 1 | 5957 | 1 | 3s 54c | 2s 95c | 59c | Auctionator |
 | Embossed Leather Vest | 40 | 2300 | 1 | 8s 19c | 8s 0c | 19c | Auctionator |

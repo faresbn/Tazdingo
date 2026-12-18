@@ -32,7 +32,9 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Savory Stag Sliders | 225 | 250065 | 1 | 7s 40c | 6s 78c | 62c | Auctionator |
 | Poached Sunscale Salmon | 250 | 13932 | 1 | 3s 82c | 3s 20c | 62c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 3s 89c | 3s 31c | 58c | Auctionator |
+| Smoked Bear Meat | 40 | 6890 | 1 | 87c | 32c | 55c | Auctionator |
 | Succulent Pork Ribs | 110 | 2685 | 1 | 8s 99c | 8s 50c | 49c | Auctionator |
+| Rainbow Fin Albacore | 50 | 5095 | 1 | 79c | 39c | 40c | Auctionator |
 | Basic Campfire | 1 | 279981 | 1 | 68c | 38c | 30c | Auctionator |
 | Heavy Crocolisk Stew | 150 | 20074 | 1 | 4s 20c | 3s 90c | 30c | Auctionator |
 

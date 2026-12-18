@@ -12,6 +12,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 15g 16s 55c | 12g 53s 44c | 2g 63s 11c | Auctionator |
 | Gnomish Net-o-Matic Projector | 210 | 10720 | 1 | 2g 9s 44c | 1g 20s 92c | 88s 52c | Auctionator |
 | Thorium Rifle | 260 | 15995 | 1 | 4g 6s 50c | 3g 22s 6c | 84s 44c | Auctionator |
+| Gnomish Harm Prevention Belt | 215 | 10721 | 1 | 2g 57s 20c | 1g 76s 8c | 81s 12c | Auctionator |
 | Powerful Seaforium Charge | 275 | 18594 | 1 | 2g 49s 0c | 1g 93s 22c | 55s 78c | Auctionator |
 | Fire Goggles | 205 | 10500 | 1 | 2g 11s 97c | 1g 60s 20c | 51s 77c | Auctionator |
 | Minor Recombobulator | 140 | 4381 | 1 | 88s 89c | 39s 57c | 49s 32c | Auctionator |
@@ -27,6 +28,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Deadly Scope | 210 | 10546 | 1 | 82s 32c | 63s 48c | 18s 84c | Auctionator |
 | SAF-T Bomb | 215 | 260805 | 1 | 83s 9c | 64s 31c | 18s 78c | Auctionator |
 | Masterwork Target Dummy | 275 | 16023 | 1 | 3g 17s 98c | 2g 99s 39c | 18s 59c | Auctionator |
+| Lovingly Crafted Boomstick | 120 | 4372 | 1 | 95s 94c | 78s 19c | 17s 75c | Auctionator |
 | Craftsman's Monocle | 185 | 4393 | 1 | 69s 18c | 52s 98c | 16s 20c | Auctionator |
 | SAF-T Bell | 175 | 260799 | 1 | 34s 57c | 19s 1c | 15s 56c | Auctionator |
 | Inlaid Mithril Cylinder Plans | 200 | 10713 | 1 | 39s 39c | 25s 0c | 14s 39c | Auctionator |

@@ -5,7 +5,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
 | Steadfast Libram | 300 | 279247 | 1 | 280g 99s 99c | 143g 33s 98c | 137g 66s 1c | Auctionator |
-| Torch of Light | 300 | 279246 | 1 | 370g 99s 99c | 237g 46s 97c | 133g 53s 2c | Auctionator |
 | Idol of the Ursine Twins | 300 | 279251 | 1 | 273g 40s 92c | 143g 33s 98c | 130g 6s 94c | Auctionator |
 | Idol of Swiftness | 300 | 279250 | 1 | 220g 48s 98c | 143g 33s 98c | 77g 15s 0c | Auctionator |
 | Dreambough Wand | 215 | 249234 | 1 | 2g 75s 0c | 1g 74s 65c | 1g 0s 35c | Auctionator |
