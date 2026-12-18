@@ -150,6 +150,7 @@
 | Delicate Feather | 5636 | 80c | 2026-12-18 10:37 UTC | 78c | 76c | volatile | 12 of 12 | 44 | +3% |
 | Delicate Insect Wing | 6302 | 6s 48c | 2026-12-18 10:37 UTC | 6s 28c | 6s 28c | steady | 12 of 12 | 127 | +0% |
 | Delicate Ribcage | 11416 | 3s 28c | 2026-12-18 10:37 UTC | 3s 28c | 3s 28c | steady | 12 of 12 | 44 | +0% |
+| Depleted Windstone | 251931 | 1s 0c | 2026-12-18 10:37 UTC | 1s 0c |  | too new | 1 of 12 | 4 |  |
 | Dire Wolf Fang | 893 | 3s 0c | 2026-12-15 20:23 UTC | 3s 0c |  | too new | 1 of 12 | 1 |  |
 | Dirty Kodo Scale | 5121 | 4s 59c | 2026-12-18 10:37 UTC | 3s 14c | 4s 20c | volatile | 12 of 12 | 8 | -28% |
 | Dirty Trogg Cloth | 2591 | 1s 0c | 2026-12-14 19:00 UTC | 1s 0c |  | too new | 1 of 12 | 2 |  |

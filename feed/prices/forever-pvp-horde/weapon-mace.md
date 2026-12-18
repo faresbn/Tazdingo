@@ -438,6 +438,7 @@
 | Flanged Mace | 766 | 1s 30c | 2026-12-18 10:37 UTC | 7s 72c | 5s 96c | volatile | 12 of 12 | 14 | +84% |
 | Foulmountain Family Hammer | 285212 | 66s 99c | 2026-12-16 04:15 UTC | 54s 49c | 42s 0c | volatile | 11 of 12 | 10 | +111% |
 | Frostmane Club | 2259 | 3g 99s 99c | 2026-12-18 10:37 UTC | 3g 99s 99c |  | too new | 1 of 12 | 1 |  |
+| Frostmane Scepter | 3223 | 5g 99s 0c | 2026-12-18 10:37 UTC | 5g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Giant Club | 15226 | 89s 0c | 2026-12-18 10:37 UTC | 87s 47c | 87s 45c | steady | 12 of 12 | 83 | +0% |
 | Giant Club of Agility | 15226 | 95s 0c | 2026-12-18 10:37 UTC | 94s 0c | 94s 0c | moving | 12 of 12 | 2 | +7% |
 | Giant Club of Arcane Protection | 15226 | 98s 98c | 2026-12-18 10:37 UTC | 1g 19s 49c | 89s 20c | moving | 9 of 12 | 2 | +37% |
@@ -691,6 +692,7 @@
 | Midnight Mace | 936 | 1g 29s 98c | 2026-12-18 10:37 UTC | 1g 31s 50c | 1g 30s 86c | moving | 12 of 12 | 14 | +1% |
 | Mighty Iron Hammer | 3492 | 1g 14s 43c | 2026-12-18 10:37 UTC | 1g 3s 62c | 95s 0c | moving | 12 of 12 | 11 | +37% |
 | Mithril Warhammer | 250608 | 92s 0c | 2026-12-18 10:37 UTC | 1g 44s 29c | 1g 69s 28c | moving | 12 of 12 | 18 | -22% |
+| Mo'grosh Masher | 2821 | 5g 99s 0c | 2026-12-18 10:37 UTC | 5g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Molok's Masher | 282702 | 5g 0s 0c | 2026-12-16 04:15 UTC | 4g 0s 16c | 3g 0s 16c | volatile | 6 of 12 | 1 | +60% |
 | Morning Star | 2532 | 9g 58s 0c | 2026-12-16 04:15 UTC | 10g 7s 90c | 9g 58s 0c | moving | 6 of 12 | 1 | +25% |
 | Mug O' Hurt | 4090 | 2g 15s 68c | 2026-12-18 10:37 UTC | 2g 31s 98c | 2g 39s 0c | steady | 12 of 12 | 13 | -3% |
@@ -1030,6 +1032,7 @@
 | Skullcrusher Mace of the Whale | 1608 | 2g 46s 0c | 2026-12-18 10:37 UTC | 2g 55s 99c | 2g 70s 0c | steady | 11 of 12 | 2 | -7% |
 | Skullcrusher Mace of the Wolf | 1608 | 2g 60s 99c | 2026-12-16 04:15 UTC | 2g 82s 99c | 2g 81s 49c | steady | 8 of 12 | 1 | -2% |
 | Slaghammer | 1976 | 12g 99s 95c | 2026-12-18 10:37 UTC | 12g 99s 95c | 12g 0s 0c | moving | 11 of 12 | 7 | +12% |
+| Small Wooden Hammer | 2055 | 7g 99s 0c | 2026-12-18 10:37 UTC | 7g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Smashing Star | 15228 | 2g 83s 0c | 2026-12-18 10:37 UTC | 2g 83s 50c | 2g 84s 50c | steady | 12 of 12 | 44 | -1% |
 | Smashing Star of Agility | 15228 | 2g 83s 0c | 2026-12-18 10:37 UTC | 2g 84s 50c | 2g 85s 0c | steady | 12 of 12 | 1 | -1% |
 | Smashing Star of Arcane Protection | 15228 | 2g 99s 99c | 2026-12-16 04:15 UTC | 2g 84s 67c | 2g 85s 77c | steady | 8 of 12 | 1 | -1% |
@@ -1130,6 +1133,7 @@
 | Staunch Hammer of the Wolf | 4569 | 14s 0c | 2026-12-18 10:37 UTC | 7s 55c | 9s 0c | moving | 11 of 12 | 4 | -27% |
 | Steelscale Crushfish | 6360 | 5g 0s 0c | 2026-12-18 10:37 UTC | 5g 0s 0c | 4g 76s 50c | moving | 10 of 12 | 2 | +13% |
 | Stone Club | 3787 | 43s 25c | 2026-12-18 10:37 UTC | 42s 93c | 42s 87c | steady | 12 of 12 | 15 | +0% |
+| Stone Gnoll Hammer | 781 | 6g 99s 0c | 2026-12-18 10:37 UTC | 6g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Stone Hammer | 15260 | 1g 15s 42c | 2026-12-18 10:37 UTC | 1g 15s 42c | 1g 15s 41c | steady | 12 of 12 | 72 | +0% |
 | Stone Hammer of Agility | 15260 | 1g 15s 49c | 2026-12-15 20:23 UTC | 1g 15s 74c | 1g 30s 64c | moving | 10 of 12 | 2 | +0% |
 | Stone Hammer of Arcane Protection | 15260 | 1g 15s 44c | 2026-12-18 10:37 UTC | 1g 15s 46c | 1g 15s 48c | volatile | 12 of 12 | 2 | -37% |

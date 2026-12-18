@@ -3780,6 +3780,7 @@
 | Green Iron Helm | 3836 | 74s 90c | 2026-12-18 10:37 UTC | 62s 99c | 60s 48c | moving | 12 of 12 | 68 | +15% |
 | Green Iron Leggings | 3842 | 31s 78c | 2026-12-18 10:37 UTC | 33s 39c | 31s 80c | steady | 11 of 12 | 86 | +5% |
 | Green Iron Shoulders | 3840 | 25s 90c | 2026-12-18 10:37 UTC | 25s 95c | 26s 15c | steady | 12 of 12 | 52 | -2% |
+| Greymist Gauntlets | 284185 | 4g 99s 0c | 2026-12-18 10:37 UTC | 4g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Grunt's AnkleWraps | 15506 | 8s 99c | 2026-12-18 10:37 UTC | 9s 0c | 9s 10c | moving | 12 of 12 | 30 | -7% |
 | Grunt's AnkleWraps of Agility | 15506 | 50s 96c | 2026-12-16 04:15 UTC | 9s 99c | 9s 69c | moving | 8 of 12 | 1 | +16% |
 | Grunt's AnkleWraps of Arcane Protection | 15506 | 17s 50c | 2026-12-16 04:15 UTC | 17s 50c | 14s 0c | volatile | 8 of 12 | 1 | +90% |
@@ -8829,6 +8830,7 @@
 | Rough Bronze Shoulders | 3480 | 14s 88c | 2026-12-18 10:37 UTC | 21s 94c | 14s 43c | volatile | 12 of 12 | 92 | +69% |
 | Rough Copper Chain Boots | 277672 | 47s 48c | 2026-12-18 10:37 UTC | 52s 87c | 54s 0c | moving | 11 of 12 | 38 | -2% |
 | Rough Copper Vest | 10421 | 7s 96c | 2026-12-18 10:37 UTC | 6s 93c | 5s 69c | volatile | 12 of 12 | 64 | +76% |
+| Royal Frostmane Girdle | 2546 | 4g 99s 0c | 2026-12-18 10:37 UTC | 4g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Runed Copper Belt | 2857 | 3s 99c | 2026-12-18 10:37 UTC | 3s 97c | 3s 99c | moving | 12 of 12 | 208 | -16% |
 | Runed Copper Bracers | 2854 | 9s 92c | 2026-12-18 10:37 UTC | 4s 40c | 4s 65c | volatile | 12 of 12 | 74 | -7% |
 | Runed Copper Breastplate | 2864 | 32s 0c | 2026-12-18 10:37 UTC | 24s 53c | 24s 53c | moving | 12 of 12 | 16 | -2% |

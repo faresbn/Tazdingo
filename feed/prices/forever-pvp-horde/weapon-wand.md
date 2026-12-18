@@ -166,6 +166,7 @@
 | Lunar Wand of the Prophet | 15283 | 8g 90s 1c | 2026-12-12 | 8g 90s 1c |  | too new | 1 of 12 | 1 |  |
 | Lunar Wand of the Sorcerer | 15283 | 7g 90s 0c | 2026-12-14 19:00 UTC | 9g 74s 97c | 9g 81s 0c | steady | 8 of 12 | 1 | +4% |
 | Lunar Wand of the Whale | 15283 | 7g 54s 91c | 2026-12-18 10:37 UTC | 7g 99s 98c | 9g 54s 14c | moving | 10 of 12 | 2 | -26% |
+| Moongazer's Wand | 284193 | 14g 99s 0c | 2026-12-18 10:37 UTC | 14g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Novice's Practice Wand | 247789 | 1s 50c | 2026-12-18 10:37 UTC | 2s 15c | 1s 50c | volatile | 12 of 12 | 89 | +131% |
 | Opaque Wand | 5207 | 10s 90c | 2026-12-18 10:37 UTC | 10s 83c | 10s 80c | steady | 12 of 12 | 35 | +0% |
 | Pestilent Wand | 5347 | 48s 0c | 2026-12-18 10:37 UTC | 48s 0c | 70s 99c | moving | 9 of 12 | 1 | -38% |
@@ -216,6 +217,7 @@
 | Wand of Arcane Potency | 18338 | 4g 60s 0c | 2026-12-18 10:37 UTC | 3g 92s 99c | 4g 17s 49c | volatile | 12 of 12 | 30 | -21% |
 | Wand of Eventide | 5214 | 42s 97c | 2026-12-18 10:37 UTC | 41s 0c | 40s 99c | steady | 12 of 12 | 17 | +0% |
 | Whelpfire Wand | 281925 | 1g 50s 0c | 2026-12-18 10:37 UTC | 5g 0s 0c | 2g 37s 0c | volatile | 10 of 12 | 4 | +123% |
+| Wisesight Wand | 286750 | 7g 0s 0c | 2026-12-18 10:37 UTC | 7g 76s 22c |  | too new | 2 of 12 | 2 |  |
 | Wizard's Hand | 15280 | 2g 8s 0c | 2026-12-18 10:37 UTC | 2g 9s 50c | 2g 19s 49c | steady | 12 of 12 | 49 | -7% |
 | Wizard's Hand of Arcane Protection | 15280 | 2g 8s 99c | 2026-12-18 10:37 UTC | 3g 10s 0c | 3g 10s 0c | moving | 10 of 12 | 2 | +1% |
 | Wizard's Hand of Arcane Wrath | 15280 | 2g 8s 0c | 2026-12-18 10:37 UTC | 2g 89s 0c | 5g 0s 45c | volatile | 12 of 12 | 3 | -63% |

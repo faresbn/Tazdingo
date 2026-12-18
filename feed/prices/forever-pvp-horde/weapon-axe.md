@@ -110,6 +110,7 @@
 | Bearded Axe | 2025 | 50s 0c | 2026-12-06 12:49 UTC | 75s 0c |  | volatile | 2 of 12 | 5 | -25% |
 | Bearded Boneaxe | 2878 | 1g 98s 0c | 2026-12-18 10:37 UTC | 1g 73s 50c | 1g 49s 50c | moving | 12 of 12 | 14 | +16% |
 | Beaten Battle Axe | 1417 | 90c | 2026-12-18 10:37 UTC | 1s 73c | 1s 15c | volatile | 12 of 12 | 12 | +73% |
+| Black Metal Axe | 885 | 3g 99s 0c | 2026-12-18 10:37 UTC | 3g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Black Metal War Axe | 2015 | 9g 6s 0c | 2026-12-18 10:37 UTC | 5g 36s 50c | 1g 17s 0c | volatile | 4 of 12 | 1 | +701% |
 | Blackrock Champion's Axe | 1455 | 4g 42s 16c | 2026-12-18 10:37 UTC | 3g 51s 72c | 3g 25s 36c | volatile | 4 of 12 | 1 |  |
 | Bloodspiller | 7753 | 4g 50s 0c | 2026-12-18 10:37 UTC | 3g 32s 30c | 3g 42s 80c | volatile | 12 of 12 | 10 | -9% |
@@ -785,6 +786,7 @@
 | Lord Alexander's Battle Axe | 13003 | 6g 30s 99c | 2026-12-18 10:37 UTC | 6g 66s 65c | 7g 35s 48c | moving | 12 of 12 | 23 | -15% |
 | Lumbering Ogre Axe | 1521 | 2g 50s 0c | 2026-12-18 10:37 UTC | 2g 89s 0c | 3g 0s 0c | moving | 11 of 12 | 5 | -4% |
 | Lumberjack Axe | 768 | 1s 75c | 2026-12-18 10:37 UTC | 1s 77c | 1s 78c | steady | 12 of 12 | 12 | -6% |
+| Lupine Axe | 1220 | 5g 99s 0c | 2026-12-18 10:37 UTC | 5g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Manslayer | 10570 | 19g 99s 98c | 2026-12-18 10:37 UTC | 30g 0s 0c | 25g 38s 15c | volatile | 12 of 12 | 6 | +18% |
 | Marauder Axe | 4826 | 1g 0s 0c | 2026-12-14 19:00 UTC | 2g 0s 0c | 1g 86s 66c | volatile | 7 of 12 | 1 | +62% |
 | Massive Battle Axe | 15269 | 30s 28c | 2026-12-18 10:37 UTC | 30s 27c | 30s 27c | steady | 12 of 12 | 65 | +0% |
@@ -896,6 +898,7 @@
 | Moon Cleaver of the Wolf | 15236 | 2g 74s 79c | 2026-12-18 10:37 UTC | 2g 74s 92c | 2g 76s 50c | steady | 10 of 12 | 2 | -7% |
 | Night Reaver | 1318 | 9g 49s 94c | 2026-12-18 10:37 UTC | 7g 78s 50c | 5g 99s 1c | volatile | 12 of 12 | 16 | +57% |
 | Obsidian Cleaver | 9383 | 24g 99s 0c | 2026-12-18 10:37 UTC | 13g 50s 49c | 14g 5s 99c | moving | 12 of 12 | 6 | -6% |
+| Orcish Cleaver | 4949 | 4g 99s 0c | 2026-12-18 10:37 UTC | 4g 99s 0c |  | too new | 1 of 12 | 2 |  |
 | Prospector Axe | 12975 | 5g 99s 99c | 2026-12-18 10:37 UTC | 4g 20s 11c | 4g 64s 62c | moving | 12 of 12 | 20 | -12% |
 | Razor Axe | 15272 | 5g 17s 35c | 2026-12-18 10:37 UTC | 5g 17s 59c | 5g 59s 50c | steady | 12 of 12 | 76 | -14% |
 | Razor Axe of Agility | 15272 | 7g 17s 36c | 2026-12-18 10:37 UTC | 5g 53s 99c | 6g 1s 49c | moving | 10 of 12 | 2 | -13% |
@@ -1091,6 +1094,7 @@
 | Shovelphlange's Mining Axe | 9378 | 35g 71s 65c | 2026-12-09 09:37 UTC | 35g 71s 65c |  | too new | 1 of 12 | 1 |  |
 | Sickle Axe | 1602 | 17g 0s 0c | 2026-12-16 04:15 UTC | 17g 75s 0c | 15g 15s 15c | moving | 11 of 12 | 5 | +20% |
 | Skull Hatchet | 2066 | 6g 99s 0c | 2026-12-18 10:37 UTC | 1g 99s 99c | 1g 99s 99c | volatile | 3 of 12 | 1 |  |
+| Slayer's Battle Axe | 1461 | 6g 99s 0c | 2026-12-18 10:37 UTC | 6g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Splintering Battle Axe | 4020 | 1g 11s 90c | 2026-12-18 10:37 UTC | 1g 11s 90c | 1g 11s 98c | steady | 12 of 12 | 7 | +0% |
 | Splitting Hatchet | 15231 | 50s 31c | 2026-12-18 10:37 UTC | 50s 73c | 50s 32c | steady | 12 of 12 | 54 | +1% |
 | Splitting Hatchet of Agility | 15231 | 4g 50s 22c | 2026-12-14 19:00 UTC | 99s 0c | 98s 50c | volatile | 8 of 12 | 2 | -5% |

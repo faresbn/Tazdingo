@@ -2598,6 +2598,7 @@
 | Cloak of Fire | 14134 | 4g 97s 0c | 2026-12-18 10:37 UTC | 7g 34s 98c | 9g 0s 0c | moving | 11 of 12 | 7 | -23% |
 | Cloak of Flames | 3475 | 615g 0s 0c | 2026-12-14 19:00 UTC | 607g 0s 0c | 632g 49s 99c | volatile | 8 of 12 | 2 | -49% |
 | Cloak of Night | 4447 | 2g 50s 67c | 2026-12-15 20:23 UTC | 1g 99s 0c | 1g 98s 71c | steady | 4 of 12 | 2 | +0% |
+| Cloak of Rot | 4462 | 3g 99s 0c | 2026-12-18 10:37 UTC | 3g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Cloak of Warding | 18413 | 53g 56s 54c | 2026-12-18 10:37 UTC | 61g 4s 80c | 63g 56s 50c | moving | 12 of 12 | 10 | -12% |
 | Cloudy Stormsewn Cord | 277013 | 44s 12c | 2026-12-18 10:37 UTC | 45s 48c | 48s 35c | moving | 12 of 12 | 30 | -8% |
 | Cloudy Stormsewn Cowl | 277046 | 2g 88s 97c | 2026-12-18 10:37 UTC | 2g 9s 48c | 1g 33s 61c | volatile | 12 of 12 | 29 | +63% |
@@ -10841,6 +10842,7 @@
 | Ranger Cloak of the Tiger | 7483 | 2g 26s 0c | 2026-12-18 10:37 UTC | 2g 74s 40c | 1g 57s 20c | volatile | 11 of 12 | 3 | +103% |
 | Ranger Cloak of the Whale | 7483 | 53s 89c | 2026-12-15 20:23 UTC | 42s 27c | 42s 29c | steady | 8 of 12 | 1 | +0% |
 | Ranger Cloak of the Wolf | 7483 | 59s 0c | 2026-12-15 20:23 UTC | 49s 28c | 49s 28c | volatile | 5 of 12 | 1 | +1% |
+| Rat Cloth Belt | 2283 | 7g 99s 0c | 2026-12-18 10:37 UTC | 7g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Rathorian's Cape | 5111 | 1g 88s 0c | 2026-12-18 10:37 UTC | 12s 49c | 12s 99c | moving | 12 of 12 | 4 | -9% |
 | Ravager's Cloak | 14771 | 49s 0c | 2026-12-18 10:37 UTC | 49s 49c | 47s 50c | moving | 12 of 12 | 6 | +21% |
 | Raven's Claws | 6628 | 50s 0c | 2026-12-18 10:37 UTC | 37s 95c | 39s 92c | moving | 12 of 12 | 6 | -15% |
@@ -12846,6 +12848,7 @@
 | Silksand Wraps | 14425 | 62s 87c | 2026-12-18 10:37 UTC | 62s 96c | 62s 97c | steady | 12 of 12 | 13 | -5% |
 | Silkspun Gloves | 282636 | 1g 99s 99c | 2026-12-09 09:37 UTC | 1g 99s 99c | 1g 99s 99c | moving | 3 of 12 | 1 |  |
 | Silver Dress Robes | 2618 | 2g 79s 0c | 2026-12-18 10:37 UTC | 2g 79s 0c | 2g 80s 0c | volatile | 11 of 12 | 2 | -46% |
+| Silver-lined Bracers | 3224 | 7g 99s 0c | 2026-12-18 10:37 UTC | 7g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Silver-thread Amice | 6395 | 48s 80c | 2026-12-18 10:37 UTC | 17s 98c | 18s 2c | moving | 12 of 12 | 35 | -2% |
 | Silver-thread Armor | 7110 | 32s 60c | 2026-12-18 10:37 UTC | 28s 30c | 23s 49c | volatile | 11 of 12 | 15 | +22% |
 | Silver-thread Boots | 6394 | 1g 24s 92c | 2026-12-18 10:37 UTC | 18s 44c | 18s 95c | moving | 12 of 12 | 29 | -5% |

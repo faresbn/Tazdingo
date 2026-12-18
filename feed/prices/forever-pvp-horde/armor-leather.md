@@ -1062,6 +1062,7 @@
 | Bristlebark Britches | 14574 | 26s 33c | 2026-12-18 10:37 UTC | 28s 11c | 26s 96c | steady | 12 of 12 | 18 | +6% |
 | Bristlebark Gloves | 14572 | 25s 95c | 2026-12-18 10:37 UTC | 29s 79c | 15s 66c | volatile | 12 of 12 | 20 | +128% |
 | Broken Tooth's Flayed Hide | 282557 | 3g 99s 99c | 2026-12-07 13:15 UTC | 4g 0s 0c | 3g 99s 99c | steady | 4 of 12 | 2 | +0% |
+| Brood Mother Carapace | 3000 | 7g 99s 0c | 2026-12-18 10:37 UTC | 7g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Buckled Harness | 6523 | 1g 24s 0c | 2026-12-18 10:37 UTC | 81s 0c | 93s 50c | volatile | 12 of 12 | 10 | -14% |
 | Budding Leaf Belt | 284382 | 50s 0c | 2026-12-18 10:37 UTC | 49s 99c | 46s 4c | moving | 12 of 12 | 3 | +24% |
 | Burnt Leather Belt | 4666 | 1s 72c | 2026-12-18 10:37 UTC | 9s 42c | 4s 20c | volatile | 12 of 12 | 5 | +278% |
@@ -2583,6 +2584,7 @@
 | Fletcher's Gloves | 7348 | 8s 84c | 2026-12-18 10:37 UTC | 8s 91c | 8s 99c | moving | 12 of 12 | 72 | -14% |
 | Flintrock Shoulders | 7755 | 35g 80s 0c | 2026-12-18 10:37 UTC | 30g 80s 0c | 26g 65s 7c | moving | 12 of 12 | 5 | +19% |
 | Foreman's Enforcers | 285351 | 40s 89c | 2026-12-18 10:37 UTC | 33s 0c | 37s 50c | volatile | 12 of 12 | 8 | -24% |
+| Foreman's Gloves | 2167 | 3g 99s 0c | 2026-12-18 10:37 UTC | 3g 99s 0c |  | too new | 1 of 12 | 2 |  |
 | Forest Leather Belt | 6382 | 19s 88c | 2026-12-18 10:37 UTC | 15s 99c | 14s 96c | moving | 12 of 12 | 20 | +28% |
 | Forest Leather Boots | 3057 | 11s 99c | 2026-12-18 10:37 UTC | 26s 58c | 14s 45c | volatile | 12 of 12 | 20 | +84% |
 | Forest Leather Bracers | 3202 | 53s 69c | 2026-12-18 10:37 UTC | 49s 34c | 44s 99c | moving | 12 of 12 | 29 | +11% |
@@ -2926,6 +2928,7 @@
 | Glyphed Leggings | 4060 | 56s 50c | 2026-12-18 10:37 UTC | 56s 57c | 56s 57c | steady | 12 of 12 | 30 | +0% |
 | Glyphed Mitts | 6419 | 31s 0c | 2026-12-18 10:37 UTC | 24s 85c | 24s 85c | steady | 12 of 12 | 20 | +2% |
 | Gnarlpine Leggings | 18611 | 5g 99s 0c | 2026-12-18 10:37 UTC | 4g 0s 0c |  | too new | 2 of 12 | 2 |  |
+| Gnoll Hide Boots | 281993 | 4g 99s 0c | 2026-12-18 10:37 UTC | 4g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Gnoll Kindred Bracers | 1213 | 1g 19s 0c | 2026-12-18 10:37 UTC | 1g 19s 0c | 1g 19s 0c | volatile | 11 of 12 | 1 | -20% |
 | Gnoll War Harness | 1211 | 2g 55s 19c | 2026-12-18 10:37 UTC | 2g 88s 5c | 2g 85s 56c | moving | 10 of 12 | 4 | +35% |
 | Gnomish Harm Prevention Belt | 10721 | 2g 85s 85c | 2026-12-18 10:37 UTC | 2g 48s 64c | 2g 80s 49c | moving | 12 of 12 | 12 | -11% |
@@ -4949,6 +4952,7 @@
 | Jadefire Sabatons of the Tiger | 15389 | 5g 20s 75c | 2026-12-18 10:37 UTC | 4g 37s 0c | 4g 54s 95c | moving | 12 of 12 | 2 | -13% |
 | Jadefire Sabatons of the Whale | 15389 | 1g 50s 0c | 2026-12-14 19:00 UTC | 1g 50s 0c | 1g 50s 0c | moving | 4 of 12 | 2 | +30% |
 | Jadefire Sabatons of the Wolf | 15389 | 4g 46s 15c | 2026-12-18 10:37 UTC | 5g 23s 7c | 2g 0s 0c | volatile | 11 of 12 | 1 | +178% |
+| Jurassic Wristguards | 6198 | 9g 0s 0c | 2026-12-18 10:37 UTC | 9g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Keeper's Armor | 14664 | 1g 50s 97c | 2026-12-18 10:37 UTC | 1g 50s 99c | 1g 51s 0c | steady | 12 of 12 | 12 | +0% |
 | Keeper's Bindings | 14663 | 1g 9s 0c | 2026-12-18 10:37 UTC | 1g 1s 0c | 1g 0s 50c | moving | 10 of 12 | 16 | +1% |
 | Keeper's Cord | 14661 | 1g 5s 0c | 2026-12-18 10:37 UTC | 1g 2s 50c | 1g 0s 0c | steady | 12 of 12 | 18 | +2% |
@@ -4960,10 +4964,12 @@
 | Light Leather Bracers | 7281 | 20s 85c | 2026-12-18 10:37 UTC | 6s 25c | 6s 69c | volatile | 12 of 12 | 180 | -22% |
 | Light Leather Pants | 7282 | 5s 94c | 2026-12-18 10:37 UTC | 5s 98c | 5s 99c | steady | 12 of 12 | 106 | +0% |
 | Lionfur Armor | 17922 | 40s 55c | 2026-12-16 04:15 UTC | 35s 22c | 48s 0c | volatile | 11 of 12 | 4 | -38% |
+| Lithe Boots | 6201 | 19g 0s 0c | 2026-12-18 10:37 UTC | 19g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Living Crown | 252561 | 250g 71s 21c | 2026-12-18 10:37 UTC | 284g 70s 13c | 297g 49s 47c | moving | 12 of 12 | 16 | -17% |
 | Living Leggings | 15060 | 45g 58s 0c | 2026-12-18 10:37 UTC | 61g 70s 0c | 54g 20s 0c | moving | 10 of 12 | 2 | +14% |
 | Living Shoulders | 15061 | 29g 99s 0c | 2026-12-18 10:37 UTC | 36g 42s 50c | 33g 20s 93c | moving | 12 of 12 | 24 | +27% |
 | Loch Croc Hide Vest | 6197 | 5g 7s 19c | 2026-12-18 10:37 UTC | 2g 0s 0c | 2g 0s 0c | moving | 5 of 12 | 1 |  |
+| Lumberjack Jerkin | 2112 | 6g 99s 0c | 2026-12-18 10:37 UTC | 6g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Lupine Cord | 15011 | 15s 0c | 2026-12-18 10:37 UTC | 12s 89c | 13s 72c | moving | 12 of 12 | 40 | -16% |
 | Lupine Cord of Agility | 15011 | 1g 10s 0c | 2026-12-16 04:15 UTC | 1g 2s 0c | 1g 13s 0c | moving | 10 of 12 | 4 | -23% |
 | Lupine Cord of Arcane Protection | 15011 | 20s 74c | 2026-12-18 10:37 UTC | 20s 74c | 20s 74c | volatile | 8 of 12 | 1 | -39% |

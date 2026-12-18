@@ -19,6 +19,7 @@
 | Formula: Enchant Boots - Minor Agility | 6377 | 21s 37c | 2026-12-18 10:37 UTC | 11s 49c | 9s 95c | volatile | 12 of 12 | 59 | +16% |
 | Formula: Enchant Boots - Speed | 289560 | 16g 99s 99c | 2026-11-16 | 10g 85s 49c |  | too new | 0 of 12 |  |  |
 | Formula: Enchant Boots - Spirit | 16220 | 80s 15c | 2026-12-18 10:37 UTC | 98s 67c | 88s 50c | moving | 12 of 12 | 42 | +13% |
+| Formula: Enchant Bracer - Agility | 249488 | 65g 65s 65c | 2026-12-18 10:37 UTC | 65g 65s 65c |  | too new | 1 of 12 | 5 |  |
 | Formula: Enchant Bracer - Deflection | 11223 | 89s 55c | 2026-12-18 10:37 UTC | 1g 55s 71c | 1g 15s 45c | volatile | 12 of 12 | 43 | +61% |
 | Formula: Enchant Bracer - Greater Intellect | 16214 | 26g 86s 99c | 2026-12-18 10:37 UTC | 24g 49s 50c | 25g 9s 99c | moving | 12 of 12 | 12 | -10% |
 | Formula: Enchant Bracer - Greater Spirit | 11204 | 35s 0c | 2026-12-18 10:37 UTC | 18s 98c | 17s 50c | volatile | 12 of 12 | 43 | +25% |

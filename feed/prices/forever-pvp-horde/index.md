@@ -9,13 +9,13 @@ Open only the file for the item's category. Each lists every item recorded in it
 Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/main/<path>
 
 - `feed/prices/forever-pvp-horde/alerts.md`: deals under the usual price, below vendor price, investment watch, short supply and movers.
-- `feed/prices/forever-pvp-horde/armor-cloth.md`: Armor: Cloth, 15449 items.
+- `feed/prices/forever-pvp-horde/armor-cloth.md`: Armor: Cloth, 15452 items.
 - `feed/prices/forever-pvp-horde/armor-cosmetic.md`: Armor: Cosmetic, 3 items.
 - `feed/prices/forever-pvp-horde/armor-idol.md`: Armor: Idol, 3 items.
-- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12447 items.
+- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12453 items.
 - `feed/prices/forever-pvp-horde/armor-libram.md`: Armor: Libram, 3 items.
-- `feed/prices/forever-pvp-horde/armor-mail.md`: Armor: Mail, 11340 items.
-- `feed/prices/forever-pvp-horde/armor-miscellaneous.md`: Armor: Miscellaneous, 4527 items.
+- `feed/prices/forever-pvp-horde/armor-mail.md`: Armor: Mail, 11342 items.
+- `feed/prices/forever-pvp-horde/armor-miscellaneous.md`: Armor: Miscellaneous, 4529 items.
 - `feed/prices/forever-pvp-horde/armor-plate.md`: Armor: Plate, 5741 items.
 - `feed/prices/forever-pvp-horde/armor-shield.md`: Armor: Shield, 3058 items.
 - `feed/prices/forever-pvp-horde/armor-totem.md`: Armor: Totem, 2 items.
@@ -32,12 +32,12 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/container.md`: Container, 55 items.
 - `feed/prices/forever-pvp-horde/key.md`: Key, 12 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-holiday.md`: Miscellaneous: Holiday, 4 items.
-- `feed/prices/forever-pvp-horde/miscellaneous-junk.md`: Miscellaneous: Junk, 370 items.
+- `feed/prices/forever-pvp-horde/miscellaneous-junk.md`: Miscellaneous: Junk, 371 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-mount.md`: Miscellaneous: Mount, 12 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-other.md`: Miscellaneous: Other, 10 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-pet.md`: Miscellaneous: Pet, 47 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-reagent.md`: Miscellaneous: Reagent, 31 items.
-- `feed/prices/forever-pvp-horde/other.md`: Other, 45 items.
+- `feed/prices/forever-pvp-horde/other.md`: Other, 5 items.
 - `feed/prices/forever-pvp-horde/projectile.md`: Projectile, 23 items.
 - `feed/prices/forever-pvp-horde/quest-quest.md`: Quest: Quest, 181 items.
 - `feed/prices/forever-pvp-horde/quiver.md`: Quiver, 11 items.
@@ -45,8 +45,8 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/recipe-alchemy.md`: Recipe: Alchemy, 72 items.
 - `feed/prices/forever-pvp-horde/recipe-blacksmithing.md`: Recipe: Blacksmithing, 82 items.
 - `feed/prices/forever-pvp-horde/recipe-book.md`: Recipe: Book, 21 items.
-- `feed/prices/forever-pvp-horde/recipe-cooking.md`: Recipe: Cooking, 62 items.
-- `feed/prices/forever-pvp-horde/recipe-enchanting.md`: Recipe: Enchanting, 64 items.
+- `feed/prices/forever-pvp-horde/recipe-cooking.md`: Recipe: Cooking, 69 items.
+- `feed/prices/forever-pvp-horde/recipe-enchanting.md`: Recipe: Enchanting, 65 items.
 - `feed/prices/forever-pvp-horde/recipe-engineering.md`: Recipe: Engineering, 74 items.
 - `feed/prices/forever-pvp-horde/recipe-first-aid.md`: Recipe: First Aid, 15 items.
 - `feed/prices/forever-pvp-horde/recipe-fishing.md`: Recipe: Fishing, 3 items.
@@ -61,20 +61,20 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/trade-goods-metal-stone.md`: Trade Goods: Metal & Stone, 42 items.
 - `feed/prices/forever-pvp-horde/trade-goods-other.md`: Trade Goods: Other, 86 items.
 - `feed/prices/forever-pvp-horde/trade-goods-parts.md`: Trade Goods: Parts, 42 items.
-- `feed/prices/forever-pvp-horde/weapon-axe.md`: Weapon: Axe, 1210 items.
+- `feed/prices/forever-pvp-horde/weapon-axe.md`: Weapon: Axe, 1214 items.
 - `feed/prices/forever-pvp-horde/weapon-bow.md`: Weapon: Bow, 268 items.
 - `feed/prices/forever-pvp-horde/weapon-crossbow.md`: Weapon: Crossbow, 9 items.
 - `feed/prices/forever-pvp-horde/weapon-dagger.md`: Weapon: Dagger, 566 items.
 - `feed/prices/forever-pvp-horde/weapon-fishing-pole.md`: Weapon: Fishing Pole, 4 items.
 - `feed/prices/forever-pvp-horde/weapon-fist-weapon.md`: Weapon: Fist Weapon, 10 items.
 - `feed/prices/forever-pvp-horde/weapon-gun.md`: Weapon: Gun, 190 items.
-- `feed/prices/forever-pvp-horde/weapon-mace.md`: Weapon: Mace, 1216 items.
+- `feed/prices/forever-pvp-horde/weapon-mace.md`: Weapon: Mace, 1220 items.
 - `feed/prices/forever-pvp-horde/weapon-miscellaneous.md`: Weapon: Miscellaneous, 4 items.
 - `feed/prices/forever-pvp-horde/weapon-polearm.md`: Weapon: Polearm, 20 items.
-- `feed/prices/forever-pvp-horde/weapon-staff.md`: Weapon: Staff, 459 items.
-- `feed/prices/forever-pvp-horde/weapon-sword.md`: Weapon: Sword, 1349 items.
+- `feed/prices/forever-pvp-horde/weapon-staff.md`: Weapon: Staff, 460 items.
+- `feed/prices/forever-pvp-horde/weapon-sword.md`: Weapon: Sword, 1356 items.
 - `feed/prices/forever-pvp-horde/weapon-thrown.md`: Weapon: Thrown, 91 items.
-- `feed/prices/forever-pvp-horde/weapon-wand.md`: Weapon: Wand, 238 items.
+- `feed/prices/forever-pvp-horde/weapon-wand.md`: Weapon: Wand, 240 items.
 
 For people, the same market on the website: https://faresbn.github.io/Tazdingo/prices/forever-pvp-horde/
 

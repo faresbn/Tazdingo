@@ -295,6 +295,7 @@
 | Oaken War Staff | 1831 | 17s 90c | 2026-12-18 10:37 UTC | 18s 0c | 18s 0c | steady | 12 of 12 | 10 | +0% |
 | Pylon Poker | 287046 | 29g 99s 99c | 2026-12-18 10:37 UTC | 57g 49s 99c | 57g 49s 99c | volatile | 12 of 12 | 4 | +3% |
 | Quarter Staff | 854 | 1g 19s 40c | 2026-12-18 10:37 UTC | 47s 1c | 60s 0c | moving | 11 of 12 | 2 | -22% |
+| Riverpaw Mystic Staff | 1391 | 9g 0s 0c | 2026-12-18 10:37 UTC | 9g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Riverside Staff | 1473 | 6g 99s 0c | 2026-12-18 10:37 UTC | 6g 99s 0c |  | too new | 1 of 12 | 1 |  |
 | Rough Wooden Staff | 1515 | 1s 97c | 2026-12-18 10:37 UTC | 1s 98c | 1s 99c | steady | 12 of 12 | 7 | -1% |
 | Scalding Staff | 282632 | 2g 21s 92c | 2026-12-16 04:15 UTC | 2g 54s 80c | 2g 69s 69c | moving | 11 of 12 | 5 | -9% |
