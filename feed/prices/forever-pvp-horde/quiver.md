@@ -1,21 +1,21 @@
 # PvP Horde: Quiver
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-16 04:15 UTC. Uploads in the 30-day window: 21.
+- **Latest scan:** 2026-12-18 10:37 UTC. Uploads in the 30-day window: 22.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Heavy Leather Ammo Pouch | 7372 | 24s 89c | 2026-12-16 04:15 UTC | 13s 49c | 13s 0c | volatile | 13 of 13 | 97 | +4% |
-| Heavy Quiver | 7371 | 9s 60c | 2026-12-16 04:15 UTC | 12s 41c | 14s 99c | volatile | 13 of 13 | 86 | -31% |
-| Light Leather Quiver | 7278 | 64c | 2026-12-16 04:15 UTC | 64c | 65c | volatile | 13 of 13 | 90 | -9% |
-| Light Quiver | 2101 | 84c | 2026-12-16 04:15 UTC | 84c | 20c | volatile | 13 of 13 | 9 | +600% |
-| Medium Quiver | 11362 | 19s 42c | 2026-12-16 04:15 UTC | 18s 72c | 14s 99c | moving | 13 of 13 | 67 | +56% |
-| Quickdraw Quiver | 8217 | 52s 99c | 2026-12-16 04:15 UTC | 43s 58c | 51s 0c | moving | 13 of 13 | 193 | -15% |
-| Small Ammo Pouch | 2102 | 1s 99c | 2026-12-16 04:15 UTC | 1s 48c | 2s 0c | volatile | 13 of 13 | 7 | -75% |
-| Small Leather Ammo Pouch | 7279 | 90c | 2026-12-16 04:15 UTC | 90c | 90c | volatile | 13 of 13 | 73 | -9% |
-| Small Quiver | 5439 | 9s 96c | 2026-12-16 04:15 UTC | 14s 15c | 9s 96c | volatile | 13 of 13 | 34 | +255% |
-| Small Shot Pouch | 5441 | 3s 43c | 2026-12-16 04:15 UTC | 3s 71c | 4s 47c | volatile | 13 of 13 | 73 | -32% |
-| Thick Leather Ammo Pouch | 8218 | 45s 0c | 2026-12-16 04:15 UTC | 20s 15c | 17s 0c | volatile | 13 of 13 | 159 | +23% |
+| Heavy Leather Ammo Pouch | 7372 | 27s 99c | 2026-12-18 10:37 UTC | 19s 94c | 12s 49c | volatile | 12 of 12 | 84 | +67% |
+| Heavy Quiver | 7371 | 8s 50c | 2026-12-18 10:37 UTC | 9s 72c | 13s 19c | volatile | 12 of 12 | 110 | -33% |
+| Light Leather Quiver | 7278 | 3s 99c | 2026-12-18 10:37 UTC | 82c | 64c | volatile | 12 of 12 | 98 | +64% |
+| Light Quiver | 2101 | 78c | 2026-12-18 10:37 UTC | 84c | 56c | volatile | 12 of 12 | 8 | +320% |
+| Medium Quiver | 11362 | 12s 80c | 2026-12-18 10:37 UTC | 18s 72c | 13s 99c | moving | 12 of 12 | 60 | +50% |
+| Quickdraw Quiver | 8217 | 39s 91c | 2026-12-18 10:37 UTC | 37s 4c | 43s 45c | volatile | 12 of 12 | 196 | -31% |
+| Small Ammo Pouch | 2102 | 1s 87c | 2026-12-18 10:37 UTC | 1s 93c | 1s 93c | volatile | 12 of 12 | 8 | -25% |
+| Small Leather Ammo Pouch | 7279 | 66c | 2026-12-18 10:37 UTC | 90c | 90c | volatile | 12 of 12 | 70 | +22% |
+| Small Quiver | 5439 | 2s 21c | 2026-12-18 10:37 UTC | 10s 95c | 9s 96c | volatile | 12 of 12 | 33 | +62% |
+| Small Shot Pouch | 5441 | 2s 0c | 2026-12-18 10:37 UTC | 3s 71c | 3s 71c | volatile | 12 of 12 | 69 | -1% |
+| Thick Leather Ammo Pouch | 8218 | 16s 50c | 2026-12-18 10:37 UTC | 16s 75c | 16s 75c | volatile | 12 of 12 | 104 | -14% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

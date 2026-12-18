@@ -4,14 +4,15 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Hyper Deluxe Sniper Rifle Mk XVII | 300 | 279273 | 1 | 599g 99s 93c | 407g 21s 40c | 192g 78s 53c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 47g 75s 46c | 33g 97s 50c | 13g 77s 96c | Auctionator |
+| Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 14g 12s 50c | 8g 90s 43c | 5g 22s 7c | Auctionator |
 | Swiftstrike Shot | 300 | 274388 | 200 | 7g 14s 0c | 3g 56s 74c | 3g 57s 26c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 30g 85s 54c | 27g 68s 50c | 3g 17s 4c | Auctionator |
 | Mithril Mechanical Dragonling | 250 | 10576 | 1 | 11g 11s 65c | 8g 9s 66c | 3g 1s 99c | Auctionator |
+| Dimensional Ripper - Everlook | 0 | 18984 | 1 | 10g 79s 68c | 7g 97s 58c | 2g 82s 10c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 15g 16s 55c | 12g 53s 44c | 2g 63s 11c | Auctionator |
+| Unsanctified Grenade | 260 | 284869 | 3 | 5g 37s 87c | 3g 80s 23c | 1g 57s 64c | Auctionator |
 | Gnomish Net-o-Matic Projector | 210 | 10720 | 1 | 2g 9s 44c | 1g 20s 92c | 88s 52c | Auctionator |
-| Thorium Rifle | 260 | 15995 | 1 | 4g 6s 50c | 3g 22s 6c | 84s 44c | Auctionator |
 | Gnomish Harm Prevention Belt | 215 | 10721 | 1 | 2g 57s 20c | 1g 76s 8c | 81s 12c | Auctionator |
 | Powerful Seaforium Charge | 275 | 18594 | 1 | 2g 49s 0c | 1g 93s 22c | 55s 78c | Auctionator |
 | Fire Goggles | 205 | 10500 | 1 | 2g 11s 97c | 1g 60s 20c | 51s 77c | Auctionator |
@@ -21,9 +22,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | EZ-Thro Bronze Mortar | 190 | 260802 | 1 | 1g 14s 91c | 79s 35c | 35s 56c | Auctionator |
 | SAF-T Bronze Bomb | 145 | 260797 | 1 | 1g 27s 97c | 97s 42c | 30s 55c | Auctionator |
 | Sniper Scope | 240 | 10548 | 1 | 1g 39s 50c | 1g 10s 87c | 28s 63c | Auctionator |
-| Gnomish Rocket Boots | 225 | 10724 | 1 | 3g 86s 29c | 3g 59s 72c | 26s 57c | Auctionator |
-| Goblin Rocket Boots | 130 | 7189 | 1 | 2g 94s 97c | 2g 68s 44c | 26s 53c | Auctionator |
 | Dark Iron Bomb | 285 | 16005 | 3 | 5g 2s 47c | 4g 76s 8c | 26s 39c | Auctionator |
+| Truesilver Transformer | 260 | 18631 | 1 | 2g 97s 40c | 2g 73s 76c | 23s 64c | Auctionator |
 | SAF-T Clever Dynamite | 275 | 260814 | 1 | 1g 61s 96c | 1g 38s 99c | 22s 97c | Auctionator |
 | Deadly Scope | 210 | 10546 | 1 | 82s 32c | 63s 48c | 18s 84c | Auctionator |
 | SAF-T Bomb | 215 | 260805 | 1 | 83s 9c | 64s 31c | 18s 78c | Auctionator |
@@ -44,7 +44,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Goblin Sapper Charge | 205 | 10646 | 1 | 46s 30c | 39s 49c | 6s 81c | Auctionator |
 | EZ-Thro Grenade | 200 | 260803 | 1 | 30s 39c | 24s 7c | 6s 32c | Auctionator |
 | Mechanical Repair Kit | 200 | 11590 | 1 | 24s 47c | 18s 49c | 5s 98c | Auctionator |
-| Flame Deflector | 125 | 4376 | 1 | 65s 0c | 59s 42c | 5s 58c | Auctionator |
 | Green Tinted Goggles | 150 | 4385 | 1 | 42s 24c | 36s 74c | 5s 50c | Auctionator |
 | Unstable Trigger | 200 | 10560 | 1 | 23s 70c | 18s 49c | 5s 21c | Auctionator |
 | Dense Blasting Powder | 250 | 15992 | 1 | 19s 47c | 15s 58c | 3s 89c | Auctionator |
@@ -58,6 +57,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Handful of Copper Bolts | 30 | 4359 | 1 | 4s 1c | 3s 25c | 76c | Auctionator |
 | Heavy Blasting Powder | 125 | 4377 | 1 | 3s 46c | 2s 97c | 49c | Auctionator |
 | Rough Dynamite | 1 | 4358 | 2 | 60c | 36c | 24c | Auctionator |
-| Snowmaster 9000 | 190 | 17716 | 1 | 3g 59s 90c | 2g 62s 5c | 97s 85c | Auctionator snapshot |
+| Mithril Heavy-bore Rifle | 220 | 10510 | 1 | 1g 64s 83c | 1g 64s 60c | 23c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

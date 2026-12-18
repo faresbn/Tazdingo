@@ -1,50 +1,50 @@
 # PvP Horde: Consumable: Explosives
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-16 04:15 UTC. Uploads in the 30-day window: 21.
+- **Latest scan:** 2026-12-18 10:37 UTC. Uploads in the 30-day window: 22.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Arcane Bomb | 16040 | 13g 60s 0c | 2026-12-16 04:15 UTC | 8g 89s 96c | 10g 89s 0c | moving | 13 of 13 | 17 | -23% |
-| Big Bronze Bomb | 4380 | 5s 0c | 2026-12-16 04:15 UTC | 5s 0c | 5s 0c | steady | 13 of 13 | 1259 | +0% |
-| Big Iron Bomb | 4394 | 18s 85c | 2026-12-16 04:15 UTC | 18s 42c | 12s 97c | moving | 13 of 13 | 880 | +67% |
-| Coarse Dynamite | 4365 | 75c | 2026-12-16 04:15 UTC | 75c | 75c | steady | 13 of 13 | 681 | +0% |
-| Dark Iron Bomb | 16005 | 1g 69s 98c | 2026-12-16 04:15 UTC | 1g 67s 49c | 1g 64s 98c | moving | 13 of 13 | 177 | +16% |
-| Dense Dynamite | 18641 | 27s 99c | 2026-12-16 04:15 UTC | 30s 69c | 29s 55c | moving | 13 of 13 | 1932 | +21% |
-| Explosive Sheep | 4384 | 15s 0c | 2026-12-16 04:15 UTC | 15s 93c | 14s 90c | moving | 13 of 13 | 461 | +34% |
-| EZ-Thro Copper Bomb XL | 260795 | 1g 49s 0c | 2026-12-16 04:15 UTC | 50s 99c | 50s 0c | volatile | 12 of 13 | 40 | +15% |
-| EZ-Thro Dark Bomb | 260817 | 6g 99s 96c | 2026-12-16 04:15 UTC | 6g 40s 43c | 6g 99s 96c | moving | 9 of 13 | 47 | -20% |
-| Ez-Thro Dynamite | 6714 | 12s 76c | 2026-12-16 04:15 UTC | 14s 79c | 13s 90c | moving | 13 of 13 | 1026 | +18% |
-| Ez-Thro Dynamite II | 18588 | 15s 43c | 2026-12-16 04:15 UTC | 16s 71c | 15s 43c | volatile | 13 of 13 | 883 | +15% |
-| EZ-Thro Grenade | 260803 | 28s 0c | 2026-12-16 04:15 UTC | 30s 39c | 30s 94c | moving | 13 of 13 | 764 | -5% |
-| EZ-Thro Mana Bomb | 260818 | 35g 99s 99c | 2026-12-16 04:15 UTC | 18g 47s 10c | 35g 99s 99c | volatile | 11 of 13 | 10 | -66% |
-| EZ-Thro Thorium Grenade | 260816 | 3g 59s 98c | 2026-12-16 04:15 UTC | 3g 6s 99c | 2g 50s 60c | moving | 13 of 13 | 125 | +38% |
-| Flash Bomb | 4852 | 39s 53c | 2026-12-16 04:15 UTC | 43s 89c | 39s 99c | moving | 13 of 13 | 317 | +10% |
-| Goblin Land Mine | 4395 | 18s 79c | 2026-12-16 04:15 UTC | 18s 88c | 19s 21c | moving | 13 of 13 | 178 | -3% |
-| Goblin Sapper Charge | 10646 | 46s 75c | 2026-12-16 04:15 UTC | 46s 30c | 50s 73c | steady | 13 of 13 | 2056 | -13% |
-| Heavy Dynamite | 4378 | 4s 80c | 2026-12-16 04:15 UTC | 4s 35c | 4s 20c | steady | 13 of 13 | 787 | +5% |
-| Hi-Explosive Bomb | 10562 | 12s 65c | 2026-12-16 04:15 UTC | 11s 47c | 9s 35c | moving | 13 of 13 | 2593 | +29% |
-| Iron Grenade | 4390 | 4s 44c | 2026-12-16 04:15 UTC | 4s 41c | 4s 44c | moving | 13 of 13 | 3427 | -10% |
-| Large Copper Bomb | 4370 | 1s 78c | 2026-12-16 04:15 UTC | 1s 79c | 1s 85c | moving | 13 of 13 | 184 | -6% |
-| Large Seaforium Charge | 4398 | 20s 85c | 2026-12-16 04:15 UTC | 20s 92c | 20s 85c | volatile | 13 of 13 | 699 | +5% |
-| Mithril Frag Bomb | 10514 | 8s 99c | 2026-12-16 04:15 UTC | 9s 82c | 9s 70c | moving | 13 of 13 | 445 | +16% |
-| Powerful Seaforium Charge | 18594 | 1g 98s 97c | 2026-12-16 04:15 UTC | 2g 49s 0c | 2g 45s 98c | moving | 13 of 13 | 80 | +1% |
-| Rough Copper Bomb | 4360 | 60c | 2026-12-16 04:15 UTC | 60c | 60c | steady | 13 of 13 | 1037 | +0% |
-| Rough Dynamite | 4358 | 30c | 2026-12-16 04:15 UTC | 30c | 30c | steady | 13 of 13 | 1992 | +0% |
-| SAF-T Bomb | 260805 | 80s 55c | 2026-12-16 04:15 UTC | 83s 9c | 80s 55c | moving | 13 of 13 | 143 | +11% |
-| SAF-T Bronze Bomb | 260797 | 2g 0s 0c | 2026-12-16 04:15 UTC | 1g 27s 97c | 78s 99c | moving | 9 of 13 | 16 | +62% |
-| SAF-T Clever Dynamite | 260814 | 1g 50s 90c | 2026-12-16 04:15 UTC | 1g 61s 96c | 1g 63s 99c | moving | 13 of 13 | 481 | -2% |
-| SAF-T Copper Bomb | 260793 | 1g 98s 99c | 2026-12-16 04:15 UTC | 11s 89c | 10s 99c | moving | 13 of 13 | 70 | +22% |
-| SAF-T Dynamite | 260792 | 2s 48c | 2026-12-16 04:15 UTC | 2s 89c | 2s 48c | moving | 13 of 13 | 1021 | +27% |
-| SAF-T Jumbo Dynamite | 260798 | 2g 0s 1c | 2026-12-16 04:15 UTC | 1g 42s 0c | 1g 0s 0c | volatile | 13 of 13 | 17 | +56% |
-| Shafety Sheep | 260800 | 60s 0c | 2026-12-14 19:00 UTC | 75s 0c | 67s 50c | volatile | 10 of 13 | 17 | +47% |
-| Small Bronze Bomb | 4374 | 3s 75c | 2026-12-16 04:15 UTC | 3s 88c | 3s 75c | moving | 13 of 13 | 154 | +11% |
-| Small Seaforium Charge | 4367 | 1s 58c | 2026-12-16 04:15 UTC | 1s 59c | 1s 96c | volatile | 13 of 13 | 241 | -36% |
-| Solid Dynamite | 10507 | 4s 48c | 2026-12-16 04:15 UTC | 4s 69c | 4s 49c | steady | 13 of 13 | 1901 | +4% |
-| The Big One | 10586 | 37s 96c | 2026-12-16 04:15 UTC | 39s 96c | 43s 89c | moving | 13 of 13 | 232 | -9% |
-| Thorium Grenade | 15993 | 66s 50c | 2026-12-16 04:15 UTC | 49s 49c | 39s 0c | volatile | 13 of 13 | 865 | +29% |
-| Tru-Trigger Frag Bomb | 260809 | 59s 98c | 2026-12-16 04:15 UTC | 59s 98c | 70s 0c | moving | 13 of 13 | 66 | -15% |
-| Unsanctified Grenade | 284869 | 1g 66s 99c | 2026-12-16 04:15 UTC | 1g 79s 29c | 1g 79s 94c | moving | 13 of 13 | 134 | +0% |
+| Arcane Bomb | 16040 | 9g 30s 0c | 2026-12-18 10:37 UTC | 8g 84s 98c | 9g 95s 0c | moving | 12 of 12 | 20 | -15% |
+| Big Bronze Bomb | 4380 | 5s 0c | 2026-12-18 10:37 UTC | 5s 0c | 5s 0c | steady | 12 of 12 | 1303 | +0% |
+| Big Iron Bomb | 4394 | 15s 11c | 2026-12-18 10:37 UTC | 16s 98c | 14s 30c | moving | 12 of 12 | 1055 | +31% |
+| Coarse Dynamite | 4365 | 79c | 2026-12-18 10:37 UTC | 75c | 75c | steady | 12 of 12 | 465 | +0% |
+| Dark Iron Bomb | 16005 | 1g 49s 99c | 2026-12-18 10:37 UTC | 1g 67s 49c | 1g 57s 93c | moving | 12 of 12 | 174 | +19% |
+| Dense Dynamite | 18641 | 25s 84c | 2026-12-18 10:37 UTC | 30s 69c | 30s 69c | moving | 12 of 12 | 2103 | +0% |
+| Explosive Sheep | 4384 | 50s 0c | 2026-12-18 10:37 UTC | 17s 98c | 15s 44c | volatile | 12 of 12 | 556 | +44% |
+| EZ-Thro Copper Bomb XL | 260795 | 55s 0c | 2026-12-18 10:37 UTC | 52s 99c | 50s 0c | moving | 11 of 12 | 40 | +23% |
+| EZ-Thro Dark Bomb | 260817 | 4g 60s 0c | 2026-12-18 10:37 UTC | 6g 40s 43c | 6g 99s 96c | moving | 9 of 12 | 54 | -20% |
+| Ez-Thro Dynamite | 6714 | 10s 89c | 2026-12-18 10:37 UTC | 13s 38c | 13s 38c | moving | 12 of 12 | 1050 | -1% |
+| Ez-Thro Dynamite II | 18588 | 11s 99c | 2026-12-18 10:37 UTC | 16s 71c | 16s 71c | volatile | 12 of 12 | 772 | +0% |
+| EZ-Thro Grenade | 260803 | 40s 38c | 2026-12-18 10:37 UTC | 30s 39c | 34s 65c | moving | 12 of 12 | 746 | -19% |
+| EZ-Thro Mana Bomb | 260818 | 19g 98s 0c | 2026-12-18 10:37 UTC | 17g 91s 16c | 28g 99s 99c | volatile | 11 of 12 | 10 | -67% |
+| EZ-Thro Thorium Grenade | 260816 | 2g 88s 98c | 2026-12-18 10:37 UTC | 2g 86s 99c | 2g 78s 98c | moving | 12 of 12 | 162 | +21% |
+| Flash Bomb | 4852 | 46s 92c | 2026-12-18 10:37 UTC | 47s 41c | 43s 45c | moving | 12 of 12 | 314 | +20% |
+| Goblin Land Mine | 4395 | 24s 89c | 2026-12-18 10:37 UTC | 19s 49c | 19s 44c | moving | 12 of 12 | 246 | +0% |
+| Goblin Sapper Charge | 10646 | 42s 84c | 2026-12-18 10:37 UTC | 45s 51c | 48s 85c | steady | 12 of 12 | 1932 | -13% |
+| Heavy Dynamite | 4378 | 4s 25c | 2026-12-18 10:37 UTC | 4s 36c | 4s 18c | steady | 12 of 12 | 784 | +8% |
+| Hi-Explosive Bomb | 10562 | 7s 94c | 2026-12-18 10:37 UTC | 9s 11c | 9s 12c | moving | 12 of 12 | 2305 | +0% |
+| Iron Grenade | 4390 | 4s 11c | 2026-12-18 10:37 UTC | 4s 36c | 4s 41c | moving | 12 of 12 | 2945 | -7% |
+| Large Copper Bomb | 4370 | 7s 19c | 2026-12-18 10:37 UTC | 1s 89c | 1s 94c | moving | 12 of 12 | 204 | -11% |
+| Large Seaforium Charge | 4398 | 18s 75c | 2026-12-18 10:37 UTC | 19s 80c | 20s 92c | volatile | 12 of 12 | 697 | -36% |
+| Mithril Frag Bomb | 10514 | 15s 0c | 2026-12-18 10:37 UTC | 11s 47c | 11s 47c | moving | 12 of 12 | 477 | -5% |
+| Powerful Seaforium Charge | 18594 | 1g 60s 97c | 2026-12-18 10:37 UTC | 2g 49s 0c | 2g 41s 95c | moving | 12 of 12 | 82 | +13% |
+| Rough Copper Bomb | 4360 | 60c | 2026-12-18 10:37 UTC | 60c | 60c | steady | 12 of 12 | 994 | +0% |
+| Rough Dynamite | 4358 | 30c | 2026-12-18 10:37 UTC | 30c | 30c | steady | 12 of 12 | 1959 | +0% |
+| SAF-T Bomb | 260805 | 78s 75c | 2026-12-18 10:37 UTC | 83s 9c | 80s 27c | moving | 12 of 12 | 141 | +10% |
+| SAF-T Bronze Bomb | 260797 | 45s 88c | 2026-12-18 10:37 UTC | 1g 27s 97c | 74s 47c | moving | 10 of 12 | 16 | +72% |
+| SAF-T Clever Dynamite | 260814 | 1g 36s 99c | 2026-12-18 10:37 UTC | 1g 59s 76c | 1g 61s 96c | moving | 12 of 12 | 506 | -3% |
+| SAF-T Copper Bomb | 260793 | 20s 0c | 2026-12-18 10:37 UTC | 11s 89c | 11s 44c | moving | 12 of 12 | 67 | +21% |
+| SAF-T Dynamite | 260792 | 2s 47c | 2026-12-18 10:37 UTC | 2s 68c | 2s 64c | moving | 12 of 12 | 1000 | +7% |
+| SAF-T Jumbo Dynamite | 260798 | 89s 97c | 2026-12-18 10:37 UTC | 1g 39s 0c | 99s 50c | volatile | 12 of 12 | 27 | +46% |
+| Shafety Sheep | 260800 | 2g 99s 87c | 2026-12-18 10:37 UTC | 75s 0c | 75s 0c | volatile | 9 of 12 | 11 | +24% |
+| Small Bronze Bomb | 4374 | 4s 99c | 2026-12-18 10:37 UTC | 4s 44c | 3s 77c | moving | 12 of 12 | 146 | +28% |
+| Small Seaforium Charge | 4367 | 1s 57c | 2026-12-18 10:37 UTC | 1s 57c | 1s 67c | moving | 12 of 12 | 186 | -33% |
+| Solid Dynamite | 10507 | 4s 50c | 2026-12-18 10:37 UTC | 4s 70c | 4s 69c | steady | 12 of 12 | 1801 | +1% |
+| The Big One | 10586 | 40s 99c | 2026-12-18 10:37 UTC | 41s 47c | 41s 47c | moving | 12 of 12 | 347 | +5% |
+| Thorium Grenade | 15993 | 39s 88c | 2026-12-18 10:37 UTC | 49s 93c | 40s 94c | moving | 12 of 12 | 820 | +23% |
+| Tru-Trigger Frag Bomb | 260809 | 68s 30c | 2026-12-18 10:37 UTC | 59s 98c | 69s 25c | moving | 12 of 12 | 73 | -23% |
+| Unsanctified Grenade | 284869 | 2g 8s 93c | 2026-12-18 10:37 UTC | 1g 79s 29c | 1g 84s 80c | moving | 12 of 12 | 157 | -3% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

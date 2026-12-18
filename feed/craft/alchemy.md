@@ -77,6 +77,5 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Elixir of Minor Strength | 0 | 2454 | 1 | 1s 71c | 1s 40c | 31c | Auctionator |
 | Fire Protection Potion | 165 | 6049 | 1 | 54s 56c | 54s 25c | 31c | Auctionator |
 | Minor Troll's Blood Elixir | 15 | 3382 | 1 | 2s 34c | 2s 20c | 14c | Auctionator |
-| Elixir of Frost Power | 190 | 17708 | 1 | 76s 73c | 73s 96c | 2s 77c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

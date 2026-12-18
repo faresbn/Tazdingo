@@ -8,6 +8,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Major Healing Potion | 275 | 13446 | 1 | 41s 52c | 33s 80c | 7s 72c | Auctionator |
 | Heavy Runecloth Bandage | 290 | 14530 | 1 | 10s 77c | 8s 78c | 1s 99c | Auctionator |
 | First Aid Kit | 0 | 279968 | 1 | 1s 58c | 64c | 94c | Auctionator |
+| Runecloth Bandage | 260 | 14529 | 1 | 4s 99c | 4s 39c | 60c | Auctionator |
 | Mageweave Bandage | 210 | 8544 | 1 | 4s 0c | 3s 43c | 57c | Auctionator |
 | Heavy Silk Bandage | 180 | 6451 | 1 | 4s 0c | 3s 50c | 50c | Auctionator |
 | Silk Bandage | 150 | 6450 | 1 | 2s 0c | 1s 75c | 25c | Auctionator |
