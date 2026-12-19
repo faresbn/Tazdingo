@@ -4,6 +4,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Hyper Deluxe Sniper Rifle Mk XVII | 300 | 279273 | 1 | 599g 49s 88c | 405g 89s 91c | 193g 59s 97c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 46g 24s 99c | 33g 29s 50c | 12g 95s 49c | Auctionator |
 | Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 13g 82s 32c | 9g 60s 85c | 4g 21s 47c | Auctionator |
 | Dimensional Ripper - Everlook | 0 | 18984 | 1 | 11g 18s 40c | 8g 39s 96c | 2g 78s 44c | Auctionator |
@@ -12,14 +13,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 15g 16s 55c | 12g 88s 22c | 2g 28s 33c | Auctionator |
 | Ultra-Flash Shadow Reflector | 300 | 18639 | 1 | 85g 15s 93c | 83g 3s 36c | 2g 12s 57c | Auctionator |
 | Unsanctified Grenade | 260 | 284869 | 3 | 5g 37s 87c | 4g 17s 24c | 1g 20s 63c | Auctionator |
-| Thorium Rifle | 260 | 15995 | 1 | 4g 6s 50c | 2g 99s 70c | 1g 6s 80c | Auctionator |
 | Snowmaster 9000 | 190 | 17716 | 1 | 3g 59s 90c | 2g 59s 33c | 1g 0s 57c | Auctionator |
 | Gnomish Harm Prevention Belt | 215 | 10721 | 1 | 2g 48s 59c | 1g 67s 12c | 81s 47c | Auctionator |
 | Powerful Seaforium Charge | 275 | 18594 | 1 | 2g 49s 0c | 1g 77s 12c | 71s 88c | Auctionator |
 | Gnomish Net-o-Matic Projector | 210 | 10720 | 1 | 1g 78s 31c | 1g 19s 50c | 58s 81c | Auctionator |
 | SAF-T Bronze Bomb | 145 | 260797 | 1 | 1g 27s 97c | 78s 77c | 49s 20c | Auctionator |
 | Minor Recombobulator | 140 | 4381 | 1 | 76s 49c | 35s 87c | 40s 62c | Auctionator |
-| Moonsight Rifle | 145 | 4383 | 1 | 1g 18s 5c | 79s 36c | 38s 69c | Auctionator |
 | Truesilver Transformer | 260 | 18631 | 1 | 3g 34s 82c | 2g 96s 85c | 37s 97c | Auctionator |
 | SAF-T Tube | 275 | 260813 | 1 | 84s 91c | 47s 89c | 37s 2c | Auctionator |
 | Accurate Scope | 180 | 4407 | 1 | 58s 91c | 24s 72c | 34s 19c | Auctionator |

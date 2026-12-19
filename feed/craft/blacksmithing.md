@@ -4,22 +4,15 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Forest Defender's Axe | 300 | 279260 | 1 | 580g 99s 99c | 377g 47s 10c | 203g 52s 89c | Auctionator |
-| Legguards of Glory | 300 | 273948 | 1 | 689g 53s 22c | 552g 82s 12c | 136g 71s 10c | Auctionator |
 | Ironwood Blade | 300 | 279259 | 1 | 340g 21s 0c | 204g 83s 38c | 135g 37s 62c | Auctionator |
 | Depleted Thorium Sabatons | 300 | 279263 | 1 | 325g 0s 0c | 204g 28s 46c | 120g 71s 54c | Auctionator |
-| Greenhammer | 300 | 279261 | 1 | 317g 49s 98c | 205g 38s 30c | 112g 11s 68c | Auctionator |
 | Evergreen Shield | 300 | 279262 | 1 | 302g 12s 33c | 203g 73s 54c | 98g 38s 79c | Auctionator |
-| Legplates of Glory | 300 | 273944 | 1 | 629g 69s 67c | 552g 82s 12c | 76g 87s 55c | Auctionator |
 | Sageblade | 300 | 22383 | 1 | 559g 49s 99c | 489g 32s 14c | 70g 17s 85c | Auctionator |
-| Stalwart Helm | 300 | 250599 | 1 | 452g 72s 30c | 384g 67s 28c | 68g 5s 2c | Auctionator |
 | Lionheart Helm | 300 | 12640 | 1 | 439g 44s 87c | 378g 74s 44c | 60g 70s 43c | Auctionator |
-| Dark Iron Sunderer | 250 | 11607 | 1 | 132g 68s 96c | 96g 11s 24c | 36g 57s 72c | Auctionator |
 | Arcanite Rod | 250 | 16206 | 1 | 88g 44s 94c | 79g 39s 10c | 9g 5s 84c | Auctionator |
 | Blessed Plate Helm | 275 | 250593 | 1 | 20g 50s 45c | 13g 30s 90c | 7g 19s 55c | Auctionator |
 | Enchanted Battlehammer | 255 | 12776 | 1 | 18g 17s 24c | 12g 91s 86c | 5g 25s 38c | Auctionator |
 | Whitesoul Helm | 290 | 12633 | 1 | 15g 34s 75c | 11g 14s 68c | 4g 20s 7c | Auctionator |
-| Darkrune Gauntlets | 300 | 20549 | 1 | 19g 85s 95c | 16g 5s 22c | 3g 80s 73c | Auctionator |
 | Thorium Poleaxe | 260 | 250615 | 1 | 34g 24s 98c | 31g 18s 84c | 3g 6s 14c | Auctionator |
 | Darkrune Breastplate | 300 | 20550 | 1 | 28g 99s 82c | 26g 8s 70c | 2g 91s 12c | Auctionator |
 | Shining Mithril Pauldrons | 195 | 250541 | 1 | 4g 9s 97c | 1g 65s 10c | 2g 44s 87c | Auctionator |
@@ -32,10 +25,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Skyforged Pauldrons | 175 | 277041 | 1 | 1g 85s 46c | 89s 19c | 96s 27c | Auctionator |
 | Mithril Stiletto | 210 | 250611 | 1 | 3g 19s 92c | 2g 34s 30c | 85s 62c | Auctionator |
 | Imperial Plate Chest | 275 | 12422 | 1 | 7g 99s 0c | 7g 17s 36c | 81s 64c | Auctionator |
-| Blessed Plate Chest | 280 | 250594 | 1 | 14g 99s 99c | 14g 22s 88c | 77s 11c | Auctionator |
 | Azure Skyforged Chainmail | 60 | 277016 | 1 | 99s 91c | 25s 32c | 74s 59c | Auctionator |
 | Cloudy Skyforged Legguards | 60 | 276996 | 1 | 99s 40c | 25s 32c | 74s 8c | Auctionator |
-| Truesilver Gauntlets | 220 | 7938 | 1 | 4g 21s 5c | 3g 49s 28c | 71s 77c | Auctionator |
 | Ornate Mithril Breastplate | 0 | 7935 | 1 | 4g 27s 0c | 3g 58s 95c | 68s 5c | Auctionator |
 | Brass Knuckles | 80 | 250602 | 1 | 1g 2s 77c | 34s 90c | 67s 87c | Auctionator |
 | Solid Iron Maul | 130 | 3851 | 1 | 1g 81s 97c | 1g 16s 77c | 65s 20c | Auctionator |
@@ -43,8 +34,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Golden Scale Gauntlets | 180 | 9366 | 1 | 2g 60s 46c | 2g 2s 83c | 57s 63c | Auctionator |
 | Steel Spear | 160 | 250605 | 1 | 3g 37s 50c | 2g 80s 15c | 57s 35c | Auctionator |
 | Dazzling Mithril Rapier | 215 | 7944 | 1 | 2g 61s 27c | 2g 10s 54c | 50s 73c | Auctionator |
-| Iron Fists | 130 | 250604 | 1 | 1g 45s 97c | 97s 51c | 48s 46c | Auctionator |
-| Azure Skyforged Chain | 50 | 277019 | 1 | 64s 92c | 18s 24c | 46s 68c | Auctionator |
 | Ironforge Breastplate | 100 | 6731 | 1 | 97s 40c | 51s 71c | 45s 69c | Auctionator |
 | Massive Iron Axe | 160 | 3855 | 1 | 2g 31s 70c | 1g 87s 72c | 43s 98c | Auctionator |
 | Cloudy Skyforged Chain | 50 | 276995 | 1 | 59s 89c | 18s 24c | 41s 65c | Auctionator |
@@ -56,6 +45,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Iron Morningstar | 165 | 250606 | 1 | 2g 0s 0c | 1g 63s 48c | 36s 52c | Auctionator |
 | Mithril Claws | 195 | 250609 | 1 | 1g 48s 16c | 1g 14s 43c | 33s 73c | Auctionator |
 | Ornate Mithril Pants | 195 | 7926 | 1 | 1g 99s 50c | 1g 66s 84c | 32s 66c | Auctionator |
+| Sterling Silver Boots | 100 | 250483 | 1 | 79s 0c | 49s 4c | 29s 96c | Auctionator |
 | Big Black Mace | 230 | 7945 | 1 | 2g 62s 79c | 2g 33s 51c | 29s 28c | Auctionator |
 | Ornate Mithril Helm | 0 | 7937 | 1 | 2g 58s 69c | 2g 31s 27c | 27s 42c | Auctionator |
 | Golden Scale Coif | 165 | 3837 | 1 | 1g 53s 87c | 1g 26s 84c | 27s 3c | Auctionator |
@@ -77,7 +67,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Shining Silver Breastplate | 145 | 2870 | 1 | 1g 49s 68c | 1g 40s 6c | 9s 62c | Auctionator |
 | Copper Dagger | 30 | 7166 | 1 | 27s 94c | 20s 12c | 7s 82c | Auctionator |
 | Truesilver Rod | 180 | 11144 | 1 | 36s 2c | 28s 63c | 7s 39c | Auctionator |
-| Green Iron Boots | 120 | 3484 | 1 | 45s 6c | 38s 82c | 6s 24c | Auctionator |
 | Steel Breastplate | 200 | 7963 | 1 | 1g 92s 46c | 1g 86s 31c | 6s 15c | Auctionator |
 | Inlaid Mithril Cylinder | 200 | 9060 | 1 | 92s 49c | 87s 56c | 4s 93c | Auctionator |
 | Thick War Axe | 70 | 3489 | 1 | 49s 73c | 45s 0c | 4s 73c | Auctionator |
