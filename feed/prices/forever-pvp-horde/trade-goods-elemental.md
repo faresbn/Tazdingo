@@ -14,11 +14,11 @@
 | Elemental Water | 7070 | 10s 38c | 2026-12-19 08:23 UTC | 8s 84c | 9s 2c | moving | 12 of 12 | 3220 | -10% |
 | Essence of Air | 7082 | 53s 95c | 2026-12-19 08:23 UTC | 66s 6c | 82s 84c | volatile | 12 of 12 | 1858 | -64% |
 | Essence of Earth | 7076 | 78s 20c | 2026-12-19 08:23 UTC | 96s 3c | 1g 12s 27c | volatile | 12 of 12 | 1036 | -59% |
-| Essence of Fire | 7078 | 30s 95c | 2026-12-19 08:23 UTC | 43s 50c | 48s 37c | volatile | 12 of 12 | 1859 | -52% |
-| Essence of Undeath | 12808 | 76s 98c | 2026-12-19 08:23 UTC | 78s 49c | 78s 49c | volatile | 12 of 12 | 1122 | +1% |
+| Essence of Fire | 7078 | 40s 71c | 2026-12-19 08:23 UTC | 43s 50c | 48s 37c | volatile | 12 of 12 | 1972 | -52% |
+| Essence of Undeath | 12808 | 76s 98c | 2026-12-19 08:23 UTC | 77s 49c | 77s 49c | volatile | 12 of 12 | 1122 | +0% |
 | Essence of Water | 7080 | 3g 2s 9c | 2026-12-19 08:23 UTC | 3g 63s 97c | 3g 78s 46c | volatile | 12 of 12 | 978 | -39% |
 | Globe of Water | 7079 | 4s 10c | 2026-12-19 08:23 UTC | 4s 2c | 4s 0c | steady | 12 of 12 | 2226 | +1% |
-| Heart of Fire | 7077 | 55s 27c | 2026-12-19 08:23 UTC | 63s 33c | 63s 33c | steady | 12 of 12 | 1278 | +2% |
+| Heart of Fire | 7077 | 63s 98c | 2026-12-19 08:23 UTC | 63s 33c | 63s 33c | steady | 12 of 12 | 1278 | +2% |
 | Heart of the Wild | 10286 | 4s 0c | 2026-12-19 08:23 UTC | 3s 99c | 3s 99c | moving | 12 of 12 | 3408 | +0% |
 | Ichor of Undeath | 7972 | 4s 7c | 2026-12-19 08:23 UTC | 3s 99c | 3s 99c | steady | 12 of 12 | 2200 | +0% |
 | Living Essence | 12803 | 5g 0s 0c | 2026-12-19 08:23 UTC | 5g 55s 49c | 5g 55s 49c | moving | 12 of 12 | 576 | +9% |

@@ -20,7 +20,7 @@
 | Mystic Heavy Armor Kit | 252452 | 9s 98c | 2026-12-19 08:23 UTC | 7s 56c | 4s 90c | volatile | 12 of 12 | 812 | +134% |
 | Mystic Medium Armor Kit | 252436 | 10s 99c | 2026-12-19 08:23 UTC | 17s 25c | 19s 10c | moving | 12 of 12 | 423 | -12% |
 | Mystic Rugged Armor Kit | 252487 | 8g 5s 54c | 2026-12-19 08:23 UTC | 10g 75s 66c | 11g 7s 74c | moving | 12 of 12 | 347 | -12% |
-| Mystic Thick Armor Kit | 252462 | 57s 79c | 2026-12-19 08:23 UTC | 57s 75c | 57s 75c | steady | 12 of 12 | 4298 | +2% |
+| Mystic Thick Armor Kit | 252462 | 98s 95c | 2026-12-19 08:23 UTC | 57s 75c | 57s 75c | steady | 12 of 12 | 4298 | +2% |
 | Rugged Armor Kit | 15564 | 60s 97c | 2026-12-19 08:23 UTC | 66s 67c | 73s 26c | moving | 12 of 12 | 1084 | -11% |
 | Steel Weapon Chain | 6041 | 1g 47s 89c | 2026-12-19 08:23 UTC | 1g 43s 44c | 1g 45s 72c | moving | 12 of 12 | 246 | -2% |
 | Thick Armor Kit | 8173 | 27s 0c | 2026-12-19 08:23 UTC | 25s 50c | 23s 50c | moving | 12 of 12 | 984 | +11% |

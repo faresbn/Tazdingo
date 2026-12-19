@@ -124,7 +124,7 @@
 | Pattern: Raptor Hide Harness | 13287 | 11g 99s 99c | 2026-12-19 08:23 UTC | 12g 80s 32c | 15g 71s 68c | moving | 12 of 12 | 15 | -37% |
 | Pattern: Red Dragonscale Leggings | 252937 | 2g 31s 20c | 2026-12-19 08:23 UTC | 1g 67s 60c | 1g 3s 50c | volatile | 12 of 12 | 42 | +66% |
 | Pattern: Red Whelp Gloves | 7290 | 4g 49s 49c | 2026-12-19 08:23 UTC | 4g 98s 99c | 4g 98s 99c | moving | 12 of 12 | 8 | +10% |
-| Pattern: Rugged Leather Pants | 7288 | 2s 99c | 2026-12-19 08:23 UTC | 2s 24c | 2s 62c | moving | 12 of 12 | 24 | -18% |
+| Pattern: Rugged Leather Pants | 7288 | 2s 99c | 2026-12-19 08:23 UTC | 2s 24c | 2s 51c | moving | 12 of 12 | 26 | -18% |
 | Pattern: Runic Leather Armor | 15776 | 1g 49s 98c | 2026-12-19 08:23 UTC | 1g 28s 99c | 1g 10s 57c | moving | 12 of 12 | 18 | +17% |
 | Pattern: Runic Leather Belt | 15745 | 50s 0c | 2026-12-19 08:23 UTC | 50s 0c | 50s 0c | steady | 12 of 12 | 24 | +0% |
 | Pattern: Runic Leather Bracers | 15739 | 59s 0c | 2026-12-19 08:23 UTC | 59s 45c | 56s 40c | moving | 12 of 12 | 28 | +8% |

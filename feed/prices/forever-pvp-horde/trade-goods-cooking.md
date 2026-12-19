@@ -32,7 +32,7 @@
 | Meaty Bat Wing | 12223 | 2s 13c | 2026-12-19 08:23 UTC | 1s 89c | 1s 71c | volatile | 12 of 12 | 2341 | +17% |
 | Murloc Eye | 730 | 2s 98c | 2026-12-19 08:23 UTC | 2s 50c | 2s 93c | moving | 12 of 12 | 8972 | -26% |
 | Murloc Fin | 1468 | 45c | 2026-12-19 08:23 UTC | 86c | 86c | volatile | 12 of 12 | 722 | +2% |
-| Mystery Meat | 12037 | 3s 50c | 2026-12-19 08:23 UTC | 3s 37c | 3s 32c | moving | 12 of 12 | 2368 | +3% |
+| Mystery Meat | 12037 | 3s 50c | 2026-12-19 08:23 UTC | 3s 31c | 3s 31c | moving | 12 of 12 | 2368 | +1% |
 | Raptor Egg | 3685 | 1s 52c | 2026-12-19 08:23 UTC | 1s 45c | 1s 38c | moving | 12 of 12 | 2168 | +11% |
 | Raptor Flesh | 12184 | 2s 29c | 2026-12-19 08:23 UTC | 3s 31c | 3s 35c | moving | 12 of 12 | 2248 | -3% |
 | Raw Brilliant Smallfish | 6291 | 2s 39c | 2026-12-19 08:23 UTC | 80c | 83c | moving | 12 of 12 | 2904 | -8% |

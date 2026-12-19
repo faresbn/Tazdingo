@@ -46,7 +46,7 @@
 | Red Whelp Scale | 7287 | 20s 98c | 2026-12-19 08:23 UTC | 33s 87c | 20s 45c | volatile | 12 of 12 | 522 | +296% |
 | Refined Deeprock Salt | 15409 | 19g 48s 0c | 2026-12-19 08:23 UTC | 19g 34s 99c | 25g 92s 98c | volatile | 12 of 12 | 529 | -54% |
 | Rugged Hide | 8171 | 5s 10c | 2026-12-19 08:23 UTC | 5s 0c | 5s 2c | steady | 12 of 12 | 2698 | -2% |
-| Rugged Leather | 8170 | 12s 39c | 2026-12-19 08:23 UTC | 12s 68c | 13s 69c | moving | 12 of 12 | 12245 | -14% |
+| Rugged Leather | 8170 | 12s 39c | 2026-12-19 08:23 UTC | 12s 65c | 13s 69c | moving | 12 of 12 | 12372 | -14% |
 | Ruined Leather Scraps | 2934 | 25c | 2026-12-19 08:23 UTC | 26c | 33c | volatile | 12 of 12 | 31744 | -42% |
 | Salt | 4289 | 77c | 2026-12-19 08:23 UTC | 76c | 54c | moving | 12 of 12 | 3443 | +46% |
 | Scale of Onyxia | 15410 | 4g 25s 94c | 2026-12-19 08:23 UTC | 6g 34s 8c | 6g 34s 8c | moving | 8 of 12 | 108 | -48% |

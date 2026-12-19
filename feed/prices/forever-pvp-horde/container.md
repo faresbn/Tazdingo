@@ -15,9 +15,9 @@
 | Cenarion Herb Bag | 22251 | 9g 99s 99c | 2026-12-19 08:23 UTC | 7g 56s 96c | 8g 31s 45c | moving | 10 of 12 | 120 | -13% |
 | Darkmoon Storage Box | 19291 | 10g 89s 97c | 2026-12-19 08:23 UTC | 6g 12s 98c | 4g 87s 99c | volatile | 12 of 12 | 16 | +48% |
 | Enchanted Mageweave Pouch | 22246 | 1g 28s 98c | 2026-12-19 08:23 UTC | 1g 35s 84c | 1g 40s 35c | moving | 12 of 12 | 130 | -6% |
-| Enchanted Runecloth Bag | 22248 | 4g 38s 99c | 2026-12-19 08:23 UTC | 4g 58s 99c | 5g 50s 0c | moving | 12 of 12 | 62 | -21% |
+| Enchanted Runecloth Bag | 22248 | 4g 38s 99c | 2026-12-19 08:23 UTC | 4g 39s 93c | 5g 50s 0c | moving | 12 of 12 | 62 | -24% |
 | Felblood Soul Bag | 279271 | 7g 99s 91c | 2026-12-19 08:23 UTC | 9g 99s 88c | 10g 49s 81c | moving | 8 of 12 | 62 | -27% |
-| Felcloth Bag | 21341 | 20g 75s 0c | 2026-12-19 08:23 UTC | 21g 55s 0c | 25g 24s 91c | moving | 12 of 12 | 24 | -35% |
+| Felcloth Bag | 21341 | 20g 75s 0c | 2026-12-19 08:23 UTC | 21g 55s 0c | 25g 24s 91c | moving | 12 of 12 | 32 | -35% |
 | Gnoll Hide Sack | 3233 | 6s 29c | 2026-12-19 08:23 UTC | 7s 16c | 7s 99c | moving | 12 of 12 | 14 | -10% |
 | Green Leather Bag | 5573 | 8s 70c | 2026-12-19 08:23 UTC | 8s 70c | 8s 70c | steady | 12 of 12 | 48 | +0% |
 | Green Silk Pack | 5764 | 61s 70c | 2026-12-19 08:23 UTC | 59s 62c | 60s 12c | steady | 12 of 12 | 137 | -2% |
@@ -46,7 +46,7 @@
 | Red Mageweave Bag | 10051 | 1g 56s 35c | 2026-12-19 08:23 UTC | 1g 52s 4c | 1g 62s 93c | steady | 12 of 12 | 595 | -9% |
 | Red Woolen Bag | 5763 | 20s 53c | 2026-12-19 08:23 UTC | 21s 48c | 21s 48c | steady | 12 of 12 | 142 | +0% |
 | Runecloth Bag | 14046 | 2g 17s 0c | 2026-12-19 08:23 UTC | 1g 99s 99c | 2g 10s 32c | volatile | 12 of 12 | 192 | -59% |
-| Runecloth Reagent Bag | 254079 | 2g 32s 93c | 2026-12-19 08:23 UTC | 2g 26s 89c | 2g 29s 43c | steady | 12 of 12 | 468 | -8% |
+| Runecloth Reagent Bag | 254079 | 2g 32s 93c | 2026-12-19 08:23 UTC | 2g 21s 94c | 2g 26s 97c | steady | 12 of 12 | 523 | -10% |
 | Silk Reagent Bag | 253973 | 5g 0s 0c | 2026-12-19 08:23 UTC | 5g 64s 50c | 6g 0s 0c | volatile | 11 of 12 | 14 | -12% |
 | Small Black Pouch | 5571 | 2s 46c | 2026-12-19 08:23 UTC | 2s 46c | 2s 46c | steady | 12 of 12 | 48 | +0% |
 | Small Blue Pouch | 828 | 2s 48c | 2026-12-19 08:23 UTC | 2s 46c | 2s 46c | steady | 12 of 12 | 75 | +0% |

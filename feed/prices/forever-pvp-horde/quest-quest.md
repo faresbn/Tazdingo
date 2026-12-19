@@ -16,7 +16,7 @@
 | Black Diamond | 11754 | 6c | 2026-12-19 08:23 UTC | 28c | 28c | volatile | 12 of 12 | 22830 | +8% |
 | Blasted Boar Lung | 8392 | 33s 0c | 2026-12-19 08:23 UTC | 43s 25c | 65s 43c | moving | 12 of 12 | 929 | -37% |
 | Blood Shard | 5075 | 99c | 2026-12-19 08:23 UTC | 25c | 25c | steady | 12 of 12 | 3700 | +0% |
-| Blue Power Crystal | 11184 | 4s 99c | 2026-12-19 08:23 UTC | 7s 61c | 5s 81c | volatile | 12 of 12 | 3884 | +58% |
+| Blue Power Crystal | 11184 | 5s 97c | 2026-12-19 08:23 UTC | 7s 61c | 5s 81c | volatile | 12 of 12 | 3884 | +58% |
 | Bone Dust | 13159 | 12c | 2026-12-19 08:23 UTC | 37c | 54c | volatile | 12 of 12 | 524 | -67% |
 | Bottom Half of Advanced Armorsmithing: Volume I | 18779 | 91c | 2026-12-19 08:23 UTC | 1s 10c | 96c | volatile | 12 of 12 | 61 | +20% |
 | Bottom Half of Advanced Armorsmithing: Volume II | 18781 | 1c | 2026-12-19 08:23 UTC | 1c | 2c | volatile | 12 of 12 | 78 | -90% |
@@ -66,7 +66,7 @@
 | Five of Warlords | 19262 | 8g 49s 98c | 2026-12-19 08:23 UTC | 7g 95s 35c | 7g 20s 36c | volatile | 12 of 12 | 66 | +170% |
 | Flawless Draenethyst Sphere | 8244 | 39g 99s 0c | 2026-12-19 08:23 UTC | 20g 49s 98c | 19g 99s 50c | moving | 12 of 12 | 5 | +7% |
 | Four of Beasts | 19232 | 9g 0s 0c | 2026-12-19 08:23 UTC | 9g 52s 77c | 9g 52s 77c | volatile | 12 of 12 | 38 | +28% |
-| Four of Elementals | 19271 | 17g 90s 0c | 2026-12-19 08:23 UTC | 18g 83s 80c | 17g 83s 50c | volatile | 12 of 12 | 48 | +48% |
+| Four of Elementals | 19271 | 17g 99s 98c | 2026-12-19 08:23 UTC | 18g 83s 80c | 17g 83s 50c | volatile | 12 of 12 | 48 | +48% |
 | Four of Portals | 19280 | 1g 76s 25c | 2026-12-19 08:23 UTC | 1g 83s 2c | 2g 25s 0c | moving | 12 of 12 | 46 | -23% |
 | Four of Warlords | 19261 | 10g 0s 0c | 2026-12-19 08:23 UTC | 10g 49s 99c | 6g 39s 44c | volatile | 12 of 12 | 61 | +220% |
 | Frost Shock and You | 18363 | 59s 0c | 2026-12-19 08:23 UTC | 1g 25s 94c | 3g 86s 98c | volatile | 12 of 12 | 78 | -83% |

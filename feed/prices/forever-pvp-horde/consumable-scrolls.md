@@ -66,7 +66,7 @@
 | Scroll: SHOOBEEDOOP | 213546 | 5s 85c | 2026-12-19 08:23 UTC | 7s 4c | 7s 4c | volatile | 12 of 12 | 234 | +6% |
 | Scroll: STHENIC LUNATE | 211855 | 7s 46c | 2026-12-19 08:23 UTC | 4s 45c | 4s 45c | moving | 12 of 12 | 202 | +4% |
 | Scroll: THAW WORDS | 213547 | 7s 75c | 2026-12-19 08:23 UTC | 7s 71c | 7s 33c | moving | 12 of 12 | 288 | +19% |
-| Scroll: TOPAZ YORAK | 213544 | 7s 79c | 2026-12-19 08:23 UTC | 8s 14c | 7s 67c | moving | 12 of 12 | 241 | +19% |
+| Scroll: TOPAZ YORAK | 213544 | 7s 90c | 2026-12-19 08:23 UTC | 8s 14c | 7s 67c | moving | 12 of 12 | 241 | +19% |
 | Scroll: UPDOG | 213543 | 7s 99c | 2026-12-19 08:23 UTC | 8s 27c | 7s 93c | moving | 12 of 12 | 187 | +11% |
 | Scroll: VOCE WELL | 211853 | 11s 38c | 2026-12-19 08:23 UTC | 4s 99c | 4s 56c | volatile | 12 of 12 | 240 | +21% |
 | Scroll: WUBBA WUBBA | 211784 | 6s 29c | 2026-12-19 08:23 UTC | 4s 31c | 4s 31c | moving | 12 of 12 | 191 | +6% |

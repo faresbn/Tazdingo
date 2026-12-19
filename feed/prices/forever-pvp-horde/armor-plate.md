@@ -841,7 +841,7 @@
 | Commander's Pauldrons of the Tiger | 10383 | 2g 54s 0c | 2026-12-18 20:18 UTC | 4g 35s 49c | 3g 10s 90c | volatile | 11 of 12 | 4 | +27% |
 | Commander's Pauldrons of the Whale | 10383 | 2g 49s 59c | 2026-12-16 04:15 UTC | 2g 66s 50c | 2g 80s 94c | steady | 9 of 12 | 2 | -5% |
 | Commander's Pauldrons of the Wolf | 10383 | 2g 55s 0c | 2026-12-18 20:18 UTC | 2g 60s 20c | 2g 70s 72c | steady | 8 of 12 | 3 | -19% |
-| Commander's Vambraces | 10377 | 1g 56s 98c | 2026-12-19 08:23 UTC | 1g 55s 97c | 1g 67s 50c | steady | 12 of 12 | 68 | -17% |
+| Commander's Vambraces | 10377 | 1g 57s 0c | 2026-12-19 08:23 UTC | 1g 55s 97c | 1g 67s 50c | steady | 12 of 12 | 68 | -17% |
 | Commander's Vambraces of Agility | 10377 | 1g 59s 87c | 2026-12-19 08:23 UTC | 1g 62s 99c | 1g 81s 99c | steady | 12 of 12 | 2 | -14% |
 | Commander's Vambraces of Arcane Protection | 10377 | 1g 90s 0c | 2026-12-19 08:23 UTC | 1g 90s 0c | 1g 89s 99c | steady | 5 of 12 | 1 | +0% |
 | Commander's Vambraces of Defense | 10377 | 25g 94s 98c | 2026-12-19 08:23 UTC | 4g 44s 44c | 2g 8s 49c | volatile | 10 of 12 | 2 | +124% |
@@ -866,7 +866,7 @@
 | Commander's Vambraces of the Champion | 10377 | 2g 71s 27c | 2026-12-19 08:23 UTC | 1g 62s 99c | 1g 72s 77c | moving | 11 of 12 | 5 | -17% |
 | Commander's Vambraces of the Defender | 10377 | 1g 56s 99c | 2026-12-19 08:23 UTC | 1g 58s 49c | 1g 72s 77c | steady | 11 of 12 | 4 | -19% |
 | Commander's Vambraces of the Eagle | 10377 | 1g 54s 96c | 2026-12-18 10:37 UTC | 1g 63s 49c | 1g 67s 50c | moving | 10 of 12 | 3 | -17% |
-| Commander's Vambraces of the Falcon | 10377 | 1g 60s 0c | 2026-12-18 20:18 UTC | 1g 60s 0c | 1g 72s 77c | moving | 5 of 12 | 3 | -33% |
+| Commander's Vambraces of the Falcon | 10377 | 1g 57s 0c | 2026-12-19 08:23 UTC | 1g 57s 0c | 1g 66s 38c | moving | 6 of 12 | 3 | -21% |
 | Commander's Vambraces of the Gorilla | 10377 | 1g 57s 0c | 2026-12-19 08:23 UTC | 1g 60s 0c | 1g 67s 0c | moving | 11 of 12 | 2 | -38% |
 | Commander's Vambraces of the Hierophant | 10377 | 1g 57s 0c | 2026-12-18 20:18 UTC | 1g 65s 0c | 1g 85s 42c | steady | 10 of 12 | 2 | -13% |
 | Commander's Vambraces of the Knight | 10377 | 1g 60s 0c | 2026-12-19 08:23 UTC | 1g 60s 0c | 1g 67s 0c | steady | 11 of 12 | 4 | -14% |

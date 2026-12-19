@@ -69,7 +69,7 @@
 | Superior Discolored Healing Potion | 247242 | 23s 50c | 2026-12-19 08:23 UTC | 37s 32c | 36s 15c | moving | 12 of 12 | 287 | +5% |
 | Superior Frenzy Potion | 250942 | 93s 97c | 2026-12-19 08:23 UTC | 1g 47s 42c | 1g 66s 92c | moving | 12 of 12 | 422 | -13% |
 | Superior Healing Potion | 3928 | 2s 97c | 2026-12-19 08:23 UTC | 2s 89c | 2s 90c | steady | 12 of 12 | 2816 | -1% |
-| Superior Mana Potion | 13443 | 30s 0c | 2026-12-19 08:23 UTC | 1g 0s 61c | 96s 86c | volatile | 12 of 12 | 1450 | +17% |
+| Superior Mana Potion | 13443 | 39s 98c | 2026-12-19 08:23 UTC | 1g 0s 61c | 96s 86c | volatile | 12 of 12 | 1450 | +17% |
 | Superior Mender's Potion | 250948 | 40s 4c | 2026-12-19 08:23 UTC | 54s 50c | 68s 99c | moving | 12 of 12 | 279 | -34% |
 | Superior Spellblasting Potion | 250936 | 55s 50c | 2026-12-19 08:23 UTC | 92s 41c | 91s 34c | moving | 12 of 12 | 898 | +9% |
 | Swiftness Potion | 2459 | 10s 10c | 2026-12-19 08:23 UTC | 15s 41c | 16s 88c | moving | 12 of 12 | 1561 | -23% |

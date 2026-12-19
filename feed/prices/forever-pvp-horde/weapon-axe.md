@@ -544,43 +544,43 @@
 | Gigantic War Axe of the Tiger | 15270 | 4g 45s 0c | 2026-12-18 20:18 UTC | 2g 99s 97c | 3g 30s 0c | moving | 9 of 12 | 2 | -37% |
 | Gigantic War Axe of the Whale | 15270 | 2g 49s 0c | 2026-12-18 10:37 UTC | 2g 64s 0c | 2g 84s 44c | moving | 10 of 12 | 3 | -10% |
 | Gigantic War Axe of the Wolf | 15270 | 2g 60s 0c | 2026-12-18 10:37 UTC | 2g 81s 44c | 2g 84s 89c | steady | 10 of 12 | 1 | -7% |
-| Gloom Reaper | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 55c | 89s 50c | steady | 12 of 12 | 67 | +0% |
+| Gloom Reaper | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 55c | 89s 50c | steady | 12 of 12 | 72 | +0% |
 | Gloom Reaper of Agility | 863 | 90s 0c | 2026-12-19 08:23 UTC | 1g 0s 0c | 1g 1s 0c | moving | 11 of 12 | 3 | -5% |
-| Gloom Reaper of Arcane Protection | 863 | 1g 83s 99c | 2026-12-19 08:23 UTC | 1g 2s 55c | 98s 99c | moving | 9 of 12 | 2 | +11% |
-| Gloom Reaper of Defense | 863 | 89s 55c | 2026-12-16 04:15 UTC | 1g 0s 0c | 1g 0s 0c | steady | 10 of 12 | 2 | +11% |
-| Gloom Reaper of Fire Protection | 863 | 95s 0c | 2026-12-18 20:18 UTC | 89s 68c | 89s 68c | steady | 9 of 12 | 1 | +0% |
+| Gloom Reaper of Arcane Protection | 863 | 1g 83s 99c | 2026-12-19 08:23 UTC | 98s 99c | 94s 99c | steady | 9 of 12 | 2 | +7% |
+| Gloom Reaper of Defense | 863 | 1g 10s 0c | 2026-12-19 08:23 UTC | 1g 0s 0c | 1g 0s 0c | steady | 11 of 12 | 2 | +0% |
+| Gloom Reaper of Fire Protection | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 84c | 89s 68c | steady | 10 of 12 | 1 | +0% |
 | Gloom Reaper of Frost Protection | 863 | 95s 50c | 2026-12-19 08:23 UTC | 1g 29s 46c | 95s 50c | moving | 11 of 12 | 2 | +45% |
-| Gloom Reaper of Healing | 863 | 90s 0c | 2026-12-19 08:23 UTC | 90s 0c | 94s 98c | volatile | 11 of 12 | 2 | -15% |
+| Gloom Reaper of Healing | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 98c | 94s 98c | volatile | 11 of 12 | 2 | -15% |
 | Gloom Reaper of Holy Wrath | 863 | 1g 29s 0c | 2026-12-19 08:23 UTC | 1g 7s 79c | 1g 24s 79c | moving | 12 of 12 | 2 | -20% |
 | Gloom Reaper of Intellect | 863 | 1g 17s 92c | 2026-11-24 16:00 UTC | 89s 60c |  | moving | 0 of 12 |  |  |
-| Gloom Reaper of Intellect (2) | 863 | 89s 51c | 2026-12-18 10:37 UTC | 89s 57c | 89s 55c | moving | 11 of 12 | 1 | +0% |
-| Gloom Reaper of Magic | 863 | 1g 89s 50c | 2026-12-18 20:18 UTC | 89s 76c | 1g 5s 15c | moving | 8 of 12 | 1 | -15% |
-| Gloom Reaper of Nature Protection | 863 | 90s 0c | 2026-12-19 08:23 UTC | 90s 0c | 89s 60c | steady | 7 of 12 | 1 | +1% |
-| Gloom Reaper of Power | 863 | 3g 50s 0c | 2026-12-19 08:23 UTC | 1g 50s 59c | 1g 26s 50c | moving | 10 of 12 | 2 | +22% |
-| Gloom Reaper of Shadow Protection | 863 | 1g 18s 88c | 2026-12-18 10:37 UTC | 96s 28c | 89s 56c | steady | 6 of 12 | 1 | +8% |
+| Gloom Reaper of Intellect (2) | 863 | 89s 98c | 2026-12-19 08:23 UTC | 89s 78c | 89s 57c | moving | 12 of 12 | 1 | +0% |
+| Gloom Reaper of Magic | 863 | 90s 0c | 2026-12-19 08:23 UTC | 90s 0c | 90s 0c | moving | 9 of 12 | 1 | -14% |
+| Gloom Reaper of Nature Protection | 863 | 1g 0s 26c | 2026-12-19 08:23 UTC | 90s 0c | 89s 60c | steady | 7 of 12 | 1 | +1% |
+| Gloom Reaper of Power | 863 | 3g 50s 0c | 2026-12-19 08:23 UTC | 89s 96c | 1g 6s 48c | moving | 10 of 12 | 2 | -27% |
+| Gloom Reaper of Shadow Protection | 863 | 89s 99c | 2026-12-19 08:23 UTC | 96s 43c | 89s 68c | steady | 7 of 12 | 1 | +8% |
 | Gloom Reaper of Spirit | 863 | 89s 57c | 2026-11-24 16:00 UTC | 89s 60c |  | steady | 0 of 12 |  |  |
 | Gloom Reaper of Spirit (2) | 863 | 2g 0s 0c | 2026-12-18 20:18 UTC | 89s 55c | 89s 55c | steady | 11 of 12 | 2 | +0% |
 | Gloom Reaper of Stamina | 863 | 89s 57c | 2026-11-24 16:00 UTC | 89s 60c |  | steady | 0 of 12 |  |  |
-| Gloom Reaper of Stamina (2) | 863 | 1g 49s 0c | 2026-12-19 08:23 UTC | 1g 20s 58c | 99s 99c | moving | 11 of 12 | 3 | +35% |
-| Gloom Reaper of Strength | 863 | 90s 0c | 2026-12-19 08:23 UTC | 90s 0c | 89s 59c | steady | 11 of 12 | 2 | +1% |
-| Gloom Reaper of the Bandit | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 61c | 89s 54c | steady | 12 of 12 | 6 | +0% |
-| Gloom Reaper of the Bear | 863 | 95s 50c | 2026-12-18 20:18 UTC | 1g 9s 99c | 1g 0s 0c | moving | 10 of 12 | 3 | +23% |
-| Gloom Reaper of the Beast | 863 | 90s 0c | 2026-12-19 08:23 UTC | 90s 50c | 95s 50c | moving | 12 of 12 | 3 | -10% |
+| Gloom Reaper of Stamina (2) | 863 | 1g 49s 0c | 2026-12-19 08:23 UTC | 1g 0s 24c | 89s 98c | moving | 11 of 12 | 4 | +12% |
+| Gloom Reaper of Strength | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 99c | 89s 59c | steady | 11 of 12 | 2 | +1% |
+| Gloom Reaper of the Bandit | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 61c | 89s 54c | steady | 12 of 12 | 7 | +0% |
+| Gloom Reaper of the Bear | 863 | 1g 10s 98c | 2026-12-19 08:23 UTC | 1g 5s 49c | 1g 0s 0c | moving | 11 of 12 | 2 | +18% |
+| Gloom Reaper of the Beast | 863 | 91s 0c | 2026-12-19 08:23 UTC | 90s 50c | 95s 50c | moving | 12 of 12 | 3 | -10% |
 | Gloom Reaper of the Boar | 863 | 3g 0s 0c | 2026-12-18 20:18 UTC | 89s 55c | 89s 50c | steady | 9 of 12 | 4 | +0% |
-| Gloom Reaper of the Champion | 863 | 90s 50c | 2026-12-19 08:23 UTC | 90s 9c | 90s 50c | moving | 11 of 12 | 3 | -39% |
-| Gloom Reaper of the Channeler | 863 | 89s 55c | 2026-12-16 04:15 UTC | 99s 84c | 89s 55c | steady | 9 of 12 | 1 | +12% |
-| Gloom Reaper of the Defender | 863 | 3g 58s 0c | 2026-12-19 08:23 UTC | 89s 68c | 89s 55c | moving | 11 of 12 | 2 | +0% |
-| Gloom Reaper of the Eagle | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 83c | 89s 61c | steady | 10 of 12 | 3 | +0% |
+| Gloom Reaper of the Champion | 863 | 90s 50c | 2026-12-19 08:23 UTC | 89s 84c | 90s 0c | moving | 11 of 12 | 3 | -39% |
+| Gloom Reaper of the Channeler | 863 | 89s 99c | 2026-12-19 08:23 UTC | 89s 68c | 89s 61c | steady | 10 of 12 | 1 | +0% |
+| Gloom Reaper of the Defender | 863 | 3g 58s 0c | 2026-12-19 08:23 UTC | 89s 68c | 89s 55c | steady | 11 of 12 | 3 | +0% |
+| Gloom Reaper of the Eagle | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 82c | 89s 61c | steady | 10 of 12 | 3 | +0% |
 | Gloom Reaper of the Elder | 863 | 10g 75s 68c | 2026-12-19 08:23 UTC | 3g 55s 93c | 2g 11s 86c | volatile | 12 of 12 | 4 | +129% |
-| Gloom Reaper of the Falcon | 863 | 1g 0s 0c | 2026-12-19 08:23 UTC | 1g 0s 0c | 1g 0s 0c | steady | 7 of 12 | 2 | +6% |
-| Gloom Reaper of the Gorilla | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 68c | 89s 61c | steady | 10 of 12 | 2 | +0% |
+| Gloom Reaper of the Falcon | 863 | 1g 0s 0c | 2026-12-19 08:23 UTC | 89s 98c | 89s 98c | steady | 7 of 12 | 2 | -5% |
+| Gloom Reaper of the Gorilla | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 68c | 89s 61c | steady | 10 of 12 | 3 | +0% |
 | Gloom Reaper of the Hierophant | 863 | 90s 0c | 2026-12-19 08:23 UTC | 95s 50c | 91s 0c | moving | 11 of 12 | 2 | +7% |
-| Gloom Reaper of the Monkey | 863 | 90s 0c | 2026-12-18 20:18 UTC | 89s 84c | 89s 84c | steady | 10 of 12 | 3 | -10% |
+| Gloom Reaper of the Monkey | 863 | 89s 96c | 2026-12-19 08:23 UTC | 89s 82c | 89s 96c | steady | 11 of 12 | 3 | -10% |
 | Gloom Reaper of the Owl | 863 | 1g 50s 0c | 2026-12-19 08:23 UTC | 89s 61c | 89s 52c | steady | 10 of 12 | 2 | +0% |
-| Gloom Reaper of the Physician | 863 | 95s 0c | 2026-12-19 08:23 UTC | 95s 0c | 95s 0c | steady | 11 of 12 | 2 | -5% |
-| Gloom Reaper of the Prophet | 863 | 1g 89s 51c | 2026-12-18 20:18 UTC | 1g 39s 55c | 89s 55c | volatile | 11 of 12 | 3 | +56% |
+| Gloom Reaper of the Physician | 863 | 99s 98c | 2026-12-19 08:23 UTC | 95s 0c | 95s 0c | steady | 11 of 12 | 2 | -5% |
+| Gloom Reaper of the Prophet | 863 | 89s 98c | 2026-12-19 08:23 UTC | 1g 39s 74c | 89s 57c | volatile | 12 of 12 | 4 | +56% |
 | Gloom Reaper of the Sorcerer | 863 | 2g 24s 50c | 2026-12-19 08:23 UTC | 1g 35s 0c | 1g 32s 23c | moving | 12 of 12 | 1 | +9% |
-| Gloom Reaper of the Tiger | 863 | 95s 50c | 2026-12-18 20:18 UTC | 89s 57c | 89s 55c | steady | 11 of 12 | 2 | +0% |
+| Gloom Reaper of the Tiger | 863 | 89s 96c | 2026-12-19 08:23 UTC | 89s 63c | 89s 57c | steady | 12 of 12 | 2 | +0% |
 | Gloom Reaper of the Whale | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 61c | 89s 51c | steady | 9 of 12 | 3 | +0% |
 | Gloom Reaper of the Wolf | 863 | 90s 0c | 2026-12-19 08:23 UTC | 89s 68c | 89s 55c | steady | 9 of 12 | 3 | +0% |
 | Gouging Pick | 1819 | 8s 80c | 2026-12-19 08:23 UTC | 8s 80c | 7s 68c | steady | 11 of 12 | 6 | +15% |

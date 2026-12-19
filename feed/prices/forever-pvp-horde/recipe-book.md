@@ -21,7 +21,7 @@
 | Libram of Constitution | 11733 | 4g 22s 22c | 2026-12-19 08:23 UTC | 4g 58s 60c | 4g 15s 4c | volatile | 12 of 12 | 116 | +13% |
 | Libram of Focus | 18333 | 18g 50s 97c | 2026-12-19 08:23 UTC | 17g 74s 49c | 19g 13s 25c | steady | 12 of 12 | 98 | -11% |
 | Libram of Protection | 18334 | 29s 24c | 2026-12-19 08:23 UTC | 1s 28c | 2s 17c | volatile | 12 of 12 | 99 | -64% |
-| Libram of Rapidity | 18332 | 1g 55s 82c | 2026-12-19 08:23 UTC | 1g 18s 28c | 1g 65s 51c | volatile | 12 of 12 | 128 | -57% |
+| Libram of Rapidity | 18332 | 4g 48s 98c | 2026-12-19 08:23 UTC | 1g 18s 28c | 1g 65s 51c | volatile | 12 of 12 | 128 | -57% |
 | Libram of Resilience | 11736 | 6g 13s 0c | 2026-12-19 08:23 UTC | 8s 88c | 22s 50c | volatile | 12 of 12 | 138 | -75% |
 | Libram of Rumination | 11732 | 5s 0c | 2026-12-19 08:23 UTC | 94c | 94c | volatile | 12 of 12 | 108 | -15% |
 | Libram of Tenacity | 11734 | 8s 78c | 2026-12-19 08:23 UTC | 4s 66c | 45c | volatile | 12 of 12 | 75 | +1453% |

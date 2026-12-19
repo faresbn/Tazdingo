@@ -8980,7 +8980,7 @@
 | Roused Nature Footwraps | 286991 | 6g 99s 0c | 2026-12-19 08:23 UTC | 5g 5s 5c | 3g 55s 77c | volatile | 11 of 12 | 4 | +49% |
 | Ruffian Belt | 5975 | 45s 99c | 2026-12-19 08:23 UTC | 80s 10c | 80s 10c | volatile | 11 of 12 | 3 | +13% |
 | Ruffled Chaplet | 5753 | 1g 0s 0c | 2026-12-18 20:18 UTC | 2g 0s 0c | 2g 0s 0c | volatile | 11 of 12 | 3 | -27% |
-| Rugged Leather Pants | 7280 | 24s 70c | 2026-12-19 08:23 UTC | 14s 0c | 11s 24c | moving | 8 of 12 | 34 | +27% |
+| Rugged Leather Pants | 7280 | 24s 70c | 2026-12-19 08:23 UTC | 14s 0c | 11s 24c | moving | 8 of 12 | 40 | +27% |
 | Runic Leather Armor | 15090 | 29g 10s 11c | 2026-12-19 08:23 UTC | 22g 50s 0c | 10g 50s 0c | volatile | 7 of 12 | 1 | +290% |
 | Runic Leather Belt | 15093 | 1g 74s 61c | 2026-12-19 08:23 UTC | 1g 69s 48c | 1g 79s 99c | steady | 12 of 12 | 78 | -8% |
 | Runic Leather Bracers | 15092 | 1g 19s 98c | 2026-12-19 08:23 UTC | 1g 15s 45c | 1g 21s 33c | moving | 12 of 12 | 142 | -7% |

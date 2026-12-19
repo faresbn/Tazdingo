@@ -32,7 +32,7 @@
 | Marefoil | 248823 | 1g 49s 0c | 2026-12-19 08:23 UTC | 1g 66s 22c | 68s 60c | volatile | 12 of 12 | 2081 | +261% |
 | Mountain Silversage | 13465 | 7s 75c | 2026-12-19 08:23 UTC | 18s 48c | 18s 9c | volatile | 12 of 12 | 16758 | +13% |
 | Peacebloom | 2447 | 19c | 2026-12-19 08:23 UTC | 42c | 60c | volatile | 12 of 12 | 23379 | -70% |
-| Plaguebloom | 13466 | 13s 0c | 2026-12-19 08:23 UTC | 22s 91c | 26s 21c | moving | 12 of 12 | 9225 | -14% |
+| Plaguebloom | 13466 | 13s 0c | 2026-12-19 08:23 UTC | 22s 91c | 26s 21c | moving | 12 of 12 | 11078 | -14% |
 | Purple Lotus | 8831 | 4s 99c | 2026-12-19 08:23 UTC | 11s 82c | 10s 9c | volatile | 12 of 12 | 5076 | +22% |
 | Rosecap | 249424 | 7s 0c | 2026-12-19 08:23 UTC | 12s 49c | 13s 89c | volatile | 12 of 12 | 2443 | -54% |
 | Scarce Herb Seeds | 268418 | 2s 0c | 2026-12-19 08:23 UTC | 2s 37c | 2s 49c | moving | 12 of 12 | 1378 | -5% |

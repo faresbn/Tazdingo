@@ -56,7 +56,7 @@
 | Craftsman's Writ: Distilled Firewater | 264124 | 40s 0c | 2026-12-19 08:23 UTC | 3s 96c | 14s 35c | volatile | 12 of 12 | 166 | -86% |
 | Craftsman's Writ: Draught of Detect Demon | 264119 | 4s 99c | 2026-12-19 08:23 UTC | 9s 44c | 32s 97c | volatile | 12 of 12 | 118 | -96% |
 | Craftsman's Writ: Draught of Water Breathing | 264019 | 1s 29c | 2026-12-19 08:23 UTC | 5s 98c | 11s 43c | volatile | 12 of 12 | 75 | -92% |
-| Craftsman's Writ: Dreamless Sleep Potion | 264117 | 18s 75c | 2026-12-19 08:23 UTC | 16s 32c | 32s 48c | volatile | 12 of 12 | 158 | -91% |
+| Craftsman's Writ: Dreamless Sleep Potion | 264117 | 59s 88c | 2026-12-19 08:23 UTC | 16s 32c | 32s 48c | volatile | 12 of 12 | 158 | -91% |
 | Craftsman's Writ: Dusky Bracers | 264094 | 1s 99c | 2026-12-19 08:23 UTC | 27s 58c | 43s 17c | volatile | 12 of 12 | 99 | -56% |
 | Craftsman's Writ: Earthen Silk Belt | 264115 | 39c | 2026-12-19 08:23 UTC | 26c | 12c | volatile | 12 of 12 | 152 | +1200% |
 | Craftsman's Writ: Ebon Shiv | 264133 | 3s 43c | 2026-12-19 08:23 UTC | 3s 91c | 3s 91c | volatile | 12 of 12 | 188 | +75% |
@@ -67,7 +67,7 @@
 | Craftsman's Writ: Elixir of Wisdom | 264012 | 20s 0c | 2026-12-19 08:23 UTC | 66s 48c | 87s 48c | volatile | 12 of 12 | 48 | -36% |
 | Craftsman's Writ: Enchanted Mageweave Pouch | 264108 | 26c | 2026-12-19 08:23 UTC | 37c | 1s 20c | volatile | 12 of 12 | 279 | -95% |
 | Craftsman's Writ: Explosive Sheep | 264030 | 2s 40c | 2026-12-19 08:23 UTC | 12s 11c | 21s 18c | volatile | 12 of 12 | 81 | -79% |
-| Craftsman's Writ: Felcloth Boots | 264156 | 1c | 2026-12-19 08:23 UTC | 1c | 2c | volatile | 12 of 12 | 128 | -90% |
+| Craftsman's Writ: Felcloth Boots | 264156 | 3s 88c | 2026-12-19 08:23 UTC | 1c | 2c | volatile | 12 of 12 | 153 | -90% |
 | Craftsman's Writ: Field Repair Bot 74A | 264139 | 1c | 2026-12-19 08:23 UTC | 1c | 2c | volatile | 12 of 12 | 177 | -98% |
 | Craftsman's Writ: Fine Leather Pants | 264039 | 2s 0c | 2026-12-19 08:23 UTC | 2s 1c | 7s 10c | volatile | 12 of 12 | 78 | -97% |
 | Craftsman's Writ: Fire Goggles | 264087 | 7c | 2026-12-19 08:23 UTC | 8c | 20c | volatile | 12 of 12 | 130 | -88% |
@@ -143,8 +143,8 @@
 | Craftsman's Writ: Red Woolen Boots | 264052 | 23s 79c | 2026-12-19 08:23 UTC | 28s 99c | 73s 55c | volatile | 12 of 12 | 38 | -75% |
 | Craftsman's Writ: Rough Bronze Leggings | 264025 | 69s 85c | 2026-12-19 08:23 UTC | 74s 95c | 1g 0s 16c | volatile | 12 of 12 | 28 | -51% |
 | Craftsman's Writ: Runecloth Bag | 264153 | 21c | 2026-12-19 08:23 UTC | 11c | 41c | volatile | 12 of 12 | 212 | -98% |
-| Craftsman's Writ: Runecloth Boots | 264154 | 10c | 2026-12-19 08:23 UTC | 7c | 1s 88c | volatile | 12 of 12 | 262 | -100% |
-| Craftsman's Writ: Runic Leather Bracers | 264150 | 8s 38c | 2026-12-19 08:23 UTC | 14s 66c | 23s 37c | volatile | 12 of 12 | 171 | -68% |
+| Craftsman's Writ: Runecloth Boots | 264154 | 7s 95c | 2026-12-19 08:23 UTC | 7c | 1s 88c | volatile | 12 of 12 | 262 | -100% |
+| Craftsman's Writ: Runic Leather Bracers | 264150 | 8s 38c | 2026-12-19 08:23 UTC | 14s 47c | 23s 37c | volatile | 12 of 12 | 171 | -69% |
 | Craftsman's Writ: Runic Leather Headband | 264146 | 19s 0c | 2026-12-19 08:23 UTC | 3s 92c | 13s 50c | volatile | 12 of 12 | 163 | -81% |
 | Craftsman's Writ: Shadow Goggles | 264034 | 30s 55c | 2026-12-19 08:23 UTC | 38s 94c | 67s 70c | volatile | 12 of 12 | 32 | -66% |
 | Craftsman's Writ: Shadow Oil | 264064 | 8s 97c | 2026-12-19 08:23 UTC | 6s 88c | 11s 99c | volatile | 12 of 12 | 120 | -87% |
@@ -171,7 +171,7 @@
 | Craftsman's Writ: Unstable Trigger | 264085 | 24s 99c | 2026-12-19 08:23 UTC | 10s 55c | 41s 99c | volatile | 12 of 12 | 94 | -88% |
 | Craftsman's Writ: Volcanic Breastplate | 264145 | 1c | 2026-12-19 08:23 UTC | 1c | 1c | volatile | 12 of 12 | 202 | +0% |
 | Craftsman's Writ: White Bandit Mask | 264113 | 14s 95c | 2026-12-19 08:23 UTC | 22s 46c | 25s 26c | volatile | 12 of 12 | 70 | -73% |
-| Craftsman's Writ: Wicked Leather Bracers | 264147 | 5s 49c | 2026-12-19 08:23 UTC | 6s 74c | 18s 92c | volatile | 12 of 12 | 157 | -91% |
+| Craftsman's Writ: Wicked Leather Bracers | 264147 | 5s 49c | 2026-12-19 08:23 UTC | 5s 48c | 18s 92c | volatile | 12 of 12 | 157 | -93% |
 | Craftsman's Writ: Wicked Leather Pants | 264143 | 95c | 2026-12-19 08:23 UTC | 1c | 2c | volatile | 12 of 12 | 187 | -83% |
 | Craftsman's Writ: Wicked Mithril Blade | 264076 | 19c | 2026-12-19 08:23 UTC | 1s 72c | 1s 21c | volatile | 12 of 12 | 237 | +72% |
 | Craftsman's Writ: Wild Leather Helmet | 264095 | 1s 0c | 2026-12-19 08:23 UTC | 83c | 2s 22c | volatile | 12 of 12 | 74 | -95% |
@@ -268,7 +268,7 @@
 | Strong Anti-Venom | 6453 | 8s 41c | 2026-12-19 08:23 UTC | 1s 70c | 1s 13c | volatile | 12 of 12 | 1469 | +70% |
 | Tanning Rack | 279941 | 14s 29c | 2026-12-19 08:23 UTC | 17s 65c | 17s 94c | moving | 12 of 12 | 2294 | -6% |
 | Thundering Charm | 4480 | 5s 96c | 2026-12-19 08:23 UTC | 5s 23c | 5s 26c | volatile | 12 of 12 | 816 | -1% |
-| Toxin Study | 279940 | 10s 80c | 2026-12-19 08:23 UTC | 10s 45c | 10s 77c | moving | 12 of 12 | 150 | -15% |
+| Toxin Study | 279940 | 10s 80c | 2026-12-19 08:23 UTC | 9s 21c | 10s 60c | moving | 12 of 12 | 150 | -25% |
 | Trapper's Workbench | 279938 | 30s 94c | 2026-12-19 08:23 UTC | 30s 94c | 24s 84c | volatile | 12 of 12 | 158 | +42% |
 | Truesilver Skeleton Key | 15871 | 6s 98c | 2026-12-19 08:23 UTC | 7s 1c | 7s 21c | moving | 12 of 12 | 348 | -9% |
 | Vile Concoction | 217716 | 70s 41c | 2026-12-19 08:23 UTC | 36s 12c | 53s 46c | volatile | 12 of 12 | 10 | -50% |
@@ -293,7 +293,7 @@
 | Waylaid Crate: Expert Ore | 248692 | 36c | 2026-12-19 08:23 UTC | 5c | 7c | volatile | 12 of 12 | 2920 | -71% |
 | Waylaid Crate: Expert Parts | 248710 | 59s 0c | 2026-12-19 08:23 UTC | 58s 32c | 59s 49c | moving | 12 of 12 | 573 | -12% |
 | Waylaid Crate: Expert Textiles | 248693 | 2s 44c | 2026-12-19 08:23 UTC | 1s 57c | 1s 96c | volatile | 12 of 12 | 1862 | -41% |
-| Waylaid Crate: Flowering Artisan Herbs | 248696 | 89c | 2026-12-19 08:23 UTC | 16c | 16c | volatile | 12 of 12 | 2666 | -24% |
+| Waylaid Crate: Flowering Artisan Herbs | 248696 | 2s 79c | 2026-12-19 08:23 UTC | 16c | 16c | volatile | 12 of 12 | 2666 | -24% |
 | Waylaid Crate: Flowering Expert Herbs | 248691 | 5c | 2026-12-19 08:23 UTC | 3c | 7c | volatile | 12 of 12 | 3106 | -84% |
 | Waylaid Crate: Journeyman Curiosities | 248689 | 3s 99c | 2026-12-19 08:23 UTC | 58c | 49c | volatile | 12 of 12 | 4780 | +18% |
 | Waylaid Crate: Journeyman Fabrics | 248705 | 63s 99c | 2026-12-19 08:23 UTC | 65s 25c | 76s 50c | moving | 12 of 12 | 930 | -26% |

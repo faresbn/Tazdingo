@@ -10,7 +10,7 @@ Everything below is an estimate from listings, recorded at the time shown; none 
 
 At least 20% under the usual price. Exceptional ones are at least 30% under and far outside the item's normal spread; they come first. Confidence says how much history stands behind it; low-confidence ones are left out.
 
-The strongest 30 of 3667.
+The strongest 30 of 3652.
 
 | Item | ID | Latest | Usual | Under usual | Exceptional | Confidence | Recorded at |
 |---|---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@ None at the latest scan.
 
 Steady or moving items, listed most days, recorded at or under their cheaper days. The margin is an estimate after the 5% Auction House cut.
 
-The strongest 30 of 1366.
+The strongest 30 of 1361.
 
 | Item | ID | Latest | Usual | Estimated margin a unit | Steadiness | Recorded at |
 |---|---|---|---|---|---|---|
@@ -83,18 +83,18 @@ The strongest 30 of 1366.
 | Idol of Swiftness | 279250 | 160g 99s 92c | 218g 33s 31c | 46g 41s 72c | moving | 2026-12-19 08:23 UTC |
 | High Councillor's Bracers of Shadow Wrath | 10136 | 78g 45s 0c | 114g 99s 99c | 30g 79s 99c | moving | 2026-12-19 08:23 UTC |
 | Fel Cape | 279269 | 148g 55s 55c | 196g 0s 0c | 37g 64s 45c | moving | 2026-12-19 08:23 UTC |
-| Formula: Enchant Chest - Major Intellect | 16242 | 65g 99s 0c | 94g 62s 82c | 23g 90s 67c | moving | 2026-12-19 08:23 UTC |
 | Gloves of Spell Mastery | 14146 | 379g 99s 99c | 424g 99s 99c | 23g 75s 0c | moving | 2026-12-19 08:23 UTC |
 | Totem of Urgency | 279249 | 164g 0s 0c | 209g 94s 49c | 35g 44s 76c | moving | 2026-12-19 08:23 UTC |
 | Red Dragonscale Leggings | 252603 | 72g 0s 0c | 97g 99s 98c | 21g 9s 98c | moving | 2026-12-19 08:23 UTC |
 | Pattern: Hide of the Wild | 18518 | 125g 97s 99c | 154g 27s 72c | 20g 58s 34c | moving | 2026-12-19 08:23 UTC |
 | Cloudkeeper Legplates | 14554 | 110g 0s 0c | 136g 99s 99c | 20g 14s 99c | moving | 2026-12-19 08:23 UTC |
+| Furbolg Berserker's Boots | 287033 | 148g 99s 99c | 177g 99s 46c | 20g 9s 49c | moving | 2026-12-19 08:23 UTC |
 
 ## Short supply
 
 At least 20% over usual with at most half the units usually listed, on the last full day.
 
-The strongest 30 of 1177.
+The strongest 30 of 1186.
 
 | Item | ID | Latest | Usual | Units vs usual | Recorded at |
 |---|---|---|---|---|---|
@@ -133,7 +133,7 @@ The strongest 30 of 1177.
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 5788.
+The strongest 30 of 5822.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|
@@ -172,7 +172,7 @@ The strongest 30 of 5788.
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 3736.
+The strongest 30 of 3731.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|

@@ -86,7 +86,7 @@
 | Thick Logs | 272941 | 13g 97s 99c | 2026-12-19 08:23 UTC | 14g 50s 0c | 14g 25s 0c | steady | 10 of 12 | 10 | +4% |
 | Tigerseye | 818 | 1s 74c | 2026-12-19 08:23 UTC | 1s 60c | 1s 39c | moving | 12 of 12 | 1569 | +36% |
 | Torbernite | 248820 | 5g 0s 19c | 2026-12-19 08:23 UTC | 2g 42s 46c | 2g 92s 49c | volatile | 12 of 12 | 346 | -25% |
-| Viridian Dye | 249431 | 14s 47c | 2026-12-19 08:23 UTC | 11s 85c | 14s 47c | moving | 12 of 12 | 2924 | -20% |
+| Viridian Dye | 249431 | 14s 47c | 2026-12-19 08:23 UTC | 11s 85c | 14s 37c | moving | 12 of 12 | 3418 | -20% |
 | Weak Flux | 2880 | 1s 0c | 2026-12-19 08:23 UTC | 1s 7c | 1s 9c | steady | 12 of 12 | 1076 | -3% |
 | Whimsyfin | 251524 | 17s 98c | 2026-12-19 08:23 UTC | 18s 97c | 15s 25c | moving | 12 of 12 | 1578 | +27% |
 | Wicked Claw | 8146 | 5s 0c | 2026-12-19 08:23 UTC | 5s 5c | 5s 0c | moving | 12 of 12 | 1252 | +1% |

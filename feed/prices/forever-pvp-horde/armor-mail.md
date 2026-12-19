@@ -7292,7 +7292,7 @@
 | Myrmidon's Pauldrons | 8133 | 1g 6s 77c | 2026-12-19 08:23 UTC | 1g 8s 81c | 1g 9s 32c | steady | 12 of 12 | 9 | -1% |
 | Onyx Shredder Plate | 5755 | 95s 99c | 2026-12-19 08:23 UTC | 69s 69c | 93s 99c | moving | 10 of 12 | 2 | -27% |
 | Orcish War Leggings | 7929 | 2g 75s 0c | 2026-12-19 08:23 UTC | 2g 10s 92c | 2g 10s 0c | moving | 11 of 12 | 66 | +1% |
-| Ornate Bracers | 10126 | 1g 22s 99c | 2026-12-19 08:23 UTC | 1g 19s 43c | 1g 19s 43c | moving | 12 of 12 | 32 | +0% |
+| Ornate Bracers | 10126 | 1g 22s 99c | 2026-12-19 08:23 UTC | 1g 18s 43c | 1g 18s 43c | moving | 12 of 12 | 32 | +0% |
 | Ornate Bracers of Agility | 10126 | 1g 45s 0c | 2026-12-18 10:37 UTC | 2g 8s 39c | 2g 8s 39c | volatile | 8 of 12 | 2 | -30% |
 | Ornate Bracers of Arcane Protection | 10126 | 1g 15s 87c | 2026-12-14 19:00 UTC | 1g 73s 49c | 1g 37s 99c | volatile | 8 of 12 | 1 | +73% |
 | Ornate Bracers of Fire Protection | 10126 | 1g 42s 99c | 2026-12-18 20:18 UTC | 1g 14s 99c | 1g 14s 99c | moving | 7 of 12 | 1 | +4% |
@@ -7302,7 +7302,7 @@
 | Ornate Bracers of Magic | 10126 | 1g 42s 0c | 2026-12-18 20:18 UTC | 1g 28s 94c | 1g 40s 50c | moving | 6 of 12 | 2 | -7% |
 | Ornate Bracers of Nature Protection | 10126 | 1g 46s 0c | 2026-12-19 08:23 UTC | 1g 46s 0c | 1g 32s 95c | moving | 6 of 12 | 1 | +36% |
 | Ornate Bracers of Nature's Wrath | 10126 | 1g 24s 99c | 2026-12-19 08:23 UTC | 1g 20s 43c | 1g 24s 99c | steady | 7 of 12 | 2 | -13% |
-| Ornate Bracers of Power | 10126 | 1g 42s 0c | 2026-12-18 20:18 UTC | 1g 15s 88c | 1g 42s 0c | moving | 5 of 12 | 2 | -28% |
+| Ornate Bracers of Power | 10126 | 1g 20s 99c | 2026-12-19 08:23 UTC | 1g 20s 99c | 1g 31s 49c | moving | 6 of 12 | 2 | -19% |
 | Ornate Bracers of Shadow Protection | 10126 | 1g 42s 84c | 2026-12-18 20:18 UTC | 1g 19s 89c | 1g 29s 50c | volatile | 6 of 12 | 1 | -46% |
 | Ornate Bracers of Spirit | 10126 | 1g 30s 0c | 2026-11-23 15:16 UTC | 1g 30s 0c |  | too new | 0 of 12 |  |  |
 | Ornate Bracers of Spirit (2) | 10126 | 1g 43s 99c | 2026-12-18 10:37 UTC | 1g 29s 93c | 1g 29s 93c | moving | 4 of 12 | 1 |  |

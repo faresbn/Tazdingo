@@ -17,6 +17,6 @@
 | King's Square Postbox Key | 13306 | 3c | 2026-12-19 08:23 UTC | 38c | 49c | volatile | 12 of 12 | 72 | -75% |
 | Kolkar Booty Key | 5020 | 10c | 2026-12-19 08:23 UTC | 13c | 10c | volatile | 12 of 12 | 37 | +62% |
 | Market Row Postbox Key | 13302 | 7c | 2026-12-19 08:23 UTC | 1s 77c | 1s 34c | volatile | 12 of 12 | 78 | +153% |
-| Relic Coffer Key | 11078 | 45s 43c | 2026-12-19 08:23 UTC | 45s 20c | 45s 77c | moving | 12 of 12 | 826 | -10% |
+| Relic Coffer Key | 11078 | 45s 43c | 2026-12-19 08:23 UTC | 44s 59c | 45s 77c | moving | 12 of 12 | 826 | -11% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

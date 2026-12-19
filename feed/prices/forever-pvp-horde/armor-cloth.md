@@ -5591,12 +5591,12 @@
 | Eye of Flame | 3075 | 7g 50s 0c | 2026-12-19 08:23 UTC | 7g 50s 0c | 7g 74s 49c | moving | 12 of 12 | 38 | -7% |
 | Feathered Cape | 5971 | 89s 0c | 2026-12-18 20:18 UTC | 89s 0c | 89s 0c | steady | 3 of 12 | 1 |  |
 | Fel Cape | 279269 | 148g 55s 55c | 2026-12-19 08:23 UTC | 196g 0s 0c | 196g 0s 0c | moving | 8 of 12 | 6 | -25% |
-| Felcloth Boots | 14108 | 5g 39s 99c | 2026-12-19 08:23 UTC | 4g 60s 49c | 4g 99s 99c | moving | 12 of 12 | 58 | -25% |
-| Felcloth Gloves | 18407 | 46g 50s 86c | 2026-12-19 08:23 UTC | 41g 47s 29c | 47g 25s 26c | steady | 12 of 12 | 44 | -16% |
-| Felcloth Hood | 14111 | 2g 19s 99c | 2026-12-19 08:23 UTC | 3g 9s 97c | 3g 33s 69c | volatile | 12 of 12 | 78 | -7% |
-| Felcloth Pants | 14107 | 3g 22s 90c | 2026-12-19 08:23 UTC | 3g 14s 43c | 3g 60s 33c | volatile | 12 of 12 | 60 | -40% |
+| Felcloth Boots | 14108 | 5g 39s 99c | 2026-12-19 08:23 UTC | 4g 60s 49c | 4g 96s 99c | moving | 12 of 12 | 58 | -25% |
+| Felcloth Gloves | 18407 | 46g 50s 86c | 2026-12-19 08:23 UTC | 40g 97s 31c | 46g 37s 57c | steady | 12 of 12 | 44 | -17% |
+| Felcloth Hood | 14111 | 2g 19s 99c | 2026-12-19 08:23 UTC | 2g 98s 95c | 3g 33s 69c | volatile | 12 of 12 | 78 | -10% |
+| Felcloth Pants | 14107 | 3g 22s 90c | 2026-12-19 08:23 UTC | 3g 14s 42c | 3g 60s 33c | volatile | 12 of 12 | 60 | -40% |
 | Felcloth Robe | 14106 | 5g 15s 94c | 2026-12-19 08:23 UTC | 6g 33s 23c | 8g 32s 49c | volatile | 12 of 12 | 30 | -40% |
-| Felcloth Shoulders | 14112 | 7g 70s 0c | 2026-12-19 08:23 UTC | 6g 30s 50c | 7g 29s 48c | volatile | 12 of 12 | 73 | -14% |
+| Felcloth Shoulders | 14112 | 7g 70s 0c | 2026-12-19 08:23 UTC | 4g 69s 50c | 6g 19s 49c | volatile | 12 of 12 | 73 | -36% |
 | Fellicent's Bindings | 283471 | 69s 97c | 2026-12-19 08:23 UTC | 35s 0c | 44s 51c | volatile | 11 of 12 | 6 | -27% |
 | Feral Cloak | 15309 | 3s 50c | 2026-12-19 08:23 UTC | 4s 45c | 4s 16c | moving | 12 of 12 | 44 | +7% |
 | Feral Cloak of Agility | 15309 | 49s 0c | 2026-12-18 10:37 UTC | 89s 98c | 85s 0c | volatile | 9 of 12 | 2 | +29% |
@@ -12127,16 +12127,16 @@
 | Royal Trousers of the Whale | 9911 | 1g 0s 0c | 2026-12-19 08:23 UTC | 99s 32c | 99s 92c | steady | 12 of 12 | 3 | -1% |
 | Rugged Trapper's Boots | 129 | 19g 99s 99c | 2026-12-11 15:28 UTC | 19g 99s 99c | 19g 99s 99c | volatile | 6 of 12 | 2 | +1910% |
 | Rugged Trapper's Pants | 147 | 99s 0c | 2026-12-09 09:37 UTC | 99s 0c | 99s 0c | steady | 4 of 12 | 1 |  |
-| Runecloth Belt | 13856 | 1g 14s 41c | 2026-12-19 08:23 UTC | 1g 6s 16c | 1g 4s 50c | steady | 12 of 12 | 391 | +6% |
-| Runecloth Boots | 13864 | 1g 95s 0c | 2026-12-19 08:23 UTC | 1g 83s 39c | 1g 94s 97c | moving | 12 of 12 | 72 | -23% |
+| Runecloth Belt | 13856 | 1g 20s 85c | 2026-12-19 08:23 UTC | 1g 6s 16c | 1g 4s 50c | steady | 12 of 12 | 391 | +6% |
+| Runecloth Boots | 13864 | 2g 90s 69c | 2026-12-19 08:23 UTC | 1g 83s 39c | 1g 94s 97c | moving | 12 of 12 | 72 | -23% |
 | Runecloth Cloak | 13860 | 1g 25s 0c | 2026-12-19 08:23 UTC | 1g 10s 97c | 1g 9s 21c | steady | 12 of 12 | 176 | +6% |
-| Runecloth Cuffs | 254123 | 1g 54s 98c | 2026-12-19 08:23 UTC | 1g 53s 97c | 1g 57s 77c | steady | 12 of 12 | 430 | -16% |
+| Runecloth Cuffs | 254123 | 1g 56s 77c | 2026-12-19 08:23 UTC | 1g 53s 97c | 1g 57s 77c | steady | 12 of 12 | 449 | -16% |
 | Runecloth Gloves | 13863 | 1g 18s 83c | 2026-12-19 08:23 UTC | 1g 7s 0c | 1g 5s 50c | steady | 12 of 12 | 426 | +5% |
-| Runecloth Headband | 13866 | 1g 58s 89c | 2026-12-19 08:23 UTC | 1g 56s 94c | 1g 67s 83c | steady | 12 of 12 | 234 | -15% |
-| Runecloth Pants | 13865 | 1g 58s 0c | 2026-12-19 08:23 UTC | 1g 58s 94c | 1g 75s 88c | steady | 12 of 12 | 54 | -15% |
+| Runecloth Headband | 13866 | 1g 58s 89c | 2026-12-19 08:23 UTC | 1g 56s 0c | 1g 67s 83c | steady | 12 of 12 | 234 | -16% |
+| Runecloth Pants | 13865 | 1g 70s 0c | 2026-12-19 08:23 UTC | 1g 58s 94c | 1g 75s 88c | steady | 12 of 12 | 56 | -15% |
 | Runecloth Robe | 13858 | 1g 70s 99c | 2026-12-19 08:23 UTC | 1g 89s 50c | 1g 90s 0c | moving | 12 of 12 | 16 | +0% |
-| Runecloth Shoulders | 13867 | 2g 43s 48c | 2026-12-19 08:23 UTC | 2g 42s 21c | 2g 59s 77c | steady | 12 of 12 | 377 | -12% |
-| Runecloth Tunic | 13857 | 1g 45s 0c | 2026-12-19 08:23 UTC | 1g 57s 50c | 1g 44s 0c | moving | 12 of 12 | 28 | +16% |
+| Runecloth Shoulders | 13867 | 2g 59s 43c | 2026-12-19 08:23 UTC | 2g 42s 21c | 2g 59s 77c | steady | 12 of 12 | 377 | -12% |
+| Runecloth Tunic | 13857 | 1g 45s 0c | 2026-12-19 08:23 UTC | 1g 56s 50c | 1g 41s 50c | moving | 12 of 12 | 28 | +16% |
 | Runed Stygian Belt | 20539 | 3g 0s 0c | 2026-12-19 08:23 UTC | 3g 52s 99c | 4g 5s 0c | volatile | 12 of 12 | 23 | -37% |
 | Runed Stygian Boots | 20537 | 12g 50s 83c | 2026-12-19 08:23 UTC | 12g 50s 28c | 14g 0s 61c | moving | 12 of 12 | 14 | -17% |
 | Runed Stygian Leggings | 20538 | 15g 94s 99c | 2026-12-19 08:23 UTC | 12g 99s 50c | 12g 99s 50c | moving | 12 of 12 | 21 | +10% |
