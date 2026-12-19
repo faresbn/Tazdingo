@@ -57,7 +57,7 @@
 | Recipe: Roasted Kodo Meat | 5484 | 9s 98c | 2026-12-19 08:23 UTC | 9s 97c | 9s 99c | moving | 12 of 12 | 42 | -25% |
 | Recipe: Rockscale Cod | 6369 | 24s 70c | 2026-12-19 08:23 UTC | 28s 49c | 28s 24c | volatile | 12 of 12 | 52 | +17% |
 | Recipe: Sagefish Delight | 21219 | 56s 25c | 2026-12-19 08:23 UTC | 25s 15c | 19s 44c | volatile | 12 of 12 | 48 | +29% |
-| Recipe: Savory Deviate Delight | 6661 | 3g 97s 90c | 2026-12-19 08:23 UTC | 1g 36s 99c | 1g 44s 97c | moving | 12 of 12 | 124 | -29% |
+| Recipe: Savory Deviate Delight | 6661 | 3g 97s 90c | 2026-12-19 08:23 UTC | 1g 36s 99c | 1g 44s 97c | moving | 12 of 12 | 133 | -29% |
 | Recipe: Savory Turtle Stew | 250176 | 1g 89s 98c | 2026-12-19 08:23 UTC | 8s 11c |  | too new | 2 of 12 | 217 |  |
 | Recipe: Savory Whimsyfin Delight | 251526 | 19g 99s 99c | 2026-12-19 08:23 UTC | 15g 5s 85c | 15g 99s 94c | moving | 12 of 12 | 14 | -15% |
 | Recipe: Scorpid Surprise | 5483 | 69s 94c | 2026-12-19 08:23 UTC | 30s 43c | 9s 92c | volatile | 12 of 12 | 80 | +220% |

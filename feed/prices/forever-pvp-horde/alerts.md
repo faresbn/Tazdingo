@@ -10,12 +10,11 @@ Everything below is an estimate from listings, recorded at the time shown; none 
 
 At least 20% under the usual price. Exceptional ones are at least 30% under and far outside the item's normal spread; they come first. Confidence says how much history stands behind it; low-confidence ones are left out.
 
-The strongest 30 of 3634.
+The strongest 30 of 3652.
 
 | Item | ID | Latest | Usual | Under usual | Exceptional | Confidence | Recorded at |
 |---|---|---|---|---|---|---|---|
 | Ancient Verdict | 278991 | 120g 0s 0c | 495g 0s 0c | 76% | yes | medium | 2026-12-19 08:23 UTC |
-| Leggings of Conviction | 273924 | 520g 99s 98c | 749g 99s 98c | 31% | yes | medium | 2026-12-19 08:23 UTC |
 | Spiritcaller Leggings | 273932 | 415g 0s 0c | 639g 3s 0c | 35% | yes | medium | 2026-12-19 08:23 UTC |
 | Grovekeeper Leggings | 273896 | 400g 0s 0c | 599g 54s 50c | 33% | yes | medium | 2026-12-19 08:23 UTC |
 | Arcanite Dragonling | 16022 | 280g 0s 0c | 460g 0s 0c | 39% | yes | medium | 2026-12-19 08:23 UTC |
@@ -40,10 +39,11 @@ The strongest 30 of 3634.
 | Heroic Skullcap of Strength | 14935 | 1g 70s 0c | 9g 36s 23c | 82% | yes | medium | 2026-12-19 08:23 UTC |
 | Champion's Armor of Frost Protection | 7538 | 7g 78s 64c | 14g 78s 64c | 47% | yes | medium | 2026-12-19 08:23 UTC |
 | Duskwoven Sandals of Fiery Wrath | 10058 | 1g 6s 20c | 7g 68s 72c | 86% | yes | medium | 2026-12-19 08:23 UTC |
-| Masterwork Cape of Frozen Wrath | 10267 | 2g 56s 97c | 8g 97s 41c | 71% | yes | high | 2026-12-19 08:23 UTC |
 | Bonecaster's Gloves of Magic | 14302 | 1g 58s 0c | 7g 58s 80c | 79% | yes | medium | 2026-12-19 08:23 UTC |
 | Triumphant Gauntlets of Nature's Wrath | 15682 | 4g 44s 44c | 10g 0s 0c | 56% | yes | medium | 2026-12-19 08:23 UTC |
 | Captain's Buckler of Holy Wrath | 7495 | 3g 46s 96c | 9g 0s 0c | 61% | yes | medium | 2026-12-19 08:23 UTC |
+| Resplendent Sarong of Frozen Wrath | 14324 | 6g 23s 86c | 11g 31s 53c | 45% | yes | medium | 2026-12-19 08:23 UTC |
+| Tooled Leather Pants | 252560 | 4g 99s 94c | 9g 99s 99c | 50% | yes | medium | 2026-12-19 08:23 UTC |
 
 ## Recorded below what a vendor pays
 
@@ -55,22 +55,22 @@ None at the latest scan.
 
 Steady or moving items, listed most days, recorded at or under their cheaper days. The margin is an estimate after the 5% Auction House cut.
 
-The strongest 30 of 1343.
+The strongest 30 of 1327.
 
 | Item | ID | Latest | Usual | Estimated margin a unit | Steadiness | Recorded at |
 |---|---|---|---|---|---|---|
-| Leggings of Conviction | 273924 | 520g 99s 98c | 749g 99s 98c | 191g 50s 0c | moving | 2026-12-19 08:23 UTC |
 | Persuader | 22384 | 625g 99s 98c | 747g 28s 75c | 83g 92s 33c | steady | 2026-12-19 08:23 UTC |
 | Dinosaur Hide Belt | 287040 | 65g 0s 68c | 180g 67s 44c | 106g 63s 38c | moving | 2026-12-19 08:23 UTC |
-| Sageblade | 22383 | 447g 0s 0c | 578g 50s 0c | 102g 57s 50c | moving | 2026-12-19 08:23 UTC |
+| Leggings of Conviction | 273924 | 560g 0s 0c | 749g 99s 98c | 152g 49s 98c | moving | 2026-12-19 08:23 UTC |
 | Demonheart Leggings | 273940 | 505g 99s 0c | 675g 56s 99c | 135g 80s 14c | moving | 2026-12-19 08:23 UTC |
-| Ironwood Blade | 279259 | 210g 99s 96c | 340g 21s 0c | 112g 19s 99c | moving | 2026-12-19 08:23 UTC |
 | Elemental Mage Staff | 944 | 325g 0s 0c | 396g 49s 49c | 51g 67s 1c | steady | 2026-12-19 08:23 UTC |
 | Justice Legguards | 273916 | 600g 0s 0c | 745g 0s 0c | 107g 75s 0c | moving | 2026-12-19 08:23 UTC |
-| Mantle of the Timbermaw | 19050 | 266g 49s 92c | 350g 36s 48c | 66g 34s 73c | moving | 2026-12-19 08:23 UTC |
+| Mantle of the Timbermaw | 19050 | 273g 49s 95c | 350g 36s 48c | 59g 34s 70c | moving | 2026-12-19 08:23 UTC |
 | Enchanted Thorium Helm | 12620 | 180g 90s 44c | 271g 99s 88c | 77g 49s 44c | moving | 2026-12-19 08:23 UTC |
+| Sageblade | 22383 | 499g 0s 0c | 578g 50s 0c | 50g 57s 50c | moving | 2026-12-19 08:23 UTC |
 | Mourning Handguards | 279257 | 165g 99s 0c | 252g 47s 0c | 73g 85s 65c | moving | 2026-12-19 08:23 UTC |
 | Outlaw's Collar | 279253 | 280g 0s 0c | 371g 83s 32c | 73g 24s 15c | moving | 2026-12-19 08:23 UTC |
+| Ironwood Blade | 279259 | 249g 99s 96c | 340g 21s 0c | 73g 19s 99c | moving | 2026-12-19 08:23 UTC |
 | Greenhammer | 279261 | 229g 99s 99c | 317g 49s 98c | 71g 62s 49c | moving | 2026-12-19 08:23 UTC |
 | Steadfast Libram | 279247 | 165g 50s 0c | 248g 49s 99c | 70g 57s 49c | moving | 2026-12-19 08:23 UTC |
 | Martyr's Legplates | 250600 | 443g 99s 99c | 515g 47s 98c | 45g 70s 59c | moving | 2026-12-19 08:23 UTC |
@@ -78,23 +78,23 @@ The strongest 30 of 1343.
 | Libram of Infusion | 279248 | 190g 0s 0c | 265g 98s 96c | 62g 69s 1c | moving | 2026-12-19 08:23 UTC |
 | Evergreen Shield | 279262 | 221g 51s 0c | 297g 27s 50c | 60g 90s 12c | moving | 2026-12-19 08:23 UTC |
 | Idol of the Ursine Twins | 279251 | 165g 0s 0c | 233g 40s 88c | 56g 73s 83c | moving | 2026-12-19 08:23 UTC |
-| Belt of the Archmage | 18405 | 420g 15s 41c | 480g 49s 97c | 36g 32s 6c | moving | 2026-12-19 08:23 UTC |
 | Dawn Armor | 252483 | 179g 99s 66c | 222g 5s 58c | 30g 95s 64c | moving | 2026-12-19 08:23 UTC |
 | Idol of Swiftness | 279250 | 160g 99s 92c | 218g 33s 31c | 46g 41s 72c | moving | 2026-12-19 08:23 UTC |
-| High Councillor's Bracers of Shadow Wrath | 10136 | 78g 45s 0c | 114g 99s 99c | 30g 79s 99c | moving | 2026-12-19 08:23 UTC |
+| Mooncloth Shoulders | 14139 | 229g 0s 0c | 267g 74s 43c | 25g 35s 70c | moving | 2026-12-19 08:23 UTC |
 | Fel Cape | 279269 | 148g 55s 55c | 196g 0s 0c | 37g 64s 45c | moving | 2026-12-19 08:23 UTC |
-| Gloves of Spell Mastery | 14146 | 379g 99s 99c | 424g 99s 99c | 23g 75s 0c | moving | 2026-12-19 08:23 UTC |
 | Totem of Urgency | 279249 | 164g 0s 0c | 209g 94s 49c | 35g 44s 76c | moving | 2026-12-19 08:23 UTC |
 | Red Dragonscale Leggings | 252603 | 72g 0s 0c | 97g 99s 98c | 21g 9s 98c | moving | 2026-12-19 08:23 UTC |
 | Pattern: Hide of the Wild | 18518 | 125g 97s 99c | 154g 27s 72c | 20g 58s 34c | moving | 2026-12-19 08:23 UTC |
 | Cloudkeeper Legplates | 14554 | 110g 0s 0c | 136g 99s 99c | 20g 14s 99c | moving | 2026-12-19 08:23 UTC |
 | Furbolg Berserker's Boots | 287033 | 148g 99s 99c | 177g 99s 46c | 20g 9s 49c | moving | 2026-12-19 08:23 UTC |
+| High Councillor's Boots of Shadow Wrath | 10137 | 79g 99s 97c | 104g 99s 98c | 19g 75s 1c | moving | 2026-12-19 08:23 UTC |
+| Hide of the Wild | 18510 | 149g 75s 99c | 178g 21s 82c | 19g 54s 73c | moving | 2026-12-19 08:23 UTC |
 
 ## Short supply
 
 At least 20% over usual with at most half the units usually listed, on the last full day.
 
-The strongest 30 of 1194.
+The strongest 30 of 1231.
 
 | Item | ID | Latest | Usual | Units vs usual | Recorded at |
 |---|---|---|---|---|---|
@@ -133,7 +133,7 @@ The strongest 30 of 1194.
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 5880.
+The strongest 30 of 6090.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|
@@ -165,14 +165,14 @@ The strongest 30 of 5880.
 | Gnoll Kindred Bracers | 1213 | 1g 19s 0c | +5850% | 2026-12-19 08:23 UTC |
 | Formula: Smoking Heart of the Mountain | 11813 | 20g 46s 0c | +5749% | 2026-12-19 08:23 UTC |
 | Craftsman's Writ: Distilled Firewater | 264124 | 40s 0c | +5697% | 2026-12-19 08:23 UTC |
+| High Councillor's Robe of Nature Protection | 10143 | 149g 89s 87c | +4897% | 2026-12-19 08:23 UTC |
 | Libram of Resilience | 11736 | 6g 13s 0c | +4700% | 2026-12-19 08:23 UTC |
-| Gleaming Claymore of the Falcon | 15248 | 8g 0s 0c | +4387% | 2026-12-19 08:23 UTC |
 
 ## Falling since the last full day
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 3725.
+The strongest 30 of 3753.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|
@@ -183,12 +183,12 @@ The strongest 30 of 3725.
 | Archer's Bracers of Nature's Wrath | 9857 | 19s 0c | -98% | 2026-12-19 08:23 UTC |
 | Gryphon Cloak of the Owl | 15624 | 58s 0c | -98% | 2026-12-19 08:23 UTC |
 | Celestial Belt of the Physician | 14309 | 1g 57s 0c | -97% | 2026-12-19 08:23 UTC |
-| Elegant Bracers of the Channeler | 10213 | 1g 55s 99c | -97% | 2026-12-19 08:23 UTC |
+| Elegant Bracers of the Channeler | 10213 | 1g 65s 1c | -97% | 2026-12-19 08:23 UTC |
 | Mystical Orb of Nature Protection | 15938 | 1g 80s 0c | -97% | 2026-12-19 08:23 UTC |
 | Bandit Cloak of Arcane Wrath | 9779 | 4s 50c | -96% | 2026-12-19 08:23 UTC |
 | Duskwoven Cape of Fire Protection | 10060 | 99s 99c | -96% | 2026-12-19 08:23 UTC |
 | Severing Axe of Power | 4562 | 3s 50c | -96% | 2026-12-19 08:23 UTC |
-| Adventurer's Cape of Frost Protection | 10258 | 1g 75s 0c | -95% | 2026-12-19 08:23 UTC |
+| Adventurer's Cape of Frost Protection | 10258 | 1g 87s 59c | -95% | 2026-12-19 08:23 UTC |
 | Cadet Leggings of Strength | 9763 | 3s 78c | -95% | 2026-12-19 08:23 UTC |
 | Lupine Handwraps of Nature Protection | 15016 | 5s 0c | -95% | 2026-12-19 08:23 UTC |
 | Battleforge Cloak of Agility | 6593 | 23s 0c | -94% | 2026-12-19 08:23 UTC |

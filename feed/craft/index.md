@@ -15,6 +15,6 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/craft/leatherworking.md`: Leatherworking, 48 recipes with a margin.
 - `feed/craft/mining.md`: Mining, 13 recipes with a margin.
 - `feed/craft/skinning.md`: Skinning, 2 recipes with a margin.
-- `feed/craft/tailoring.md`: Tailoring, 84 recipes with a margin.
+- `feed/craft/tailoring.md`: Tailoring, 85 recipes with a margin.
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

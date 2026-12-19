@@ -42,7 +42,7 @@
 | Dreadwhisper's Touch | 284070 | 23g 53s 49c | 2026-12-19 08:23 UTC | 16g 3s 49c | 18g 7s 0c | volatile | 9 of 12 | 1 | -11% |
 | Dreambough Wand | 249234 | 2g 22s 97c | 2026-12-19 08:23 UTC | 2g 36s 48c | 2g 92s 97c | moving | 12 of 12 | 48 | -23% |
 | Dusk Wand | 5211 | 47s 0c | 2026-12-14 19:00 UTC | 1g 90s 0c | 1g 67s 25c | volatile | 7 of 12 | 1 | +111% |
-| Earthen Rod | 9381 | 14g 98s 0c | 2026-12-19 08:23 UTC | 11g 20s 48c | 8g 20s 0c | volatile | 12 of 12 | 8 | +42% |
+| Earthen Rod | 9381 | 14g 98s 0c | 2026-12-19 08:23 UTC | 9g 70s 0c | 8g 20s 0c | moving | 12 of 12 | 8 | +23% |
 | Ember Wand | 5215 | 93s 80c | 2026-12-19 08:23 UTC | 92s 81c | 92s 79c | steady | 12 of 12 | 71 | +3% |
 | Ember Wand of Arcane Protection | 5215 | 93s 80c | 2026-12-19 08:23 UTC | 96s 40c | 99s 25c | moving | 8 of 12 | 1 | -14% |
 | Ember Wand of Arcane Wrath | 5215 | 2g 40s 0c | 2026-12-19 08:23 UTC | 1g 70s 0c | 1g 73s 55c | moving | 10 of 12 | 2 | -4% |
@@ -135,7 +135,7 @@
 | Ivory Wand of the Prophet | 15279 | 6g 0s 0c | 2026-12-19 08:23 UTC | 3g 45s 18c | 3g 44s 0c | volatile | 11 of 12 | 3 | +13% |
 | Ivory Wand of the Sorcerer | 15279 | 7g 85s 6c | 2026-12-19 08:23 UTC | 5g 84s 7c | 3g 48s 99c | volatile | 10 of 12 | 3 | +68% |
 | Ivory Wand of the Whale | 15279 | 3g 77s 77c | 2026-12-18 20:18 UTC | 2g 9s 99c | 2g 19s 98c | steady | 11 of 12 | 3 | -8% |
-| Jaina's Firestarter | 13064 | 4g 47s 0c | 2026-12-19 08:23 UTC | 3g 93s 49c | 3g 85s 49c | moving | 12 of 12 | 17 | +2% |
+| Jaina's Firestarter | 13064 | 4g 47s 0c | 2026-12-19 08:23 UTC | 3g 19s 99c | 3g 76s 7c | moving | 12 of 12 | 17 | -17% |
 | Lesser Eternal Wand | 249232 | 4g 55s 0c | 2026-12-19 08:23 UTC | 2g 40s 0c | 2g 76s 50c | moving | 12 of 12 | 24 | -17% |
 | Lesser Magic Wand | 11287 | 18s 53c | 2026-12-19 08:23 UTC | 1s 49c | 1s 49c | moving | 12 of 12 | 421 | +1% |
 | Lesser Mystic Wand | 11289 | 22s 30c | 2026-12-19 08:23 UTC | 23s 64c | 27s 94c | volatile | 12 of 12 | 58 | -37% |
@@ -176,11 +176,11 @@
 | Shadow Wand | 5071 | 4s 39c | 2026-12-19 08:23 UTC | 4s 44c | 4s 44c | steady | 12 of 12 | 39 | +0% |
 | Skycaller | 12984 | 4g 0s 90c | 2026-12-19 08:23 UTC | 4g 0s 90c | 4g 0s 90c | moving | 12 of 12 | 14 | -6% |
 | Smoldering Wand | 5208 | 20s 0c | 2026-12-18 20:18 UTC | 65s 0c | 63s 34c | moving | 10 of 12 | 2 | +7% |
-| Starfaller | 13063 | 3g 15s 98c | 2026-12-19 08:23 UTC | 3g 28s 98c | 2g 72s 50c | moving | 12 of 12 | 20 | +55% |
+| Starfaller | 13063 | 9g 99s 0c | 2026-12-19 08:23 UTC | 3g 28s 98c | 2g 72s 50c | moving | 12 of 12 | 21 | +55% |
 | Stonegaze Wand | 282020 | 4g 73s 99c | 2026-12-19 08:23 UTC | 5g 36s 50c | 4g 26s 99c | volatile | 10 of 12 | 2 | +72% |
 | Summoner's Wand | 5245 | 58s 99c | 2026-12-19 08:23 UTC | 54s 0c | 54s 0c | steady | 12 of 12 | 12 | -1% |
-| Thunderwood | 13062 | 9g 99s 99c | 2026-12-19 08:23 UTC | 9g 99s 99c | 10g 0s 0c | moving | 12 of 12 | 10 | -5% |
-| Torch of Austen | 13004 | 3g 59s 97c | 2026-12-19 08:23 UTC | 3g 43s 50c | 3g 70s 9c | moving | 12 of 12 | 24 | -23% |
+| Thunderwood | 13062 | 11g 37s 99c | 2026-12-19 08:23 UTC | 9g 99s 99c | 10g 0s 0c | moving | 12 of 12 | 10 | -5% |
+| Torch of Austen | 13004 | 3g 59s 97c | 2026-12-19 08:23 UTC | 3g 43s 50c | 3g 70s 9c | moving | 12 of 12 | 27 | -23% |
 | Torch of Light | 279246 | 246g 87s 97c | 2026-12-19 08:23 UTC | 350g 98s 0c | 355g 55s 55c | moving | 7 of 12 | 4 | -16% |
 | Touch of the Depths | 287004 | 5g 99s 99c | 2026-12-19 08:23 UTC | 5g 94s 99c | 5g 94s 99c | moving | 12 of 12 | 6 | -13% |
 | Twisted Nether Wand | 249144 | 2g 88s 0c | 2026-12-19 08:23 UTC | 1g 87s 0c | 1g 81s 0c | moving | 12 of 12 | 14 | +4% |
@@ -213,8 +213,8 @@
 | Umbral Wand of the Sorcerer | 5216 | 2g 15s 42c | 2026-12-19 08:23 UTC | 1g 18s 53c | 1g 18s 85c | volatile | 12 of 12 | 4 | -1% |
 | Umbral Wand of the Whale | 5216 | 1g 18s 12c | 2026-12-19 08:23 UTC | 1g 18s 44c | 1g 18s 74c | steady | 12 of 12 | 4 | +0% |
 | Wail of Death | 281600 | 7g 45s 0c | 2026-12-19 08:23 UTC | 7g 49s 99c | 7g 80s 96c | steady | 11 of 12 | 9 | -17% |
-| Wand of Allistarj | 13065 | 3g 75s 88c | 2026-12-19 08:23 UTC | 3g 53s 6c | 3g 21s 62c | moving | 12 of 12 | 18 | +17% |
-| Wand of Arcane Potency | 18338 | 3g 98s 0c | 2026-12-19 08:23 UTC | 3g 98s 99c | 4g 0s 0c | volatile | 12 of 12 | 28 | -20% |
+| Wand of Allistarj | 13065 | 3g 75s 88c | 2026-12-19 08:23 UTC | 3g 40s 12c | 3g 21s 62c | moving | 12 of 12 | 19 | +13% |
+| Wand of Arcane Potency | 18338 | 3g 98s 0c | 2026-12-19 08:23 UTC | 3g 94s 99c | 4g 0s 0c | volatile | 12 of 12 | 28 | -21% |
 | Wand of Eventide | 5214 | 41s 90c | 2026-12-19 08:23 UTC | 41s 0c | 40s 99c | steady | 12 of 12 | 19 | +0% |
 | Whelpfire Wand | 281925 | 2g 50s 46c | 2026-12-19 08:23 UTC | 5g 0s 0c | 2g 37s 0c | volatile | 10 of 12 | 4 | +250% |
 | Wisesight Wand | 286750 | 4g 99s 0c | 2026-12-18 20:18 UTC | 6g 75s 72c |  | too new | 2 of 12 | 2 |  |

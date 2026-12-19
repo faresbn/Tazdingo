@@ -7,9 +7,9 @@
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
 | Ancestral Sword | 215374 | 12s 49c | 2026-12-19 08:23 UTC | 12s 72c | 12s 79c | steady | 12 of 12 | 32 | -1% |
-| Annealed Blade | 9392 | 24g 99s 99c | 2026-12-19 08:23 UTC | 21g 49s 99c | 12g 27s 0c | volatile | 12 of 12 | 8 | +111% |
+| Annealed Blade | 9392 | 24g 99s 99c | 2026-12-19 08:23 UTC | 20g 49s 99c | 12g 27s 0c | volatile | 12 of 12 | 8 | +101% |
 | Archaic Defender | 9385 | 2g 9s 99c | 2026-12-19 08:23 UTC | 1g 70s 43c | 1g 64s 99c | moving | 12 of 12 | 16 | +7% |
-| Assassination Blade | 13036 | 5g 99s 99c | 2026-12-19 08:23 UTC | 6g 71s 49c | 7g 24s 62c | moving | 12 of 12 | 34 | -15% |
+| Assassination Blade | 13036 | 6g 29s 0c | 2026-12-19 08:23 UTC | 6g 71s 49c | 7g 24s 62c | moving | 12 of 12 | 34 | -15% |
 | Bastard Sword | 1194 | 7s 19c | 2026-12-19 08:23 UTC | 10s 99c | 10s 18c | moving | 12 of 12 | 32 | +17% |
 | Battlefell Sabre | 15220 | 7g 15s 92c | 2026-12-19 08:23 UTC | 7g 18s 83c | 7g 84s 99c | moving | 12 of 12 | 42 | -21% |
 | Battlefell Sabre of Agility | 15220 | 7g 21s 74c | 2026-12-18 20:18 UTC | 7g 89s 50c | 8g 99s 0c | steady | 9 of 12 | 2 | -18% |
@@ -116,14 +116,14 @@
 | Beheading Blade of the Wolf | 15253 | 6g 0s 99c | 2026-12-19 08:23 UTC | 4g 60s 38c | 6g 99s 44c | moving | 12 of 12 | 4 | -35% |
 | Black Metal Greatsword | 2014 | 39g 0s 0c | 2026-12-19 08:23 UTC | 39g 0s 0c | 39g 0s 0c | moving | 9 of 12 | 2 | +0% |
 | Black Metal Shortsword | 886 | 4g 99s 0c | 2026-12-19 08:23 UTC | 4g 99s 0c |  | too new | 2 of 12 | 2 |  |
-| Blackwater Cutlass | 1951 | 5g 2s 0c | 2026-12-19 08:23 UTC | 3g 99s 94c | 2g 99s 49c | moving | 12 of 12 | 38 | +52% |
+| Blackwater Cutlass | 1951 | 5g 2s 0c | 2026-12-19 08:23 UTC | 3g 97s 95c | 2g 99s 49c | moving | 12 of 12 | 38 | +51% |
 | Blade of Hanna | 2801 | 1,150g 12s 0c | 2026-12-19 08:23 UTC | 974g 5s 50c | 999g 62s 49c | moving | 12 of 12 | 2 | -13% |
-| Blade of the Basilisk | 8223 | 21g 51s 0c | 2026-12-19 08:23 UTC | 12g 90s 0c | 10g 99s 0c | moving | 11 of 12 | 3 | +23% |
+| Blade of the Basilisk | 8223 | 22g 0s 0c | 2026-12-19 08:23 UTC | 12g 90s 0c | 10g 99s 0c | moving | 11 of 12 | 3 | +23% |
 | Blade of the Titans | 13043 | 3g 90s 96c | 2026-12-19 08:23 UTC | 3g 99s 50c | 4g 9s 99c | moving | 12 of 12 | 15 | -13% |
 | Blazing Rapier | 12777 | 25g 0s 0c | 2026-12-19 08:23 UTC | 19g 32s 50c | 19g 32s 50c | moving | 12 of 12 | 15 | -7% |
 | Blessed Claymore | 4817 | 99s 0c | 2026-12-19 08:23 UTC | 99s 0c | 99s 0c | moving | 10 of 12 | 3 | -1% |
-| Bloodletter Scalpel | 9511 | 4g 0s 86c | 2026-12-19 08:23 UTC | 6g 93s 99c | 12g 63s 99c | volatile | 12 of 12 | 8 | -54% |
-| Bloodrazor | 809 | 52g 4s 20c | 2026-12-19 08:23 UTC | 50g 96s 59c | 50g 99s 48c | moving | 12 of 12 | 14 | +0% |
+| Bloodletter Scalpel | 9511 | 4g 0s 86c | 2026-12-19 08:23 UTC | 6g 93s 99c | 12g 63s 99c | volatile | 12 of 12 | 10 | -54% |
+| Bloodrazor | 809 | 100g 4s 16c | 2026-12-19 08:23 UTC | 50g 96s 59c | 50g 99s 48c | moving | 12 of 12 | 14 | +0% |
 | Bluegill Kukri | 2046 | 2g 95s 0c | 2026-12-19 08:23 UTC | 2g 95s 0c | 1g 95s 50c | volatile | 4 of 12 | 2 | +291% |
 | Blunt Claymore | 1811 | 5s 20c | 2026-12-19 08:23 UTC | 4s 51c | 4s 60c | steady | 12 of 12 | 10 | -3% |
 | Boneslasher | 10573 | 17g 99s 0c | 2026-12-19 08:23 UTC | 10g 49s 49c | 9g 99s 99c | moving | 12 of 12 | 7 | +7% |
@@ -250,7 +250,7 @@
 | Dark Espadon of the Whale | 15254 | 3g 55s 98c | 2026-12-19 08:23 UTC | 3g 55s 98c | 3g 55s 99c | steady | 12 of 12 | 1 | +0% |
 | Dark Espadon of the Wolf | 15254 | 5g 0s 0c | 2026-12-19 08:23 UTC | 5g 75s 0c | 3g 99s 50c | volatile | 11 of 12 | 2 | +62% |
 | Darksteel Bastard Sword | 2084 | 1g 0s 0c | 2026-12-19 08:23 UTC | 93s 0c | 86s 0c | moving | 11 of 12 | 2 | +18% |
-| Dazzling Longsword | 869 | 49g 99s 99c | 2026-12-19 08:23 UTC | 37g 46s 50c | 29g 24s 99c | moving | 12 of 12 | 12 | +60% |
+| Dazzling Longsword | 869 | 49g 99s 99c | 2026-12-19 08:23 UTC | 36g 75s 0c | 29g 24s 99c | moving | 12 of 12 | 12 | +57% |
 | Dazzling Mithril Rapier | 7944 | 2g 70s 85c | 2026-12-19 08:23 UTC | 2g 64s 35c | 2g 65s 34c | steady | 12 of 12 | 118 | +0% |
 | Deadman Blade | 3295 | 98s 0c | 2026-12-19 08:23 UTC | 1g 50s 45c | 1g 1s 0c | volatile | 12 of 12 | 2 | +50% |
 | Deanship Claymore | 13049 | 1g 0s 0c | 2026-12-19 08:23 UTC | 99s 0c | 98s 0c | moving | 12 of 12 | 22 | +3% |
@@ -571,7 +571,7 @@
 | Gallant Flamberge of the Whale | 15255 | 4g 95s 0c | 2026-12-19 08:23 UTC | 4g 99s 97c | 5g 58s 50c | steady | 10 of 12 | 2 | -15% |
 | Gallant Flamberge of the Wolf | 15255 | 4g 72s 98c | 2026-12-18 10:37 UTC | 4g 99s 49c | 5g 41s 66c | moving | 10 of 12 | 4 | -19% |
 | Ghoulfang | 1387 | 8g 50s 0c | 2026-12-19 08:23 UTC | 9g 20s 30c | 9g 90s 60c | moving | 10 of 12 | 1 | -23% |
-| Ginn-su Sword | 9424 | 159g 99s 99c | 2026-12-19 08:23 UTC | 90g 25s 24c | 87g 49s 50c | volatile | 12 of 12 | 6 | +11% |
+| Ginn-su Sword | 9424 | 159g 99s 99c | 2026-12-19 08:23 UTC | 90g 25s 24c | 87g 49s 50c | volatile | 12 of 12 | 7 | +11% |
 | Gizmotron Megachopper | 9490 | 10g 99s 0c | 2026-12-19 08:23 UTC | 10g 74s 50c | 9g 99s 44c | moving | 12 of 12 | 8 | +54% |
 | Gladius | 2488 | 9s 66c | 2026-12-19 08:23 UTC | 9s 78c | 12s 33c | volatile | 12 of 12 | 23 | -63% |
 | Gleaming Claymore | 15248 | 17s 80c | 2026-12-19 08:23 UTC | 17s 81c | 17s 80c | steady | 12 of 12 | 68 | +0% |
@@ -636,7 +636,7 @@
 | Glimmering Flamberge of the Wolf | 15250 | 68s 82c | 2026-12-19 08:23 UTC | 69s 40c | 68s 83c | steady | 9 of 12 | 1 | +1% |
 | Guardian Blade | 13041 | 80s 39c | 2026-12-19 08:23 UTC | 84s 99c | 85s 49c | moving | 12 of 12 | 22 | -3% |
 | Gutrender | 1986 | 1g 49s 0c | 2026-12-19 08:23 UTC | 1g 49s 50c | 1g 49s 25c | steady | 12 of 12 | 9 | +0% |
-| Hanzo Sword | 8190 | 4g 19s 99c | 2026-12-19 08:23 UTC | 4g 19s 99c | 4g 52s 49c | moving | 12 of 12 | 22 | -24% |
+| Hanzo Sword | 8190 | 4g 68s 0c | 2026-12-19 08:23 UTC | 4g 19s 99c | 4g 52s 49c | moving | 12 of 12 | 24 | -24% |
 | Hardened Iron Shortsword | 3849 | 1g 4s 0c | 2026-12-19 08:23 UTC | 98s 23c | 96s 73c | moving | 12 of 12 | 10 | +16% |
 | Headstriker Sword | 15251 | 1g 76s 80c | 2026-12-19 08:23 UTC | 1g 76s 89c | 1g 76s 80c | steady | 12 of 12 | 63 | +0% |
 | Headstriker Sword of Agility | 15251 | 4g 25s 82c | 2026-12-19 08:23 UTC | 4g 45s 0c | 3g 0s 0c | volatile | 11 of 12 | 2 | +48% |
@@ -672,7 +672,7 @@
 | Headstriker Sword of the Whale | 15251 | 1g 76s 80c | 2026-12-19 08:23 UTC | 1g 76s 89c | 1g 76s 99c | steady | 9 of 12 | 2 | +0% |
 | Headstriker Sword of the Wolf | 15251 | 2g 13s 13c | 2026-12-19 08:23 UTC | 1g 96s 51c | 1g 96s 51c | moving | 12 of 12 | 2 | +0% |
 | Heavy Copper Broadsword | 3487 | 40s 58c | 2026-12-19 08:23 UTC | 44s 94c | 44s 94c | volatile | 11 of 12 | 27 | +64% |
-| Heavy Marauder Scimitar | 1493 | 7g 99s 99c | 2026-12-19 08:23 UTC | 8g 25s 49c | 8g 9s 99c | moving | 12 of 12 | 8 | +12% |
+| Heavy Marauder Scimitar | 1493 | 9g 99s 0c | 2026-12-19 08:23 UTC | 8g 25s 49c | 8g 9s 99c | moving | 12 of 12 | 8 | +12% |
 | Helm Splitter | 286755 | 1g 0s 0c | 2026-12-18 20:18 UTC | 1g 0s 84c | 1g 0s 41c | steady | 10 of 12 | 4 | +1% |
 | Holy War Sword | 15221 | 10g 0s 0c | 2026-12-19 08:23 UTC | 10g 80s 0c | 11g 0s 0c | moving | 9 of 12 | 4 | -9% |
 | Holy War Sword of Fire Protection | 15221 | 24g 99s 98c | 2026-12-14 19:00 UTC | 24g 99s 98c |  | too new | 1 of 12 | 1 |  |
@@ -696,7 +696,7 @@
 | Holy War Sword of the Whale | 15221 | 10g 80s 0c | 2026-12-13 | 10g 80s 0c |  | too new | 1 of 12 | 1 |  |
 | Holy War Sword of the Wolf | 15221 | 10g 79s 0c | 2026-12-18 20:18 UTC | 24g 99s 99c | 24g 99s 99c | moving | 3 of 12 | 2 |  |
 | Ironpatch Blade | 12976 | 9g 50s 95c | 2026-12-19 08:23 UTC | 5g 85s 45c | 5g 65s 49c | moving | 12 of 12 | 19 | +4% |
-| Ironwood Blade | 279259 | 210g 99s 96c | 2026-12-19 08:23 UTC | 337g 47s 98c | 340g 21s 0c | moving | 8 of 12 | 8 | -10% |
+| Ironwood Blade | 279259 | 249g 99s 96c | 2026-12-19 08:23 UTC | 337g 47s 98c | 340g 21s 0c | moving | 8 of 12 | 8 | -10% |
 | Jade Serpentblade | 3850 | 1g 49s 98c | 2026-12-19 08:23 UTC | 1g 34s 99c | 1g 26s 87c | moving | 12 of 12 | 28 | +6% |
 | Keen Machete | 18610 | 15g 0s 0c | 2026-12-16 04:15 UTC | 15g 0s 0c | 19g 0s 0c | steady | 9 of 12 | 2 | -21% |
 | Knightly Longsword | 864 | 97s 0c | 2026-12-19 08:23 UTC | 97s 9c | 97s 0c | steady | 12 of 12 | 68 | +0% |
@@ -738,7 +738,7 @@
 | Knightly Longsword of the Tiger | 864 | 97s 19c | 2026-12-18 20:18 UTC | 97s 31c | 97s 68c | moving | 11 of 12 | 3 | -32% |
 | Knightly Longsword of the Whale | 864 | 97s 0c | 2026-12-19 08:23 UTC | 97s 19c | 97s 0c | steady | 11 of 12 | 2 | +0% |
 | Knightly Longsword of the Wolf | 864 | 97s 0c | 2026-12-19 08:23 UTC | 97s 29c | 97s 30c | moving | 12 of 12 | 1 | -11% |
-| Krol Blade | 2244 | 95g 87s 87c | 2026-12-19 08:23 UTC | 95g 10s 43c | 105g 0s 0c | moving | 12 of 12 | 21 | -19% |
+| Krol Blade | 2244 | 95g 87s 87c | 2026-12-19 08:23 UTC | 93g 16s 50c | 105g 0s 0c | moving | 12 of 12 | 21 | -20% |
 | Light Scimitar | 3783 | 30s 45c | 2026-12-19 08:23 UTC | 30s 51c | 30s 50c | steady | 12 of 12 | 19 | +0% |
 | Long Bastard Sword | 1830 | 17s 88c | 2026-12-19 08:23 UTC | 17s 93c | 17s 88c | steady | 12 of 12 | 8 | +1% |
 | Longsword | 923 | 99s 0c | 2026-12-18 20:18 UTC | 99s 0c | 1g 56s 0c | volatile | 8 of 12 | 1 | -80% |
@@ -873,7 +873,7 @@
 | Mithril Claymore | 250610 | 3g 8s 0c | 2026-12-15 20:23 UTC | 3g 8s 0c | 3g 8s 0c | steady | 5 of 12 | 3 | -2% |
 | Mo'grosh Toothpick | 2822 | 6g 99s 0c | 2026-12-19 08:23 UTC | 6g 99s 0c |  | too new | 2 of 12 | 1 |  |
 | Moonsteel Broadsword | 3853 | 3g 23s 37c | 2026-12-19 08:23 UTC | 2g 18s 39c | 2g 18s 45c | steady | 12 of 12 | 130 | -2% |
-| Night Watch Shortsword | 935 | 5g 0s 0c | 2026-12-19 08:23 UTC | 5g 5s 0c | 4g 42s 75c | moving | 12 of 12 | 19 | +26% |
+| Night Watch Shortsword | 935 | 5g 0s 0c | 2026-12-19 08:23 UTC | 5g 4s 0c | 4g 42s 75c | moving | 12 of 12 | 19 | +25% |
 | Nightblade | 1982 | 38g 99s 97c | 2026-12-19 08:23 UTC | 38g 49s 98c | 38g 49s 97c | steady | 12 of 12 | 18 | +0% |
 | Nobles Brand | 15214 | 1g 13s 49c | 2026-12-19 08:23 UTC | 1g 13s 49c | 1g 13s 46c | steady | 12 of 12 | 69 | +0% |
 | Nobles Brand of Agility | 15214 | 1g 80s 25c | 2026-12-19 08:23 UTC | 1g 82s 87c | 1g 88s 96c | moving | 11 of 12 | 4 | -9% |
@@ -974,7 +974,7 @@
 | Notched Shortsword of the Wolf | 727 | 43s 0c | 2026-12-19 08:23 UTC | 28s 0c | 29s 0c | volatile | 11 of 12 | 5 | -28% |
 | Old Greatsword | 1513 | 2s 93c | 2026-12-19 08:23 UTC | 2s 93c | 2s 93c | steady | 12 of 12 | 10 | +0% |
 | Onyx Claymore | 3417 | 3g 9s 0c | 2026-12-19 08:23 UTC | 3g 27s 99c | 3g 31s 50c | moving | 12 of 12 | 14 | -8% |
-| Phantom Blade | 7961 | 9g 36s 74c | 2026-12-19 08:23 UTC | 8g 78s 25c | 8g 99s 99c | steady | 12 of 12 | 82 | -8% |
+| Phantom Blade | 7961 | 9g 36s 74c | 2026-12-19 08:23 UTC | 8g 65s 1c | 8g 99s 49c | steady | 12 of 12 | 82 | -9% |
 | Pitted Defias Shortsword | 2057 | 9g 12s 12c | 2026-12-19 08:23 UTC | 2g 56s 56c | 4g 0s 0c | volatile | 11 of 12 | 2 | -69% |
 | Polished Zweihander | 15249 | 40s 55c | 2026-12-19 08:23 UTC | 38s 92c | 38s 81c | steady | 12 of 12 | 65 | +1% |
 | Polished Zweihander of Agility | 15249 | 98s 69c | 2026-12-19 08:23 UTC | 79s 78c | 82s 61c | moving | 12 of 12 | 2 | -6% |
@@ -1084,13 +1084,13 @@
 | Rune Sword of the Tiger | 15216 | 4g 0s 0c | 2026-12-19 08:23 UTC | 5g 0s 0c | 4g 5s 92c | volatile | 10 of 12 | 1 | +44% |
 | Rune Sword of the Whale | 15216 | 4g 25s 0c | 2026-12-16 04:15 UTC | 2g 85s 0c | 2g 79s 99c | steady | 7 of 12 | 1 | +9% |
 | Rune Sword of the Wolf | 15216 | 2g 60s 0c | 2026-12-18 20:18 UTC | 2g 60s 99c | 2g 75s 97c | volatile | 10 of 12 | 2 | -21% |
-| Sageblade | 22383 | 447g 0s 0c | 2026-12-19 08:23 UTC | 555g 99s 99c | 578g 50s 0c | moving | 12 of 12 | 12 | -22% |
+| Sageblade | 22383 | 499g 0s 0c | 2026-12-19 08:23 UTC | 555g 99s 99c | 578g 50s 0c | moving | 12 of 12 | 14 | -22% |
 | Scimitar | 2027 | 70s 98c | 2026-12-19 08:23 UTC | 73s 48c | 73s 48c | volatile | 12 of 12 | 10 | -10% |
 | Scimitar of Atun | 1469 | 8g 67s 0c | 2026-12-19 08:23 UTC | 1g 99s 9c | 1g 87s 54c | moving | 10 of 12 | 4 | +13% |
-| Scorpion Sting | 1265 | 4g 17s 90c | 2026-12-19 08:23 UTC | 3g 29s 49c | 2g 53s 95c | volatile | 12 of 12 | 22 | +46% |
+| Scorpion Sting | 1265 | 4g 17s 90c | 2026-12-19 08:23 UTC | 3g 4s 99c | 2g 53s 95c | volatile | 12 of 12 | 24 | +36% |
 | Searing Blade | 12992 | 1g 19s 92c | 2026-12-19 08:23 UTC | 57s 93c | 52s 50c | moving | 12 of 12 | 30 | +17% |
-| Serpent Slicer | 13035 | 5g 98s 99c | 2026-12-19 08:23 UTC | 3g 39s 38c | 3g 43s 94c | volatile | 12 of 12 | 24 | -3% |
-| Shadowfang | 1482 | 40g 99s 8c | 2026-12-19 08:23 UTC | 37g 48s 99c | 35g 48s 99c | moving | 12 of 12 | 18 | +9% |
+| Serpent Slicer | 13035 | 5g 98s 99c | 2026-12-19 08:23 UTC | 3g 39s 38c | 3g 43s 94c | moving | 12 of 12 | 26 | -3% |
+| Shadowfang | 1482 | 55g 0s 0c | 2026-12-19 08:23 UTC | 37g 48s 99c | 35g 48s 99c | moving | 12 of 12 | 18 | +9% |
 | Shadowhide Two-handed Sword | 1460 | 2g 45s 61c | 2026-12-19 08:23 UTC | 2g 65s 69c | 2g 47s 50c | volatile | 12 of 12 | 3 | +7% |
 | Sharp Shortsword | 4017 | 69s 0c | 2026-12-19 08:23 UTC | 71s 48c | 69s 90c | steady | 12 of 12 | 12 | +3% |
 | Shin Blade | 15257 | 7g 30s 55c | 2026-12-19 08:23 UTC | 7g 29s 76c | 7g 85s 49c | moving | 12 of 12 | 35 | -18% |
@@ -1156,10 +1156,10 @@
 | Short Cutlass | 1829 | 16s 0c | 2026-12-19 08:23 UTC | 16s 50c | 15s 65c | steady | 12 of 12 | 8 | +5% |
 | Short Sabre | 3319 | 8s 89c | 2026-12-19 08:23 UTC | 9s 44c | 3s 15c | volatile | 12 of 12 | 30 | +216% |
 | Shortsword | 2131 | 1s 1c | 2026-12-19 08:23 UTC | 14s 84c | 17s 92c | volatile | 12 of 12 | 42 | -31% |
-| Shortsword of Vengeance | 754 | 2g 99s 80c | 2026-12-19 08:23 UTC | 3g 5s 58c | 2g 98s 39c | moving | 12 of 12 | 14 | +7% |
+| Shortsword of Vengeance | 754 | 2g 99s 80c | 2026-12-19 08:23 UTC | 3g 4s 17c | 2g 92s 99c | moving | 12 of 12 | 14 | +7% |
 | Silithid Ripper | 8224 | 80s 79c | 2026-12-19 08:23 UTC | 87s 89c | 90s 49c | steady | 12 of 12 | 8 | -5% |
 | Skeletal Longsword | 2018 | 3g 78s 0c | 2026-12-19 08:23 UTC | 3g 78s 0c | 3g 0s 0c | moving | 7 of 12 | 1 | +55% |
-| Speedsteel Rapier | 13034 | 15g 30s 89c | 2026-12-19 08:23 UTC | 6g 50s 88c | 6g 25s 39c | volatile | 12 of 12 | 16 | +39% |
+| Speedsteel Rapier | 13034 | 15g 30s 89c | 2026-12-19 08:23 UTC | 6g 50s 88c | 6g 25s 39c | volatile | 12 of 12 | 18 | +39% |
 | Standard Claymore | 1818 | 12s 30c | 2026-12-19 08:23 UTC | 12s 89c | 12s 67c | steady | 12 of 12 | 12 | +6% |
 | Stock Shortsword | 1817 | 5s 40c | 2026-12-19 08:23 UTC | 5s 53c | 5s 20c | steady | 12 of 12 | 14 | +11% |
 | Stonecutter Claymore | 3197 | 92s 80c | 2026-12-19 08:23 UTC | 92s 83c | 92s 76c | steady | 12 of 12 | 45 | +0% |
@@ -1196,21 +1196,21 @@
 | Stonecutter Claymore of the Whale | 3197 | 92s 97c | 2026-12-16 04:15 UTC | 92s 74c | 92s 74c | steady | 9 of 12 | 2 | +0% |
 | Stonecutter Claymore of the Wolf | 3197 | 1g 92s 94c | 2026-12-18 20:18 UTC | 94s 0c | 1g 0s 0c | steady | 10 of 12 | 1 | -6% |
 | Stonesplinter Blade | 2268 | 2g 99s 0c | 2026-12-19 08:23 UTC | 3g 49s 0c |  | too new | 2 of 12 | 1 |  |
-| Sword of Corruption | 13032 | 2g 99s 99c | 2026-12-19 08:23 UTC | 3g 39s 99c | 2g 99s 49c | volatile | 12 of 12 | 15 | +38% |
+| Sword of Corruption | 13032 | 3g 35s 1c | 2026-12-19 08:23 UTC | 3g 39s 99c | 2g 99s 49c | volatile | 12 of 12 | 16 | +38% |
 | Sword of Decay | 1727 | 5g 50s 98c | 2026-12-19 08:23 UTC | 5g 75s 48c | 4g 14s 50c | moving | 12 of 12 | 9 | +44% |
 | Sword of Dismemberment | 287005 | 29g 0s 0c | 2026-12-19 08:23 UTC | 29g 24s 0c | 29g 41s 50c | moving | 12 of 12 | 10 | -3% |
 | Sword of the Fallen | 286977 | 38s 86c | 2026-12-19 08:23 UTC | 36s 42c | 38s 92c | moving | 12 of 12 | 58 | -10% |
 | Sword of the Magistrate | 13042 | 2g 25s 0c | 2026-12-19 08:23 UTC | 2g 60s 48c | 2g 57s 50c | moving | 12 of 12 | 20 | +1% |
 | Sword of the Night Sky | 2035 | 45s 0c | 2026-12-19 08:23 UTC | 44s 65c | 44s 65c | moving | 12 of 12 | 10 | +0% |
-| Sword of Zeal | 6622 | 145g 0s 0c | 2026-12-19 08:23 UTC | 181g 5s 39c | 189g 49s 99c | volatile | 12 of 12 | 6 | -37% |
+| Sword of Zeal | 6622 | 194g 99s 90c | 2026-12-19 08:23 UTC | 181g 5s 39c | 189g 49s 99c | volatile | 12 of 12 | 7 | -37% |
 | Syndicate Executioner's Slicer | 283255 | 49s 0c | 2026-12-19 08:23 UTC | 63s 50c | 50s 0c | volatile | 12 of 12 | 10 | +34% |
 | Ta'Kierthan Songblade | 16039 | 800g 0s 0c | 2026-12-19 08:23 UTC | 60g 39s 12c | 57g 44s 62c | moving | 12 of 12 | 5 | +10% |
 | Tainted Pierce | 8225 | 7g 0s 0c | 2026-12-19 08:23 UTC | 9g 44s 49c | 8g 35s 93c | moving | 12 of 12 | 8 | +29% |
 | Tapered Greatsword | 13817 | 1g 87s 96c | 2026-12-19 08:23 UTC | 1g 87s 99c | 1g 88s 0c | steady | 12 of 12 | 14 | +0% |
 | Tarnished Bastard Sword | 2754 | 48s 0c | 2026-12-19 08:23 UTC | 48s 48c | 44s 0c | volatile | 12 of 12 | 8 | +49% |
-| Teebu's Blazing Longsword | 1728 | 5,000g 0s 0c | 2026-12-19 08:23 UTC | 6,000g 66s 66c | 6,125g 33s 33c | volatile | 12 of 12 | 3 | -37% |
-| The Black Knight | 12974 | 2g 22s 0c | 2026-12-19 08:23 UTC | 2g 61s 50c | 2g 33s 0c | moving | 12 of 12 | 21 | +25% |
-| The Butcher | 8226 | 27g 1s 50c | 2026-12-19 08:23 UTC | 13g 88s 20c | 9g 70s 46c | moving | 12 of 12 | 15 | +54% |
+| Teebu's Blazing Longsword | 1728 | 6,250g 0s 0c | 2026-12-19 08:23 UTC | 6,000g 66s 66c | 6,125g 33s 33c | volatile | 12 of 12 | 3 | -37% |
+| The Black Knight | 12974 | 5g 50s 40c | 2026-12-19 08:23 UTC | 2g 61s 50c | 2g 33s 0c | moving | 12 of 12 | 21 | +25% |
+| The Butcher | 8226 | 34g 99s 50c | 2026-12-19 08:23 UTC | 13g 88s 20c | 9g 70s 46c | moving | 12 of 12 | 15 | +54% |
 | The Skyblade | 286540 | 12g 30s 0c | 2026-12-19 08:23 UTC | 13g 64s 49c | 11g 48s 99c | moving | 12 of 12 | 6 | +27% |
 | Training Sword | 8178 | 3s 49c | 2026-12-19 08:23 UTC | 3s 56c | 3s 59c | moving | 12 of 12 | 136 | -5% |
 | Training Sword of Agility | 8178 | 30s 40c | 2026-12-19 08:23 UTC | 5s 48c | 5s 59c | volatile | 12 of 12 | 8 | -20% |
@@ -1273,7 +1273,7 @@
 | Tusker Sword of the Tiger | 15252 | 2g 79s 0c | 2026-12-18 20:18 UTC | 2g 78s 98c | 2g 79s 0c | moving | 11 of 12 | 2 | -23% |
 | Tusker Sword of the Whale | 15252 | 2g 78s 97c | 2026-12-19 08:23 UTC | 2g 78s 99c | 2g 89s 0c | steady | 12 of 12 | 2 | -14% |
 | Tusker Sword of the Wolf | 15252 | 4g 0s 0c | 2026-12-19 08:23 UTC | 3g 39s 50c | 3g 50s 99c | volatile | 11 of 12 | 1 | -3% |
-| Twisted Sabre | 2011 | 1g 75s 87c | 2026-12-19 08:23 UTC | 1g 28s 0c | 1g 38s 50c | moving | 12 of 12 | 18 | -15% |
+| Twisted Sabre | 2011 | 1g 75s 87c | 2026-12-19 08:23 UTC | 1g 18s 50c | 1g 29s 0c | moving | 12 of 12 | 18 | -21% |
 | Two-handed Sword | 2489 | 9s 96c | 2026-12-19 08:23 UTC | 23s 24c | 24s 0c | volatile | 12 of 12 | 14 | -34% |
 | Unerring Purpose | 274517 | 6g 78s 99c | 2026-12-19 08:23 UTC | 7g 5s 99c | 7g 85s 45c | moving | 12 of 12 | 19 | -20% |
 | Viking Sword | 3186 | 44s 99c | 2026-12-19 08:23 UTC | 44s 64c | 44s 12c | steady | 12 of 12 | 61 | +1% |
@@ -1361,7 +1361,7 @@
 | Witchfury | 13051 | 2g 55s 0c | 2026-12-19 08:23 UTC | 2g 55s 0c | 2g 64s 48c | steady | 12 of 12 | 17 | -9% |
 | Worn Greatsword | 258882 | 1g 0s 0c | 2026-12-19 08:23 UTC | 86s 50c | 99s 50c | volatile | 12 of 12 | 9 | -38% |
 | Worn Shortsword | 25 | 80s 0c | 2026-12-18 10:37 UTC | 99s 0c | 80s 0c | moving | 9 of 12 | 2 | +30% |
-| Zealot Blade | 13033 | 3g 0s 96c | 2026-12-19 08:23 UTC | 4g 72s 97c | 2g 57s 34c | volatile | 12 of 12 | 23 | +108% |
+| Zealot Blade | 13033 | 3g 47s 50c | 2026-12-19 08:23 UTC | 4g 72s 97c | 2g 57s 34c | volatile | 12 of 12 | 23 | +108% |
 | Zweihander | 2529 | 3g 96s 0c | 2026-12-14 19:00 UTC | 3g 96s 0c |  | too new | 1 of 12 | 1 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

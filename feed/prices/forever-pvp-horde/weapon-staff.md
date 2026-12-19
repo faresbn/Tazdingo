@@ -46,9 +46,9 @@
 | Battle Staff | 2527 | 1g 26s 0c | 2026-12-08 13:05 UTC | 1g 90s 0c | 1g 79s 0c | moving | 3 of 12 | 2 | -5% |
 | Bent Staff | 35 | 55s 54c | 2026-12-19 08:23 UTC | 62s 27c | 16s 49c | volatile | 12 of 12 | 6 | +378% |
 | Big Stick | 12251 | 2g 0s 0c | 2026-12-18 10:37 UTC | 2g 22s 50c | 2g 45s 0c | volatile | 9 of 12 | 1 | -41% |
-| Black Duskwood Staff | 937 | 2g 80s 0c | 2026-12-19 08:23 UTC | 1g 92s 99c | 2g 0s 0c | moving | 12 of 12 | 16 | -4% |
+| Black Duskwood Staff | 937 | 2g 80s 0c | 2026-12-19 08:23 UTC | 1g 87s 48c | 1g 94s 49c | steady | 12 of 12 | 20 | -6% |
 | Bloodscalp Channeling Staff | 1998 | 72s 97c | 2026-12-19 08:23 UTC | 72s 98c | 72s 99c | steady | 12 of 12 | 12 | +0% |
-| Bludgeon of the Grinning Dog | 10627 | 4g 26s 0c | 2026-12-19 08:23 UTC | 4g 26s 0c | 4g 26s 0c | moving | 11 of 12 | 6 | -5% |
+| Bludgeon of the Grinning Dog | 10627 | 4g 26s 0c | 2026-12-19 08:23 UTC | 3g 99s 99c | 4g 0s 0c | moving | 11 of 12 | 7 | -11% |
 | Cedar Walking Stick | 1822 | 12s 0c | 2026-12-19 08:23 UTC | 10s 96c | 10s 96c | steady | 12 of 12 | 10 | +0% |
 | Channeler's Staff | 4437 | 65s 99c | 2026-12-19 08:23 UTC | 75s 0c | 99s 99c | moving | 11 of 12 | 5 | -30% |
 | Chipped Quarterstaff | 1813 | 5s 21c | 2026-12-19 08:23 UTC | 5s 23c | 5s 21c | steady | 12 of 12 | 10 | +1% |
@@ -131,14 +131,14 @@
 | Dwarven Magestaff of the Wolf | 2072 | 45s 0c | 2026-12-19 08:23 UTC | 45s 0c | 48s 99c | volatile | 11 of 12 | 2 | -47% |
 | Elemental Mage Staff | 944 | 325g 0s 0c | 2026-12-19 08:23 UTC | 388g 84s 49c | 396g 49s 49c | steady | 12 of 12 | 10 | -3% |
 | Elunar Longstaff | 263935 | 26g 97s 93c | 2026-12-19 08:23 UTC | 30g 0s 83c | 34g 1s 86c | moving | 12 of 12 | 3 | -35% |
-| Enchantresses' Spire | 287025 | 28g 90s 0c | 2026-12-19 08:23 UTC | 20g 50s 0c | 22g 27s 50c | moving | 12 of 12 | 16 | -14% |
+| Enchantresses' Spire | 287025 | 28g 90s 0c | 2026-12-19 08:23 UTC | 20g 50s 0c | 22g 10s 47c | moving | 12 of 12 | 18 | -14% |
 | Farmer's Broom | 3335 | 2g 0s 0c | 2026-12-19 08:23 UTC | 1g 43s 50c | 1g 0s 55c | volatile | 12 of 12 | 10 | +43% |
 | Foamspittle Staff | 1405 | 3g 35s 33c | 2026-12-16 04:15 UTC | 3g 35s 33c | 3g 35s 33c | volatile | 7 of 12 | 1 | +88% |
 | Frostbit Staff | 2067 | 8g 99s 0c | 2026-12-19 08:23 UTC | 8g 99s 0c | 8g 35s 20c | moving | 10 of 12 | 2 | +10% |
 | Frostbitten Staff | 284704 | 2g 69s 75c | 2026-12-19 08:23 UTC | 2g 69s 75c | 1g 44s 0c | volatile | 10 of 12 | 1 | +145% |
 | Frostmane Staff | 2257 | 4g 99s 0c | 2026-12-18 10:37 UTC | 4g 99s 99c | 4g 99s 99c | steady | 3 of 12 | 1 |  |
 | Glowing Brightwood Staff | 812 | 177g 77s 96c | 2026-12-19 08:23 UTC | 194g 49s 50c | 186g 80s 0c | steady | 12 of 12 | 14 | +12% |
-| Gnarled Ash Staff | 791 | 2g 50s 0c | 2026-12-19 08:23 UTC | 2g 21s 50c | 1g 84s 50c | moving | 12 of 12 | 17 | +47% |
+| Gnarled Ash Staff | 791 | 2g 50s 0c | 2026-12-19 08:23 UTC | 2g 2s 0c | 1g 84s 50c | moving | 12 of 12 | 17 | +34% |
 | Gnarled Hermit's Staff | 1539 | 18s 0c | 2026-12-19 08:23 UTC | 30s 47c | 22s 40c | volatile | 12 of 12 | 9 | +43% |
 | Gnarled Staff | 2030 | 48s 98c | 2026-12-19 08:23 UTC | 67s 29c | 84s 99c | moving | 10 of 12 | 2 | -21% |
 | Gnoll Shaman's Staff | 282721 | 42s 0c | 2026-12-19 08:23 UTC | 40s 50c | 38s 50c | moving | 12 of 12 | 16 | +27% |
@@ -338,9 +338,9 @@
 | Solstice Staff of the Tiger | 15278 | 5g 9s 99c | 2026-12-18 20:18 UTC | 5g 24s 99c | 5g 94s 99c | moving | 11 of 12 | 2 | -25% |
 | Solstice Staff of the Whale | 15278 | 5g 33s 0c | 2026-12-18 10:37 UTC | 5g 33s 0c | 5g 98s 84c | steady | 10 of 12 | 2 | -17% |
 | Solstice Staff of the Wolf | 15278 | 7g 0s 0c | 2026-12-19 08:23 UTC | 5g 83s 64c | 6g 25s 30c | moving | 11 of 12 | 2 | -8% |
-| Soulkeeper | 1607 | 4g 99s 0c | 2026-12-19 08:23 UTC | 4g 91s 50c | 4g 84s 0c | steady | 12 of 12 | 18 | +4% |
+| Soulkeeper | 1607 | 4g 99s 0c | 2026-12-19 08:23 UTC | 4g 84s 0c | 4g 84s 0c | steady | 12 of 12 | 20 | +3% |
 | Spellforce Rod | 1664 | 3g 50s 99c | 2026-12-19 08:23 UTC | 2g 4s 77c | 1g 94s 42c | moving | 12 of 12 | 3 | +5% |
-| Spire of the Stoneshaper | 12532 | 50g 0s 0c | 2026-12-18 20:18 UTC | 40g 0s 0c | 40g 0s 0c | volatile | 11 of 12 | 4 | -6% |
+| Spire of the Stoneshaper | 12532 | 40g 28s 0c | 2026-12-19 08:23 UTC | 40g 14s 0c | 40g 0s 0c | moving | 12 of 12 | 4 | +6% |
 | Spiritchaser Staff | 1613 | 1g 91s 27c | 2026-12-19 08:23 UTC | 1g 91s 28c | 1g 91s 30c | steady | 12 of 12 | 60 | +0% |
 | Spiritchaser Staff of Agility | 1613 | 4g 80s 0c | 2026-12-19 08:23 UTC | 2g 72s 25c | 2g 72s 25c | moving | 12 of 12 | 3 | +11% |
 | Spiritchaser Staff of Arcane Protection | 1613 | 1g 91s 27c | 2026-12-19 08:23 UTC | 1g 91s 30c | 1g 91s 30c | steady | 8 of 12 | 1 | +0% |
@@ -379,14 +379,14 @@
 | Spiritchaser Staff of the Whale | 1613 | 1g 91s 27c | 2026-12-18 20:18 UTC | 1g 91s 30c | 1g 91s 31c | steady | 11 of 12 | 2 | +0% |
 | Spiritchaser Staff of the Wolf | 1613 | 1g 91s 27c | 2026-12-18 10:37 UTC | 2g 49s 99c | 2g 55s 63c | moving | 8 of 12 | 2 | +8% |
 | Staff of Conjuring | 1933 | 5g 14s 0c | 2026-12-19 08:23 UTC | 4g 99s 95c | 5g 12s 0c | moving | 9 of 12 | 4 | -6% |
-| Staff of Hale Magefire | 13000 | 19g 99s 99c | 2026-12-19 08:23 UTC | 9g 35s 49c | 9g 84s 97c | moving | 12 of 12 | 9 | -6% |
+| Staff of Hale Magefire | 13000 | 19g 99s 99c | 2026-12-19 08:23 UTC | 9g 35s 49c | 9g 84s 97c | moving | 12 of 12 | 10 | -6% |
 | Staff of Horrors | 880 | 4g 99s 0c | 2026-12-19 08:23 UTC | 5g 37s 2c | 5g 75s 4c | volatile | 11 of 12 | 5 | -43% |
-| Staff of Jordan | 873 | 199g 0s 0c | 2026-12-19 08:23 UTC | 164g 25s 0c | 135g 49s 49c | moving | 12 of 12 | 15 | +32% |
+| Staff of Jordan | 873 | 218g 0s 0c | 2026-12-19 08:23 UTC | 164g 25s 0c | 135g 49s 49c | moving | 12 of 12 | 15 | +32% |
 | Staff of Nobles | 3902 | 2g 0s 0c | 2026-12-18 10:37 UTC | 3g 5s 10c | 2g 49s 99c | moving | 11 of 12 | 2 | +30% |
 | Staff of Protection | 12252 | 6g 90s 0c | 2026-12-14 19:00 UTC | 7g 90s 0c | 9g 0s 0c | moving | 7 of 12 | 1 | -21% |
-| Staff of the Blessed Seer | 2271 | 9g 44s 0c | 2026-12-19 08:23 UTC | 12g 72s 75c | 9g 99s 49c | volatile | 12 of 12 | 10 | +34% |
+| Staff of the Blessed Seer | 2271 | 12g 50s 99c | 2026-12-19 08:23 UTC | 12g 72s 75c | 9g 99s 49c | volatile | 12 of 12 | 10 | +34% |
 | Staff of the Friar | 3415 | 22g 22s 22c | 2026-12-19 08:23 UTC | 6g 30s 49c | 5g 18s 49c | volatile | 12 of 12 | 10 | +23% |
-| Staff of the Shade | 2549 | 15g 65s 99c | 2026-12-19 08:23 UTC | 11g 92s 50c | 8g 2s 50c | volatile | 12 of 12 | 6 | +50% |
+| Staff of the Shade | 2549 | 30g 0s 0c | 2026-12-19 08:23 UTC | 11g 92s 50c | 8g 2s 50c | volatile | 12 of 12 | 6 | +50% |
 | Stout War Staff | 13823 | 1g 19s 70c | 2026-12-19 08:23 UTC | 1g 19s 85c | 1g 19s 92c | steady | 12 of 12 | 18 | +0% |
 | Sturdy Quarterstaff | 4566 | 26s 69c | 2026-12-19 08:23 UTC | 16s 81c | 17s 32c | volatile | 12 of 12 | 102 | -8% |
 | Sturdy Quarterstaff of Agility | 4566 | 75s 0c | 2026-12-19 08:23 UTC | 75s 0c | 75s 0c | moving | 11 of 12 | 4 | +16% |
@@ -456,14 +456,14 @@
 | Thaumaturgist Staff of the Tiger | 15275 | 5g 64s 98c | 2026-12-19 08:23 UTC | 3g 80s 11c | 4g 0s 97c | moving | 11 of 12 | 3 | -18% |
 | Thaumaturgist Staff of the Whale | 15275 | 3g 64s 98c | 2026-12-19 08:23 UTC | 3g 70s 0c | 3g 65s 0c | steady | 9 of 12 | 2 | +3% |
 | Thaumaturgist Staff of the Wolf | 15275 | 3g 74s 99c | 2026-12-19 08:23 UTC | 3g 80s 49c | 3g 59s 99c | steady | 12 of 12 | 2 | +6% |
-| Twisted Chanter's Staff | 890 | 1g 80s 0c | 2026-12-19 08:23 UTC | 2g 84s 50c | 1g 85s 0c | volatile | 12 of 12 | 26 | +75% |
+| Twisted Chanter's Staff | 890 | 1g 80s 0c | 2026-12-19 08:23 UTC | 2g 84s 50c | 1g 85s 0c | volatile | 12 of 12 | 33 | +75% |
 | Twisted Shadow Staff | 282014 | 9g 99s 9c | 2026-12-19 08:23 UTC | 10g 99s 9c | 9g 99s 9c | volatile | 11 of 12 | 2 | +18% |
 | Ukta's Conduit | 286754 | 2g 66s 0c | 2026-12-19 08:23 UTC | 2g 22s 99c | 1g 94s 99c | volatile | 12 of 12 | 5 | +14% |
 | Vile Fin Oracle Staff | 3327 | 99s 18c | 2026-12-19 08:23 UTC | 9s 0c | 13s 99c | volatile | 11 of 12 | 11 | -36% |
 | Walking Stick | 2495 | 9s 99c | 2026-12-19 08:23 UTC | 14s 47c | 15s 77c | volatile | 12 of 12 | 16 | -67% |
-| Warden Staff | 943 | 20g 98s 99c | 2026-12-19 08:23 UTC | 22g 65s 34c | 20g 49s 49c | moving | 12 of 12 | 19 | +13% |
-| Windweaver Staff | 7757 | 5g 50s 0c | 2026-12-19 08:23 UTC | 5g 99s 50c | 6g 50s 34c | moving | 12 of 12 | 8 | -25% |
-| Witch Doctor's Cane | 9482 | 7g 77s 77c | 2026-12-19 08:23 UTC | 7g 55s 71c | 11g 44s 0c | volatile | 12 of 12 | 7 | -55% |
+| Warden Staff | 943 | 20g 98s 99c | 2026-12-19 08:23 UTC | 21g 65s 34c | 20g 0s 0c | moving | 12 of 12 | 20 | +8% |
+| Windweaver Staff | 7757 | 9g 99s 0c | 2026-12-19 08:23 UTC | 5g 99s 50c | 6g 50s 34c | moving | 12 of 12 | 8 | -25% |
+| Witch Doctor's Cane | 9482 | 7g 77s 77c | 2026-12-19 08:23 UTC | 6g 49s 15c | 11g 44s 0c | volatile | 12 of 12 | 8 | -61% |
 | Witching Stave | 1484 | 12g 99s 60c | 2026-12-19 08:23 UTC | 10g 25s 0c | 8g 50s 0c | moving | 12 of 12 | 10 | +34% |
 | Withered Staff | 1411 | 1s 0c | 2026-12-19 08:23 UTC | 1s 0c | 1s 5c | steady | 12 of 12 | 9 | -15% |
 

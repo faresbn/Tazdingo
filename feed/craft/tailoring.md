@@ -88,5 +88,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Brown Linen Vest | 10 | 2568 | 1 | 95c | 65c | 30c | Auctionator |
 | Bolt of Linen Cloth | 1 | 2996 | 1 | 55c | 38c | 17c | Auctionator |
 | Linen Bag | 1 | 4238 | 1 | 1s 98c | 1s 95c | 3c | Auctionator |
+| Demonheart Spaulders | 300 | 273942 | 1 | 498g 99s 64c | 346g 57s 92c | 152g 41s 72c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

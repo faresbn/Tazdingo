@@ -6,8 +6,8 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Alcor's Sunrazor | 14555 | 740g 0s 0c | 2026-12-19 08:23 UTC | 682g 49s 95c | 634g 49s 99c | moving | 12 of 12 | 6 | +19% |
-| Assassin's Blade | 1935 | 89g 0s 0c | 2026-12-19 08:23 UTC | 39g 48s 99c | 39g 74s 99c | moving | 12 of 12 | 12 | -4% |
+| Alcor's Sunrazor | 14555 | 740g 0s 0c | 2026-12-19 08:23 UTC | 669g 99s 91c | 634g 49s 99c | moving | 12 of 12 | 6 | +17% |
+| Assassin's Blade | 1935 | 89g 0s 0c | 2026-12-19 08:23 UTC | 39g 48s 99c | 39g 74s 99c | moving | 12 of 12 | 13 | -4% |
 | Battle Knife | 15241 | 33s 80c | 2026-12-19 08:23 UTC | 35s 14c | 33s 15c | steady | 12 of 12 | 61 | +13% |
 | Battle Knife of Agility | 15241 | 99s 0c | 2026-12-19 08:23 UTC | 1g 5s 0c | 1g 0s 0c | moving | 11 of 12 | 3 | +5% |
 | Battle Knife of Arcane Protection | 15241 | 1g 0s 99c | 2026-12-15 20:23 UTC | 46s 82c | 38s 65c | steady | 5 of 12 | 2 | +46% |
@@ -47,7 +47,7 @@
 | Battle Knife of the Wolf | 15241 | 33s 80c | 2026-12-19 08:23 UTC | 89s 73c | 99s 72c | volatile | 12 of 12 | 3 | -37% |
 | Bayne's Bite | 283462 | 95s 98c | 2026-12-19 08:23 UTC | 92s 99c | 92s 99c | steady | 11 of 12 | 9 | +0% |
 | Big Bronze Knife | 3848 | 35s 0c | 2026-12-19 08:23 UTC | 35s 24c | 37s 74c | moving | 12 of 12 | 78 | -29% |
-| Blackfang | 2236 | 6g 45s 99c | 2026-12-19 08:23 UTC | 3g 1s 98c | 2g 1s 99c | volatile | 12 of 12 | 14 | +55% |
+| Blackfang | 2236 | 6g 45s 99c | 2026-12-19 08:23 UTC | 2g 76s 49c | 2g 1s 99c | volatile | 12 of 12 | 22 | +42% |
 | Blackvenom Blade | 4446 | 4g 99s 0c | 2026-12-01 | 4g 99s 0c |  | too new | 0 of 12 |  |  |
 | Bloodstained Knife | 3225 | 20g 0s 0c | 2026-12-11 07:44 UTC | 15g 0s 0c | 15g 0s 0c | steady | 4 of 12 | 1 |  |
 | Bloodstrike Dagger | 15247 | 7g 39s 97c | 2026-12-19 08:23 UTC | 7g 39s 93c | 8g 35s 64c | moving | 12 of 12 | 14 | -23% |
@@ -116,7 +116,7 @@
 | Carving Knife of the Tiger | 2140 | 1g 49s 0c | 2026-12-19 08:23 UTC | 1g 49s 0c | 1g 49s 0c | volatile | 12 of 12 | 8 | +12% |
 | Carving Knife of the Whale | 2140 | 40s 87c | 2026-12-18 20:18 UTC | 35s 87c | 38s 50c | moving | 9 of 12 | 2 | -7% |
 | Carving Knife of the Wolf | 2140 | 99s 99c | 2026-12-19 08:23 UTC | 99s 99c | 54s 99c | volatile | 11 of 12 | 4 | +138% |
-| Claw of the Shadowmancer | 2912 | 7g 97s 96c | 2026-12-19 08:23 UTC | 6g 23s 97c | 4g 47s 99c | volatile | 12 of 12 | 18 | +48% |
+| Claw of the Shadowmancer | 2912 | 7g 97s 96c | 2026-12-19 08:23 UTC | 4g 99s 97c | 4g 47s 99c | volatile | 12 of 12 | 18 | +18% |
 | Copper Dagger | 7166 | 75s 0c | 2026-12-18 20:18 UTC | 27s 94c | 29s 21c | moving | 11 of 12 | 73 | -8% |
 | Cross Dagger | 2819 | 38s 50c | 2026-12-19 08:23 UTC | 38s 52c | 38s 55c | steady | 12 of 12 | 51 | -1% |
 | Cross Dagger of Agility | 2819 | 1g 29s 0c | 2026-12-19 08:23 UTC | 1g 40s 0c | 1g 29s 0c | moving | 9 of 12 | 2 | +34% |
@@ -262,7 +262,7 @@
 | Demon Blade of the Whale | 15246 | 7g 0s 99c | 2026-12-19 08:23 UTC | 7g 50s 48c | 8g 47s 50c | moving | 12 of 12 | 2 | -18% |
 | Demon Blade of the Wolf | 15246 | 9g 30s 87c | 2026-12-18 20:18 UTC | 8g 0s 98c | 8g 49s 48c | steady | 8 of 12 | 2 | -13% |
 | Dirk | 2139 | 2s 77c | 2026-12-19 08:23 UTC | 7s 37c | 12s 42c | volatile | 12 of 12 | 66 | -48% |
-| Doomspike | 3413 | 16g 0s 0c | 2026-12-19 08:23 UTC | 13g 93s 99c | 9g 80s 0c | volatile | 12 of 12 | 6 | +47% |
+| Doomspike | 3413 | 16g 0s 0c | 2026-12-19 08:23 UTC | 13g 27s 49c | 9g 80s 0c | volatile | 12 of 12 | 8 | +40% |
 | Dreadblade | 4088 | 2g 58s 90c | 2026-12-19 08:23 UTC | 2g 57s 94c | 2g 64s 44c | steady | 12 of 12 | 66 | -5% |
 | Dreadblade of Agility | 4088 | 2g 58s 99c | 2026-12-19 08:23 UTC | 2g 98s 99c | 2g 89s 48c | moving | 12 of 12 | 2 | +4% |
 | Dreadblade of Arcane Protection | 4088 | 2g 55s 0c | 2026-12-15 20:23 UTC | 3g 20s 99c | 2g 84s 99c | moving | 9 of 12 | 2 | +17% |
@@ -299,19 +299,19 @@
 | Dreadblade of the Tiger | 4088 | 2g 65s 0c | 2026-12-18 10:37 UTC | 2g 74s 87c | 2g 86s 74c | moving | 10 of 12 | 4 | -12% |
 | Dreadblade of the Whale | 4088 | 2g 60s 0c | 2026-12-18 20:18 UTC | 2g 75s 89c | 2g 89s 15c | moving | 10 of 12 | 3 | -5% |
 | Dreadblade of the Wolf | 4088 | 2g 60s 0c | 2026-12-19 08:23 UTC | 2g 79s 98c | 3g 0s 98c | steady | 9 of 12 | 3 | -15% |
-| Dream's Divide | 279513 | 620g 99s 99c | 2026-12-18 20:18 UTC | 791g 95s 48c | 774g 73s 0c | moving | 7 of 12 | 6 |  |
+| Dream's Divide | 279513 | 680g 99s 1c | 2026-12-19 08:23 UTC | 690g 95s 48c | 733g 81s 98c | moving | 8 of 12 | 6 | -19% |
 | Ebon Shiv | 7947 | 3g 10s 0c | 2026-12-19 08:23 UTC | 3g 8s 0c | 3g 8s 0c | moving | 12 of 12 | 74 | -5% |
-| Evocator's Blade | 2567 | 12g 30s 0c | 2026-12-19 08:23 UTC | 12g 40s 48c | 7g 98s 74c | volatile | 12 of 12 | 11 | +79% |
+| Evocator's Blade | 2567 | 12g 30s 0c | 2026-12-19 08:23 UTC | 12g 0s 48c | 7g 98s 74c | volatile | 12 of 12 | 11 | +73% |
 | Fine Pointed Dagger | 4023 | 69s 99c | 2026-12-19 08:23 UTC | 62s 70c | 62s 74c | steady | 12 of 12 | 9 | +0% |
 | Fisherman Knife | 2763 | 24s 0c | 2026-12-19 08:23 UTC | 13s 50c | 4s 23c | volatile | 12 of 12 | 17 | +219% |
 | Flesh Piercer | 3336 | 99s 97c | 2026-12-19 08:23 UTC | 59s 38c | 60s 18c | volatile | 12 of 12 | 8 | -8% |
 | Giant Tarantula Fang | 1287 | 1g 89s 0c | 2026-12-18 10:37 UTC | 1g 89s 0c | 1g 89s 0c | steady | 5 of 12 | 2 | +0% |
 | Glinting Steel Dagger | 12259 | 2g 32s 94c | 2026-12-19 08:23 UTC | 1g 89s 47c | 1g 79s 99c | moving | 11 of 12 | 14 | +89% |
-| Goblin Screwdriver | 1936 | 15g 0s 0c | 2026-12-19 08:23 UTC | 13g 44s 99c | 12g 20s 44c | moving | 12 of 12 | 11 | +15% |
+| Goblin Screwdriver | 1936 | 15g 0s 0c | 2026-12-19 08:23 UTC | 12g 85s 48c | 12g 20s 44c | moving | 12 of 12 | 11 | +10% |
 | Grove Subjugator's Blade | 287034 | 7g 80s 99c | 2026-12-19 08:23 UTC | 10g 66s 0c | 11g 73s 50c | moving | 12 of 12 | 28 | -18% |
-| Gut Ripper | 2164 | 44g 99s 0c | 2026-12-19 08:23 UTC | 43g 84s 34c | 44g 99s 50c | steady | 12 of 12 | 15 | -10% |
-| Gutwrencher | 5616 | 15g 0s 0c | 2026-12-19 08:23 UTC | 10g 25s 96c | 17g 99s 99c | volatile | 11 of 12 | 6 | -49% |
-| Heartseeker | 12783 | 369g 97s 8c | 2026-12-19 08:23 UTC | 374g 47s 88c | 442g 49s 82c | moving | 12 of 12 | 2 | -22% |
+| Gut Ripper | 2164 | 44g 99s 0c | 2026-12-19 08:23 UTC | 43g 54s 34c | 44g 69s 50c | steady | 12 of 12 | 15 | -11% |
+| Gutwrencher | 5616 | 15g 0s 0c | 2026-12-19 08:23 UTC | 6g 99s 99c | 17g 99s 99c | volatile | 11 of 12 | 8 | -65% |
+| Heartseeker | 12783 | 399g 97s 8c | 2026-12-19 08:23 UTC | 374g 47s 88c | 442g 49s 82c | moving | 12 of 12 | 2 | -22% |
 | Hollowfang Blade | 2020 | 4g 99s 0c | 2026-12-19 08:23 UTC | 4g 99s 0c | 4g 99s 0c | moving | 3 of 12 | 1 |  |
 | Honed Stiletto | 15242 | 44s 58c | 2026-12-19 08:23 UTC | 44s 19c | 44s 19c | steady | 12 of 12 | 52 | +0% |
 | Honed Stiletto of Agility | 15242 | 1g 79s 99c | 2026-12-18 10:37 UTC | 1g 79s 99c | 1g 50s 50c | moving | 6 of 12 | 4 | +29% |
@@ -380,11 +380,11 @@
 | Hook Dagger of the Whale | 3184 | 55s 0c | 2026-12-18 10:37 UTC | 34s 58c | 25s 0c | volatile | 11 of 12 | 3 | +50% |
 | Hook Dagger of the Wolf | 3184 | 70s 0c | 2026-12-19 08:23 UTC | 87s 0c | 85s 0c | volatile | 11 of 12 | 5 | +74% |
 | Horn of Antilos | 284283 | 16g 50s 68c | 2026-12-19 08:23 UTC | 9g 49s 50c | 9g 16s 0c | moving | 7 of 12 | 2 | +4% |
-| Howling Blade | 6331 | 89g 42s 0c | 2026-12-19 08:23 UTC | 89g 42s 0c | 89g 42s 0c | volatile | 7 of 12 | 2 |  |
+| Howling Blade | 6331 | 89g 42s 0c | 2026-12-19 08:23 UTC | 89g 21s 0c | 89g 0s 0c | volatile | 7 of 12 | 2 |  |
 | Hunting Knife | 2765 | 8s 93c | 2026-12-19 08:23 UTC | 8s 98c | 8s 53c | steady | 12 of 12 | 10 | +8% |
 | Jambiya | 2207 | 49s 99c | 2026-12-19 08:23 UTC | 75s 14c | 77s 38c | moving | 12 of 12 | 12 | -20% |
 | Jeweled Dagger | 1917 | 6g 42s 37c | 2026-12-18 20:18 UTC | 6g 22s 40c | 6g 22s 40c | moving | 8 of 12 | 2 | -6% |
-| Julie's Dagger | 6660 | 25g 0s 20c | 2026-12-19 08:23 UTC | 4g 22s 74c | 4g 64s 99c | volatile | 12 of 12 | 28 | -23% |
+| Julie's Dagger | 6660 | 25g 0s 20c | 2026-12-19 08:23 UTC | 4g 22s 72c | 4g 44s 97c | moving | 12 of 12 | 30 | -23% |
 | Kris | 2209 | 1g 58s 38c | 2026-12-19 08:23 UTC | 1g 29s 61c | 1g 58s 38c | volatile | 12 of 12 | 6 | -45% |
 | Long Crawler Limb | 2088 | 48s 0c | 2026-11-09 | 48s 0c |  | too new | 0 of 12 |  |  |
 | Main Gauche | 2526 | 1g 0s 0c | 2026-12-16 04:15 UTC | 1g 0s 0c | 1g 0s 0c | moving | 4 of 12 | 1 |  |
@@ -471,10 +471,10 @@
 | Sacrificial Kris of the Tiger | 3187 | 3g 0s 0c | 2026-12-19 08:23 UTC | 2g 18s 50c | 2g 2s 69c | moving | 11 of 12 | 2 | +8% |
 | Sacrificial Kris of the Whale | 3187 | 1g 99s 99c | 2026-12-19 08:23 UTC | 1g 48s 63c | 1g 48s 69c | steady | 11 of 12 | 2 | +0% |
 | Sacrificial Kris of the Wolf | 3187 | 1g 58s 69c | 2026-12-18 10:37 UTC | 1g 49s 0c | 1g 61s 84c | volatile | 10 of 12 | 2 | -34% |
-| Scarlet Kris | 5267 | 78g 50s 98c | 2026-12-19 08:23 UTC | 85g 59s 85c | 93g 94s 45c | moving | 12 of 12 | 8 | -26% |
+| Scarlet Kris | 5267 | 115g 99s 99c | 2026-12-19 08:23 UTC | 85g 59s 85c | 93g 94s 45c | moving | 12 of 12 | 8 | -26% |
 | Searing Golden Blade | 12260 | 2g 90s 0c | 2026-12-19 08:23 UTC | 2g 26s 0c | 2g 50s 99c | moving | 9 of 12 | 8 | -50% |
-| Searing Needle | 12531 | 12g 69s 95c | 2026-12-19 08:23 UTC | 8g 54s 50c | 8g 55s 0c | volatile | 12 of 12 | 16 | -9% |
-| Shadowblade | 2163 | 91g 88s 88c | 2026-12-19 08:23 UTC | 92g 93s 94c | 94g 45s 0c | moving | 12 of 12 | 14 | -6% |
+| Searing Needle | 12531 | 12g 69s 95c | 2026-12-19 08:23 UTC | 8g 54s 50c | 8g 55s 0c | moving | 12 of 12 | 16 | -9% |
+| Shadowblade | 2163 | 158g 99s 99c | 2026-12-19 08:23 UTC | 92g 93s 94c | 94g 45s 0c | moving | 12 of 12 | 14 | -6% |
 | Sharpened Cirrusfly Stinger | 251932 | 25s 96c | 2026-12-19 08:23 UTC | 98s 98c | 98s 48c | volatile | 12 of 12 | 6 | +116% |
 | Sharpened Letter Opener | 2138 | 2s 20c | 2026-12-19 08:23 UTC | 1s 32c | 1s 47c | volatile | 12 of 12 | 18 | -12% |
 | Shiny Dirk | 3786 | 39s 50c | 2026-12-19 08:23 UTC | 39s 56c | 39s 63c | steady | 12 of 12 | 14 | -1% |
@@ -488,18 +488,18 @@
 | Snarling Fang | 285043 | 3g 99s 0c | 2026-12-19 08:23 UTC | 3g 9s 80c | 3g 10s 14c | moving | 12 of 12 | 5 | -2% |
 | Spiked Dagger | 13822 | 1g 14s 98c | 2026-12-19 08:23 UTC | 1g 14s 70c | 1g 14s 99c | steady | 12 of 12 | 14 | +0% |
 | Spikelash Dagger | 6333 | 16g 66s 80c | 2026-12-18 20:18 UTC | 14g 14s 66c | 14g 14s 66c | steady | 5 of 12 | 1 |  |
-| Stealthblade | 10625 | 28g 89s 89c | 2026-12-19 08:23 UTC | 18g 67s 0c | 18g 74s 99c | moving | 12 of 12 | 9 | -3% |
+| Stealthblade | 10625 | 28g 89s 89c | 2026-12-19 08:23 UTC | 18g 67s 0c | 18g 74s 99c | moving | 12 of 12 | 10 | -3% |
 | Stiletto | 2494 | 19s 99c | 2026-12-19 08:23 UTC | 17s 48c | 20s 20c | volatile | 12 of 12 | 49 | -45% |
 | Stonesplinter Dagger | 2266 | 1g 8s 0c | 2026-12-05 17:01 UTC | 1g 43s 66c |  | too new | 1 of 12 | 2 |  |
-| Stonevault Shiv | 9384 | 14g 19s 90c | 2026-12-18 20:18 UTC | 14g 9s 95c | 12g 99s 90c | moving | 11 of 12 | 8 | +29% |
-| Talon of Vultros | 4454 | 95g 45s 95c | 2026-12-19 08:23 UTC | 95g 45s 95c |  | too new | 1 of 12 | 1 |  |
-| The Shadowfoot Stabber | 24222 | 5g 80s 49c | 2026-12-19 08:23 UTC | 6g 65s 62c | 7g 8s 14c | moving | 12 of 12 | 28 | -6% |
-| The Ziggler | 8006 | 7g 50s 99c | 2026-12-19 08:23 UTC | 5g 62s 88c | 5g 24s 49c | volatile | 12 of 12 | 19 | +7% |
+| Stonevault Shiv | 9384 | 24g 98s 0c | 2026-12-19 08:23 UTC | 14g 34s 95c | 13g 49s 95c | moving | 12 of 12 | 8 | +29% |
+| Talon of Vultros | 4454 | 95g 45s 95c | 2026-12-19 08:23 UTC | 73g 45s 0c |  | too new | 1 of 12 | 1 |  |
+| The Shadowfoot Stabber | 24222 | 5g 80s 49c | 2026-12-19 08:23 UTC | 6g 50s 37c | 7g 8s 14c | moving | 12 of 12 | 28 | -8% |
+| The Ziggler | 8006 | 7g 50s 99c | 2026-12-19 08:23 UTC | 5g 54s 39c | 5g 24s 49c | moving | 12 of 12 | 19 | +6% |
 | Threshadon Fang | 5516 | 3s 22c | 2026-12-19 08:23 UTC | 3s 84c | 3s 90c | moving | 12 of 12 | 10 | -7% |
 | Tigerbane | 1465 | 1g 0s 0c | 2026-12-19 08:23 UTC | 98s 21c | 98s 22c | steady | 12 of 12 | 36 | +0% |
 | Trogg Dagger | 2787 | 4g 99s 0c | 2026-12-18 10:37 UTC | 4g 99s 0c | 4g 74s 50c | volatile | 4 of 12 | 1 |  |
 | Tusk of Grunter | 282010 | 1g 50s 0c | 2026-11-15 | 1g 50s 0c |  | too new | 0 of 12 |  |  |
-| Vendetta | 776 | 30g 0s 0c | 2026-12-19 08:23 UTC | 33g 99s 0c | 30g 74s 50c | volatile | 12 of 12 | 9 | +57% |
+| Vendetta | 776 | 34g 98s 99c | 2026-12-19 08:23 UTC | 33g 99s 0c | 30g 74s 50c | volatile | 12 of 12 | 9 | +57% |
 | Venom Web Fang | 899 | 2g 19s 0c | 2026-12-19 08:23 UTC | 2g 34s 32c | 2g 19s 0c | moving | 3 of 12 | 1 |  |
 | Vorpal Dagger | 15245 | 2g 78s 94c | 2026-12-19 08:23 UTC | 2g 64s 0c | 2g 74s 96c | steady | 12 of 12 | 52 | -7% |
 | Vorpal Dagger of Agility | 15245 | 6g 0s 62c | 2026-12-18 20:18 UTC | 3g 33s 73c | 3g 88s 47c | volatile | 10 of 12 | 2 | -52% |
