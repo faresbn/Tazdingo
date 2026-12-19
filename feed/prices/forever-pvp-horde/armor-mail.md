@@ -8864,7 +8864,7 @@
 | Scarlet Chestpiece | 10328 | 65g 75s 74c | 2026-12-19 08:23 UTC | 60g 58s 12c | 48g 79s 27c | moving | 12 of 12 | 7 | +45% |
 | Scarlet Gauntlets | 10331 | 1g 5s 88c | 2026-12-19 08:23 UTC | 1g 74s 43c | 2g 28s 99c | volatile | 12 of 12 | 42 | -32% |
 | Scarlet Wristguards | 10333 | 60s 98c | 2026-12-19 08:23 UTC | 48s 87c | 46s 0c | moving | 12 of 12 | 60 | +14% |
-| Sentry's Armsplints | 15532 | 25s 0c | 2026-12-19 08:23 UTC | 19s 88c | 19s 64c | moving | 12 of 12 | 38 | +9% |
+| Sentry's Armsplints | 15532 | 2g 40s 89c | 2026-12-19 08:23 UTC | 19s 27c | 19s 13c | moving | 12 of 12 | 38 | +6% |
 | Sentry's Armsplints of Agility | 15532 | 19s 78c | 2026-12-16 04:15 UTC | 19s 98c | 19s 98c | moving | 7 of 12 | 3 | -9% |
 | Sentry's Armsplints of Arcane Protection | 15532 | 15s 0c | 2026-12-07 13:15 UTC | 19s 0c | 17s 99c | moving | 4 of 12 | 2 | +19% |
 | Sentry's Armsplints of Defense | 15532 | 25s 0c | 2026-12-19 08:23 UTC | 23s 65c | 22s 30c | volatile | 8 of 12 | 2 | +31% |
@@ -8877,7 +8877,7 @@
 | Sentry's Armsplints of Magic | 15532 | 19s 99c | 2026-12-15 20:23 UTC | 44s 4c | 44s 4c | volatile | 6 of 12 | 1 |  |
 | Sentry's Armsplints of Nature Protection | 15532 | 90s 0c | 2026-12-16 04:15 UTC | 90s 0c | 90s 0c | volatile | 8 of 12 | 1 | +80% |
 | Sentry's Armsplints of Power | 15532 | 22s 30c | 2026-12-18 20:18 UTC | 22s 30c | 22s 45c | moving | 8 of 12 | 2 | +10% |
-| Sentry's Armsplints of Shadow Protection | 15532 | 19s 99c | 2026-12-16 04:15 UTC | 21s 29c | 19s 99c | moving | 5 of 12 | 1 |  |
+| Sentry's Armsplints of Shadow Protection | 15532 | 18s 77c | 2026-12-19 08:23 UTC | 19s 99c | 19s 99c | moving | 6 of 12 | 1 | -3% |
 | Sentry's Armsplints of Spirit | 15532 | 15s 0c | 2026-11-24 16:00 UTC | 25s 0c |  | moving | 0 of 12 |  |  |
 | Sentry's Armsplints of Spirit (2) | 15532 | 25s 0c | 2026-12-19 08:23 UTC | 25s 0c | 25s 0c | moving | 5 of 12 | 1 | +10% |
 | Sentry's Armsplints of Stamina | 15532 | 19s 99c | 2026-11-24 16:00 UTC | 19s 99c |  | moving | 0 of 12 |  |  |
@@ -8886,7 +8886,7 @@
 | Sentry's Armsplints of the Bear | 15532 | 1g 36s 0c | 2026-12-19 08:23 UTC | 72s 99c | 82s 26c | volatile | 12 of 12 | 1 | -11% |
 | Sentry's Armsplints of the Beast | 15532 | 48s 30c | 2026-12-19 08:23 UTC | 49s 14c | 52s 99c | volatile | 12 of 12 | 4 | -50% |
 | Sentry's Armsplints of the Boar | 15532 | 28s 88c | 2026-12-18 10:37 UTC | 19s 88c | 28s 88c | volatile | 11 of 12 | 2 | -61% |
-| Sentry's Armsplints of the Champion | 15532 | 2g 47s 90c | 2026-12-19 08:23 UTC | 1g 62s 43c | 75s 97c | volatile | 8 of 12 | 2 | +222% |
+| Sentry's Armsplints of the Champion | 15532 | 2g 47s 90c | 2026-12-19 08:23 UTC | 1g 58s 93c | 75s 97c | volatile | 8 of 12 | 2 | +215% |
 | Sentry's Armsplints of the Defender | 15532 | 1g 20s 0c | 2026-12-18 20:18 UTC | 1g 19s 99c | 55s 99c | volatile | 7 of 12 | 2 | +114% |
 | Sentry's Armsplints of the Eagle | 15532 | 19s 38c | 2026-12-16 04:15 UTC | 88s 20c | 55s 41c | volatile | 8 of 12 | 2 | -29% |
 | Sentry's Armsplints of the Falcon | 15532 | 44s 50c | 2026-12-14 19:00 UTC | 22s 63c | 21s 6c | volatile | 6 of 12 | 2 | -25% |
