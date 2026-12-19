@@ -17,7 +17,7 @@
 | Greater Mystic Essence | 11135 | 20s 17c | 2026-12-19 08:23 UTC | 20s 8c | 20s 97c | steady | 12 of 12 | 1225 | -5% |
 | Greater Nether Essence | 11175 | 1g 72s 89c | 2026-12-19 08:23 UTC | 1g 75s 84c | 1g 79s 85c | steady | 12 of 12 | 2012 | -8% |
 | Hexed Pendant | 275724 | 3s 98c | 2026-12-19 08:23 UTC | 2s 3c | 3s 94c | volatile | 12 of 12 | 76 | -56% |
-| Illusion Dust | 16204 | 19s 98c | 2026-12-19 08:23 UTC | 16s 75c | 14s 64c | moving | 12 of 12 | 13291 | +36% |
+| Illusion Dust | 16204 | 22s 97c | 2026-12-19 08:23 UTC | 16s 75c | 14s 64c | moving | 12 of 12 | 13291 | +36% |
 | Large Brilliant Shard | 14344 | 2g 12s 87c | 2026-12-19 08:23 UTC | 1g 89s 47c | 1g 97s 87c | moving | 12 of 12 | 2947 | -31% |
 | Large Glimmering Shard | 11084 | 69s 98c | 2026-12-19 08:23 UTC | 77s 22c | 78s 84c | moving | 12 of 12 | 2689 | -6% |
 | Large Glowing Shard | 11139 | 22s 50c | 2026-12-19 08:23 UTC | 25s 10c | 27s 98c | moving | 12 of 12 | 918 | -20% |

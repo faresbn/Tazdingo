@@ -6,8 +6,8 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Blueprint: Plague Doctor's Laboratory | 273118 | 12g 85s 0c | 2026-12-19 08:23 UTC | 12g 62s 0c | 12g 90s 0c | steady | 12 of 12 | 28 | -3% |
-| Blueprint: Toxin Study | 273105 | 3g 99s 0c | 2026-12-19 08:23 UTC | 3g 3s 0c | 3g 3s 0c | moving | 12 of 12 | 31 | -10% |
+| Blueprint: Plague Doctor's Laboratory | 273118 | 12g 85s 0c | 2026-12-19 08:23 UTC | 12g 62s 0c | 12g 86s 48c | steady | 12 of 12 | 28 | -3% |
+| Blueprint: Toxin Study | 273105 | 4g 0s 0c | 2026-12-19 08:23 UTC | 3g 3s 0c | 3g 3s 0c | moving | 12 of 12 | 32 | -10% |
 | Expert First Aid - Under Wraps | 16084 | 1g 9s 98c | 2026-12-19 08:23 UTC | 97s 49c | 95s 38c | steady | 12 of 12 | 148 | +2% |
 | Manual: Clever Poultice | 255724 | 2g 0s 0c | 2026-12-19 08:23 UTC | 2g 80s 0c | 2g 1s 97c | moving | 11 of 12 | 16 | +40% |
 | Manual: Greater Healing Potion | 255723 | 3s 95c | 2026-12-19 08:23 UTC | 3s 98c | 3s 98c | steady | 12 of 12 | 76 | +1% |
