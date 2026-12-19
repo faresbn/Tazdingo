@@ -60,16 +60,16 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Huge Thorium Battleaxe | 255 | 12775 | 1 | 9g 50s 93c | 9g 35s 82c | 15s 11c | Auctionator |
 | Pearl-handled Dagger | 110 | 5540 | 1 | 65s 59c | 50s 94c | 14s 65c | Auctionator |
 | Edge of Winter | 165 | 17704 | 1 | 3g 90s 0c | 3g 75s 73c | 14s 27c | Auctionator |
-| Heavy Copper Maul | 65 | 6214 | 1 | 51s 89c | 40s 14c | 11s 75c | Auctionator |
+| Heavy Copper Maul | 40 | 6214 | 1 | 51s 89c | 40s 14c | 11s 75c | Auctionator |
 | Runed Mithril Hammer | 220 | 7946 | 1 | 2g 71s 49c | 2g 59s 78c | 11s 71c | Auctionator |
 | Green Iron Hauberk | 180 | 3844 | 1 | 2g 46s 15c | 2g 34s 63c | 11s 52c | Auctionator |
 | Big Bronze Knife | 100 | 3848 | 1 | 37s 74c | 28s 2c | 9s 72c | Auctionator |
 | Shining Silver Breastplate | 145 | 2870 | 1 | 1g 49s 68c | 1g 40s 6c | 9s 62c | Auctionator |
-| Copper Dagger | 30 | 7166 | 1 | 27s 94c | 20s 12c | 7s 82c | Auctionator |
+| Copper Dagger | 25 | 7166 | 1 | 27s 94c | 20s 12c | 7s 82c | Auctionator |
 | Truesilver Rod | 180 | 11144 | 1 | 36s 2c | 28s 63c | 7s 39c | Auctionator |
 | Steel Breastplate | 200 | 7963 | 1 | 1g 92s 46c | 1g 86s 31c | 6s 15c | Auctionator |
 | Inlaid Mithril Cylinder | 200 | 9060 | 1 | 92s 49c | 87s 56c | 4s 93c | Auctionator |
-| Thick War Axe | 70 | 3489 | 1 | 49s 73c | 45s 0c | 4s 73c | Auctionator |
+| Thick War Axe | 45 | 3489 | 1 | 49s 73c | 45s 0c | 4s 73c | Auctionator |
 | Dense Grinding Stone | 230 | 12644 | 1 | 33s 77c | 29s 36c | 4s 41c | Auctionator |
 | Mighty Iron Hammer | 120 | 3492 | 1 | 1g 3s 62c | 99s 53c | 4s 9c | Auctionator |
 | Silver Rod | 80 | 6338 | 1 | 8s 94c | 5s 52c | 3s 42c | Auctionator |
@@ -80,7 +80,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Anvil | 140 | 279988 | 1 | 29s 90c | 27s 49c | 2s 41c | Auctionator |
 | Wicked Mithril Blade | 200 | 7943 | 1 | 2g 61s 66c | 2g 59s 64c | 2s 2c | Auctionator |
 | Solid Grinding Stone | 175 | 7966 | 1 | 7s 98c | 6s 4c | 1s 94c | Auctionator |
-| Copper Claymore | 30 | 7955 | 1 | 34s 97c | 33s 28c | 1s 69c | Auctionator |
+| Copper Claymore | 25 | 7955 | 1 | 34s 97c | 33s 28c | 1s 69c | Auctionator |
 | Silvered Bronze Shoulders | 100 | 3481 | 1 | 45s 78c | 44s 56c | 1s 22c | Auctionator |
 | Heavy Weightstone | 100 | 3241 | 1 | 4s 19c | 2s 98c | 1s 21c | Auctionator |
 | Coarse Grinding Stone | 50 | 3478 | 1 | 3s 22c | 2s 8c | 1s 14c | Auctionator |

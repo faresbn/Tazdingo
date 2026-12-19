@@ -69,6 +69,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Greater Mageblood Elixir | 175 | 250341 | 1 | 1g 96s 97c | 1g 95s 91c | 1s 6c | Auctionator |
 | Minor Frenzy Potion | 40 | 250938 | 1 | 1s 96c | 1s 40c | 56c | Auctionator |
 | Elixir of Lesser Agility | 140 | 3390 | 1 | 16s 37c | 15s 94c | 43c | Auctionator |
-| Elixir of Minor Strength | 0 | 2454 | 1 | 1s 66c | 1s 40c | 26c | Auctionator |
+| Elixir of Minor Strength | 15 | 2454 | 1 | 1s 66c | 1s 40c | 26c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
