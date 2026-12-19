@@ -6,15 +6,15 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Heavy Linen Bandage | 2581 | 20c | 2026-12-19 08:23 UTC | 20c | 20c | moving | 12 of 12 | 3950 | +0% |
-| Heavy Mageweave Bandage | 8545 | 6s 0c | 2026-12-19 08:23 UTC | 5s 99c | 6s 0c | steady | 12 of 12 | 1483 | +0% |
-| Heavy Runecloth Bandage | 14530 | 10s 99c | 2026-12-19 08:23 UTC | 10s 78c | 10s 79c | steady | 12 of 12 | 1851 | +0% |
-| Heavy Silk Bandage | 6451 | 4s 0c | 2026-12-19 08:23 UTC | 4s 0c | 4s 0c | steady | 12 of 12 | 2956 | +0% |
-| Heavy Wool Bandage | 3531 | 57c | 2026-12-19 08:23 UTC | 57c | 57c | steady | 12 of 12 | 2500 | +0% |
-| Linen Bandage | 1251 | 13c | 2026-12-19 08:23 UTC | 14c | 14c | moving | 12 of 12 | 2110 | +8% |
-| Mageweave Bandage | 8544 | 4s 0c | 2026-12-19 08:23 UTC | 4s 0c | 4s 0c | steady | 12 of 12 | 2336 | +0% |
-| Runecloth Bandage | 14529 | 5s 0c | 2026-12-19 08:23 UTC | 5s 12c | 5s 0c | steady | 12 of 12 | 1098 | +2% |
-| Silk Bandage | 6450 | 2s 0c | 2026-12-19 08:23 UTC | 2s 0c | 2s 0c | steady | 12 of 12 | 3341 | +1% |
-| Wool Bandage | 3530 | 28c | 2026-12-19 08:23 UTC | 28c | 28c | steady | 12 of 12 | 3308 | +0% |
+| Heavy Linen Bandage | 2581 | 20c | 2026-12-19 08:23 UTC | 20c | 20c | moving | 11 of 11 | 3931 | +0% |
+| Heavy Mageweave Bandage | 8545 | 6s 0c | 2026-12-19 08:23 UTC | 5s 99c | 6s 0c | steady | 11 of 11 | 1459 | +0% |
+| Heavy Runecloth Bandage | 14530 | 10s 99c | 2026-12-19 08:23 UTC | 10s 78c | 10s 78c | steady | 11 of 11 | 1859 | +0% |
+| Heavy Silk Bandage | 6451 | 4s 0c | 2026-12-19 08:23 UTC | 4s 0c | 4s 0c | steady | 11 of 11 | 2954 | +0% |
+| Heavy Wool Bandage | 3531 | 57c | 2026-12-19 08:23 UTC | 57c | 57c | steady | 11 of 11 | 2486 | +0% |
+| Linen Bandage | 1251 | 13c | 2026-12-19 08:23 UTC | 14c | 13c | moving | 11 of 11 | 2163 | +8% |
+| Mageweave Bandage | 8544 | 4s 0c | 2026-12-19 08:23 UTC | 4s 0c | 4s 0c | steady | 11 of 11 | 2316 | +0% |
+| Runecloth Bandage | 14529 | 5s 0c | 2026-12-19 08:23 UTC | 5s 12c | 5s 0c | steady | 11 of 11 | 1086 | +2% |
+| Silk Bandage | 6450 | 2s 0c | 2026-12-19 08:23 UTC | 2s 0c | 2s 0c | steady | 11 of 11 | 3340 | +1% |
+| Wool Bandage | 3530 | 28c | 2026-12-19 08:23 UTC | 28c | 28c | steady | 11 of 11 | 3239 | +0% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

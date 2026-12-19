@@ -6,9 +6,9 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Arclight Spanner | 6219 | 3s 0c | 2026-12-19 08:23 UTC | 7s 45c | 6s 97c | volatile | 12 of 12 | 98 | +7% |
-| Blacksmith Hammer | 5956 | 60c | 2026-12-19 08:23 UTC | 62c | 62c | volatile | 12 of 12 | 48 | -7% |
-| Mining Pick | 2901 | 50c | 2026-12-19 08:23 UTC | 17c | 17c | volatile | 12 of 12 | 44 | +6% |
-| Skinning Knife | 7005 | 1s 0c | 2026-12-19 08:23 UTC | 64c | 80c | volatile | 12 of 12 | 70 | -25% |
+| Arclight Spanner | 6219 | 3s 0c | 2026-12-19 08:23 UTC | 7s 45c | 6s 95c | volatile | 11 of 11 | 91 | +7% |
+| Blacksmith Hammer | 5956 | 60c | 2026-12-19 08:23 UTC | 62c | 60c | volatile | 11 of 11 | 47 | -7% |
+| Mining Pick | 2901 | 50c | 2026-12-19 08:23 UTC | 17c | 16c | volatile | 11 of 11 | 45 | +6% |
+| Skinning Knife | 7005 | 1s 0c | 2026-12-19 08:23 UTC | 64c | 80c | volatile | 11 of 11 | 71 | -25% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
