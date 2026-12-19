@@ -11,7 +11,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 29g 47s 9c | 26g 87s 70c | 2g 59s 39c | Auctionator |
 | Mithril Mechanical Dragonling | 250 | 10576 | 1 | 10g 45s 0c | 8g 8s 10c | 2g 36s 90c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 15g 16s 55c | 12g 88s 22c | 2g 28s 33c | Auctionator |
-| Ultra-Flash Shadow Reflector | 300 | 18639 | 1 | 85g 15s 93c | 83g 3s 36c | 2g 12s 57c | Auctionator |
 | Unsanctified Grenade | 260 | 284869 | 3 | 5g 37s 87c | 4g 17s 24c | 1g 20s 63c | Auctionator |
 | Snowmaster 9000 | 190 | 17716 | 1 | 3g 59s 90c | 2g 59s 33c | 1g 0s 57c | Auctionator |
 | Gnomish Harm Prevention Belt | 215 | 10721 | 1 | 2g 48s 59c | 1g 67s 12c | 81s 47c | Auctionator |
@@ -19,6 +18,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Gnomish Net-o-Matic Projector | 210 | 10720 | 1 | 1g 78s 31c | 1g 19s 50c | 58s 81c | Auctionator |
 | SAF-T Bronze Bomb | 145 | 260797 | 1 | 1g 27s 97c | 78s 77c | 49s 20c | Auctionator |
 | Minor Recombobulator | 140 | 4381 | 1 | 76s 49c | 35s 87c | 40s 62c | Auctionator |
+| Moonsight Rifle | 145 | 4383 | 1 | 1g 18s 5c | 79s 36c | 38s 69c | Auctionator |
 | Truesilver Transformer | 260 | 18631 | 1 | 3g 34s 82c | 2g 96s 85c | 37s 97c | Auctionator |
 | SAF-T Tube | 275 | 260813 | 1 | 84s 91c | 47s 89c | 37s 2c | Auctionator |
 | Accurate Scope | 180 | 4407 | 1 | 58s 91c | 24s 72c | 34s 19c | Auctionator |
@@ -31,7 +31,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Craftsman's Monocle | 185 | 4393 | 1 | 71s 32c | 52s 86c | 18s 46c | Auctionator |
 | Deadly Scope | 210 | 10546 | 1 | 80s 68c | 63s 14c | 17s 54c | Auctionator |
 | SAF-T Bell | 175 | 260799 | 1 | 34s 92c | 18s 73c | 16s 19c | Auctionator |
-| Inlaid Mithril Cylinder Plans | 200 | 10713 | 1 | 40s 98c | 25s 0c | 15s 98c | Auctionator |
 | Masterwork Target Dummy | 275 | 16023 | 1 | 2g 92s 43c | 2g 77s 28c | 15s 15c | Auctionator |
 | Gnomish Shrink Ray | 205 | 10716 | 1 | 1g 24s 47c | 1g 10s 39c | 14s 8c | Auctionator |
 | Flash Bomb | 185 | 4852 | 1 | 46s 14c | 33s 48c | 12s 66c | Auctionator |

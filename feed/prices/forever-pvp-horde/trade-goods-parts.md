@@ -1,52 +1,52 @@
 # PvP Horde: Trade Goods: Parts
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-19 08:23 UTC. Uploads in the 30-day window: 23.
+- **Latest scan:** 2026-12-19 21:49 UTC. Uploads in the 30-day window: 22.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Bronze Framework | 4382 | 9s 88c | 2026-12-19 08:23 UTC | 11s 94c | 12s 56c | moving | 11 of 11 | 558 | -6% |
-| Bronze Tube | 4371 | 79s 99c | 2026-12-19 08:23 UTC | 6s 33c | 6s 89c | volatile | 11 of 11 | 1785 | -2% |
-| Coarse Blasting Powder | 4364 | 1s 79c | 2026-12-19 08:23 UTC | 1s 45c | 1s 44c | volatile | 11 of 11 | 2376 | +21% |
-| Copper Modulator | 4363 | 10s 97c | 2026-12-19 08:23 UTC | 11s 18c | 13s 0c | moving | 11 of 11 | 1167 | -20% |
-| Copper Tube | 4361 | 3s 49c | 2026-12-19 08:23 UTC | 3s 20c | 3s 30c | moving | 11 of 11 | 1407 | -7% |
-| Delicate Arcanite Converter | 16006 | 26g 98s 99c | 2026-12-19 08:23 UTC | 29g 6s 85c | 31g 90s 67c | moving | 11 of 11 | 123 | -23% |
-| Dense Blasting Powder | 15992 | 15s 65c | 2026-12-19 08:23 UTC | 18s 91c | 19s 95c | moving | 11 of 11 | 3133 | -11% |
-| Engineer's Ink | 10647 | 19s 90c | 2026-12-19 08:23 UTC | 19s 90c | 19s 91c | steady | 11 of 11 | 75 | +0% |
-| EZ-Thro Fireproof Fuse | 260801 | 18s 0c | 2026-12-19 08:23 UTC | 13s 35c | 13s 45c | moving | 11 of 11 | 940 | +7% |
-| EZ-Thro Shell | 260815 | 2g 0s 9c | 2026-12-19 08:23 UTC | 1g 62s 50c | 1g 48s 97c | moving | 11 of 11 | 225 | +73% |
-| EZ-Thro Tru-Trigger | 260808 | 15s 0c | 2026-12-19 08:23 UTC | 20s 73c | 30s 93c | volatile | 11 of 11 | 70 | -37% |
-| EZ-Thro Wrap | 260794 | 54s 89c | 2026-12-19 08:23 UTC | 64s 94c | 45s 36c | volatile | 10 of 11 | 74 | +122% |
-| Flask of Oil | 814 | 4s 32c | 2026-12-19 08:23 UTC | 2s 88c | 2s 22c | volatile | 11 of 11 | 1171 | +51% |
-| Fused Wiring | 7191 | 2g 99s 10c | 2026-12-19 08:23 UTC | 3g 13s 28c | 2g 99s 10c | volatile | 11 of 11 | 451 | +180% |
-| Goblin Rocket Fuel | 9061 | 12s 97c | 2026-12-19 08:23 UTC | 18s 99c | 18s 48c | moving | 11 of 11 | 2097 | +8% |
-| Gold Power Core | 10558 | 5s 33c | 2026-12-19 08:23 UTC | 4s 51c | 3s 70c | volatile | 11 of 11 | 2426 | +18% |
-| Golem Isospring | 255007 | 96c | 2026-12-19 08:23 UTC | 1s 23c | 84c | volatile | 11 of 11 | 200 | +356% |
-| Gyrochronatom | 4389 | 21s 80c | 2026-12-19 08:23 UTC | 13s 50c | 7s 90c | volatile | 11 of 11 | 1179 | +71% |
-| Gyromatic Micro-Adjustor | 10498 | 13s 11c | 2026-12-19 08:23 UTC | 30s 47c | 30s 48c | volatile | 11 of 11 | 108 | -7% |
-| Handful of Copper Bolts | 4359 | 3s 48c | 2026-12-19 08:23 UTC | 3s 58c | 4s 9c | moving | 11 of 11 | 2130 | -19% |
-| Heavy Blasting Powder | 4377 | 4s 2c | 2026-12-19 08:23 UTC | 3s 65c | 3s 63c | steady | 11 of 11 | 2210 | +3% |
-| Heavy Stock | 4400 | 24s 99c | 2026-12-19 08:23 UTC | 19s 48c | 19s 96c | moving | 11 of 11 | 79 | +2% |
-| Inlaid Mithril Cylinder | 9060 | 93s 94c | 2026-12-19 08:23 UTC | 93s 47c | 96s 11c | steady | 11 of 11 | 179 | -5% |
-| Iron Buckle | 7071 | 1s 67c | 2026-12-19 08:23 UTC | 1s 60c | 1s 60c | moving | 11 of 11 | 2966 | -6% |
-| Iron Strut | 4387 | 13s 98c | 2026-12-19 08:23 UTC | 10s 75c | 11s 8c | moving | 11 of 11 | 3887 | -8% |
-| Mithril Casing | 10561 | 17s 74c | 2026-12-19 08:23 UTC | 21s 28c | 21s 61c | moving | 11 of 11 | 1183 | -1% |
-| Mithril Tube | 10559 | 16s 40c | 2026-12-19 08:23 UTC | 17s 67c | 19s 46c | moving | 11 of 11 | 687 | -24% |
-| No Slip SAF-T Padding | 260796 | 34s 95c | 2026-12-19 08:23 UTC | 55s 21c | 66s 72c | volatile | 10 of 11 | 126 | -42% |
-| Rough Blasting Powder | 4357 | 18c | 2026-12-19 08:23 UTC | 17c | 12c | volatile | 11 of 11 | 4217 | +42% |
-| SAF-T Bell | 260799 | 29s 98c | 2026-12-18 20:18 UTC | 34s 92c | 29s 27c | moving | 10 of 11 | 28 | +21% |
-| SAF-T Casing | 260804 | 31s 77c | 2026-12-19 08:23 UTC | 39s 26c | 39s 26c | moving | 11 of 11 | 243 | +9% |
-| SAF-T Tabs | 260784 | 1g 50s 93c | 2026-12-19 08:23 UTC | 1g 25s 96c | 1g 3s 0c | moving | 11 of 11 | 28 | +21% |
-| SAF-T Tube | 260813 | 68s 95c | 2026-12-19 08:23 UTC | 84s 91c | 88s 77c | moving | 11 of 11 | 346 | -10% |
-| Sandpaper | 249432 | 12s 99c | 2026-12-19 08:23 UTC | 11s 98c | 12s 84c | moving | 11 of 11 | 1126 | -5% |
-| Silver Contact | 4404 | 25c | 2026-12-19 08:23 UTC | 37c | 25c | volatile | 11 of 11 | 6879 | +48% |
-| Solid Blasting Powder | 10505 | 4s 44c | 2026-12-19 08:23 UTC | 4s 21c | 4s 27c | steady | 11 of 11 | 3716 | -10% |
-| Thorium Tube | 16000 | 95s 61c | 2026-12-19 08:23 UTC | 99s 51c | 1g 8s 95c | moving | 11 of 11 | 650 | -12% |
-| Thorium Widget | 15994 | 36s 89c | 2026-12-19 08:23 UTC | 37s 89c | 55s 0c | moving | 11 of 11 | 3360 | -36% |
-| Truesilver Transformer | 18631 | 3g 97s 0c | 2026-12-19 08:23 UTC | 3g 79s 87c | 2g 99s 80c | moving | 11 of 11 | 221 | +33% |
-| Unstable Trigger | 10560 | 21s 99c | 2026-12-19 08:23 UTC | 22s 2c | 24s 85c | steady | 11 of 11 | 926 | -13% |
-| Whirring Bronze Gizmo | 4375 | 5s 92c | 2026-12-19 08:23 UTC | 6s 30c | 7s 69c | volatile | 11 of 11 | 1762 | -26% |
-| Wooden Stock | 4399 | 3s 69c | 2026-12-19 08:23 UTC | 2s 30c | 2s 91c | moving | 11 of 11 | 688 | -25% |
+| Bronze Framework | 4382 | 12s 28c | 2026-12-19 21:49 UTC | 11s 94c | 12s 42c | moving | 12 of 12 | 664 | -9% |
+| Bronze Tube | 4371 | 6s 30c | 2026-12-19 21:49 UTC | 6s 3c | 6s 59c | volatile | 12 of 12 | 1913 | -18% |
+| Coarse Blasting Powder | 4364 | 1s 1c | 2026-12-19 21:49 UTC | 1s 34c | 1s 37c | volatile | 12 of 12 | 2283 | -2% |
+| Copper Modulator | 4363 | 11s 48c | 2026-12-19 21:49 UTC | 11s 18c | 12s 24c | moving | 12 of 12 | 1007 | -24% |
+| Copper Tube | 4361 | 2s 68c | 2026-12-19 21:49 UTC | 3s 4c | 3s 20c | moving | 12 of 12 | 1454 | -17% |
+| Delicate Arcanite Converter | 16006 | 28g 48s 0c | 2026-12-19 21:49 UTC | 28g 73s 97c | 30g 85s 54c | moving | 12 of 12 | 132 | -16% |
+| Dense Blasting Powder | 15992 | 15s 31c | 2026-12-19 21:49 UTC | 17s 27c | 19s 47c | moving | 12 of 12 | 2874 | -22% |
+| Engineer's Ink | 10647 | 19s 44c | 2026-12-19 21:49 UTC | 19s 90c | 19s 90c | steady | 12 of 12 | 76 | +6% |
+| EZ-Thro Fireproof Fuse | 260801 | 11s 86c | 2026-12-19 21:49 UTC | 13s 24c | 13s 35c | moving | 12 of 12 | 978 | -13% |
+| EZ-Thro Shell | 260815 | 2g 39s 0c | 2026-12-19 21:49 UTC | 1g 81s 49c | 1g 53s 48c | volatile | 12 of 12 | 180 | +73% |
+| EZ-Thro Tru-Trigger | 260808 | 34s 39c | 2026-12-19 21:49 UTC | 20s 73c | 31s 46c | volatile | 12 of 12 | 70 | -37% |
+| EZ-Thro Wrap | 260794 | 55s 96c | 2026-12-19 21:49 UTC | 65s 47c | 45s 72c | volatile | 11 of 12 | 94 | +117% |
+| Flask of Oil | 814 | 1s 14c | 2026-12-19 21:49 UTC | 2s 82c | 2s 15c | volatile | 12 of 12 | 1236 | +58% |
+| Fused Wiring | 7191 | 2g 89s 87c | 2026-12-19 21:49 UTC | 3g 13s 28c | 2g 94s 48c | volatile | 12 of 12 | 430 | +71% |
+| Goblin Rocket Fuel | 9061 | 11s 99c | 2026-12-19 21:49 UTC | 17s 20c | 18s 34c | moving | 12 of 12 | 2040 | -6% |
+| Gold Power Core | 10558 | 3s 50c | 2026-12-19 21:49 UTC | 3s 59c | 3s 69c | volatile | 12 of 12 | 2300 | -19% |
+| Golem Isospring | 255007 | 49c | 2026-12-19 21:49 UTC | 90c | 67c | volatile | 12 of 12 | 210 | +221% |
+| Gyrochronatom | 4389 | 7s 66c | 2026-12-19 21:49 UTC | 7s 85c | 7s 89c | volatile | 12 of 12 | 1204 | -1% |
+| Gyromatic Micro-Adjustor | 10498 | 12s 89c | 2026-12-19 21:49 UTC | 21s 55c | 30s 24c | volatile | 12 of 12 | 105 | -30% |
+| Handful of Copper Bolts | 4359 | 2s 90c | 2026-12-19 21:49 UTC | 3s 38c | 4s 1c | moving | 12 of 12 | 2199 | -29% |
+| Heavy Blasting Powder | 4377 | 4s 18c | 2026-12-19 21:49 UTC | 3s 87c | 3s 67c | steady | 12 of 12 | 2384 | +9% |
+| Heavy Stock | 4400 | 24s 98c | 2026-12-19 21:49 UTC | 21s 99c | 19s 98c | moving | 12 of 12 | 77 | +10% |
+| Inlaid Mithril Cylinder | 9060 | 93s 0c | 2026-12-19 21:49 UTC | 93s 0c | 95s 2c | steady | 12 of 12 | 164 | -6% |
+| Iron Buckle | 7071 | 1s 25c | 2026-12-19 21:49 UTC | 1s 59c | 1s 60c | moving | 12 of 12 | 2462 | -6% |
+| Iron Strut | 4387 | 11s 87c | 2026-12-19 21:49 UTC | 10s 75c | 11s 47c | moving | 12 of 12 | 3991 | -14% |
+| Mithril Casing | 10561 | 19s 9c | 2026-12-19 21:49 UTC | 19s 43c | 21s 57c | moving | 12 of 12 | 1182 | -13% |
+| Mithril Tube | 10559 | 20s 0c | 2026-12-19 21:49 UTC | 17s 67c | 19s 73c | moving | 12 of 12 | 716 | -30% |
+| No Slip SAF-T Padding | 260796 | 33s 92c | 2026-12-19 21:49 UTC | 47s 73c | 59s 50c | volatile | 11 of 12 | 130 | -50% |
+| Rough Blasting Powder | 4357 | 24c | 2026-12-19 21:49 UTC | 17c | 14c | volatile | 12 of 12 | 4000 | +42% |
+| SAF-T Bell | 260799 | 29s 98c | 2026-12-18 20:18 UTC | 34s 92c | 29s 27c | moving | 10 of 12 | 28 | +21% |
+| SAF-T Casing | 260804 | 22s 89c | 2026-12-19 21:49 UTC | 35s 60c | 35s 63c | moving | 12 of 12 | 258 | -1% |
+| SAF-T Tabs | 260784 | 1g 50s 92c | 2026-12-19 21:49 UTC | 1g 50s 92c | 1g 4s 50c | moving | 12 of 12 | 28 | +48% |
+| SAF-T Tube | 260813 | 66s 91c | 2026-12-19 21:49 UTC | 76s 89c | 86s 88c | moving | 12 of 12 | 339 | -18% |
+| Sandpaper | 249432 | 11s 99c | 2026-12-19 21:49 UTC | 12s 49c | 12s 60c | moving | 12 of 12 | 1156 | -1% |
+| Silver Contact | 4404 | 25c | 2026-12-19 21:49 UTC | 26c | 25c | volatile | 12 of 12 | 5893 | +4% |
+| Solid Blasting Powder | 10505 | 4s 50c | 2026-12-19 21:49 UTC | 4s 35c | 4s 35c | steady | 12 of 12 | 3514 | -4% |
+| Thorium Tube | 16000 | 92s 95c | 2026-12-19 21:49 UTC | 96s 34c | 1g 5s 45c | moving | 12 of 12 | 649 | -15% |
+| Thorium Widget | 15994 | 38s 27c | 2026-12-19 21:49 UTC | 37s 58c | 47s 28c | moving | 12 of 12 | 3084 | -39% |
+| Truesilver Transformer | 18631 | 4g 84s 97c | 2026-12-19 21:49 UTC | 3g 93s 45c | 3g 31s 90c | moving | 12 of 12 | 232 | +35% |
+| Unstable Trigger | 10560 | 20s 20c | 2026-12-19 21:49 UTC | 21s 99c | 23s 70c | moving | 12 of 12 | 938 | -15% |
+| Whirring Bronze Gizmo | 4375 | 12s 97c | 2026-12-19 21:49 UTC | 6s 30c | 7s 87c | moving | 12 of 12 | 1876 | -26% |
+| Wooden Stock | 4399 | 2s 21c | 2026-12-19 21:49 UTC | 2s 20c | 2s 66c | moving | 12 of 12 | 715 | -28% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

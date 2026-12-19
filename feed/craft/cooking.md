@@ -17,6 +17,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Crocolisk Gumbo | 120 | 3664 | 1 | 3s 3c | 1s 55c | 1s 48c | Auctionator |
 | Crispy Lizard Tail | 100 | 5479 | 2 | 4s 10c | 2s 72c | 1s 38c | Auctionator |
 | Tasty Raptor Bites | 25 | 250079 | 1 | 2s 94c | 1s 74c | 1s 20c | Auctionator |
+| Gooey Spider Cake | 110 | 3666 | 1 | 2s 0c | 92c | 1s 8c | Auctionator |
 | Tasty Lion Steak | 150 | 3728 | 1 | 4s 99c | 3s 94c | 1s 5c | Auctionator |
 | Lean Wolf Steak | 125 | 12209 | 1 | 2s 62c | 1s 60c | 1s 2c | Auctionator |
 | Slimy Smoothie | 100 | 249872 | 1 | 2s 75c | 1s 76c | 99c | Auctionator |
@@ -37,6 +38,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Savory Deviate Delight | 85 | 6657 | 1 | 6s 59c | 6s 34c | 25c | Auctionator |
 | Heavy Crocolisk Stew | 150 | 20074 | 1 | 4s 4c | 3s 90c | 14c | Auctionator |
 | Mithril Headed Trout | 175 | 8364 | 1 | 81c | 78c | 3c | Auctionator |
-| Sweetpaw Jam | 275 | 267341 | 1 | 15s 21c | 9s 67c | 5s 54c | Auctionator |
+| Sweetpaw Jam | 275 | 267341 | 1 | 15s 21c | 7s 27c | 7s 94c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
