@@ -13,7 +13,7 @@
 | Basilisk Brain | 8394 | 75s 44c | 2026-12-19 08:23 UTC | 79s 62c | 87s 25c | moving | 12 of 12 | 933 | -13% |
 | Beasts Deck | 19228 | 65g 99s 98c | 2026-12-19 08:23 UTC | 86g 99s 49c | 77g 49s 49c | volatile | 12 of 12 | 34 | +30% |
 | Belamoore's Research Journal | 3711 | 1c | 2026-12-19 08:23 UTC | 1c | 1c | volatile | 12 of 12 | 86 | +0% |
-| Black Diamond | 11754 | 5c | 2026-12-19 08:23 UTC | 28c | 28c | volatile | 12 of 12 | 22830 | +8% |
+| Black Diamond | 11754 | 6c | 2026-12-19 08:23 UTC | 28c | 28c | volatile | 12 of 12 | 22830 | +8% |
 | Blasted Boar Lung | 8392 | 33s 0c | 2026-12-19 08:23 UTC | 43s 25c | 65s 43c | moving | 12 of 12 | 929 | -37% |
 | Blood Shard | 5075 | 99c | 2026-12-19 08:23 UTC | 25c | 25c | steady | 12 of 12 | 3700 | +0% |
 | Blue Power Crystal | 11184 | 4s 99c | 2026-12-19 08:23 UTC | 7s 61c | 5s 81c | volatile | 12 of 12 | 3884 | +58% |
@@ -113,7 +113,7 @@
 | Okra | 732 | 8c | 2026-12-19 08:23 UTC | 13c | 32c | volatile | 12 of 12 | 302 | -82% |
 | Packet of Tharlendris Seeds | 11022 | 6s 78c | 2026-12-19 08:23 UTC | 7s 6c | 6s 85c | moving | 12 of 12 | 1596 | +31% |
 | Portals Deck | 19277 | 39g 99s 99c | 2026-12-19 08:23 UTC | 34g 49s 42c | 31g 82s 50c | volatile | 12 of 12 | 12 | +8% |
-| Pristine Black Diamond | 18335 | 9g 85s 0c | 2026-12-19 08:23 UTC | 9g 41s 99c | 9g 92s 50c | moving | 12 of 12 | 312 | -6% |
+| Pristine Black Diamond | 18335 | 9g 88s 60c | 2026-12-19 08:23 UTC | 9g 41s 99c | 9g 92s 50c | moving | 12 of 12 | 312 | -6% |
 | Pristine Hide of the Beast | 12731 | 20g 99s 90c | 2026-12-19 08:23 UTC | 16g 99s 85c | 18g 97s 0c | moving | 9 of 12 | 38 | -10% |
 | Raw Plated Armorfish | 13890 | 70c | 2026-12-19 08:23 UTC | 70c | 69c | steady | 12 of 12 | 2154 | +1% |
 | Red Power Crystal | 11186 | 8s 60c | 2026-12-19 08:23 UTC | 10s 84c | 9s 99c | moving | 12 of 12 | 5316 | +11% |

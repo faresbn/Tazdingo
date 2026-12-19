@@ -164,7 +164,7 @@
 | Refreshing Spring Water | 159 | 1s 4c | 2026-12-19 08:23 UTC | 11c | 11c | moving | 12 of 12 | 12712 | +0% |
 | Rhapsody Malt | 2894 | 1s 0c | 2026-12-19 08:23 UTC | 4s 28c | 4s 51c | volatile | 12 of 12 | 475 | -52% |
 | Roast Raptor | 12210 | 3s 20c | 2026-12-19 08:23 UTC | 3s 30c | 3s 36c | moving | 12 of 12 | 996 | -11% |
-| Roasted Boar Meat | 2681 | 1s 50c | 2026-12-19 08:23 UTC | 1s 50c | 1s 47c | moving | 11 of 12 | 783 | +5% |
+| Roasted Boar Meat | 2681 | 1s 50c | 2026-12-19 08:23 UTC | 1s 32c | 1s 40c | moving | 11 of 12 | 783 | -8% |
 | Roasted Kodo Meat | 5474 | 1s 29c | 2026-12-19 08:23 UTC | 1s 14c | 84c | volatile | 12 of 12 | 988 | +37% |
 | Roasted Quail | 8952 | 2s 10c | 2026-12-19 08:23 UTC | 2s 10c | 2s 10c | steady | 12 of 12 | 748 | -6% |
 | Rockscale Cod | 4594 | 11c | 2026-12-19 08:23 UTC | 10c | 9c | moving | 12 of 12 | 2654 | +11% |

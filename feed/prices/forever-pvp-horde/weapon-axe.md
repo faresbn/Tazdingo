@@ -1030,10 +1030,10 @@
 | Savage Axe of the Tiger | 15233 | 2g 88s 70c | 2026-12-19 08:23 UTC | 1g 4s 69c | 1g 25s 0c | moving | 11 of 12 | 3 | -16% |
 | Savage Axe of the Whale | 15233 | 2g 50s 66c | 2026-12-16 04:15 UTC | 1g 4s 67c | 1g 4s 69c | steady | 9 of 12 | 1 | +0% |
 | Savage Axe of the Wolf | 15233 | 1g 80s 0c | 2026-12-18 20:18 UTC | 1g 4s 70c | 1g 4s 70c | moving | 11 of 12 | 2 | -1% |
-| Scalping Tomahawk | 4561 | 5s 42c | 2026-12-19 08:23 UTC | 5s 15c | 5s 15c | volatile | 12 of 12 | 108 | +2% |
+| Scalping Tomahawk | 4561 | 79s 99c | 2026-12-19 08:23 UTC | 4s 44c | 4s 74c | volatile | 12 of 12 | 108 | -12% |
 | Scalping Tomahawk of Agility | 4561 | 33s 0c | 2026-12-19 08:23 UTC | 38s 50c | 40s 0c | volatile | 12 of 12 | 6 | -4% |
 | Scalping Tomahawk of Arcane Protection | 4561 | 15s 0c | 2026-12-19 08:23 UTC | 52s 50c | 39s 50c | volatile | 12 of 12 | 2 | +33% |
-| Scalping Tomahawk of Defense | 4561 | 30s 0c | 2026-12-19 08:23 UTC | 30s 0c | 30s 0c | volatile | 11 of 12 | 3 | +18% |
+| Scalping Tomahawk of Defense | 4561 | 30s 0c | 2026-12-19 08:23 UTC | 30s 0c | 26s 0c | volatile | 11 of 12 | 3 | +18% |
 | Scalping Tomahawk of Fire Protection | 4561 | 15s 0c | 2026-12-19 08:23 UTC | 14s 22c | 15s 32c | volatile | 12 of 12 | 4 | -24% |
 | Scalping Tomahawk of Frost Protection | 4561 | 89s 0c | 2026-12-19 08:23 UTC | 20s 0c | 17s 0c | volatile | 11 of 12 | 3 | +73% |
 | Scalping Tomahawk of Healing | 4561 | 5s 42c | 2026-12-19 08:23 UTC | 5s 15c | 4s 74c | volatile | 12 of 12 | 12 | +13% |
@@ -1048,7 +1048,7 @@
 | Scalping Tomahawk of Spirit (2) | 4561 | 9s 99c | 2026-12-18 20:18 UTC | 22s 49c | 17s 97c | volatile | 8 of 12 | 3 | +125% |
 | Scalping Tomahawk of Stamina (2) | 4561 | 19s 99c | 2026-12-19 08:23 UTC | 19s 99c | 18s 99c | volatile | 11 of 12 | 4 | +60% |
 | Scalping Tomahawk of Strength | 4561 | 30s 11c | 2026-12-19 08:23 UTC | 33s 48c | 31s 0c | volatile | 11 of 12 | 4 | +15% |
-| Scalping Tomahawk of the Bear | 4561 | 1g 0s 0c | 2026-12-19 08:23 UTC | 1g 0s 0c | 70s 0c | volatile | 11 of 12 | 6 | +44% |
+| Scalping Tomahawk of the Bear | 4561 | 1g 0s 0c | 2026-12-19 08:23 UTC | 79s 99c | 70s 0c | volatile | 11 of 12 | 6 | +15% |
 | Scalping Tomahawk of the Boar | 4561 | 25s 90c | 2026-12-19 08:23 UTC | 26s 0c | 26s 0c | volatile | 11 of 12 | 4 | +359% |
 | Scalping Tomahawk of the Eagle | 4561 | 39s 80c | 2026-12-18 20:18 UTC | 33s 31c | 25s 0c | volatile | 11 of 12 | 6 | +51% |
 | Scalping Tomahawk of the Falcon | 4561 | 30s 0c | 2026-12-19 08:23 UTC | 40s 49c | 43s 96c | volatile | 12 of 12 | 4 | -29% |
