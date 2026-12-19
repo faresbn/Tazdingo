@@ -14,7 +14,7 @@
 | Manual: Heavy Silk Bandage | 16112 | 29s 99c | 2026-12-19 08:23 UTC | 28s 98c | 28s 87c | steady | 12 of 12 | 169 | +0% |
 | Manual: Leather Tourniquet | 255726 | 3g 17s 0c | 2026-12-19 08:23 UTC | 2g 24s 99c | 1g 99s 99c | volatile | 12 of 12 | 32 | +16% |
 | Manual: Mageweave Bandage | 16113 | 69s 99c | 2026-12-19 08:23 UTC | 54s 47c | 53s 72c | steady | 12 of 12 | 140 | +4% |
-| Manual: Major Healing Potion | 255729 | 3g 0s 0c | 2026-12-19 08:23 UTC | 2g 99s 99c | 2g 94s 93c | moving | 12 of 12 | 72 | +20% |
+| Manual: Major Healing Potion | 255729 | 3g 0s 0c | 2026-12-19 08:23 UTC | 2g 99s 97c | 2g 94s 93c | moving | 12 of 12 | 72 | +20% |
 | Manual: Potent Anti-Venom | 255728 | 46s 0c | 2026-12-19 08:23 UTC | 23s 69c | 20s 71c | moving | 12 of 12 | 46 | +16% |
 | Manual: Powerful Poultice | 255731 | 4g 20s 30c | 2026-12-19 08:23 UTC | 3g 15s 0c | 3g 15s 0c | moving | 12 of 12 | 30 | +3% |
 | Manual: Strong Anti-Venom | 6454 | 1g 6s 98c | 2026-12-19 08:23 UTC | 98s 98c | 93s 49c | moving | 12 of 12 | 14 | +8% |

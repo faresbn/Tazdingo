@@ -43,11 +43,11 @@
 | Magic Resistance Potion | 9036 | 12s 89c | 2026-12-19 08:23 UTC | 26s 53c | 25s 2c | moving | 12 of 12 | 1970 | +7% |
 | Major Discolored Healing Potion | 241650 | 30s 0c | 2026-12-19 08:23 UTC | 38s 38c | 38s 74c | moving | 12 of 12 | 1210 | -1% |
 | Major Frenzy Potion | 250943 | 97s 76c | 2026-12-19 08:23 UTC | 2g 1s 94c | 2g 11s 7c | moving | 12 of 12 | 1690 | -19% |
-| Major Healing Potion | 13446 | 23s 82c | 2026-12-19 08:23 UTC | 41s 30c | 37s 40c | moving | 12 of 12 | 2764 | +15% |
+| Major Healing Potion | 13446 | 30s 9c | 2026-12-19 08:23 UTC | 41s 30c | 37s 40c | moving | 12 of 12 | 2764 | +15% |
 | Major Mana Potion | 13444 | 1g 10s 0c | 2026-12-19 08:23 UTC | 2g 11s 49c | 2g 3s 49c | moving | 12 of 12 | 1856 | +7% |
 | Major Mender's Potion | 250949 | 1g 10s 86c | 2026-12-19 08:23 UTC | 1g 44s 17c | 1g 89s 65c | moving | 12 of 12 | 256 | -28% |
 | Major Rejuvenation Potion | 18253 | 1g 59s 0c | 2026-12-19 08:23 UTC | 1g 92s 97c | 1g 84s 49c | moving | 12 of 12 | 184 | +12% |
-| Major Spellblasting Potion | 250937 | 1g 10s 10c | 2026-12-19 08:23 UTC | 2g 20s 48c | 2g 10s 91c | moving | 12 of 12 | 1437 | +12% |
+| Major Spellblasting Potion | 250937 | 1g 10s 10c | 2026-12-19 08:23 UTC | 2g 20s 48c | 2g 10s 91c | moving | 12 of 12 | 1608 | +12% |
 | Mana Potion | 3827 | 1s 25c | 2026-12-19 08:23 UTC | 1s 81c | 1s 97c | moving | 12 of 12 | 2166 | -9% |
 | Mender's Potion | 250946 | 84s 52c | 2026-12-19 08:23 UTC | 27s 47c | 52s 37c | volatile | 12 of 12 | 84 | -52% |
 | Mighty Rage Potion | 13442 | 88s 0c | 2026-12-19 08:23 UTC | 1g 79s 61c | 1g 94s 95c | moving | 12 of 12 | 1454 | -18% |
