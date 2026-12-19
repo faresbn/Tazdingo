@@ -4,6 +4,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Fish Bowl | 20 | 279967 | 1 | 2s 8c | 1s 0c | 1s 8c | Auctionator |
+| Fish Bowl | 20 | 279967 | 1 | 2s 37c | 1s 0c | 1s 37c | Auctionator |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
