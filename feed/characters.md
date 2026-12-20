@@ -4,9 +4,9 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 59 | 55.3 | Affliction 39, Demonology 11 | Enchanting 275/300, Tailoring 295/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-19 17:39:56 UTC |
-| Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-19 17:46:05 UTC |
-| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-19 17:42:03 UTC |
+| Orc Warlock | 60 | 55.9 | Affliction 40, Demonology 11 | Enchanting 295/300, Tailoring 296/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-19 22:01:20 UTC |
+| Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-19 21:38:10 UTC |
+| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-19 21:40:35 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -17,15 +17,15 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 816 | 33 | 121 | 43 | 419 | 2026-12-19 17:18:46 UTC |
-| Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 132 | 2026-12-19 17:42:17 UTC |
-| Troll Rogue | 96 | 0 | 0 | 7 | 70 | 2026-12-19 17:40:12 UTC |
+| Orc Warlock | 824 | 33 | 124 | 45 | 428 | 2026-12-19 21:49:15 UTC |
+| Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 132 | 2026-12-19 21:37:57 UTC |
+| Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-19 21:38:27 UTC |
 
-Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1213 appearances.
+Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1226 appearances.
 
 ## Orc Warlock
 
-Horde, level 59, item level 55.3; recorded 2026-12-19 17:39:56 UTC on logout, build 71542.
+Horde, level 60, item level 55.9; recorded 2026-12-19 22:01:20 UTC on logout, build 71542.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Horde, level 59, item level 55.3; recorded 2026-12-19 17:39:56 UTC on logout, bu
 | Neck | Courier's Clasp | 279833 | 55 |
 | Shoulder | Rotgrip Mantle | 17732 | 53 |
 | Shirt | Sweat-Stained Shirt | 270334 | 1 |
-| Chest | Robes of Servitude | 20530 | 52 |
+| Chest | Robe of the Void | 14153 | 62 |
 | Waist | Dreadmist Belt | 16702 | 58 |
 | Legs | Trousers of the Ebon Giant | 280066 | 61 |
 | Feet | Omnicast Boots | 11822 | 59 |
@@ -41,35 +41,35 @@ Horde, level 59, item level 55.3; recorded 2026-12-19 17:39:56 UTC on logout, bu
 | Hands | Felcloth Gloves | 18407 | 62 |
 | Finger | Bloodmaster's Ring | 275043 | 45 |
 | Finger | Lagrave's Seal | 12038 | 54 |
-| Trinket | Royal Seal of Eldre'Thalas | 18467 | 62 |
 | Trinket | Jewel of the Guard Captain | 270225 | 51 |
+| Trinket | Royal Seal of Eldre'Thalas | 18467 | 62 |
 | Back | Deep Woodlands Cloak | 19121 | 51 |
 | Main hand | Soul Harvester | 20536 | 52 |
 | Ranged | Satyr's Touch | 287036 | 59 |
 
-Talents: Affliction 39, Demonology 11, Destruction 0. Loadout code: `CIdBa0K/6fjlwoPQnhZ43PxtUAAAAwYGMmZGj5CmhZmB`.
+Talents: Affliction 40, Demonology 11, Destruction 0. Loadout code: `CIdBa0K/6fjlwoPQnhZ43PxtUAAAAwYGMmZGj5Cm5BMzM`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Enchanting | Profession | 275 | 300 |
-| Tailoring | Profession | 295 | 300 |
+| Enchanting | Profession | 295 | 300 |
+| Tailoring | Profession | 296 | 300 |
 | Cooking | Profession | 300 | 300 |
 | First Aid | Profession | 300 | 300 |
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
-| Daggers | Weapon Skills | 23 | 295 |
-| Defense | Weapon Skills | 291 | 295 |
-| Staves | Weapon Skills | 4 | 295 |
-| Swords | Weapon Skills | 1 | 295 |
-| Unarmed | Weapon Skills | 13 | 295 |
-| Wands | Weapon Skills | 278 | 295 |
+| Daggers | Weapon Skills | 23 | 300 |
+| Defense | Weapon Skills | 292 | 300 |
+| Staves | Weapon Skills | 4 | 300 |
+| Swords | Weapon Skills | 1 | 300 |
+| Unarmed | Weapon Skills | 13 | 300 |
+| Wands | Weapon Skills | 283 | 300 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Language: Orcish | Languages | 300 | 300 |
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 3857/12000 |
-| Orgrimmar | Honored | 8091/12000 |
+| Darkspear Trolls | Honored | 4022/12000 |
+| Orgrimmar | Honored | 8421/12000 |
 | Thunder Bluff | Honored | 2363/12000 |
 | Undercity | Honored | 2757/12000 |
 | Booty Bay | Friendly | 1934/6000 |
@@ -77,7 +77,7 @@ Talents: Affliction 39, Demonology 11, Destruction 0. Loadout code: `CIdBa0K/6fj
 | Gadgetzan | Friendly | 2471/6000 |
 | Powderfuse | Friendly | 2426/6000 |
 | Ratchet | Friendly | 1900/6000 |
-| Argent Dawn | Neutral | 1352/3000 |
+| Argent Dawn | Neutral | 2375/3000 |
 | Barkskin Burrow | Hostile | 2870/3000 |
 | Bloodsail Buccaneers | Hated | 30375/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
@@ -86,16 +86,15 @@ Talents: Affliction 39, Demonology 11, Destruction 0. Loadout code: `CIdBa0K/6fj
 | Earthen Ring | Neutral | 2100/3000 |
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
-| Ravasaur Trainers | Neutral | 0/3000 |
 | Shen'dralar | Neutral | 440/3000 |
 | Thorium Brotherhood | Neutral | 500/3000 |
 | Timbermaw Hold | Friendly | 724/6000 |
 
-Stats: Health 4341, Mana or energy 5287, Strength 47, Agility 46, Stamina 217, Intellect 235, Spirit 161, Armour 1282. PvP: Honourable kills 0, Dishonourable kills -115, Honour points 201, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 4614, Mana or energy 5328, Strength 48, Agility 47, Stamina 212, Intellect 236, Spirit 163, Armour 681. PvP: Honourable kills 0, Dishonourable kills -89, Honour points 201, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 33, item level 32.8; recorded 2026-12-19 17:46:05 UTC on logout, build 71542.
+Horde, level 33, item level 32.8; recorded 2026-12-19 21:38:10 UTC on logout, build 71542.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -156,11 +155,11 @@ Talents: Elemental Combat 0, Enhancement 29, Restoration 0. Loadout code: `CEdBz
 | Nightclaw Druids | Neutral | 0/3000 |
 | Windshapers | Friendly | 2860/6000 |
 
-Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 105, Stamina 91, Intellect 110, Spirit 78, Armour 877. PvP: Honourable kills 0, Dishonourable kills -39, Honour points 6, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 105, Stamina 91, Intellect 110, Spirit 78, Armour 877. PvP: Honourable kills 0, Dishonourable kills -111, Honour points 6, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-19 17:42:03 UTC on logout, build 71542.
+Horde, level 12, item level 9; recorded 2026-12-19 21:40:35 UTC on logout, build 71542.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -206,7 +205,7 @@ Talents: Assassination 0, Combat 6, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -111, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills 121, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 

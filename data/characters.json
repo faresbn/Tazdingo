@@ -11,9 +11,9 @@
    "class": "Warlock",
    "race": "Orc",
    "faction": "Horde",
-   "level": 59,
-   "item_level": 55.3,
-   "recorded_at": "2026-12-19T17:39:56Z",
+   "level": 60,
+   "item_level": 55.9,
+   "recorded_at": "2026-12-19T22:01:20Z",
    "recorded_on": "logout",
    "build": "71542",
    "gear": [
@@ -43,9 +43,9 @@
     },
     {
      "slot": "Chest",
-     "item": 20530,
-     "name": "Robes of Servitude",
-     "item_level": 52
+     "item": 14153,
+     "name": "Robe of the Void",
+     "item_level": 62
     },
     {
      "slot": "Waist",
@@ -91,15 +91,15 @@
     },
     {
      "slot": "Trinket",
-     "item": 18467,
-     "name": "Royal Seal of Eldre'Thalas",
-     "item_level": 62
-    },
-    {
-     "slot": "Trinket",
      "item": 270225,
      "name": "Jewel of the Guard Captain",
      "item_level": 51
+    },
+    {
+     "slot": "Trinket",
+     "item": 18467,
+     "name": "Royal Seal of Eldre'Thalas",
+     "item_level": 62
     },
     {
      "slot": "Back",
@@ -122,21 +122,21 @@
    ],
    "talents": {
     "points": {
-     "Affliction": 39,
+     "Affliction": 40,
      "Demonology": 11,
      "Destruction": 0
     },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAAAwYGMmZGj5CmhZmB"
+    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAAAwYGMmZGj5Cm5BMzM"
    },
    "professions": [
     {
      "name": "Enchanting",
-     "skill": 275,
+     "skill": 295,
      "max": 300
     },
     {
      "name": "Tailoring",
-     "skill": 295,
+     "skill": 296,
      "max": 300
     },
     {
@@ -165,37 +165,37 @@
      "name": "Daggers",
      "category": "Weapon Skills",
      "skill": 23,
-     "max": 295
+     "max": 300
     },
     {
      "name": "Defense",
      "category": "Weapon Skills",
-     "skill": 291,
-     "max": 295
+     "skill": 292,
+     "max": 300
     },
     {
      "name": "Staves",
      "category": "Weapon Skills",
      "skill": 4,
-     "max": 295
+     "max": 300
     },
     {
      "name": "Swords",
      "category": "Weapon Skills",
      "skill": 1,
-     "max": 295
+     "max": 300
     },
     {
      "name": "Unarmed",
      "category": "Weapon Skills",
      "skill": 13,
-     "max": 295
+     "max": 300
     },
     {
      "name": "Wands",
      "category": "Weapon Skills",
-     "skill": 278,
-     "max": 295
+     "skill": 283,
+     "max": 300
     },
     {
      "name": "Cloth",
@@ -214,13 +214,13 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 3857,
+     "progress": 4022,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 8091,
+     "progress": 8421,
      "needed": 12000
     },
     {
@@ -268,7 +268,7 @@
     {
      "name": "Argent Dawn",
      "standing": "Neutral",
-     "progress": 1352,
+     "progress": 2375,
      "needed": 3000
     },
     {
@@ -320,12 +320,6 @@
      "needed": 3000
     },
     {
-     "name": "Ravasaur Trainers",
-     "standing": "Neutral",
-     "progress": 0,
-     "needed": 3000
-    },
-    {
      "name": "Shen'dralar",
      "standing": "Neutral",
      "progress": 440,
@@ -345,18 +339,18 @@
     }
    ],
    "stats": {
-    "Health": 4341,
-    "Mana or energy": 5287,
-    "Strength": 47,
-    "Agility": 46,
-    "Stamina": 217,
-    "Intellect": 235,
-    "Spirit": 161,
-    "Armour": 1282
+    "Health": 4614,
+    "Mana or energy": 5328,
+    "Strength": 48,
+    "Agility": 47,
+    "Stamina": 212,
+    "Intellect": 236,
+    "Spirit": 163,
+    "Armour": 681
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -115,
+    "Dishonourable kills": -89,
     "Honour points": 201,
     "Renown": 0
    },
@@ -366,7 +360,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-19T17:18:46Z",
+    "last_played": "2026-12-19T21:49:15Z",
     "quests": [
      23,
      24,
@@ -663,6 +657,7 @@
      5084,
      5085,
      5156,
+     5212,
      5361,
      5401,
      5405,
@@ -739,6 +734,9 @@
      7729,
      7815,
      7816,
+     7826,
+     7827,
+     7834,
      7840,
      7845,
      7846,
@@ -796,6 +794,10 @@
      83961,
      83962,
      83963,
+     83993,
+     83994,
+     83995,
+     83996,
      84395,
      84396,
      84397,
@@ -1314,6 +1316,8 @@
      2261,
      2263,
      2268,
+     2271,
+     2272,
      2361,
      2362,
      2407,
@@ -1325,6 +1329,7 @@
      2618,
      2619,
      2620,
+     2622,
      2624,
      2657,
      16651,
@@ -1347,6 +1352,7 @@
      774,
      855,
      15329,
+     15332,
      20193,
      62356,
      64156,
@@ -1374,6 +1380,7 @@
      64262,
      64263,
      64264,
+     64265,
      64266,
      64269,
      64270,
@@ -1592,8 +1599,10 @@
      10846,
      11659,
      11660,
+     11661,
      11665,
      11667,
+     11668,
      11671,
      11672,
      11675,
@@ -1606,6 +1615,7 @@
      11689,
      11693,
      11694,
+     11695,
      11699,
      11700,
      11703,
@@ -1623,6 +1633,7 @@
      11730,
      11733,
      11734,
+     11735,
      11739,
      11740,
      11743,
@@ -1703,6 +1714,7 @@
      17180,
      17181,
      17727,
+     17728,
      17919,
      17920,
      17921,
@@ -1729,6 +1741,8 @@
      18442,
      18444,
      18449,
+     18453,
+     18454,
      18458,
      18560,
      18629,
@@ -1753,6 +1767,7 @@
      20752,
      20755,
      20756,
+     20757,
      21175,
      25124,
      25126,
@@ -1775,6 +1790,7 @@
      1244436,
      1245320,
      1245321,
+     1248599,
      1248805,
      1249058,
      1250151,
@@ -1818,7 +1834,7 @@
    "faction": "Horde",
    "level": 33,
    "item_level": 32.8,
-   "recorded_at": "2026-12-19T17:46:05Z",
+   "recorded_at": "2026-12-19T21:38:10Z",
    "recorded_on": "logout",
    "build": "71542",
    "gear": [
@@ -2132,7 +2148,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -39,
+    "Dishonourable kills": -111,
     "Honour points": 6,
     "Renown": 0
    },
@@ -2142,7 +2158,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-19T17:42:17Z",
+    "last_played": "2026-12-19T21:37:57Z",
     "quests": [
      2,
      23,
@@ -2788,7 +2804,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-19T17:42:03Z",
+   "recorded_at": "2026-12-19T21:40:35Z",
    "recorded_on": "logout",
    "build": "71542",
    "gear": [
@@ -3013,7 +3029,7 @@
    },
    "pvp": {
     "Honourable kills": 0,
-    "Dishonourable kills": -111,
+    "Dishonourable kills": 121,
     "Honour points": 0,
     "Renown": 0
    },
@@ -3023,7 +3039,7 @@
     "titles": 0
    },
    "allthethings": {
-    "last_played": "2026-12-19T17:40:12Z",
+    "last_played": "2026-12-19T21:38:27Z",
     "quests": [
      784,
      788,
@@ -3171,6 +3187,7 @@
      6358,
      6360,
      6617,
+     6624,
      6760,
      6770,
      7179,
@@ -4284,8 +4301,11 @@
     159748,
     159762,
     159796,
+    159834,
     159856,
     159897,
+    159941,
+    160017,
     160036,
     160044,
     160045,
@@ -4361,12 +4381,17 @@
     160536,
     160640,
     160906,
+    160958,
+    160999,
+    161001,
+    161007,
     161123,
     161124,
     161125,
     161126,
     161127,
     161128,
+    161129,
     161130,
     161131,
     161132,
@@ -4385,6 +4410,7 @@
     161280,
     161281,
     161284,
+    161286,
     161292,
     161296,
     161301,
@@ -4466,6 +4492,7 @@
     162653,
     162658,
     162678,
+    162681,
     162687,
     162977,
     162978,
@@ -4474,6 +4501,7 @@
     163017,
     163018,
     163020,
+    163029,
     163053,
     163054,
     163139,
@@ -4511,6 +4539,7 @@
     163470,
     163471,
     163473,
+    163475,
     163485,
     163486,
     163487,
@@ -4532,6 +4561,7 @@
     163543,
     163570,
     163575,
+    163666,
     163741,
     163748,
     163797,
