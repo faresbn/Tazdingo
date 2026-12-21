@@ -12,9 +12,9 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/craft/first-aid.md`: First Aid, 7 recipes with a margin.
 - `feed/craft/fishing.md`: Fishing, 1 recipes with a margin.
 - `feed/craft/herbalism.md`: Herbalism, 0 recipes with a margin.
-- `feed/craft/leatherworking.md`: Leatherworking, 48 recipes with a margin.
+- `feed/craft/leatherworking.md`: Leatherworking, 47 recipes with a margin.
 - `feed/craft/mining.md`: Mining, 12 recipes with a margin.
 - `feed/craft/skinning.md`: Skinning, 2 recipes with a margin.
-- `feed/craft/tailoring.md`: Tailoring, 83 recipes with a margin.
+- `feed/craft/tailoring.md`: Tailoring, 82 recipes with a margin.
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

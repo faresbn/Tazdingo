@@ -41,7 +41,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Dark Leather Tunic | 75 | 2317 | 1 | 26s 10c | 16s 50c | 9s 60c | Auctionator |
 | Mystic Thick Armor Kit | 185 | 252462 | 1 | 57s 75c | 48s 84c | 8s 91c | Auctionator |
 | Forceful Heavy Armor Kit | 135 | 252453 | 1 | 45s 48c | 39s 97c | 5s 51c | Auctionator |
-| Green Leather Armor | 130 | 4255 | 1 | 64s 93c | 60s 0c | 4s 93c | Auctionator |
 | Cured Medium Hide | 90 | 4233 | 1 | 16s 54c | 12s 93c | 3s 61c | Auctionator |
 | Cured Thick Hide | 175 | 8172 | 1 | 12s 48c | 8s 91c | 3s 57c | Auctionator |
 | Camp Tent | 0 | 279978 | 1 | 6s 47c | 3s 70c | 2s 77c | Auctionator |

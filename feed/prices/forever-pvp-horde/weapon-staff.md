@@ -461,6 +461,7 @@
 | Ukta's Conduit | 286754 | 4g 99s 0c | 2026-12-19 21:49 UTC | 2g 82s 99c | 2g 32s 99c | volatile | 12 of 12 | 5 | +45% |
 | Vile Fin Oracle Staff | 3327 | 40s 69c | 2026-12-19 21:49 UTC | 9s 0c | 13s 99c | volatile | 11 of 12 | 11 | -36% |
 | Walking Stick | 2495 | 9s 99c | 2026-12-19 21:49 UTC | 12s 23c | 15s 77c | volatile | 12 of 12 | 16 | -72% |
+| War Staff | 2535 | 1g 85s 0c | 2026-12-19 08:23 UTC | 1g 85s 0c |  | too new | 1 of 12 | 1 |  |
 | Warden Staff | 943 | 18g 98s 99c | 2026-12-19 21:49 UTC | 18g 98s 98c | 19g 77s 99c | moving | 12 of 12 | 22 | -10% |
 | Windweaver Staff | 7757 | 9g 99s 0c | 2026-12-19 21:49 UTC | 5g 99s 50c | 7g 2s 34c | moving | 12 of 12 | 8 | -25% |
 | Witch Doctor's Cane | 9482 | 3g 99s 99c | 2026-12-19 21:49 UTC | 4g 82s 32c | 10g 0s 0c | volatile | 12 of 12 | 8 | -64% |

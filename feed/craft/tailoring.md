@@ -42,7 +42,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Stormsewn Handwraps | 55 | 277012 | 1 | 25s 40c | 2s 60c | 22s 80c | Auctionator |
 | Cindercloth Robe | 190 | 10042 | 1 | 2g 80s 16c | 2g 63s 2c | 17s 14c | Auctionator |
 | Colorful Kilt | 70 | 10048 | 1 | 59s 22c | 42s 40c | 16s 82c | Auctionator |
-| Reinforced Woolen Shoulders | 95 | 4315 | 1 | 69s 67c | 53s 88c | 15s 79c | Auctionator |
 | Stormcloth Shoulders | 200 | 10038 | 1 | 2g 0s 0c | 1g 85s 50c | 14s 50c | Auctionator |
 | Black Swashbuckler's Shirt | 165 | 4336 | 1 | 72s 45c | 58s 20c | 14s 25c | Auctionator |
 | Red Woolen Boots | 75 | 4313 | 1 | 49s 48c | 35s 40c | 14s 8c | Auctionator |

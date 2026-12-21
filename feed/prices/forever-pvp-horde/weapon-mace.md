@@ -1172,6 +1172,7 @@
 | Stone Hammer of the Tiger | 15260 | 2g 0s 39c | 2026-12-19 21:49 UTC | 1g 99s 99c | 1g 98s 70c | moving | 10 of 12 | 2 | +1% |
 | Stone Hammer of the Whale | 15260 | 1g 73s 34c | 2026-12-19 21:49 UTC | 1g 44s 64c | 1g 44s 66c | moving | 12 of 12 | 2 | +0% |
 | Stone Hammer of the Wolf | 15260 | 1g 40s 0c | 2026-12-19 08:23 UTC | 1g 15s 72c | 1g 15s 48c | steady | 10 of 12 | 1 | +0% |
+| Stonesplinter Mace | 2267 | 11s 0c | 2026-12-19 21:49 UTC | 11s 0c |  | too new | 1 of 12 | 1 |  |
 | Stonevault Bonebreaker | 9427 | 19g 50s 0c | 2026-12-19 21:49 UTC | 20g 46s 0c | 18g 45s 38c | moving | 12 of 12 | 5 | +41% |
 | Stout Battlehammer | 789 | 19s 50c | 2026-12-19 21:49 UTC | 19s 69c | 19s 59c | steady | 12 of 12 | 48 | +1% |
 | Stout Battlehammer of Agility | 789 | 22s 13c | 2026-12-19 21:49 UTC | 21s 10c | 20s 8c | volatile | 11 of 12 | 2 | +6% |

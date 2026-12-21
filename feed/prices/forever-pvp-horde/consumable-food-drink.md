@@ -103,6 +103,7 @@
 | Grim Guzzler Boar | 11444 | 4s 0c | 2026-12-19 21:49 UTC | 3s 23c | 2s 82c | moving | 12 of 12 | 99 | +24% |
 | Gustberry Juice | 252027 | 2s 0c | 2026-12-19 21:49 UTC | 2s 50c | 3s 0c | moving | 6 of 12 | 24 | -29% |
 | Haunch of Meat | 2287 | 5c | 2026-12-19 21:49 UTC | 6c | 6c | moving | 12 of 12 | 206 | -14% |
+| Heaven Peach | 16168 | 25s 0c | 2026-12-18 20:18 UTC | 25s 0c |  | too new | 1 of 12 | 5 |  |
 | Heavy Crocolisk Stew | 20074 | 3s 91c | 2026-12-19 21:49 UTC | 3s 95c | 4s 4c | steady | 12 of 12 | 744 | -5% |
 | Heavy Kodo Stew | 12215 | 14s 40c | 2026-12-19 21:49 UTC | 17s 71c | 13s 70c | volatile | 12 of 12 | 414 | +44% |
 | Herb Baked Egg | 6888 | 2s 87c | 2026-12-19 21:49 UTC | 4s 8c | 3s 93c | volatile | 12 of 12 | 1082 | +4% |

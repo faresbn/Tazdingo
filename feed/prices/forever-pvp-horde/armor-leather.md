@@ -310,6 +310,7 @@
 | Agile Boots | 4788 | 40s 96c | 2026-12-19 21:49 UTC | 40s 96c | 37s 89c | moving | 12 of 12 | 16 | +42% |
 | Al'Aketh Armguards | 277069 | 18g 1s 0c | 2026-12-19 08:23 UTC | 12g 50s 50c | 8g 0s 0c | volatile | 7 of 12 | 1 | +56% |
 | Al'Aketh Belt | 277065 | 10g 0s 0c | 2026-12-19 21:49 UTC | 10g 1s 0c | 15g 0s 0c | moving | 9 of 12 | 4 | -47% |
+| Al'Aketh Boots | 277067 | 50g 2s 0c | 2026-12-18 20:18 UTC | 50g 2s 0c |  | too new | 1 of 12 | 1 |  |
 | Al'Aketh Bracers | 277063 | 6g 0s 0c | 2026-12-08 13:05 UTC | 8g 0s 0c | 6g 0s 0c | moving | 3 of 12 | 1 | +0% |
 | Al'Aketh Footwraps | 277073 | 7s 0c | 2026-11-07 | 7s 0c |  | too new | 0 of 12 |  |  |
 | Al'Aketh Gloves | 277064 | 52g 0s 0c | 2026-12-19 08:23 UTC | 41g 0s 50c |  | too new | 2 of 12 | 1 |  |
@@ -1018,6 +1019,7 @@
 | Bard's Tunic of the Tiger | 6552 | 1g 6s 82c | 2026-12-19 21:49 UTC | 1g 20s 0c | 1g 8s 41c | moving | 12 of 12 | 6 | +26% |
 | Bard's Tunic of the Whale | 6552 | 9s 0c | 2026-12-18 20:18 UTC | 10s 40c | 11s 0c | volatile | 7 of 12 | 3 | -65% |
 | Bard's Tunic of the Wolf | 6552 | 32s 98c | 2026-12-18 10:37 UTC | 39s 98c | 42s 34c | volatile | 8 of 12 | 2 | +33% |
+| Bashing Pauldrons | 5319 | 299g 99s 99c | 2026-12-18 20:18 UTC | 299g 99s 99c |  | too new | 1 of 12 | 1 |  |
 | Basilisk Hide Pants | 1718 | 7g 90s 0c | 2026-12-19 21:49 UTC | 9g 34s 79c | 7g 69s 74c | moving | 12 of 12 | 17 | +58% |
 | Basilisk Sinew Belt | 284707 | 99s 0c | 2026-12-11 07:44 UTC | 99s 0c | 99s 0c | moving | 3 of 12 | 1 | +16% |
 | Battered Leather Belt | 2371 | 6s 0c | 2026-12-19 21:49 UTC | 9s 84c | 9s 84c | volatile | 12 of 12 | 8 | -26% |
@@ -5128,6 +5130,7 @@
 | Lupine Vest of the Tiger | 15018 | 2g 99s 99c | 2026-12-19 21:49 UTC | 1g 62s 90c | 1g 50s 0c | volatile | 11 of 12 | 3 | +9% |
 | Lupine Vest of the Whale | 15018 | 8s 2c | 2026-12-19 21:49 UTC | 44s 86c | 17s 95c | volatile | 10 of 12 | 2 | +232% |
 | Lupine Vest of the Wolf | 15018 | 58s 0c | 2026-12-18 20:18 UTC | 58s 0c | 54s 45c | moving | 8 of 12 | 3 | -13% |
+| Madwolf Bracers | 897 | 1g 0s 0c | 2026-12-18 20:18 UTC | 1g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Malefic Bracers | 18700 | 7g 49s 98c | 2026-12-19 21:49 UTC | 7g 89s 99c | 8g 40s 49c | moving | 12 of 12 | 6 | -24% |
 | Mantle of Thieves | 2264 | 19g 55s 55c | 2026-12-19 21:49 UTC | 23g 61s 10c | 20g 28s 49c | volatile | 12 of 12 | 8 | +24% |
 | Mar Alom's Grip | 12547 | 17g 50s 43c | 2026-12-19 21:49 UTC | 18g 99s 0c | 20g 24s 49c | moving | 12 of 12 | 4 | -8% |

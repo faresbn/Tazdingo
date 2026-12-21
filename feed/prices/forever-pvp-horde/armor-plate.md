@@ -4554,6 +4554,7 @@
 | Platemail Armor | 8094 | 4g 0s 0c | 2026-11-28 12:53 UTC | 4g 0s 0c |  | too new | 0 of 12 |  |  |
 | Platemail Boots | 8089 | 61s 0c | 2026-12-04 | 61s 0c |  | too new | 0 of 12 |  |  |
 | Platemail Gloves | 8091 | 41s 0c | 2026-12-04 | 41s 0c |  | too new | 0 of 12 |  |  |
+| Platemail Helm | 8092 | 2g 99s 0c | 2026-12-19 21:49 UTC | 3g 99s 0c |  | too new | 2 of 12 | 1 |  |
 | Platemail Leggings | 8093 | 4g 0s 0c | 2026-11-28 12:53 UTC | 4g 0s 0c |  | too new | 0 of 12 |  |  |
 | Revenant Boots | 10131 | 1g 0s 90c | 2026-12-19 21:49 UTC | 99s 95c | 1g 0s 5c | steady | 12 of 12 | 32 | -5% |
 | Revenant Boots of Agility | 10131 | 1g 9s 99c | 2026-12-19 08:23 UTC | 1g 4s 89c | 1g 11s 99c | moving | 8 of 12 | 2 | -38% |

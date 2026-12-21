@@ -198,6 +198,7 @@
 | Glistening Frenzy Scale | 4860 | 8s 0c | 2026-12-19 21:49 UTC | 8s 0c | 9s 10c | moving | 10 of 12 | 4 | -12% |
 | Glowing Scorpid Blood | 19933 | 12s 84c | 2026-12-19 21:49 UTC | 13s 42c | 29s 49c | volatile | 12 of 12 | 1684 | -61% |
 | Gnawed Bone | 5369 | 1s 0c | 2026-12-19 21:49 UTC | 1s 0c | 1s 0c | steady | 5 of 12 | 3 |  |
+| Gnoll Spittle | 1212 | 1s 0c | 2026-12-19 21:49 UTC | 1s 0c |  | too new | 1 of 12 | 1 |  |
 | Gold Nugget | 272016 | 10g 48s 99c | 2026-12-07 13:15 UTC | 10g 65s 88c |  | steady | 1 of 12 | 22 | +1% |
 | Gold Ring | 272001 | 135g 0s 0c | 2026-12-06 12:49 UTC | 129g 99s 90c |  | moving | 0 of 12 |  |  |
 | Gold-capped Troll Tusk | 9336 | 15s 0c | 2026-12-19 21:49 UTC | 20s 0c | 18s 0c | moving | 12 of 12 | 4 | +25% |
