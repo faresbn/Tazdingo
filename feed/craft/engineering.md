@@ -4,7 +4,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Hyper Deluxe Sniper Rifle Mk XVII | 300 | 279273 | 1 | 585g 99s 90c | 382g 52s 50c | 203g 47s 40c | Auctionator |
 | Pet Bombling | 205 | 11825 | 1 | 19g 63s 79c | 4g 51s 85c | 15g 11s 94c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 46g 23s 93c | 34g 2s 3c | 12g 21s 90c | Auctionator |
 | EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 21g 37s 49c | 16g 39s 14c | 4g 98s 35c | Auctionator |
@@ -15,9 +14,9 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Alarm-O-Bot | 265 | 18645 | 1 | 8g 40s 0c | 5g 82s 35c | 2g 57s 65c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 15g 42s 56c | 13g 15s 43c | 2g 27s 13c | Auctionator |
 | Gnomish Net-o-Matic Projector | 210 | 10720 | 1 | 2g 39s 55c | 1g 18s 15c | 1g 21s 40c | Auctionator |
-| Gnomish Harm Prevention Belt | 215 | 10721 | 1 | 2g 68s 25c | 1g 66s 27c | 1g 1s 98c | Auctionator |
 | Truesilver Transformer | 260 | 18631 | 1 | 3g 93s 45c | 3g 16s 75c | 76s 70c | Auctionator |
 | Anarchist's Workbench | 300 | 279989 | 1 | 1g 89s 49c | 1g 30s 0c | 59s 49c | Auctionator |
+| Major Recombobulator | 275 | 18637 | 1 | 6g 47s 0c | 5g 94s 81c | 52s 19c | Auctionator |
 | Moonsight Rifle | 145 | 4383 | 1 | 1g 30s 48c | 79s 26c | 51s 22c | Auctionator |
 | Gnomish Rocket Boots | 225 | 10724 | 1 | 3g 98s 48c | 3g 49s 13c | 49s 35c | Auctionator |
 | Unsanctified Grenade | 260 | 284869 | 3 | 5g 8s 32c | 4g 69s 44c | 38s 88c | Auctionator |
@@ -37,12 +36,13 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Deadly Scope | 210 | 10546 | 1 | 77s 74c | 62s 99c | 14s 75c | Auctionator |
 | Deadly Blunderbuss | 105 | 4369 | 1 | 43s 29c | 29s 12c | 14s 17c | Auctionator |
 | Green Tinted Goggles | 150 | 4385 | 1 | 48s 22c | 34s 42c | 13s 80c | Auctionator |
+| SAF-T Bell | 175 | 260799 | 1 | 29s 63c | 19s 5c | 10s 58c | Auctionator |
 | Flash Bomb | 185 | 4852 | 1 | 44s 11c | 33s 84c | 10s 27c | Auctionator |
 | SAF-T Casing | 215 | 260804 | 1 | 35s 60c | 25s 43c | 10s 17c | Auctionator |
-| Mithril Mechanical Dragonling | 250 | 10576 | 1 | 7g 97s 49c | 7g 89s 0c | 8s 49c | Auctionator |
 | Dense Dynamite | 250 | 18641 | 2 | 55s 96c | 47s 56c | 8s 40c | Auctionator |
 | Mechanical Dragonling | 200 | 4396 | 1 | 5g 25s 0c | 5g 17s 14c | 7s 86c | Auctionator |
 | Thorium Shells | 285 | 15997 | 200 | 56s 0c | 48s 27c | 7s 73c | Auctionator |
+| Lovingly Crafted Boomstick | 120 | 4372 | 1 | 81s 49c | 74s 23c | 7s 26c | Auctionator |
 | Goblin Sapper Charge | 205 | 10646 | 1 | 45s 96c | 38s 72c | 7s 24c | Auctionator |
 | EZ-Thro Grenade | 200 | 260803 | 1 | 29s 77c | 23s 20c | 6s 57c | Auctionator |
 | Repair Bot | 140 | 279949 | 1 | 32s 97c | 26s 60c | 6s 37c | Auctionator |

@@ -5,7 +5,7 @@
   "data_version": "2026-12-21.399f7420",
   "client_build": "1.60.1.71542",
   "sha256": "4112676180e1a263815d6211eb66a4ec0d7cd6ba8999470698a0404b26769914",
-  "fetched_on": "2026-12-21"
+  "fetched_on": "2026-12-22"
  },
  "names": {
   "25": "Worn Shortsword",
@@ -776,6 +776,10 @@
   "2468": "Studded Bracers",
   "2469": "Studded Gloves",
   "2470": "Reinforced Leather Vest",
+  "2471": "Reinforced Leather Belt",
+  "2472": "Reinforced Leather Pants",
+  "2473": "Reinforced Leather Boots",
+  "2475": "Reinforced Leather Gloves",
   "2479": "Broad Axe",
   "2480": "Large Club",
   "2488": "Gladius",
@@ -8871,11 +8875,16 @@
   263507,
   266144,
   266145,
+  266146,
   266147,
   266149,
   266150,
   268605,
+  268606,
+  268607,
+  268608,
   268609,
+  268610,
   280309
  ]
 }

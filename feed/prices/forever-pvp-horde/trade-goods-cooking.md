@@ -1,79 +1,79 @@
 # PvP Horde: Trade Goods: Cooking
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-19 21:49 UTC. Uploads in the 30-day window: 22.
+- **Latest scan:** 2026-12-21 15:43 UTC. Uploads in the 30-day window: 21.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Bear Meat | 3173 | 26c | 2026-12-19 21:49 UTC | 24c | 25c | volatile | 12 of 12 | 2046 | -8% |
-| Big Bear Meat | 3730 | 3s 95c | 2026-12-19 21:49 UTC | 3s 57c | 3s 62c | moving | 12 of 12 | 3030 | -13% |
-| Boar Intestines | 3172 | 18c | 2026-12-19 21:49 UTC | 18c | 18c | moving | 12 of 12 | 1342 | +0% |
-| Boar Ribs | 2677 | 3s 47c | 2026-12-19 21:49 UTC | 3s 71c | 3s 45c | moving | 12 of 12 | 1571 | +11% |
-| Buzzard Wing | 3404 | 3s 24c | 2026-12-19 21:49 UTC | 3s 46c | 3s 46c | steady | 12 of 12 | 1366 | +1% |
-| Chunk of Boar Meat | 769 | 3s 86c | 2026-12-19 21:49 UTC | 2s 29c | 1s 89c | moving | 12 of 12 | 9874 | +40% |
-| Clam Meat | 5503 | 94c | 2026-12-19 21:49 UTC | 1s 0c | 1s 3c | moving | 12 of 12 | 3232 | -14% |
-| Coyote Meat | 2673 | 18s 99c | 2026-12-19 21:49 UTC | 16s 87c | 15s 50c | moving | 12 of 12 | 1433 | +11% |
-| Crag Boar Rib | 2886 | 13s 0c | 2026-12-19 21:49 UTC | 7s 49c | 2s 78c | volatile | 12 of 12 | 878 | +403% |
-| Crawler Claw | 2675 | 1s 43c | 2026-12-19 21:49 UTC | 1s 9c | 1s 0c | volatile | 12 of 12 | 506 | +17% |
-| Crawler Meat | 2674 | 3s 89c | 2026-12-19 21:49 UTC | 4s 10c | 4s 17c | volatile | 12 of 12 | 1902 | -9% |
-| Crisp Spider Meat | 1081 | 50c | 2026-12-19 21:49 UTC | 49c | 49c | steady | 12 of 12 | 4960 | +0% |
-| Crocolisk Meat | 2924 | 3s 31c | 2026-12-19 21:49 UTC | 74c | 55c | volatile | 12 of 12 | 625 | +90% |
-| Darkclaw Lobster | 13888 | 14s 97c | 2026-12-19 21:49 UTC | 8s 18c | 8s 18c | moving | 12 of 12 | 9241 | -7% |
-| Giant Clam Meat | 4655 | 8s 21c | 2026-12-19 21:49 UTC | 8s 8c | 7s 55c | moving | 12 of 12 | 524 | +43% |
-| Giant Egg | 12207 | 1s 49c | 2026-12-19 21:49 UTC | 1s 50c | 1s 50c | steady | 12 of 12 | 6006 | -3% |
-| Gooey Spider Leg | 2251 | 33c | 2026-12-19 21:49 UTC | 26c | 30c | moving | 12 of 12 | 1190 | -13% |
-| Goretusk Liver | 723 | 3s 70c | 2026-12-19 21:49 UTC | 4s 41c | 5s 5c | volatile | 12 of 12 | 692 | -32% |
-| Goretusk Snout | 731 | 5s 99c | 2026-12-19 21:49 UTC | 4s 9c | 2s 6c | volatile | 12 of 12 | 400 | +152% |
-| Heavy Kodo Meat | 12204 | 12s 0c | 2026-12-19 21:49 UTC | 14s 21c | 12s 72c | moving | 12 of 12 | 453 | +16% |
-| Kodo Meat | 5467 | 43c | 2026-12-19 21:49 UTC | 36c | 36c | volatile | 12 of 12 | 1184 | +0% |
-| Lean Wolf Flank | 1015 | 1s 50c | 2026-12-19 21:49 UTC | 1s 49c | 1s 49c | moving | 12 of 12 | 898 | +0% |
-| Lion Meat | 3731 | 1s 4c | 2026-12-19 21:49 UTC | 1s 15c | 1s 20c | moving | 12 of 12 | 1276 | -6% |
-| Meaty Bat Wing | 12223 | 2s 10c | 2026-12-19 21:49 UTC | 2s 11c | 1s 89c | volatile | 12 of 12 | 2243 | +31% |
-| Murloc Eye | 730 | 1s 95c | 2026-12-19 21:49 UTC | 2s 28c | 2s 75c | moving | 12 of 12 | 8832 | -27% |
-| Murloc Fin | 1468 | 88c | 2026-12-19 21:49 UTC | 80c | 93c | volatile | 12 of 12 | 722 | -23% |
-| Mystery Meat | 12037 | 3s 18c | 2026-12-19 21:49 UTC | 3s 28c | 3s 31c | moving | 12 of 12 | 2368 | -1% |
-| Raptor Egg | 3685 | 1s 20c | 2026-12-19 21:49 UTC | 1s 45c | 1s 38c | moving | 12 of 12 | 2108 | +12% |
-| Raptor Flesh | 12184 | 3s 21c | 2026-12-19 21:49 UTC | 3s 27c | 3s 35c | moving | 12 of 12 | 2541 | -5% |
-| Raw Brilliant Smallfish | 6291 | 90c | 2026-12-19 21:49 UTC | 80c | 86c | moving | 12 of 12 | 2904 | -13% |
-| Raw Bristle Whisker Catfish | 6308 | 26c | 2026-12-19 21:49 UTC | 27c | 22c | volatile | 12 of 12 | 6722 | +170% |
-| Raw Glossy Mightfish | 13754 | 1s 0c | 2026-12-19 21:49 UTC | 98c | 1s 0c | moving | 12 of 12 | 2496 | -2% |
-| Raw Greater Sagefish | 21153 | 3s 77c | 2026-12-19 21:49 UTC | 3s 61c | 3s 45c | moving | 12 of 12 | 1942 | +31% |
-| Raw Loch Frenzy | 6317 | 1s 78c | 2026-12-19 21:49 UTC | 1s 41c | 2s 92c | volatile | 12 of 12 | 882 | -85% |
-| Raw Longjaw Mud Snapper | 6289 | 11c | 2026-12-19 21:49 UTC | 11c | 10c | volatile | 12 of 12 | 9256 | +38% |
-| Raw Mithril Head Trout | 8365 | 75c | 2026-12-19 21:49 UTC | 77c | 76c | volatile | 12 of 12 | 5374 | +15% |
-| Raw Nightfin Snapper | 13759 | 1s 25c | 2026-12-19 21:49 UTC | 91c | 1s 7c | volatile | 12 of 12 | 6355 | -36% |
-| Raw Rainbow Fin Albacore | 6361 | 40c | 2026-12-19 21:49 UTC | 39c | 36c | volatile | 12 of 12 | 1992 | +34% |
-| Raw Redgill | 13758 | 80c | 2026-12-19 21:49 UTC | 18c | 15c | volatile | 12 of 12 | 7050 | +29% |
-| Raw Rockscale Cod | 6362 | 4c | 2026-12-19 21:49 UTC | 5c | 5c | moving | 12 of 12 | 11514 | +0% |
-| Raw Sagefish | 21071 | 1s 97c | 2026-12-19 21:49 UTC | 1s 78c | 1s 23c | volatile | 12 of 12 | 1907 | +84% |
-| Raw Slitherskin Mackerel | 6303 | 72c | 2026-12-19 21:49 UTC | 58c | 65c | volatile | 12 of 12 | 1985 | -30% |
-| Raw Spinefin Halibut | 8959 | 1s 63c | 2026-12-19 21:49 UTC | 1s 60c | 1s 62c | moving | 12 of 12 | 1178 | -8% |
-| Raw Spotted Yellowtail | 4603 | 22c | 2026-12-19 21:49 UTC | 42c | 48c | volatile | 12 of 12 | 5010 | -18% |
-| Raw Sunscale Salmon | 13760 | 2s 97c | 2026-12-19 21:49 UTC | 3s 9c | 3s 49c | moving | 12 of 12 | 5826 | -25% |
-| Raw Whitescale Salmon | 13889 | 9s 59c | 2026-12-19 21:49 UTC | 8s 19c | 8s 19c | moving | 12 of 12 | 8382 | +6% |
-| Red Wolf Meat | 12203 | 3s 92c | 2026-12-19 21:49 UTC | 3s 47c | 3s 21c | moving | 12 of 12 | 3605 | +14% |
-| Sandworm Meat | 20424 | 26s 23c | 2026-12-19 21:49 UTC | 28s 3c | 26s 65c | moving | 12 of 12 | 1756 | +14% |
-| Scorpid Stinger | 5466 | 19c | 2026-12-19 21:49 UTC | 29c | 30c | volatile | 12 of 12 | 918 | -9% |
-| Seasonal Fish Steaks | 273295 | 3s 40c | 2026-12-19 21:49 UTC | 2s 74c | 3s 22c | volatile | 12 of 12 | 960 | -45% |
-| Simple Flour | 10284 | 2s 48c | 2026-12-19 21:49 UTC | 2s 49c | 2s 49c | moving | 12 of 12 | 354 | +0% |
-| Small Egg | 6889 | 2s 14c | 2026-12-19 21:49 UTC | 4s 75c | 6s 29c | volatile | 12 of 12 | 18580 | -28% |
-| Small Spider Leg | 5465 | 3c | 2026-12-19 21:49 UTC | 3c | 4c | moving | 12 of 12 | 2778 | -25% |
-| Soft Frenzy Flesh | 5468 | 1s 89c | 2026-12-19 21:49 UTC | 1s 31c | 1s 77c | volatile | 12 of 12 | 176 | -34% |
-| Spider Ichor | 3174 | 20c | 2026-12-19 21:49 UTC | 32c | 32c | moving | 12 of 12 | 1113 | -11% |
-| Stag Meat | 5471 | 2s 49c | 2026-12-19 21:49 UTC | 2s 59c | 2s 79c | volatile | 12 of 12 | 5003 | -23% |
-| Strider Meat | 5469 | 21c | 2026-12-19 21:49 UTC | 19c | 20c | volatile | 12 of 12 | 2059 | -34% |
-| Stringy Vulture Meat | 729 | 17c | 2026-12-19 21:49 UTC | 17c | 17c | moving | 12 of 12 | 1348 | +0% |
-| Stringy Wolf Meat | 2672 | 81c | 2026-12-19 21:49 UTC | 78c | 92c | moving | 12 of 12 | 2632 | -20% |
-| Tangy Clam Meat | 5504 | 50c | 2026-12-19 21:49 UTC | 66c | 66c | moving | 12 of 12 | 2024 | +0% |
-| Tender Crab Meat | 12206 | 5s 79c | 2026-12-19 21:49 UTC | 5s 3c | 4s 79c | moving | 12 of 12 | 1418 | +14% |
-| Tender Crocolisk Meat | 3667 | 1s 8c | 2026-12-19 21:49 UTC | 1s 20c | 1s 20c | steady | 12 of 12 | 1506 | +0% |
-| Tender Wolf Meat | 12208 | 2s 0c | 2026-12-19 21:49 UTC | 2s 42c | 2s 36c | moving | 12 of 12 | 2394 | +11% |
-| Thunder Lizard Tail | 5470 | 2s 40c | 2026-12-19 21:49 UTC | 2s 32c | 2s 28c | steady | 12 of 12 | 863 | +6% |
-| Tiger Meat | 12202 | 9s 99c | 2026-12-19 21:49 UTC | 13s 0c | 11s 49c | moving | 12 of 12 | 3616 | +38% |
-| Tough Condor Meat | 1080 | 16s 74c | 2026-12-19 21:49 UTC | 19s 33c | 17s 2c | moving | 12 of 12 | 272 | +28% |
-| Turtle Meat | 3712 | 3s 0c | 2026-12-19 21:49 UTC | 3s 30c | 3s 15c | moving | 12 of 12 | 4520 | +6% |
-| White Spider Meat | 12205 | 1s 89c | 2026-12-19 21:49 UTC | 1s 95c | 1s 97c | moving | 12 of 12 | 1437 | -1% |
-| Zesty Clam Meat | 7974 | 84c | 2026-12-19 21:49 UTC | 97c | 95c | moving | 12 of 12 | 6139 | +9% |
+| Bear Meat | 3173 | 33c | 2026-12-21 15:43 UTC | 29c | 25c | volatile | 12 of 12 | 1884 | +32% |
+| Big Bear Meat | 3730 | 3s 95c | 2026-12-21 15:43 UTC | 3s 95c | 3s 62c | moving | 12 of 12 | 3030 | +22% |
+| Boar Intestines | 3172 | 18c | 2026-12-21 15:43 UTC | 18c | 18c | moving | 12 of 12 | 1312 | +0% |
+| Boar Ribs | 2677 | 2s 96c | 2026-12-21 15:43 UTC | 3s 45c | 3s 45c | moving | 12 of 12 | 1571 | -6% |
+| Buzzard Wing | 3404 | 3s 48c | 2026-12-21 15:43 UTC | 3s 47c | 3s 46c | steady | 12 of 12 | 1182 | +1% |
+| Chunk of Boar Meat | 769 | 2s 11c | 2026-12-21 15:43 UTC | 2s 29c | 1s 89c | moving | 12 of 12 | 10309 | +48% |
+| Clam Meat | 5503 | 91c | 2026-12-21 15:43 UTC | 96c | 1s 0c | moving | 12 of 12 | 3232 | -17% |
+| Coyote Meat | 2673 | 17s 9c | 2026-12-21 15:43 UTC | 16s 4c | 16s 33c | moving | 12 of 12 | 1270 | -2% |
+| Crag Boar Rib | 2886 | 8s 71c | 2026-12-21 15:43 UTC | 7s 49c | 5s 0c | volatile | 12 of 12 | 1258 | +208% |
+| Crawler Claw | 2675 | 1s 8c | 2026-12-21 15:43 UTC | 1s 13c | 1s 0c | volatile | 12 of 12 | 525 | +23% |
+| Crawler Meat | 2674 | 4s 88c | 2026-12-21 15:43 UTC | 4s 49c | 4s 17c | volatile | 12 of 12 | 1940 | +8% |
+| Crisp Spider Meat | 1081 | 49c | 2026-12-21 15:43 UTC | 49c | 49c | steady | 12 of 12 | 4583 | +0% |
+| Crocolisk Meat | 2924 | 1s 98c | 2026-12-21 15:43 UTC | 1s 41c | 69c | volatile | 12 of 12 | 686 | +200% |
+| Darkclaw Lobster | 13888 | 9s 74c | 2026-12-21 15:43 UTC | 8s 35c | 8s 18c | moving | 12 of 12 | 10980 | +2% |
+| Giant Clam Meat | 4655 | 9s 0c | 2026-12-21 15:43 UTC | 8s 8c | 7s 55c | moving | 12 of 12 | 542 | +43% |
+| Giant Egg | 12207 | 1s 54c | 2026-12-21 15:43 UTC | 1s 50c | 1s 51c | steady | 12 of 12 | 5834 | -3% |
+| Gooey Spider Leg | 2251 | 31c | 2026-12-21 15:43 UTC | 26c | 30c | moving | 12 of 12 | 1349 | -16% |
+| Goretusk Liver | 723 | 4s 0c | 2026-12-21 15:43 UTC | 3s 87c | 4s 50c | volatile | 12 of 12 | 562 | -23% |
+| Goretusk Snout | 731 | 6s 57c | 2026-12-21 15:43 UTC | 6s 28c | 4s 9c | volatile | 12 of 12 | 306 | +205% |
+| Heavy Kodo Meat | 12204 | 10s 83c | 2026-12-21 15:43 UTC | 14s 21c | 12s 72c | moving | 12 of 12 | 490 | +16% |
+| Kodo Meat | 5467 | 48c | 2026-12-21 15:43 UTC | 45c | 36c | volatile | 12 of 12 | 1228 | +67% |
+| Lean Wolf Flank | 1015 | 1s 97c | 2026-12-21 15:43 UTC | 1s 49c | 1s 49c | moving | 12 of 12 | 808 | +0% |
+| Lion Meat | 3731 | 1s 50c | 2026-12-21 15:43 UTC | 1s 20c | 1s 20c | moving | 12 of 12 | 1392 | +0% |
+| Meaty Bat Wing | 12223 | 3s 79c | 2026-12-21 15:43 UTC | 2s 62c | 2s 5c | volatile | 12 of 12 | 2293 | +70% |
+| Murloc Eye | 730 | 3s 54c | 2026-12-21 15:43 UTC | 2s 28c | 2s 75c | moving | 12 of 12 | 9895 | -22% |
+| Murloc Fin | 1468 | 87c | 2026-12-21 15:43 UTC | 87c | 93c | volatile | 12 of 12 | 722 | -16% |
+| Mystery Meat | 12037 | 3s 42c | 2026-12-21 15:43 UTC | 3s 28c | 3s 31c | moving | 12 of 12 | 2556 | -1% |
+| Raptor Egg | 3685 | 1s 15c | 2026-12-21 15:43 UTC | 1s 34c | 1s 34c | moving | 12 of 12 | 2108 | +2% |
+| Raptor Flesh | 12184 | 3s 33c | 2026-12-21 15:43 UTC | 3s 27c | 3s 33c | moving | 12 of 12 | 2541 | -5% |
+| Raw Brilliant Smallfish | 6291 | 86c | 2026-12-21 15:43 UTC | 82c | 84c | moving | 12 of 12 | 2845 | -5% |
+| Raw Bristle Whisker Catfish | 6308 | 84c | 2026-12-21 15:43 UTC | 55c | 26c | volatile | 12 of 12 | 7876 | +267% |
+| Raw Glossy Mightfish | 13754 | 74c | 2026-12-21 15:43 UTC | 93c | 98c | moving | 12 of 12 | 2569 | -7% |
+| Raw Greater Sagefish | 21153 | 3s 23c | 2026-12-21 15:43 UTC | 3s 61c | 3s 45c | moving | 12 of 12 | 2013 | +27% |
+| Raw Loch Frenzy | 6317 | 1s 78c | 2026-12-19 21:49 UTC | 1s 41c | 2s 86c | volatile | 11 of 12 | 929 | -85% |
+| Raw Longjaw Mud Snapper | 6289 | 21c | 2026-12-21 15:43 UTC | 12c | 11c | volatile | 12 of 12 | 9256 | +50% |
+| Raw Mithril Head Trout | 8365 | 1s 0c | 2026-12-21 15:43 UTC | 77c | 78c | volatile | 12 of 12 | 5053 | -12% |
+| Raw Nightfin Snapper | 13759 | 97c | 2026-12-21 15:43 UTC | 97c | 97c | volatile | 12 of 12 | 6355 | -8% |
+| Raw Rainbow Fin Albacore | 6361 | 48c | 2026-12-21 15:43 UTC | 42c | 38c | moving | 12 of 12 | 1951 | +35% |
+| Raw Redgill | 13758 | 41c | 2026-12-21 15:43 UTC | 31c | 19c | volatile | 12 of 12 | 6874 | +107% |
+| Raw Rockscale Cod | 6362 | 86c | 2026-12-21 15:43 UTC | 5c | 5c | volatile | 12 of 12 | 11514 | -17% |
+| Raw Sagefish | 21071 | 1s 72c | 2026-12-21 15:43 UTC | 1s 71c | 1s 27c | volatile | 12 of 12 | 1826 | +64% |
+| Raw Slitherskin Mackerel | 6303 | 62c | 2026-12-21 15:43 UTC | 61c | 61c | moving | 12 of 12 | 1792 | -9% |
+| Raw Spinefin Halibut | 8959 | 1s 65c | 2026-12-21 15:43 UTC | 1s 61c | 1s 62c | moving | 12 of 12 | 1200 | -4% |
+| Raw Spotted Yellowtail | 4603 | 47c | 2026-12-21 15:43 UTC | 42c | 48c | volatile | 12 of 12 | 4410 | -24% |
+| Raw Sunscale Salmon | 13760 | 3s 7c | 2026-12-21 15:43 UTC | 3s 7c | 3s 20c | moving | 12 of 12 | 6114 | -17% |
+| Raw Whitescale Salmon | 13889 | 10s 25c | 2026-12-21 15:43 UTC | 8s 34c | 8s 19c | moving | 12 of 12 | 8382 | +10% |
+| Red Wolf Meat | 12203 | 3s 99c | 2026-12-21 15:43 UTC | 3s 47c | 3s 21c | moving | 12 of 12 | 3532 | +14% |
+| Sandworm Meat | 20424 | 46s 99c | 2026-12-21 15:43 UTC | 29s 36c | 27s 49c | moving | 12 of 12 | 1756 | +20% |
+| Scorpid Stinger | 5466 | 23c | 2026-12-21 15:43 UTC | 29c | 28c | volatile | 12 of 12 | 926 | +16% |
+| Seasonal Fish Steaks | 273295 | 3s 16c | 2026-12-21 15:43 UTC | 2s 99c | 3s 10c | volatile | 12 of 12 | 960 | -30% |
+| Simple Flour | 10284 | 3s 15c | 2026-12-21 15:43 UTC | 2s 76c | 2s 74c | moving | 12 of 12 | 385 | +11% |
+| Small Egg | 6889 | 1s 75c | 2026-12-21 15:43 UTC | 2s 52c | 6s 23c | volatile | 12 of 12 | 18774 | -71% |
+| Small Spider Leg | 5465 | 3c | 2026-12-21 15:43 UTC | 3c | 3c | moving | 12 of 12 | 2778 | -25% |
+| Soft Frenzy Flesh | 5468 | 1s 0c | 2026-12-21 15:43 UTC | 99c | 1s 65c | volatile | 12 of 12 | 176 | -50% |
+| Spider Ichor | 3174 | 24c | 2026-12-21 15:43 UTC | 27c | 31c | moving | 12 of 12 | 1113 | -16% |
+| Stag Meat | 5471 | 3s 87c | 2026-12-21 15:43 UTC | 2s 83c | 2s 79c | moving | 12 of 12 | 5142 | +1% |
+| Strider Meat | 5469 | 46c | 2026-12-21 15:43 UTC | 20c | 20c | volatile | 12 of 12 | 2059 | -20% |
+| Stringy Vulture Meat | 729 | 17c | 2026-12-21 15:43 UTC | 17c | 17c | steady | 12 of 12 | 1348 | +0% |
+| Stringy Wolf Meat | 2672 | 78c | 2026-12-21 15:43 UTC | 76c | 85c | moving | 12 of 12 | 2905 | -20% |
+| Tangy Clam Meat | 5504 | 93c | 2026-12-21 15:43 UTC | 70c | 68c | moving | 12 of 12 | 2024 | +3% |
+| Tender Crab Meat | 12206 | 42s 39c | 2026-12-21 15:43 UTC | 5s 49c | 4s 93c | moving | 12 of 12 | 1044 | +23% |
+| Tender Crocolisk Meat | 3667 | 1s 29c | 2026-12-21 15:43 UTC | 1s 20c | 1s 20c | steady | 12 of 12 | 1506 | +0% |
+| Tender Wolf Meat | 12208 | 2s 32c | 2026-12-21 15:43 UTC | 2s 41c | 2s 33c | moving | 12 of 12 | 2394 | +11% |
+| Thunder Lizard Tail | 5470 | 2s 0c | 2026-12-21 15:43 UTC | 2s 28c | 2s 23c | steady | 12 of 12 | 882 | +5% |
+| Tiger Meat | 12202 | 16s 25c | 2026-12-21 15:43 UTC | 13s 0c | 12s 4c | moving | 12 of 12 | 3616 | +38% |
+| Tough Condor Meat | 1080 | 14s 79c | 2026-12-21 15:43 UTC | 17s 20c | 17s 2c | moving | 12 of 12 | 264 | +3% |
+| Turtle Meat | 3712 | 4s 0c | 2026-12-21 15:43 UTC | 3s 75c | 3s 15c | moving | 12 of 12 | 4748 | +27% |
+| White Spider Meat | 12205 | 1s 89c | 2026-12-21 15:43 UTC | 1s 89c | 1s 92c | moving | 12 of 12 | 1437 | -4% |
+| Zesty Clam Meat | 7974 | 1s 11c | 2026-12-21 15:43 UTC | 97c | 95c | moving | 12 of 12 | 5287 | +9% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

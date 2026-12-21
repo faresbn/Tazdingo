@@ -4,8 +4,13 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Leggings of Conviction | 300 | 273924 | 1 | 642g 99s 99c | 525g 85s 77c | 117g 14s 22c | Auctionator |
+| Demonheart Leggings | 300 | 273940 | 1 | 600g 49s 99c | 525g 85s 77c | 74g 64s 22c | Auctionator |
+| Gloves of Spell Mastery | 295 | 14146 | 1 | 394g 98s 98c | 338g 32s 20c | 56g 66s 78c | Auctionator |
+| Fel Cape | 300 | 279269 | 1 | 165g 27s 77c | 120g 36s 94c | 44g 90s 83c | Auctionator |
 | Cloak of Earth and Sky | 300 | 279270 | 1 | 165g 0s 0c | 120g 36s 94c | 44g 63s 6c | Auctionator |
 | Mooncloth | 230 | 14342 | 1 | 39g 58s 80c | 1g 60s 0c | 37g 98s 80c | Auctionator |
+| Mooncloth Robe | 275 | 18486 | 1 | 199g 0s 0c | 163g 35s 78c | 35g 64s 22c | Auctionator |
 | Azure Stormsewn Epaulets | 175 | 277055 | 1 | 19g 13s 42c | 72s 45c | 18g 40s 97c | Auctionator |
 | Azure Stormsewn Cowl | 175 | 277054 | 1 | 18g 96s 75c | 97s 98c | 17g 98s 77c | Auctionator |
 | Cloak of Warding | 280 | 18413 | 1 | 50g 55s 38c | 44g 13s 17c | 6g 42s 21c | Auctionator |
@@ -17,12 +22,14 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Ghostweave Vest | 225 | 14141 | 1 | 7g 6s 94c | 5g 83s 9c | 1g 23s 85c | Auctionator |
 | Red Winter Clothes | 250 | 34085 | 1 | 2g 66s 1c | 1g 67s 42c | 98s 59c | Auctionator |
 | Ghostweave Pants | 245 | 14144 | 1 | 6g 19s 99c | 5g 27s 62c | 92s 37c | Auctionator |
-| Cloudy Stormsewn Vest | 60 | 277010 | 1 | 80s 0c | 2s 95c | 77s 5c | Auctionator |
+| Cloudy Stormsewn Leggings | 60 | 277014 | 1 | 60s 49c | 2s 95c | 57s 54c | Auctionator |
 | Azure Stormsewn Leggings | 60 | 277038 | 1 | 57s 99c | 2s 95c | 55s 4c | Auctionator |
 | Cloudy Stormsewn Epaulets | 175 | 277047 | 1 | 1g 22s 94c | 72s 45c | 50s 49c | Auctionator |
 | Azure Stormsewn Cuffs | 50 | 277035 | 1 | 50s 73c | 1s 95c | 48s 78c | Auctionator |
+| Cloudy Stormsewn Cuffs | 50 | 277011 | 1 | 50s 53c | 1s 95c | 48s 58c | Auctionator |
 | Azure Stormsewn Shoes | 55 | 277039 | 1 | 49s 99c | 2s 50c | 47s 49c | Auctionator |
 | Cloudy Stormsewn Cord | 50 | 277013 | 1 | 47s 48c | 1s 95c | 45s 53c | Auctionator |
+| Cloudy Stormsewn Shoes | 55 | 277015 | 1 | 47s 86c | 2s 50c | 45s 36c | Auctionator |
 | Shadoweave Gloves | 205 | 10023 | 1 | 2g 35s 60c | 1g 91s 45c | 44s 15c | Auctionator |
 | Dreamweave Gloves | 190 | 10019 | 1 | 1g 72s 83c | 1g 30s 22c | 42s 61c | Auctionator |
 | Azure Stormsewn Cord | 50 | 277037 | 1 | 44s 20c | 1s 95c | 42s 25c | Auctionator |
@@ -30,6 +37,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Shadoweave Mask | 200 | 10025 | 1 | 2g 0s 59c | 1g 60s 52c | 40s 7c | Auctionator |
 | Robes of Arcana | 125 | 5770 | 1 | 99s 71c | 64s 20c | 35s 51c | Auctionator |
 | Rich Purple Silk Shirt | 150 | 4335 | 1 | 99s 76c | 64s 56c | 35s 20c | Auctionator |
+| Earthen Silk Slippers | 145 | 254013 | 1 | 1g 69s 50c | 1g 36s 31c | 33s 19c | Auctionator |
 | Shadoweave Pants | 190 | 10002 | 1 | 1g 33s 47c | 1g 0s 88c | 32s 59c | Auctionator |
 | Azure Stormsewn Handwraps | 55 | 277036 | 1 | 34s 64c | 2s 60c | 32s 4c | Auctionator |
 | Dreamweave Vest | 190 | 10021 | 1 | 2g 2s 99c | 1g 71s 34c | 31s 65c | Auctionator |
@@ -42,7 +50,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Stormsewn Handwraps | 55 | 277012 | 1 | 25s 40c | 2s 60c | 22s 80c | Auctionator |
 | Cindercloth Robe | 190 | 10042 | 1 | 2g 80s 16c | 2g 63s 2c | 17s 14c | Auctionator |
 | Colorful Kilt | 70 | 10048 | 1 | 59s 22c | 42s 40c | 16s 82c | Auctionator |
-| Stormcloth Shoulders | 200 | 10038 | 1 | 2g 0s 0c | 1g 85s 50c | 14s 50c | Auctionator |
+| Reinforced Woolen Shoulders | 95 | 4315 | 1 | 69s 67c | 53s 88c | 15s 79c | Auctionator |
 | Black Swashbuckler's Shirt | 165 | 4336 | 1 | 72s 45c | 58s 20c | 14s 25c | Auctionator |
 | Red Woolen Boots | 75 | 4313 | 1 | 49s 48c | 35s 40c | 14s 8c | Auctionator |
 | Shadoweave Shoulders | 210 | 10028 | 1 | 1g 95s 48c | 1g 81s 46c | 14s 2c | Auctionator |
@@ -72,7 +80,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Linen Reagent Bag | 5 | 253664 | 1 | 6s 87c | 3s 90c | 2s 97c | Auctionator |
 | Gray Woolen Robe | 80 | 2585 | 1 | 40s 90c | 38s 42c | 2s 48c | Auctionator |
 | White Linen Robe | 30 | 6241 | 1 | 4s 41c | 2s 0c | 2s 41c | Auctionator |
-| Heavy Linen Gloves | 35 | 4307 | 1 | 3s 19c | 1s 20c | 1s 99c | Auctionator |
 | Bolt of Mageweave | 140 | 4339 | 1 | 20s 30c | 18s 40c | 1s 90c | Auctionator |
 | Brown Linen Robe | 25 | 6238 | 1 | 3s 46c | 1s 75c | 1s 71c | Auctionator |
 | Linen Boots | 65 | 2569 | 1 | 4s 10c | 2s 49c | 1s 61c | Auctionator |
@@ -82,6 +89,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Brown Linen Pants | 30 | 4343 | 1 | 2s 7c | 1s 20c | 87c | Auctionator |
 | Barbaric Linen Vest | 65 | 2578 | 1 | 4s 75c | 3s 94c | 81c | Auctionator |
 | Reinforced Linen Cape | 60 | 2580 | 1 | 2s 5c | 1s 40c | 65c | Auctionator |
+| Brown Linen Vest | 10 | 2568 | 1 | 1s 10c | 65c | 45c | Auctionator |
 | Black Mageweave Headband | 205 | 10024 | 1 | 1g 1s 34c | 1g 0s 90c | 44c | Auctionator |
 | Bolt of Linen Cloth | 1 | 2996 | 1 | 55c | 36c | 19c | Auctionator |
 | Linen Cloak | 1 | 2570 | 1 | 84c | 65c | 19c | Auctionator |
