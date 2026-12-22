@@ -4,8 +4,8 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 60 | 56.5 | Affliction 40, Demonology 11 | Enchanting 295/300, Tailoring 296/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-21 21:36:45 UTC |
-| Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-19 21:38:10 UTC |
+| Orc Warlock | 60 | 59.8 | Affliction 40, Demonology 11 | Enchanting 299/300, Tailoring 296/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-22 18:42:47 UTC |
+| Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-22 18:43:40 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-20 18:10:34 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
@@ -17,21 +17,21 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 835 | 33 | 128 | 45 | 428 | 2026-12-21 20:58:36 UTC |
-| Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 132 | 2026-12-19 21:37:57 UTC |
+| Orc Warlock | 855 | 33 | 128 | 45 | 430 | 2026-12-22 18:41:31 UTC |
+| Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 149 | 2026-12-22 18:43:14 UTC |
 | Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-20 18:10:03 UTC |
 
-Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1249 appearances.
+Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1290 appearances.
 
 ## Orc Warlock
 
-Horde, level 60, item level 56.5; recorded 2026-12-21 21:36:45 UTC on logout, build 71542.
+Horde, level 60, item level 59.8; recorded 2026-12-22 18:42:47 UTC on logout, build 71542.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
 | Head | Felcloth Hood | 14111 | 58 |
 | Neck | Courier's Clasp | 279833 | 55 |
-| Shoulder | Rotgrip Mantle | 17732 | 53 |
+| Shoulder | Dreadmist Mantle | 16701 | 60 |
 | Shirt | Sweat-Stained Shirt | 270334 | 1 |
 | Chest | Robe of the Void | 14153 | 62 |
 | Waist | Dreadmist Belt | 16702 | 58 |
@@ -41,60 +41,60 @@ Horde, level 60, item level 56.5; recorded 2026-12-21 21:36:45 UTC on logout, bu
 | Hands | Felcloth Gloves | 18407 | 62 |
 | Finger | Bloodmaster's Ring | 275043 | 45 |
 | Finger | Don Mauricio's Band of Domination | 22433 | 63 |
-| Trinket | Jewel of the Guard Captain | 270225 | 51 |
+| Trinket | Rune of the Dawn | 19812 | 61 |
 | Trinket | Royal Seal of Eldre'Thalas | 18467 | 62 |
-| Back | Deep Woodlands Cloak | 19121 | 51 |
-| Main hand | Soul Harvester | 20536 | 52 |
+| Back | Arcanoweave Cloak | 272411 | 65 |
+| Main hand | Nanaya's Control Spire | 280023 | 63 |
 | Ranged | Satyr's Touch | 287036 | 59 |
 
 Talents: Affliction 40, Demonology 11, Destruction 0. Loadout code: `CIdBa0K/6fjlwoPQnhZ43PxtUAAAAwYGMmZGj5Cm5BMzM`.
 
 | Skill | Kind | Skill level | Max |
 |---|---|---|---|
-| Enchanting | Profession | 295 | 300 |
+| Enchanting | Profession | 299 | 300 |
 | Tailoring | Profession | 296 | 300 |
 | Cooking | Profession | 300 | 300 |
 | First Aid | Profession | 300 | 300 |
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
 | Daggers | Weapon Skills | 23 | 300 |
-| Defense | Weapon Skills | 293 | 300 |
+| Defense | Weapon Skills | 294 | 300 |
 | Staves | Weapon Skills | 4 | 300 |
 | Swords | Weapon Skills | 1 | 300 |
 | Unarmed | Weapon Skills | 13 | 300 |
-| Wands | Weapon Skills | 285 | 300 |
+| Wands | Weapon Skills | 286 | 300 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Language: Orcish | Languages | 300 | 300 |
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 4050/12000 |
-| Orgrimmar | Honored | 8448/12000 |
-| Thunder Bluff | Honored | 2391/12000 |
-| Undercity | Honored | 2867/12000 |
-| Booty Bay | Friendly | 1934/6000 |
-| Everlook | Friendly | 1511/6000 |
-| Gadgetzan | Friendly | 2471/6000 |
-| Powderfuse | Friendly | 2426/6000 |
-| Ratchet | Friendly | 1900/6000 |
-| Argent Dawn | Friendly | 1730/6000 |
+| Darkspear Trolls | Honored | 4187/12000 |
+| Orgrimmar | Honored | 8875/12000 |
+| Thunder Bluff | Honored | 2652/12000 |
+| Undercity | Honored | 3005/12000 |
+| Booty Bay | Friendly | 2044/6000 |
+| Everlook | Friendly | 1566/6000 |
+| Gadgetzan | Friendly | 2526/6000 |
+| Powderfuse | Friendly | 2481/6000 |
+| Ratchet | Friendly | 1955/6000 |
+| Argent Dawn | Friendly | 3331/6000 |
 | Barkskin Burrow | Hostile | 2870/3000 |
-| Bloodsail Buccaneers | Hated | 30375/36000 |
+| Bloodsail Buccaneers | Hated | 29875/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
 | Cenarion Circle | Neutral | 300/3000 |
 | Durotar Supply and Logistics | Honored | 1000/12000 |
-| Earthen Ring | Neutral | 2100/3000 |
+| Earthen Ring | Neutral | 2430/3000 |
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
 | Shen'dralar | Neutral | 440/3000 |
 | Thorium Brotherhood | Neutral | 500/3000 |
 | Timbermaw Hold | Friendly | 2508/6000 |
 
-Stats: Health 4824, Mana or energy 5587, Strength 52, Agility 51, Stamina 246, Intellect 251, Spirit 207, Armour 1430. PvP: Honourable kills 0, Dishonourable kills -17, Honour points 220, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 5529, Mana or energy 5190, Strength 48, Agility 47, Stamina 273, Intellect 228, Spirit 156, Armour 697. PvP: Honourable kills 0, Dishonourable kills -76, Honour points 220, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 33, item level 32.8; recorded 2026-12-19 21:38:10 UTC on logout, build 71542.
+Horde, level 33, item level 32.8; recorded 2026-12-22 18:43:40 UTC on logout, build 71542.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -155,7 +155,7 @@ Talents: Elemental Combat 0, Enhancement 29, Restoration 0. Loadout code: `CEdBz
 | Nightclaw Druids | Neutral | 0/3000 |
 | Windshapers | Friendly | 2860/6000 |
 
-Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 105, Stamina 91, Intellect 110, Spirit 78, Armour 877. PvP: Honourable kills 0, Dishonourable kills -111, Honour points 6, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 105, Stamina 91, Intellect 110, Spirit 78, Armour 877. PvP: Honourable kills 0, Dishonourable kills -57, Honour points 6, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Troll Rogue
 
