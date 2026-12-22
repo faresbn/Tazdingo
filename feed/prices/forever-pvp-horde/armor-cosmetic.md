@@ -6,8 +6,8 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Green Winter Clothes | 34087 | 1g 59s 90c | 2026-12-22 13:14 UTC | 1g 78s 42c | 1g 96s 94c | moving | 7 of 12 | 94 |  |
-| Red Winter Clothes | 34085 | 1g 77s 10c | 2026-12-22 13:14 UTC | 2g 37s 98c | 2g 66s 1c | volatile | 7 of 12 | 65 |  |
-| Winter Boots | 34086 | 1g 33s 30c | 2026-12-22 13:14 UTC | 1g 37s 88c | 1g 35s 0c | steady | 7 of 12 | 197 |  |
+| Green Winter Clothes | 34087 | 1g 59s 90c | 2026-12-22 13:14 UTC | 1g 78s 42c | 1g 96s 94c | moving | 7 of 11 | 94 |  |
+| Red Winter Clothes | 34085 | 1g 77s 10c | 2026-12-22 13:14 UTC | 2g 37s 98c | 2g 66s 1c | volatile | 7 of 11 | 65 |  |
+| Winter Boots | 34086 | 1g 33s 30c | 2026-12-22 13:14 UTC | 1g 37s 88c | 1g 35s 0c | steady | 7 of 11 | 197 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

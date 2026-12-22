@@ -6,14 +6,14 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Crystalpine Stinger | 13037 | 3g 79s 87c | 2026-12-22 13:14 UTC | 3g 74s 50c | 3g 44s 99c | moving | 12 of 12 | 18 | +18% |
-| Fine Light Crossbow | 15808 | 2g 21s 40c | 2026-12-22 13:14 UTC | 1g 99s 0c | 1g 99s 0c | moving | 3 of 12 | 4 |  |
-| Heartseeking Crossbow | 13040 | 4g 50s 88c | 2026-12-22 13:14 UTC | 3g 92s 77c | 4g 0s 0c | moving | 12 of 12 | 29 | -8% |
-| Heavy Crossbow | 15809 | 1g 50s 0c | 2026-12-15 20:23 UTC | 1g 50s 0c |  | too new | 1 of 12 | 1 |  |
-| Light Crossbow | 15807 | 82s 69c | 2026-12-22 13:14 UTC | 77s 4c | 82s 69c | moving | 3 of 12 | 1 |  |
-| Silithid Sinew Crossbow | 284859 | 2g 80s 60c | 2026-12-22 13:14 UTC | 2g 85s 30c | 2g 90s 20c | steady | 12 of 12 | 10 | -4% |
-| Skull Splitting Crossbow | 13039 | 4g 11s 99c | 2026-12-22 13:14 UTC | 3g 0s 0c | 3g 47s 96c | moving | 12 of 12 | 12 | -20% |
-| Steelarrow Crossbow | 6315 | 5g 99s 25c | 2026-12-22 13:14 UTC | 9g 99s 99c | 14g 49s 0c | volatile | 10 of 12 | 6 | -60% |
-| Swiftwind | 13038 | 2g 65s 41c | 2026-12-22 13:14 UTC | 2g 59s 48c | 2g 20s 77c | moving | 12 of 12 | 20 | +30% |
+| Crystalpine Stinger | 13037 | 3g 79s 87c | 2026-12-22 13:14 UTC | 3g 74s 50c | 3g 39s 99c | moving | 11 of 11 | 18 | +18% |
+| Fine Light Crossbow | 15808 | 2g 21s 40c | 2026-12-22 13:14 UTC | 1g 99s 0c | 1g 99s 0c | moving | 3 of 11 | 4 |  |
+| Heartseeking Crossbow | 13040 | 4g 50s 88c | 2026-12-22 13:14 UTC | 3g 92s 77c | 4g 0s 0c | moving | 11 of 11 | 29 | -8% |
+| Heavy Crossbow | 15809 | 1g 50s 0c | 2026-12-15 20:23 UTC | 1g 50s 0c |  | too new | 1 of 11 | 1 |  |
+| Light Crossbow | 15807 | 82s 69c | 2026-12-22 13:14 UTC | 77s 4c |  | moving | 2 of 11 | 2 |  |
+| Silithid Sinew Crossbow | 284859 | 2g 80s 60c | 2026-12-22 13:14 UTC | 2g 85s 30c | 2g 90s 0c | steady | 11 of 11 | 10 | -4% |
+| Skull Splitting Crossbow | 13039 | 4g 11s 99c | 2026-12-22 13:14 UTC | 3g 0s 0c | 3g 40s 93c | moving | 11 of 11 | 13 | -20% |
+| Steelarrow Crossbow | 6315 | 5g 99s 25c | 2026-12-22 13:14 UTC | 9g 99s 99c | 12g 99s 0c | volatile | 9 of 11 | 8 | -60% |
+| Swiftwind | 13038 | 2g 65s 41c | 2026-12-22 13:14 UTC | 2g 59s 48c | 2g 22s 4c | moving | 11 of 11 | 21 | +30% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
