@@ -4,7 +4,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 60 | 55.9 | Affliction 40, Demonology 11 | Enchanting 295/300, Tailoring 296/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-20 18:18:46 UTC |
+| Orc Warlock | 60 | 56.5 | Affliction 40, Demonology 11 | Enchanting 295/300, Tailoring 296/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-21 21:36:45 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-19 21:38:10 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-20 18:10:34 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
@@ -17,15 +17,15 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 808 | 33 | 124 | 45 | 428 | 2026-12-20 18:13:53 UTC |
+| Orc Warlock | 835 | 33 | 128 | 45 | 428 | 2026-12-21 20:58:36 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 132 | 2026-12-19 21:37:57 UTC |
 | Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-20 18:10:03 UTC |
 
-Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1226 appearances.
+Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1249 appearances.
 
 ## Orc Warlock
 
-Horde, level 60, item level 55.9; recorded 2026-12-20 18:18:46 UTC on logout, build 71542.
+Horde, level 60, item level 56.5; recorded 2026-12-21 21:36:45 UTC on logout, build 71542.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Horde, level 60, item level 55.9; recorded 2026-12-20 18:18:46 UTC on logout, bu
 | Wrist | Sublime Wristguards | 18497 | 60 |
 | Hands | Felcloth Gloves | 18407 | 62 |
 | Finger | Bloodmaster's Ring | 275043 | 45 |
-| Finger | Lagrave's Seal | 12038 | 54 |
+| Finger | Don Mauricio's Band of Domination | 22433 | 63 |
 | Trinket | Jewel of the Guard Captain | 270225 | 51 |
 | Trinket | Royal Seal of Eldre'Thalas | 18467 | 62 |
 | Back | Deep Woodlands Cloak | 19121 | 51 |
@@ -58,26 +58,26 @@ Talents: Affliction 40, Demonology 11, Destruction 0. Loadout code: `CIdBa0K/6fj
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
 | Daggers | Weapon Skills | 23 | 300 |
-| Defense | Weapon Skills | 292 | 300 |
+| Defense | Weapon Skills | 293 | 300 |
 | Staves | Weapon Skills | 4 | 300 |
 | Swords | Weapon Skills | 1 | 300 |
 | Unarmed | Weapon Skills | 13 | 300 |
-| Wands | Weapon Skills | 283 | 300 |
+| Wands | Weapon Skills | 285 | 300 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Language: Orcish | Languages | 300 | 300 |
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 4022/12000 |
-| Orgrimmar | Honored | 8421/12000 |
-| Thunder Bluff | Honored | 2363/12000 |
-| Undercity | Honored | 2757/12000 |
+| Darkspear Trolls | Honored | 4050/12000 |
+| Orgrimmar | Honored | 8448/12000 |
+| Thunder Bluff | Honored | 2391/12000 |
+| Undercity | Honored | 2867/12000 |
 | Booty Bay | Friendly | 1934/6000 |
 | Everlook | Friendly | 1511/6000 |
 | Gadgetzan | Friendly | 2471/6000 |
 | Powderfuse | Friendly | 2426/6000 |
 | Ratchet | Friendly | 1900/6000 |
-| Argent Dawn | Neutral | 2375/3000 |
+| Argent Dawn | Friendly | 1730/6000 |
 | Barkskin Burrow | Hostile | 2870/3000 |
 | Bloodsail Buccaneers | Hated | 30375/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
@@ -88,9 +88,9 @@ Talents: Affliction 40, Demonology 11, Destruction 0. Loadout code: `CIdBa0K/6fj
 | Magram Clan Centaur | Neutral | 1800/3000 |
 | Shen'dralar | Neutral | 440/3000 |
 | Thorium Brotherhood | Neutral | 500/3000 |
-| Timbermaw Hold | Friendly | 724/6000 |
+| Timbermaw Hold | Friendly | 2508/6000 |
 
-Stats: Health 4614, Mana or energy 5328, Strength 48, Agility 47, Stamina 212, Intellect 236, Spirit 163, Armour 681. PvP: Honourable kills 0, Dishonourable kills -37, Honour points 201, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 4824, Mana or energy 5587, Strength 52, Agility 51, Stamina 246, Intellect 251, Spirit 207, Armour 1430. PvP: Honourable kills 0, Dishonourable kills -17, Honour points 220, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 
