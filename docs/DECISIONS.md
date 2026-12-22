@@ -12,6 +12,13 @@ Asked for by Fares on 30 October ("I want to very quickly notice there's nothing
 - **Professions overview leads with the gold-making pages** (What to craft, Materials, Camping, Waylaid Crates); the professions follow as a compact grid.
 - **Oxblood is used** as the design decision below always said: for the open tab, the menu rule and the cheatsheet's margin line only.
 
+## Fewer ForeverDB API requests (22 December)
+
+Approved by Fares on 22 December, to stay inside the free allowance.
+
+- **The full item list is no longer fetched** (243 of about 300 requests at each new build), nor the poisons, dungeons, battlegrounds and zones lists, which nothing read. Categories come from each item's own details. The list had also covered two small gaps: items that were blank when saved and have since become known are now asked for again once `item_names.py` (no key) has a name for them; an item ForeverDB later recategorises keeps its old category until `fetch --full`, as vendor prices already do.
+- **Every API run logs its request count, any limit it hit, and the allowance ForeverDB states.**
+
 ## Auctionator originals off main; faster imports (16 December)
 
 Approved by Fares on 16 December.

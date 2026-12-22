@@ -11,10 +11,13 @@ https://foreverdb.net wherever its data is shown, at most 60 requests a minute a
 10,000 a day; this script stays near one request a second. Run on demand, never during
 the build, so publishing never depends on ForeverDB being reachable. When ForeverDB's build
 changes, the old cache is moved aside to tmp/foreverdb-api-<old build>/ and the lists (professions,
-trainers, classes, gathering, zones, the item list) are fetched again. Each item's details (vendor
+trainers, classes, gathering, disenchanting) are fetched again, about 50 requests. Each item's details (vendor
 prices, categories), one request per item, are copied from the previous build's cache when it has
 them and only fetched for new items (decided 11 November: a minor build barely changes them, and
-fetching all of them took two hours). `--full` fetches everything again, for a big patch.
+fetching all of them took two hours). An item ForeverDB knew nothing about is asked for again once
+item_names.py (no key) has a name for it. The full item list isn't fetched: it's 243 requests and
+each item's details already carry its category (22 December). `--full` fetches everything again,
+for a big patch. Every run ends with the requests it made and the allowance ForeverDB says is left.
 """
 from __future__ import annotations
 
@@ -44,6 +47,35 @@ ITEM_DETAIL = re.compile(r"/items/\d+")
 REUSE: Path | None = None   # the previous build's cache, for item details (set by fetch)
 
 
+class Usage:
+    """What this run asked of ForeverDB, and the limits its newest answer stated."""
+
+    def __init__(self) -> None:
+        self.requests = self.limited = 0
+        self.allowance: dict[str, str] = {}
+
+    def note(self, headers) -> None:
+        self.requests += 1
+        self.allowance.update({k.lower(): v for k, v in (headers or {}).items()
+                               if k.lower().startswith(("x-daily-", "x-ratelimit-"))})
+
+    def report(self) -> None:
+        turned_away = f", {self.limited} of them turned away by a limit" if self.limited else ""
+        left = "; ".join(f"{k} {v}" for k, v in sorted(self.allowance.items())) or "none stated"
+        print(f"ForeverDB API: {self.requests} requests{turned_away}. Allowance: {left}.", flush=True)
+
+
+USAGE = Usage()
+
+
+def error_message(error: urllib.error.HTTPError) -> str:
+    """ForeverDB's own reason for a refusal, if it gave one."""
+    try:
+        return json.loads(error.read()).get("error", {}).get("message", "")
+    except (ValueError, AttributeError, OSError):
+        return ""
+
+
 def previous_cache(build: str) -> Path | None:
     """The cache of the newest build before this one (tmp/foreverdb-api-<build>/), if any."""
     def version(folder: Path) -> tuple[int, ...]:
@@ -67,21 +99,22 @@ def get(path: str, key: str, fresh: bool = False) -> dict:
                                                               "Accept": "application/json"})
         try:
             with urllib.request.urlopen(request, timeout=60) as response:
+                USAGE.note(response.headers)
                 body = json.loads(response.read())
             break
         except urllib.error.HTTPError as error:
+            USAGE.note(error.headers)
             if error.code == 429:
-                time.sleep(int(error.headers.get("Retry-After") or 60) + 1)
+                USAGE.limited += 1
+                wait = int(error.headers.get("Retry-After") or 60) + 1
+                print(f"ForeverDB API limit reached (HTTP 429) on {path}: {error_message(error) or error.reason} Waiting {wait} s.", flush=True)
+                time.sleep(wait)
                 continue
             if error.code == 404:
                 body = {"data": None, "error": 404}
                 break
             if error.code in (401, 403):  # the key itself was refused: retrying won't help, a person must act
-                try:
-                    reason = json.loads(error.read()).get("error", {}).get("message", "")
-                except (ValueError, AttributeError, OSError):
-                    reason = ""
-                print(f"ForeverDB API refused the key (HTTP {error.code}): {reason or error.reason}", file=sys.stderr)
+                print(f"ForeverDB API refused the key (HTTP {error.code}): {error_message(error) or error.reason}", file=sys.stderr)
                 raise SystemExit(3)
             if error.code in (500, 502, 503, 504):  # a busy server (launch day): wait and try again
                 time.sleep(15 * (attempt + 1))
@@ -139,14 +172,14 @@ def fetch(key: str, full: bool = False) -> None:
         get(f"/gathering/{slug}", key)
     for name in CLASSES:
         get(f"/classes/{name}", key)
-    for path in ("/disenchant", "/poisons", "/dungeons", "/battlegrounds", "/zones"):
-        get(path, key)
-    print("Item list…")
-    pages("/items", key)
+    get("/disenchant", key)
     wanted = sorted(market_items())
+    names = json.loads((ROOT / "data/items.json").read_text())["names"]
     print(f"Item details for {len(wanted)} items (vendor prices)…")
     for n, item in enumerate(wanted, 1):
-        get(f"/items/{item}", key)
+        detail = get(f"/items/{item}", key).get("data") or {}
+        if not detail.get("class") and str(item) in names:   # blank when saved, but known in the game since
+            get(f"/items/{item}", key, fresh=True)
         if n % 100 == 0:
             print(f"  {n}/{len(wanted)}")
     print("Done.")
@@ -161,7 +194,10 @@ def main() -> None:
         key = os.environ.get("FOREVERDB_API_KEY")
         if not key:
             raise SystemExit("Set FOREVERDB_API_KEY first.")
-        fetch(key, full=args.full)
+        try:
+            fetch(key, full=args.full)
+        finally:
+            USAGE.report()   # after a failure too: a limit is the likeliest cause
     else:
         from foreverdb_slim import slim  # written once the cached answers' shapes are known
         slim(CACHE, OUT, CREDIT, date.today().isoformat())

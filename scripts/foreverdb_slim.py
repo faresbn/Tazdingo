@@ -20,18 +20,15 @@ def answer(cache: Path, name: str):
 
 
 def paged(cache: Path, prefix: str) -> tuple[dict | None, list]:
-    """The first page's object and every page's records, for /professions/<slug> and /items."""
+    """The first page's object and every page's recipes, for /professions/<slug>."""
     first, rows = None, []
     offset = 0
     while True:
         data = answer(cache, f"{prefix}_limit-100_offset-{offset}.json")
         if data is None:
             break
-        if isinstance(data, list):
-            rows += data
-        else:
-            first = first or data
-            rows += data.get("recipes", [])
+        first = first or data
+        rows += data.get("recipes", [])
         offset += 100
     return first, rows
 
@@ -46,19 +43,15 @@ def slim(cache: Path, out: Path, credit: str, today: str) -> None:
     meta = answer(cache, "meta.json") or {}
     data = {"source": {"credit": credit, "build": meta.get("build"), "level_cap": meta.get("levelCap"), "fetched_on": today},
             "items": {}, "professions": {}, "gathering": {}, "classes": {}, "disenchant": []}
-    _, listed = paged(cache, "items")
     wanted = set()
     for path in cache.glob("items_*.json"):
         if path.stem.split("_", 1)[1].isdigit():
             wanted.add(int(path.stem.split("_", 1)[1]))
-    for row in listed:
-        if row["id"] in wanted:
-            data["items"][str(row["id"])] = {"class": row.get("class"), "subclass": row.get("subclass"), "quality": row.get("quality")}
     for item in wanted:
         detail = answer(cache, f"items_{item}.json")
         if detail:
-            entry = data["items"].setdefault(str(item), {"class": detail.get("class"), "subclass": detail.get("subclass"),
-                                                        "quality": detail.get("quality")})
+            entry = {"class": detail.get("class"), "subclass": detail.get("subclass"), "quality": detail.get("quality")}
+            data["items"][str(item)] = entry
             if detail.get("sellPrice"):
                 entry["sell"] = detail["sellPrice"]
     for slug in PROFESSIONS:
