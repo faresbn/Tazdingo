@@ -18,6 +18,7 @@ Approved by Fares on 22 December, to stay inside the free allowance.
 
 - **The full item list is no longer fetched** (243 of about 300 requests at each new build), nor the poisons, dungeons, battlegrounds and zones lists, which nothing read. Categories come from each item's own details. The list had also covered two small gaps: items that were blank when saved and have since become known are now asked for again once `item_names.py` (no key) has a name for them; an item ForeverDB later recategorises keeps its old category until `fetch --full`, as vendor prices already do.
 - **Every API run logs its request count, any limit it hit, and the allowance ForeverDB states.**
+- **The pace stays at about one request a second**, though the key's limits turned out to be 30 requests a minute and 5,000 a day (stated by the API on 22 December; the script was written for 60 and 10,000). Fares: with the volume cut, slow it down later only if limits still cause problems. The fix then is `PAUSE` in `scripts/foreverdb_api.py`, from 1.05 to about 2.1 seconds.
 
 ## Auctionator originals off main; faster imports (16 December)
 
