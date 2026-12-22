@@ -6,12 +6,12 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Ancient Cleaver | 286983 | 34g 99s 99c | 2026-12-22 13:14 UTC | 32g 65s 49c | 27g 65s 49c | moving | 12 of 12 | 4 | +31% |
+| Ancient Cleaver | 286983 | 34g 99s 99c | 2026-12-22 13:14 UTC | 29g 97s 99c | 27g 17s 49c | moving | 12 of 12 | 4 | +20% |
 | Ancient Mattock | 287045 | 13g 99s 99c | 2026-12-22 13:14 UTC | 9g 40s 61c | 14g 49s 99c | volatile | 12 of 12 | 6 | -53% |
 | Annihilator | 12798 | 500g 0s 0c | 2026-12-04 | 500g 0s 0c |  | too new | 0 of 12 |  |  |
 | Axe of Rin'ji | 13014 | 13g 80s 0c | 2026-12-22 13:14 UTC | 5g 15s 48c | 4g 94s 99c | moving | 12 of 12 | 15 | +12% |
-| Axe of the Deep Woods | 811 | 43g 44s 0c | 2026-12-22 13:14 UTC | 42g 69s 50c | 49g 99s 49c | moving | 12 of 12 | 21 | -22% |
-| Axe of the Enforcer | 1454 | 14g 50s 96c | 2026-12-22 13:14 UTC | 15g 98s 99c | 13g 0s 0c | volatile | 11 of 12 | 6 | +128% |
+| Axe of the Deep Woods | 811 | 43g 44s 0c | 2026-12-22 13:14 UTC | 42g 17s 0c | 49g 99s 49c | moving | 12 of 12 | 21 | -23% |
+| Axe of the Enforcer | 1454 | 14g 50s 96c | 2026-12-22 13:14 UTC | 15g 98s 99c | 13g 0s 0c | volatile | 11 of 12 | 7 | +128% |
 | Balanced War Axe | 13819 | 2g 0s 0c | 2026-12-22 13:14 UTC | 1g 99s 0c | 1g 99s 0c | steady | 12 of 12 | 17 | +0% |
 | Barbarian War Axe | 3201 | 44s 93c | 2026-12-22 13:14 UTC | 44s 90c | 44s 90c | steady | 12 of 12 | 62 | +0% |
 | Barbarian War Axe of Agility | 3201 | 44s 97c | 2026-12-22 13:14 UTC | 99s 50c | 1g 0s 0c | volatile | 9 of 12 | 2 | -63% |
@@ -113,11 +113,11 @@
 | Black Metal Axe | 885 | 4g 0s 99c | 2026-12-22 13:14 UTC | 3g 99s 0c | 3g 99s 0c | steady | 5 of 12 | 2 |  |
 | Black Metal War Axe | 2015 | 6g 0s 0c | 2026-12-22 13:14 UTC | 6g 99s 0c | 6g 49s 50c | volatile | 6 of 12 | 2 |  |
 | Blackrock Champion's Axe | 1455 | 2g 99s 92c | 2026-12-22 13:14 UTC | 4g 42s 15c | 4g 42s 15c | moving | 7 of 12 | 2 | +36% |
-| Bloodspiller | 7753 | 5g 80s 22c | 2026-12-22 13:14 UTC | 3g 99s 99c | 3g 63s 50c | moving | 12 of 12 | 12 | +17% |
+| Bloodspiller | 7753 | 5g 80s 22c | 2026-12-22 13:14 UTC | 3g 99s 99c | 3g 63s 50c | moving | 12 of 12 | 14 | +17% |
 | Blue Glittering Axe | 7942 | 2g 99s 0c | 2026-12-22 13:14 UTC | 2g 79s 81c | 2g 95s 76c | moving | 12 of 12 | 64 | -9% |
 | Blurred Axe | 4824 | 2g 79s 99c | 2026-12-22 13:14 UTC | 2g 23s 48c | 1g 72s 57c | steady | 4 of 12 | 1 | +30% |
 | Boahn's Fang | 5423 | 14g 26s 89c | 2026-12-19 08:23 UTC | 19g 40s 33c | 24g 53s 77c | moving | 5 of 12 | 1 | -22% |
-| Brain Hacker | 1263 | 188g 0s 0c | 2026-12-22 13:14 UTC | 196g 99s 0c | 215g 99s 98c | steady | 12 of 12 | 17 | -12% |
+| Brain Hacker | 1263 | 220g 65s 1c | 2026-12-22 13:14 UTC | 196g 99s 0c | 215g 99s 98c | steady | 12 of 12 | 17 | -12% |
 | Brashclaw's Chopper | 2203 | 4g 99s 0c | 2026-12-22 13:14 UTC | 5g 99s 0c | 2g 75s 0c | volatile | 11 of 12 | 1 | +216% |
 | Broad Axe | 2479 | 69s 69c | 2026-12-22 13:14 UTC | 14s 9c | 15s 10c | moving | 12 of 12 | 34 | -7% |
 | Bronze Axe | 2849 | 38s 0c | 2026-12-22 13:14 UTC | 21s 4c | 24s 87c | moving | 12 of 12 | 22 | -15% |
@@ -161,89 +161,89 @@
 | Brutal War Axe of the Wolf | 3210 | 56s 18c | 2026-12-21 15:43 UTC | 2g 11s 25c | 56s 26c | volatile | 10 of 12 | 2 | +276% |
 | Brutish Riverpaw Axe | 826 | 3g 50s 0c | 2026-12-22 13:14 UTC | 5g 99s 0c | 3g 50s 0c | volatile | 7 of 12 | 2 | +299% |
 | Bullova | 2523 | 97s 90c | 2026-12-19 21:49 UTC | 97s 90c |  | steady | 2 of 12 | 1 |  |
-| Burning War Axe | 2299 | 5g 99s 99c | 2026-12-22 13:14 UTC | 5g 49s 99c | 4g 87s 94c | moving | 12 of 12 | 20 | +30% |
+| Burning War Axe | 2299 | 5g 99s 99c | 2026-12-22 13:14 UTC | 5g 27s 98c | 4g 87s 94c | moving | 12 of 12 | 20 | +24% |
 | Callous Axe | 4825 | 1g 99s 0c | 2026-12-18 20:18 UTC | 2g 59s 19c | 2g 59s 19c | volatile | 7 of 12 | 1 | +63% |
 | Centaur Raider's Axe | 284321 | 3g 0s 0c | 2026-12-22 13:14 UTC | 1g 75s 0c | 1g 10s 39c | volatile | 11 of 12 | 4 | +63% |
 | Charged Mithril Battleaxe | 250612 | 3g 40s 0c | 2026-12-21 15:43 UTC | 9g 22s 0c | 6g 45s 0c | volatile | 9 of 12 | 8 | +55% |
 | Cleaver | 2029 | 1g 37s 0c | 2026-12-22 13:14 UTC | 1g 37s 50c | 1g 37s 0c | volatile | 11 of 12 | 3 | +40% |
 | Cold Iron Pick | 1959 | 2g 90s 0c | 2026-12-22 13:14 UTC | 2g 89s 49c | 2g 89s 49c | volatile | 12 of 12 | 7 | -2% |
-| Colossal Great Axe | 15271 | 5g 23s 88c | 2026-12-22 13:14 UTC | 4g 89s 50c | 4g 99s 0c | steady | 12 of 12 | 66 | -4% |
-| Colossal Great Axe of Agility | 15271 | 13g 50s 0c | 2026-12-21 15:43 UTC | 4g 99s 98c | 5g 27s 98c | moving | 10 of 12 | 3 | -15% |
-| Colossal Great Axe of Arcane Protection | 15271 | 5g 5s 50c | 2026-12-21 15:43 UTC | 5g 0s 39c | 5g 29s 97c | moving | 11 of 12 | 1 | -29% |
+| Colossal Great Axe | 15271 | 5g 23s 88c | 2026-12-22 13:14 UTC | 4g 89s 50c | 4g 99s 0c | steady | 12 of 12 | 78 | -4% |
+| Colossal Great Axe of Agility | 15271 | 5g 20s 88c | 2026-12-22 13:14 UTC | 5g 20s 88c | 5g 20s 88c | steady | 11 of 12 | 3 | -1% |
+| Colossal Great Axe of Arcane Protection | 15271 | 7g 69s 67c | 2026-12-22 13:14 UTC | 5g 3s 14c | 5g 77s 48c | moving | 12 of 12 | 2 | -28% |
 | Colossal Great Axe of Fire Protection | 15271 | 4g 99s 99c | 2026-12-21 15:43 UTC | 4g 99s 97c | 5g 58s 95c | steady | 7 of 12 | 1 | -19% |
 | Colossal Great Axe of Frost Protection | 15271 | 5g 23s 89c | 2026-12-22 13:14 UTC | 5g 72s 0c | 5g 74s 99c | steady | 10 of 12 | 1 | -1% |
-| Colossal Great Axe of Healing | 15271 | 5g 0s 0c | 2026-12-21 15:43 UTC | 4g 99s 99c | 5g 0s 0c | moving | 11 of 12 | 2 | -16% |
-| Colossal Great Axe of Holy Wrath | 15271 | 50g 0s 0c | 2026-12-22 13:14 UTC | 5g 55s 92c | 5g 55s 95c | moving | 11 of 12 | 2 | -6% |
+| Colossal Great Axe of Healing | 15271 | 6g 69s 99c | 2026-12-22 13:14 UTC | 4g 99s 99c | 5g 7s 99c | moving | 12 of 12 | 2 | -8% |
+| Colossal Great Axe of Holy Wrath | 15271 | 50g 0s 0c | 2026-12-22 13:14 UTC | 5g 20s 86c | 5g 55s 92c | moving | 11 of 12 | 2 | -12% |
 | Colossal Great Axe of Intellect | 15271 | 5g 90s 0c | 2026-11-24 16:00 UTC | 5g 60s 0c |  | steady | 0 of 12 |  |  |
-| Colossal Great Axe of Intellect (2) | 15271 | 6g 0s 67c | 2026-12-22 13:14 UTC | 5g 35s 32c | 6g 0s 67c | moving | 9 of 12 | 2 | -14% |
+| Colossal Great Axe of Intellect (2) | 15271 | 6g 0s 67c | 2026-12-22 13:14 UTC | 4g 95s 42c | 5g 99s 98c | moving | 9 of 12 | 3 | -20% |
 | Colossal Great Axe of Magic | 15271 | 5g 35s 76c | 2026-12-22 13:14 UTC | 5g 17s 88c | 5g 99s 49c | moving | 12 of 12 | 4 | -27% |
-| Colossal Great Axe of Nature Protection | 15271 | 4g 99s 0c | 2026-12-19 21:49 UTC | 4g 99s 0c | 5g 25s 0c | steady | 5 of 12 | 2 | -15% |
-| Colossal Great Axe of Power | 15271 | 5g 23s 88c | 2026-12-22 13:14 UTC | 5g 39s 91c | 5g 39s 91c | volatile | 12 of 12 | 2 | +2% |
+| Colossal Great Axe of Nature Protection | 15271 | 6g 0s 0c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 37s 98c | steady | 6 of 12 | 2 | -9% |
+| Colossal Great Axe of Power | 15271 | 5g 23s 88c | 2026-12-22 13:14 UTC | 5g 38s 41c | 5g 38s 41c | volatile | 12 of 12 | 2 | +2% |
 | Colossal Great Axe of Shadow Protection | 15271 | 5g 23s 89c | 2026-12-22 13:14 UTC | 5g 21s 32c | 6g 18s 0c | steady | 7 of 12 | 2 | -16% |
 | Colossal Great Axe of Spirit | 15271 | 4g 97s 0c | 2026-11-24 16:00 UTC | 4g 97s 0c |  | steady | 0 of 12 |  |  |
 | Colossal Great Axe of Spirit (2) | 15271 | 5g 24s 89c | 2026-12-22 13:14 UTC | 4g 89s 95c | 5g 2s 90c | steady | 10 of 12 | 3 | -8% |
 | Colossal Great Axe of Stamina | 15271 | 5g 25s 0c | 2026-11-24 16:00 UTC | 20g 33s 33c |  | volatile | 0 of 12 |  |  |
 | Colossal Great Axe of Stamina (2) | 15271 | 8g 0s 88c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 9s 99c | moving | 11 of 12 | 2 | -4% |
-| Colossal Great Axe of Strength | 15271 | 7g 33s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c | 5g 87s 97c | moving | 10 of 12 | 2 | -21% |
-| Colossal Great Axe of the Bandit | 15271 | 5g 57s 8c | 2026-12-22 13:14 UTC | 4g 94s 98c | 4g 99s 0c | steady | 12 of 12 | 6 | -6% |
-| Colossal Great Axe of the Bear | 15271 | 10g 99s 99c | 2026-12-22 13:14 UTC | 4g 99s 99c | 6g 23s 0c | volatile | 11 of 12 | 2 | -22% |
-| Colossal Great Axe of the Beast | 15271 | 5g 5s 49c | 2026-12-21 15:43 UTC | 4g 99s 48c | 4g 99s 97c | moving | 11 of 12 | 5 | -15% |
+| Colossal Great Axe of Strength | 15271 | 5g 20s 86c | 2026-12-22 13:14 UTC | 5g 20s 86c | 5g 55s 96c | moving | 11 of 12 | 2 | -11% |
+| Colossal Great Axe of the Bandit | 15271 | 5g 57s 8c | 2026-12-22 13:14 UTC | 4g 94s 98c | 4g 99s 0c | steady | 12 of 12 | 7 | -6% |
+| Colossal Great Axe of the Bear | 15271 | 10g 99s 99c | 2026-12-22 13:14 UTC | 4g 99s 99c | 5g 45s 0c | moving | 11 of 12 | 3 | -22% |
+| Colossal Great Axe of the Beast | 15271 | 5g 19s 86c | 2026-12-22 13:14 UTC | 4g 99s 48c | 4g 99s 98c | steady | 12 of 12 | 5 | -5% |
 | Colossal Great Axe of the Boar | 15271 | 4g 99s 50c | 2026-12-19 21:49 UTC | 4g 99s 97c | 5g 0s 80c | steady | 7 of 12 | 4 | -19% |
-| Colossal Great Axe of the Channeler | 15271 | 6g 0s 0c | 2026-12-21 15:43 UTC | 5g 72s 6c | 6g 0s 0c | moving | 11 of 12 | 2 | -16% |
-| Colossal Great Axe of the Eagle | 15271 | 5g 0s 0c | 2026-12-21 15:43 UTC | 4g 99s 0c | 5g 0s 0c | moving | 10 of 12 | 2 | -20% |
-| Colossal Great Axe of the Elder | 15271 | 9g 99s 98c | 2026-12-22 13:14 UTC | 5g 19s 0c | 5g 34s 0c | moving | 8 of 12 | 1 | -5% |
-| Colossal Great Axe of the Falcon | 15271 | 5g 0s 0c | 2026-12-21 15:43 UTC | 8g 60s 0c | 5g 76s 24c | moving | 8 of 12 | 2 | +49% |
-| Colossal Great Axe of the Gorilla | 15271 | 5g 24s 99c | 2026-12-22 13:14 UTC | 5g 24s 99c | 5g 24s 99c | moving | 7 of 12 | 2 | -1% |
+| Colossal Great Axe of the Channeler | 15271 | 5g 20s 87c | 2026-12-22 13:14 UTC | 5g 72s 6c | 5g 79s 46c | steady | 12 of 12 | 2 | -3% |
+| Colossal Great Axe of the Eagle | 15271 | 5g 20s 86c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 0s 0c | moving | 11 of 12 | 2 | -11% |
+| Colossal Great Axe of the Elder | 15271 | 9g 99s 98c | 2026-12-22 13:14 UTC | 5g 19s 0c | 5g 19s 93c | steady | 8 of 12 | 2 | -5% |
+| Colossal Great Axe of the Falcon | 15271 | 5g 19s 86c | 2026-12-22 13:14 UTC | 6g 89s 93c | 5g 32s 99c | steady | 9 of 12 | 3 | +29% |
+| Colossal Great Axe of the Gorilla | 15271 | 5g 24s 99c | 2026-12-22 13:14 UTC | 5g 20s 87c | 5g 20s 87c | moving | 7 of 12 | 2 | -2% |
 | Colossal Great Axe of the Hierophant | 15271 | 5g 24s 89c | 2026-12-22 13:14 UTC | 5g 12s 44c | 8g 8s 69c | volatile | 9 of 12 | 3 | -49% |
-| Colossal Great Axe of the Knight | 15271 | 5g 59s 99c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 58s 96c | moving | 11 of 12 | 3 | -16% |
-| Colossal Great Axe of the Monkey | 15271 | 5g 24s 89c | 2026-12-22 13:14 UTC | 5g 12s 44c | 5g 28s 44c | moving | 12 of 12 | 2 | -6% |
-| Colossal Great Axe of the Owl | 15271 | 5g 90s 0c | 2026-12-22 13:14 UTC | 4g 85s 48c | 5g 28s 21c | steady | 10 of 12 | 2 | -12% |
+| Colossal Great Axe of the Knight | 15271 | 5g 59s 99c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 58s 96c | moving | 11 of 12 | 4 | -16% |
+| Colossal Great Axe of the Monkey | 15271 | 5g 24s 89c | 2026-12-22 13:14 UTC | 5g 10s 43c | 5g 26s 43c | moving | 12 of 12 | 2 | -6% |
+| Colossal Great Axe of the Owl | 15271 | 5g 90s 0c | 2026-12-22 13:14 UTC | 4g 85s 48c | 5g 13s 35c | steady | 10 of 12 | 2 | -12% |
 | Colossal Great Axe of the Physician | 15271 | 5g 23s 88c | 2026-12-22 13:14 UTC | 5g 19s 76c | 5g 55s 96c | moving | 11 of 12 | 3 | -12% |
-| Colossal Great Axe of the Prophet | 15271 | 6g 70s 0c | 2026-12-21 15:43 UTC | 4g 99s 98c | 5g 10s 0c | volatile | 11 of 12 | 2 | -15% |
+| Colossal Great Axe of the Prophet | 15271 | 5g 69s 69c | 2026-12-22 13:14 UTC | 5g 34s 83c | 5g 32s 98c | moving | 12 of 12 | 2 | +0% |
 | Colossal Great Axe of the Sorcerer | 15271 | 5g 24s 89c | 2026-12-22 13:14 UTC | 4g 99s 50c | 5g 15s 34c | steady | 8 of 12 | 2 | -9% |
-| Colossal Great Axe of the Tiger | 15271 | 5g 0s 99c | 2026-12-21 15:43 UTC | 4g 95s 48c | 4g 99s 99c | steady | 10 of 12 | 3 | -11% |
-| Colossal Great Axe of the Whale | 15271 | 5g 18s 77c | 2026-12-21 15:43 UTC | 4g 99s 98c | 5g 3s 99c | moving | 11 of 12 | 2 | -20% |
-| Colossal Great Axe of the Wolf | 15271 | 5g 35s 88c | 2026-12-22 13:14 UTC | 4g 99s 99c | 5g 19s 0c | steady | 10 of 12 | 2 | -4% |
+| Colossal Great Axe of the Tiger | 15271 | 5g 20s 87c | 2026-12-22 13:14 UTC | 4g 99s 99c | 5g 0s 99c | steady | 11 of 12 | 3 | -2% |
+| Colossal Great Axe of the Whale | 15271 | 5g 19s 86c | 2026-12-22 13:14 UTC | 5g 9s 38c | 5g 11s 38c | steady | 12 of 12 | 2 | -4% |
+| Colossal Great Axe of the Wolf | 15271 | 5g 35s 88c | 2026-12-22 13:14 UTC | 4g 99s 99c | 5g 18s 42c | steady | 10 of 12 | 2 | -4% |
 | Copper Axe | 2845 | 59s 98c | 2026-12-22 13:14 UTC | 14s 32c | 14s 32c | volatile | 11 of 12 | 18 | +4% |
 | Copper Battle Axe | 3488 | 54s 33c | 2026-12-21 15:43 UTC | 45s 20c | 45s 89c | volatile | 11 of 12 | 28 | -17% |
 | Corpse Harvester | 15237 | 3g 22s 20c | 2026-12-22 13:14 UTC | 3g 5s 17c | 3g 5s 24c | steady | 12 of 12 | 52 | +0% |
-| Corpse Harvester of Agility | 15237 | 3g 5s 17c | 2026-12-21 15:43 UTC | 5g 55s 40c | 5g 27s 69c | volatile | 10 of 12 | 3 | +11% |
+| Corpse Harvester of Agility | 15237 | 5g 6s 0c | 2026-12-22 13:14 UTC | 5g 6s 0c | 5g 6s 0c | volatile | 11 of 12 | 3 | -4% |
 | Corpse Harvester of Arcane Protection | 15237 | 3g 5s 17c | 2026-12-21 15:43 UTC | 3g 13s 69c | 3g 22s 21c | volatile | 5 of 12 | 2 | -43% |
-| Corpse Harvester of Defense | 15237 | 3g 5s 17c | 2026-12-21 15:43 UTC | 3g 5s 59c | 3g 5s 30c | moving | 7 of 12 | 2 | -13% |
-| Corpse Harvester of Fire Protection | 15237 | 3g 5s 19c | 2026-12-19 21:49 UTC | 3g 5s 19c | 3g 64s 98c | moving | 6 of 12 | 1 | -17% |
+| Corpse Harvester of Defense | 15237 | 3g 9s 0c | 2026-12-22 13:14 UTC | 3g 5s 59c | 3g 5s 65c | steady | 8 of 12 | 2 | +0% |
+| Corpse Harvester of Fire Protection | 15237 | 3g 60s 0c | 2026-12-22 13:14 UTC | 3g 32s 59c | 3g 60s 0c | moving | 7 of 12 | 1 | -18% |
 | Corpse Harvester of Frost Protection | 15237 | 3g 22s 20c | 2026-12-22 13:14 UTC | 5g 20s 90c | 3g 26s 49c | moving | 6 of 12 | 2 | +61% |
-| Corpse Harvester of Healing | 15237 | 6g 0s 0c | 2026-12-21 15:43 UTC | 6g 88s 14c | 6g 0s 0c | moving | 7 of 12 | 1 | +36% |
+| Corpse Harvester of Healing | 15237 | 6g 50s 19c | 2026-12-22 13:14 UTC | 6g 50s 19c | 6g 25s 9c | moving | 8 of 12 | 1 | +29% |
 | Corpse Harvester of Holy Wrath | 15237 | 3g 5s 17c | 2026-12-21 15:43 UTC | 3g 22s 21c | 3g 22s 21c | steady | 10 of 12 | 2 | +0% |
-| Corpse Harvester of Intellect (2) | 15237 | 3g 10s 19c | 2026-12-19 21:49 UTC | 3g 10s 19c | 3g 10s 0c | steady | 9 of 12 | 2 | +0% |
+| Corpse Harvester of Intellect (2) | 15237 | 9g 5s 60c | 2026-12-22 13:14 UTC | 3g 8s 9c | 3g 10s 9c | steady | 10 of 12 | 2 | -7% |
 | Corpse Harvester of Magic | 15237 | 10g 10s 0c | 2026-12-22 13:14 UTC | 3g 26s 60c | 3g 30s 99c | volatile | 12 of 12 | 2 | -1% |
-| Corpse Harvester of Nature Protection | 15237 | 10g 7s 36c | 2026-12-22 13:14 UTC | 6g 57s 67c | 3g 27s 49c | volatile | 8 of 12 | 1 | +101% |
+| Corpse Harvester of Nature Protection | 15237 | 10g 7s 36c | 2026-12-22 13:14 UTC | 6g 11s 88c | 3g 27s 49c | volatile | 8 of 12 | 1 | +87% |
 | Corpse Harvester of Power | 15237 | 5g 35s 0c | 2026-12-22 13:14 UTC | 5g 35s 0c | 5g 32s 99c | moving | 10 of 12 | 3 | +1% |
 | Corpse Harvester of Shadow Protection | 15237 | 3g 5s 17c | 2026-12-21 15:43 UTC | 3g 5s 19c | 3g 6s 14c | moving | 8 of 12 | 1 | -1% |
 | Corpse Harvester of Spirit | 15237 | 8g 78s 0c | 2026-11-24 16:00 UTC | 8g 78s 0c |  | volatile | 0 of 12 |  |  |
-| Corpse Harvester of Spirit (2) | 15237 | 3g 5s 16c | 2026-12-21 15:43 UTC | 3g 41s 6c | 3g 45s 0c | moving | 9 of 12 | 1 | +4% |
+| Corpse Harvester of Spirit (2) | 15237 | 5g 5s 0c | 2026-12-22 13:14 UTC | 3g 90s 22c | 3g 60s 11c | moving | 10 of 12 | 1 | +19% |
 | Corpse Harvester of Stamina | 15237 | 3g 19s 79c | 2026-11-24 16:00 UTC | 3g 34s 89c |  | too new | 0 of 12 |  |  |
-| Corpse Harvester of Stamina (2) | 15237 | 25g 63s 12c | 2026-12-21 15:43 UTC | 9g 77s 77c | 3g 37s 97c | moving | 8 of 12 | 2 | +199% |
+| Corpse Harvester of Stamina (2) | 15237 | 15g 63s 12c | 2026-12-22 13:14 UTC | 15g 63s 12c | 3g 45s 0c | volatile | 9 of 12 | 2 | +377% |
 | Corpse Harvester of Strength | 15237 | 4g 9s 12c | 2026-12-22 13:14 UTC | 3g 5s 20c | 3g 6s 90c | steady | 9 of 12 | 2 | -6% |
-| Corpse Harvester of the Bandit | 15237 | 3g 5s 16c | 2026-12-21 15:43 UTC | 3g 14s 54c | 3g 9s 0c | steady | 11 of 12 | 6 | +2% |
+| Corpse Harvester of the Bandit | 15237 | 3g 9s 0c | 2026-12-22 13:14 UTC | 3g 15s 60c | 3g 9s 0c | steady | 12 of 12 | 6 | +2% |
 | Corpse Harvester of the Bear | 15237 | 4g 50s 17c | 2026-12-22 13:14 UTC | 3g 5s 22c | 3g 5s 29c | moving | 11 of 12 | 2 | -4% |
-| Corpse Harvester of the Beast | 15237 | 7g 45s 17c | 2026-12-22 13:14 UTC | 3g 10s 19c | 4g 0s 97c | volatile | 11 of 12 | 3 | -31% |
-| Corpse Harvester of the Boar | 15237 | 3g 5s 17c | 2026-12-21 15:43 UTC | 3g 22s 21c | 3g 15s 60c | moving | 10 of 12 | 2 | +2% |
-| Corpse Harvester of the Champion | 15237 | 6g 5s 0c | 2026-12-21 15:43 UTC | 4g 56s 0c | 3g 7s 0c | volatile | 11 of 12 | 1 | +49% |
+| Corpse Harvester of the Beast | 15237 | 7g 45s 17c | 2026-12-22 13:14 UTC | 3g 10s 19c | 4g 0s 97c | volatile | 11 of 12 | 4 | -31% |
+| Corpse Harvester of the Boar | 15237 | 3g 9s 0c | 2026-12-22 13:14 UTC | 3g 9s 0c | 3g 9s 0c | volatile | 11 of 12 | 2 | -2% |
+| Corpse Harvester of the Champion | 15237 | 3g 9s 0c | 2026-12-22 13:14 UTC | 4g 57s 0c | 3g 8s 0c | volatile | 12 of 12 | 2 | +49% |
 | Corpse Harvester of the Channeler | 15237 | 4g 0s 0c | 2026-12-22 13:14 UTC | 4g 0s 0c | 4g 0s 0c | moving | 7 of 12 | 1 | +9% |
-| Corpse Harvester of the Defender | 15237 | 10g 5s 17c | 2026-12-22 13:14 UTC | 10g 7s 58c | 3g 36s 50c | volatile | 8 of 12 | 2 | +227% |
+| Corpse Harvester of the Defender | 15237 | 10g 5s 17c | 2026-12-22 13:14 UTC | 9g 5s 8c | 3g 36s 50c | volatile | 8 of 12 | 3 | +193% |
 | Corpse Harvester of the Eagle | 15237 | 3g 5s 18c | 2026-12-21 15:43 UTC | 3g 6s 3c | 3g 6s 88c | steady | 9 of 12 | 2 | -5% |
 | Corpse Harvester of the Elder | 15237 | 19g 63s 12c | 2026-12-19 21:49 UTC | 3g 78s 10c | 3g 55s 15c | volatile | 5 of 12 | 1 | +15% |
-| Corpse Harvester of the Falcon | 15237 | 3g 12s 0c | 2026-12-21 15:43 UTC | 3g 18s 83c | 3g 12s 0c | moving | 11 of 12 | 1 | +4% |
+| Corpse Harvester of the Falcon | 15237 | 3g 9s 0c | 2026-12-22 13:14 UTC | 3g 10s 50c | 3g 10s 50c | moving | 12 of 12 | 1 | -2% |
 | Corpse Harvester of the Gorilla | 15237 | 3g 5s 18c | 2026-12-21 15:43 UTC | 3g 6s 9c | 3g 7s 0c | steady | 10 of 12 | 2 | -11% |
-| Corpse Harvester of the Hierophant | 15237 | 4g 77s 95c | 2026-12-22 13:14 UTC | 4g 0s 7c | 3g 29s 0c | steady | 10 of 12 | 2 | +22% |
-| Corpse Harvester of the Monkey | 15237 | 10g 10s 0c | 2026-12-21 15:43 UTC | 4g 0s 0c | 3g 99s 99c | moving | 9 of 12 | 2 | +22% |
-| Corpse Harvester of the Owl | 15237 | 4g 9s 12c | 2026-12-22 13:14 UTC | 5g 95s 7c | 4g 9s 12c | moving | 11 of 12 | 1 | +80% |
-| Corpse Harvester of the Physician | 15237 | 5g 44s 44c | 2026-12-22 13:14 UTC | 5g 44s 44c | 5g 0s 0c | moving | 10 of 12 | 1 | +44% |
-| Corpse Harvester of the Prophet | 15237 | 6g 1s 99c | 2026-12-21 15:43 UTC | 5g 48s 0c | 4g 74s 0c | moving | 10 of 12 | 2 | +66% |
-| Corpse Harvester of the Sorcerer | 15237 | 5g 49s 99c | 2026-12-19 08:23 UTC | 5g 99s 48c | 6g 8s 41c | moving | 8 of 12 | 1 | -14% |
+| Corpse Harvester of the Hierophant | 15237 | 5g 22s 20c | 2026-12-22 13:14 UTC | 4g 0s 7c | 3g 29s 0c | steady | 10 of 12 | 2 | +22% |
+| Corpse Harvester of the Monkey | 15237 | 3g 90s 0c | 2026-12-22 13:14 UTC | 3g 99s 99c | 3g 94s 99c | steady | 10 of 12 | 2 | +22% |
+| Corpse Harvester of the Owl | 15237 | 4g 9s 12c | 2026-12-22 13:14 UTC | 5g 95s 7c | 4g 0s 11c | moving | 11 of 12 | 1 | +80% |
+| Corpse Harvester of the Physician | 15237 | 5g 44s 44c | 2026-12-22 13:14 UTC | 5g 0s 0c | 4g 39s 5c | moving | 10 of 12 | 1 | +32% |
+| Corpse Harvester of the Prophet | 15237 | 6g 1s 99c | 2026-12-22 13:14 UTC | 6g 1s 99c | 5g 48s 0c | moving | 11 of 12 | 2 | +65% |
+| Corpse Harvester of the Sorcerer | 15237 | 4g 50s 40c | 2026-12-22 13:14 UTC | 5g 49s 99c | 5g 99s 48c | moving | 9 of 12 | 1 | -11% |
 | Corpse Harvester of the Tiger | 15237 | 7g 89s 99c | 2026-12-22 13:14 UTC | 3g 5s 59c | 3g 8s 47c | steady | 12 of 12 | 2 | -4% |
-| Corpse Harvester of the Whale | 15237 | 3g 20s 19c | 2026-12-21 15:43 UTC | 3g 6s 44c | 3g 6s 88c | steady | 9 of 12 | 2 | -8% |
-| Corpse Harvester of the Wolf | 15237 | 4g 99s 22c | 2026-12-22 13:14 UTC | 5g 2s 22c | 3g 77s 85c | moving | 10 of 12 | 2 | +53% |
+| Corpse Harvester of the Whale | 15237 | 3g 9s 0c | 2026-12-22 13:14 UTC | 3g 7s 50c | 3g 7s 94c | steady | 10 of 12 | 2 | -8% |
+| Corpse Harvester of the Wolf | 15237 | 4g 99s 22c | 2026-12-22 13:14 UTC | 4g 52s 22c | 3g 74s 66c | moving | 10 of 12 | 2 | +38% |
 | Crescent Axe | 2522 | 2g 0s 99c | 2026-12-22 13:14 UTC | 2g 99s 99c | 2g 99s 99c | moving | 11 of 12 | 1 | +0% |
 | Crescent Edge | 15235 | 2g 64s 0c | 2026-12-22 13:14 UTC | 2g 61s 50c | 2g 64s 49c | steady | 12 of 12 | 50 | -4% |
 | Crescent Edge of Agility | 15235 | 2g 70s 0c | 2026-12-22 13:14 UTC | 2g 67s 50c | 2g 73s 99c | volatile | 9 of 12 | 2 | -55% |
@@ -290,29 +290,29 @@
 | Dawn's Edge | 12774 | 32g 35s 0c | 2026-12-19 21:49 UTC | 31g 59s 99c | 32g 35s 0c | steady | 10 of 12 | 4 | -11% |
 | Deadman Cleaver | 3293 | 89s 0c | 2026-12-22 13:14 UTC | 2g 45s 0c | 5g 50s 50c | volatile | 6 of 12 | 2 | -65% |
 | Deadmines Cleaver | 1927 | 3g 50s 0c | 2026-12-22 13:14 UTC | 4g 99s 0c | 2g 75s 0c | volatile | 10 of 12 | 2 | +354% |
-| Death Striker | 15273 | 8g 50s 0c | 2026-12-22 13:14 UTC | 7g 65s 0c | 7g 99s 0c | steady | 12 of 12 | 19 | -4% |
+| Death Striker | 15273 | 8g 50s 0c | 2026-12-22 13:14 UTC | 7g 58s 49c | 7g 92s 49c | steady | 12 of 12 | 19 | -5% |
 | Death Striker of Agility | 15273 | 7g 89s 99c | 2026-12-19 08:23 UTC | 7g 93s 99c |  | volatile | 2 of 12 | 1 | -78% |
 | Death Striker of Arcane Protection | 15273 | 7g 38s 0c | 2026-12-15 20:23 UTC | 7g 98s 0c | 7g 98s 0c | steady | 3 of 12 | 2 | -11% |
-| Death Striker of Fire Protection | 15273 | 9g 9s 60c | 2026-12-14 19:00 UTC | 9g 37s 80c | 9g 9s 60c | steady | 5 of 12 | 1 | -37% |
-| Death Striker of Frost Protection | 15273 | 7g 98s 0c | 2026-12-16 04:15 UTC | 7g 99s 0c | 7g 99s 0c | steady | 6 of 12 | 2 |  |
+| Death Striker of Fire Protection | 15273 | 8g 88s 88c | 2026-12-22 13:14 UTC | 8g 88s 88c | 9g 9s 60c | steady | 6 of 12 | 1 |  |
+| Death Striker of Frost Protection | 15273 | 8g 50s 0c | 2026-12-22 13:14 UTC | 8g 24s 0c | 8g 0s 0c | steady | 7 of 12 | 2 | +3% |
 | Death Striker of Healing | 15273 | 8g 0s 0c | 2026-12-19 08:23 UTC | 8g 0s 0c | 8g 0s 0c | steady | 5 of 12 | 2 | -12% |
-| Death Striker of Holy Wrath | 15273 | 9g 66s 0c | 2026-12-22 13:14 UTC | 9g 66s 0c | 8g 46s 31c | moving | 8 of 12 | 1 | +17% |
-| Death Striker of Intellect (2) | 15273 | 7g 30s 0c | 2026-12-19 08:23 UTC | 7g 40s 0c | 7g 50s 0c | steady | 5 of 12 | 2 | -18% |
-| Death Striker of Magic | 15273 | 8g 50s 0c | 2026-12-22 13:14 UTC | 8g 50s 0c | 8g 50s 0c | volatile | 7 of 12 | 1 | -3% |
+| Death Striker of Holy Wrath | 15273 | 9g 66s 0c | 2026-12-22 13:14 UTC | 8g 0s 0c | 8g 11s 81c | steady | 8 of 12 | 1 | -3% |
+| Death Striker of Intellect (2) | 15273 | 7g 99s 99c | 2026-12-22 13:14 UTC | 7g 30s 0c | 7g 74s 0c | steady | 6 of 12 | 2 | -9% |
+| Death Striker of Magic | 15273 | 14g 99s 99c | 2026-12-22 13:14 UTC | 8g 50s 0c | 8g 50s 0c | volatile | 7 of 12 | 1 | -3% |
 | Death Striker of Nature Protection | 15273 | 7g 50s 0c | 2026-12-15 20:23 UTC | 7g 97s 50c | 7g 97s 50c | steady | 4 of 12 | 2 |  |
 | Death Striker of Power | 15273 | 7g 75s 0c | 2026-12-19 21:49 UTC | 7g 75s 0c | 7g 99s 0c | steady | 8 of 12 | 2 | -13% |
-| Death Striker of Shadow Protection | 15273 | 9g 80s 0c | 2026-12-21 15:43 UTC | 9g 80s 0c | 9g 80s 0c | moving | 7 of 12 | 1 | +3% |
+| Death Striker of Shadow Protection | 15273 | 8g 0s 0c | 2026-12-22 13:14 UTC | 9g 80s 0c | 9g 63s 50c | moving | 8 of 12 | 1 | +3% |
 | Death Striker of Spirit | 15273 | 7g 99s 0c | 2026-11-23 15:16 UTC | 7g 99s 0c |  | too new | 0 of 12 |  |  |
 | Death Striker of Spirit (2) | 15273 | 10g 5s 0c | 2026-12-21 15:43 UTC | 10g 5s 0c | 10g 5s 0c | moving | 8 of 12 | 1 | +6% |
-| Death Striker of Stamina (2) | 15273 | 7g 75s 0c | 2026-12-19 21:49 UTC | 7g 50s 0c | 7g 86s 50c | steady | 8 of 12 | 2 | -16% |
+| Death Striker of Stamina (2) | 15273 | 7g 99s 99c | 2026-12-22 13:14 UTC | 7g 87s 49c | 7g 98s 0c | steady | 9 of 12 | 2 | -1% |
 | Death Striker of Strength | 15273 | 7g 88s 99c | 2026-12-19 08:23 UTC | 10g 0s 0c | 9g 65s 0c | moving | 6 of 12 | 1 | +8% |
-| Death Striker of the Bandit | 15273 | 8g 0s 0c | 2026-12-21 15:43 UTC | 7g 68s 34c | 7g 98s 0c | moving | 11 of 12 | 1 | -12% |
+| Death Striker of the Bandit | 15273 | 7g 99s 99c | 2026-12-22 13:14 UTC | 7g 94s 99c | 7g 98s 99c | moving | 12 of 12 | 2 | -4% |
 | Death Striker of the Bear | 15273 | 7g 30s 0c | 2026-12-15 20:23 UTC | 7g 98s 0c | 7g 98s 0c | moving | 5 of 12 | 2 | -19% |
 | Death Striker of the Beast | 15273 | 7g 46s 70c | 2026-12-19 21:49 UTC | 7g 55s 85c | 8g 0s 0c | moving | 8 of 12 | 2 | -19% |
 | Death Striker of the Boar | 15273 | 7g 90s 0c | 2026-12-19 21:49 UTC | 7g 88s 99c | 7g 90s 0c | steady | 5 of 12 | 1 | -11% |
 | Death Striker of the Channeler | 15273 | 17g 0s 0c | 2026-12-16 04:15 UTC | 10g 81s 98c | 10g 81s 98c | moving | 4 of 12 | 2 | +15% |
-| Death Striker of the Eagle | 15273 | 8g 88s 88c | 2026-12-19 21:49 UTC | 8g 88s 88c | 11g 0s 0c | moving | 3 of 12 | 1 |  |
-| Death Striker of the Elder | 15273 | 8g 0s 0c | 2026-12-18 20:18 UTC | 8g 0s 0c | 8g 0s 0c | steady | 5 of 12 | 1 |  |
+| Death Striker of the Eagle | 15273 | 7g 86s 98c | 2026-12-22 13:14 UTC | 8g 37s 93c | 9g 94s 44c | moving | 4 of 12 | 2 | -27% |
+| Death Striker of the Elder | 15273 | 7g 86s 99c | 2026-12-22 13:14 UTC | 7g 93s 49c | 7g 99s 0c | steady | 6 of 12 | 1 | -7% |
 | Death Striker of the Falcon | 15273 | 7g 46s 70c | 2026-12-19 21:49 UTC | 7g 85s 16c | 8g 10s 81c | steady | 4 of 12 | 1 | -16% |
 | Death Striker of the Gorilla | 15273 | 7g 75s 0c | 2026-12-19 21:49 UTC | 7g 75s 0c | 9g 0s 0c | moving | 7 of 12 | 2 | -17% |
 | Death Striker of the Hierophant | 15273 | 8g 57s 0c | 2026-12-19 21:49 UTC | 8g 57s 0c | 8g 88s 0c | steady | 5 of 12 | 2 |  |
@@ -323,28 +323,28 @@
 | Death Striker of the Prophet | 15273 | 7g 88s 99c | 2026-12-19 08:23 UTC | 8g 44s 49c | 9g 0s 0c | steady | 5 of 12 | 1 | -6% |
 | Death Striker of the Sorcerer | 15273 | 7g 30s 0c | 2026-12-16 04:15 UTC | 7g 30s 0c | 7g 30s 0c | steady | 3 of 12 | 1 |  |
 | Death Striker of the Tiger | 15273 | 8g 96s 0c | 2026-12-19 08:23 UTC | 9g 23s 0c | 9g 40s 0c | steady | 5 of 12 | 1 | -2% |
-| Death Striker of the Whale | 15273 | 8g 0s 0c | 2026-12-21 15:43 UTC | 8g 0s 0c | 7g 99s 0c | steady | 6 of 12 | 1 | +0% |
-| Death Striker of the Wolf | 15273 | 8g 0s 0c | 2026-12-21 15:43 UTC | 7g 88s 99c | 8g 11s 81c | moving | 10 of 12 | 2 | -18% |
+| Death Striker of the Whale | 15273 | 8g 0s 0c | 2026-12-22 13:14 UTC | 8g 0s 0c | 8g 0s 0c | steady | 7 of 12 | 1 | +1% |
+| Death Striker of the Wolf | 15273 | 8g 0s 0c | 2026-12-22 13:14 UTC | 7g 94s 49c | 8g 0s 0c | moving | 11 of 12 | 1 | -18% |
 | Demon's Claw | 15240 | 10g 45s 80c | 2026-12-22 13:14 UTC | 7g 47s 98c | 7g 88s 16c | steady | 12 of 12 | 14 | -6% |
 | Demon's Claw of Agility | 15240 | 15g 40s 0c | 2026-12-18 20:18 UTC | 12g 45s 37c | 14g 14s 44c | moving | 4 of 12 | 1 | -3% |
-| Demon's Claw of Arcane Protection | 15240 | 7g 49s 98c | 2026-12-18 20:18 UTC | 7g 99s 99c |  | too new | 2 of 12 | 1 |  |
+| Demon's Claw of Arcane Protection | 15240 | 8g 0s 0c | 2026-12-22 13:14 UTC | 7g 74s 99c | 8g 0s 0c | steady | 3 of 12 | 1 |  |
 | Demon's Claw of Defense | 15240 | 18g 88s 88c | 2026-12-21 15:43 UTC | 13g 54s 85c | 17g 11s 97c | volatile | 8 of 12 | 2 | -71% |
 | Demon's Claw of Fire Protection | 15240 | 8g 50s 70c | 2026-12-21 15:43 UTC | 8g 50s 70c | 9g 50s 79c | steady | 3 of 12 | 1 |  |
 | Demon's Claw of Frost Protection | 15240 | 7g 98s 99c | 2026-12-21 15:43 UTC | 7g 98s 99c | 7g 98s 99c | steady | 3 of 12 | 1 |  |
 | Demon's Claw of Healing | 15240 | 25g 49s 99c | 2026-12-21 15:43 UTC | 32g 74s 99c | 25g 49s 99c | volatile | 5 of 12 | 1 |  |
 | Demon's Claw of Holy Wrath | 15240 | 7g 77s 94c | 2026-12-15 20:23 UTC | 7g 77s 97c | 7g 77s 97c | steady | 3 of 12 | 2 |  |
-| Demon's Claw of Intellect (2) | 15240 | 10g 0s 0c | 2026-12-15 20:23 UTC | 8g 25s 59c | 8g 25s 59c | steady | 4 of 12 | 1 |  |
+| Demon's Claw of Intellect (2) | 15240 | 10g 10s 80c | 2026-12-22 13:14 UTC | 10g 10s 80c | 8g 50s 79c | moving | 5 of 12 | 1 |  |
 | Demon's Claw of Magic | 15240 | 7g 65s 94c | 2026-12-18 20:18 UTC | 7g 76s 96c | 7g 93s 18c | moving | 6 of 12 | 1 | -22% |
 | Demon's Claw of Nature Protection | 15240 | 13g 50s 79c | 2026-12-13 | 11g 9s 39c |  | steady | 2 of 12 | 1 | +24% |
-| Demon's Claw of Power | 15240 | 10g 45s 80c | 2026-12-22 13:14 UTC | 10g 45s 80c | 10g 22s 90c | volatile | 8 of 12 | 1 | +5% |
+| Demon's Claw of Power | 15240 | 10g 45s 80c | 2026-12-22 13:14 UTC | 8g 0s 0c | 9g 94s 49c | volatile | 8 of 12 | 1 | -20% |
 | Demon's Claw of Shadow Protection | 15240 | 7g 45s 94c | 2026-12-16 04:15 UTC | 7g 87s 97c | 7g 93s 18c | steady | 6 of 12 | 1 | -16% |
-| Demon's Claw of Spirit (2) | 15240 | 8g 69s 80c | 2026-12-19 08:23 UTC | 8g 14s 67c | 8g 51s 39c | steady | 6 of 12 | 1 | -11% |
+| Demon's Claw of Spirit (2) | 15240 | 8g 0s 0c | 2026-12-22 13:14 UTC | 8g 0s 0c | 8g 51s 39c | steady | 7 of 12 | 1 | -6% |
 | Demon's Claw of Stamina | 15240 | 7g 40s 0c | 2026-11-23 15:16 UTC | 7g 40s 0c |  | too new | 0 of 12 |  |  |
 | Demon's Claw of Stamina (2) | 15240 | 8g 99s 87c | 2026-12-07 13:15 UTC | 8g 99s 87c |  | steady | 2 of 12 | 2 |  |
 | Demon's Claw of Strength | 15240 | 7g 45s 94c | 2026-12-16 04:15 UTC | 7g 72s 16c | 7g 98s 39c | moving | 3 of 12 | 2 | -30% |
 | Demon's Claw of the Bandit | 15240 | 10g 45s 80c | 2026-12-22 13:14 UTC | 8g 0s 0c | 7g 99s 19c | moving | 10 of 12 | 2 | +0% |
 | Demon's Claw of the Bear | 15240 | 9g 74s 97c | 2026-12-19 21:49 UTC | 9g 74s 97c | 8g 88s 88c | steady | 5 of 12 | 1 | +16% |
-| Demon's Claw of the Beast | 15240 | 7g 99s 0c | 2026-12-21 15:43 UTC | 7g 82s 47c | 7g 98s 39c | steady | 5 of 12 | 2 | -8% |
+| Demon's Claw of the Beast | 15240 | 8g 0s 0c | 2026-12-22 13:14 UTC | 7g 99s 50c | 7g 98s 69c | steady | 6 of 12 | 2 | +1% |
 | Demon's Claw of the Boar | 15240 | 7g 45s 97c | 2026-12-18 20:18 UTC | 7g 77s 94c | 7g 77s 94c | moving | 6 of 12 | 1 | -20% |
 | Demon's Claw of the Champion | 15240 | 7g 98s 99c | 2026-12-21 15:43 UTC | 7g 74s 48c | 8g 49s 49c | steady | 4 of 12 | 1 | -17% |
 | Demon's Claw of the Channeler | 15240 | 9g 35s 88c | 2026-12-15 20:23 UTC | 9g 43s 38c |  | too new | 2 of 12 | 1 |  |
@@ -434,48 +434,48 @@
 | Ebonclaw Reaver of the Wolf | 1994 | 2g 63s 24c | 2026-12-22 13:14 UTC | 2g 57s 80c | 2g 63s 24c | steady | 9 of 12 | 2 | -13% |
 | Edge of Winter | 17704 | 5g 80s 97c | 2026-12-22 13:14 UTC | 3g 9s 4c | 3g 90s 0c | volatile | 7 of 12 | 15 |  |
 | Executioner's Cleaver | 13018 | 11g 99s 98c | 2026-12-22 13:14 UTC | 14g 83s 49c | 14g 23s 99c | moving | 12 of 12 | 16 | +39% |
-| Felstone Reaver | 15239 | 7g 94s 89c | 2026-12-22 13:14 UTC | 7g 32s 49c | 7g 45s 72c | steady | 12 of 12 | 64 | -7% |
+| Felstone Reaver | 15239 | 7g 94s 89c | 2026-12-22 13:14 UTC | 7g 32s 49c | 7g 45s 72c | steady | 12 of 12 | 66 | -7% |
 | Felstone Reaver of Agility | 15239 | 7g 50s 55c | 2026-12-21 15:43 UTC | 7g 74s 77c | 7g 98s 0c | moving | 11 of 12 | 3 | -10% |
-| Felstone Reaver of Arcane Protection | 15239 | 8g 37s 15c | 2026-12-21 15:43 UTC | 8g 37s 15c | 8g 50s 10c | moving | 7 of 12 | 1 | -10% |
-| Felstone Reaver of Defense | 15239 | 7g 94s 99c | 2026-12-22 13:14 UTC | 7g 64s 99c | 8g 2s 90c | steady | 12 of 12 | 2 | -7% |
+| Felstone Reaver of Arcane Protection | 15239 | 7g 99s 99c | 2026-12-22 13:14 UTC | 8g 18s 57c | 8g 43s 62c | moving | 8 of 12 | 1 | -12% |
+| Felstone Reaver of Defense | 15239 | 7g 94s 99c | 2026-12-22 13:14 UTC | 7g 62s 49c | 8g 0s 40c | steady | 12 of 12 | 2 | -8% |
 | Felstone Reaver of Fire Protection | 15239 | 7g 40s 87c | 2026-12-19 21:49 UTC | 8g 14s 97c | 8g 22s 0c | steady | 7 of 12 | 3 | -9% |
-| Felstone Reaver of Frost Protection | 15239 | 7g 55s 55c | 2026-12-21 15:43 UTC | 7g 37s 50c | 7g 70s 27c | moving | 8 of 12 | 2 | -13% |
+| Felstone Reaver of Frost Protection | 15239 | 19g 37s 0c | 2026-12-22 13:14 UTC | 13g 46s 27c | 7g 85s 0c | moving | 9 of 12 | 2 | +71% |
 | Felstone Reaver of Healing | 15239 | 10g 23s 0c | 2026-12-22 13:14 UTC | 10g 59s 0c | 11g 18s 49c | moving | 10 of 12 | 2 | -29% |
 | Felstone Reaver of Holy Wrath | 15239 | 7g 98s 80c | 2026-12-21 15:43 UTC | 7g 99s 40c | 8g 22s 0c | moving | 9 of 12 | 2 | -18% |
 | Felstone Reaver of Intellect | 15239 | 7g 22s 0c | 2026-11-24 16:00 UTC | 7g 33s 33c |  | too new | 0 of 12 |  |  |
-| Felstone Reaver of Intellect (2) | 15239 | 9g 30s 99c | 2026-12-22 13:14 UTC | 7g 34s 99c | 7g 80s 0c | moving | 11 of 12 | 2 | -12% |
+| Felstone Reaver of Intellect (2) | 15239 | 9g 30s 99c | 2026-12-22 13:14 UTC | 7g 34s 99c | 7g 80s 0c | steady | 11 of 12 | 2 | -12% |
 | Felstone Reaver of Magic | 15239 | 7g 40s 85c | 2026-12-19 21:49 UTC | 7g 67s 0c | 8g 9s 50c | steady | 8 of 12 | 2 | -8% |
-| Felstone Reaver of Nature Protection | 15239 | 8g 24s 11c | 2026-12-22 13:14 UTC | 8g 1s 55c | 8g 65s 3c | steady | 6 of 12 | 2 | -12% |
-| Felstone Reaver of Power | 15239 | 8g 99s 99c | 2026-12-22 13:14 UTC | 8g 19s 88c | 8g 19s 88c | steady | 10 of 12 | 4 | +3% |
+| Felstone Reaver of Nature Protection | 15239 | 8g 24s 11c | 2026-12-22 13:14 UTC | 7g 76s 99c | 8g 55s 96c | steady | 6 of 12 | 2 | -14% |
+| Felstone Reaver of Power | 15239 | 8g 99s 99c | 2026-12-22 13:14 UTC | 8g 9s 39c | 8g 9s 39c | steady | 10 of 12 | 4 | +2% |
 | Felstone Reaver of Shadow Protection | 15239 | 50g 89s 8c | 2026-12-21 15:43 UTC | 7g 19s 55c | 7g 80s 0c | moving | 7 of 12 | 2 | -12% |
-| Felstone Reaver of Spirit (2) | 15239 | 7g 94s 90c | 2026-12-22 13:14 UTC | 7g 60s 42c | 7g 80s 0c | steady | 9 of 12 | 2 | -4% |
+| Felstone Reaver of Spirit (2) | 15239 | 9g 0s 99c | 2026-12-22 13:14 UTC | 7g 60s 42c | 7g 80s 0c | steady | 9 of 12 | 2 | -4% |
 | Felstone Reaver of Stamina | 15239 | 7g 50s 0c | 2026-11-24 16:00 UTC | 7g 44s 67c |  | steady | 0 of 12 |  |  |
 | Felstone Reaver of Stamina (2) | 15239 | 9g 30s 99c | 2026-12-22 13:14 UTC | 8g 61s 25c | 8g 77s 20c | moving | 12 of 12 | 2 | -2% |
-| Felstone Reaver of Strength | 15239 | 11g 99s 0c | 2026-12-22 13:14 UTC | 8g 89s 67c | 8g 34s 83c | steady | 10 of 12 | 3 | +15% |
-| Felstone Reaver of the Bandit | 15239 | 7g 94s 90c | 2026-12-22 13:14 UTC | 7g 32s 49c | 7g 57s 95c | steady | 12 of 12 | 8 | -7% |
-| Felstone Reaver of the Bear | 15239 | 8g 99s 0c | 2026-12-22 13:14 UTC | 7g 57s 49c | 7g 89s 50c | moving | 12 of 12 | 2 | -5% |
-| Felstone Reaver of the Beast | 15239 | 7g 94s 89c | 2026-12-22 13:14 UTC | 7g 24s 27c | 7g 63s 95c | steady | 10 of 12 | 4 | -9% |
-| Felstone Reaver of the Boar | 15239 | 7g 80s 0c | 2026-12-21 15:43 UTC | 7g 74s 0c | 8g 1s 0c | steady | 10 of 12 | 2 | -14% |
+| Felstone Reaver of Strength | 15239 | 13g 0s 0c | 2026-12-22 13:14 UTC | 8g 89s 67c | 8g 34s 83c | steady | 10 of 12 | 3 | +15% |
+| Felstone Reaver of the Bandit | 15239 | 8g 80s 99c | 2026-12-22 13:14 UTC | 7g 32s 49c | 7g 57s 95c | steady | 12 of 12 | 8 | -7% |
+| Felstone Reaver of the Bear | 15239 | 8g 99s 0c | 2026-12-22 13:14 UTC | 7g 57s 49c | 7g 85s 0c | steady | 12 of 12 | 2 | -5% |
+| Felstone Reaver of the Beast | 15239 | 7g 94s 89c | 2026-12-22 13:14 UTC | 7g 24s 27c | 7g 58s 95c | steady | 10 of 12 | 4 | -9% |
+| Felstone Reaver of the Boar | 15239 | 7g 75s 0c | 2026-12-22 13:14 UTC | 7g 77s 50c | 7g 80s 0c | steady | 11 of 12 | 2 | -5% |
 | Felstone Reaver of the Champion | 15239 | 7g 95s 0c | 2026-12-22 13:14 UTC | 7g 95s 0c | 7g 95s 0c | steady | 10 of 12 | 2 | -2% |
-| Felstone Reaver of the Channeler | 15239 | 7g 80s 0c | 2026-12-21 15:43 UTC | 8g 2s 25c | 7g 80s 0c | steady | 5 of 12 | 2 | +3% |
-| Felstone Reaver of the Defender | 15239 | 7g 92s 0c | 2026-12-21 15:43 UTC | 7g 92s 0c | 7g 98s 95c | steady | 9 of 12 | 2 | -9% |
-| Felstone Reaver of the Eagle | 15239 | 8g 85s 8c | 2026-12-22 13:14 UTC | 8g 85s 8c | 8g 85s 8c | steady | 9 of 12 | 2 | +11% |
-| Felstone Reaver of the Elder | 15239 | 8g 79s 99c | 2026-12-22 13:14 UTC | 8g 10s 42c | 8g 0s 99c | steady | 6 of 12 | 2 | +1% |
+| Felstone Reaver of the Channeler | 15239 | 7g 99s 99c | 2026-12-22 13:14 UTC | 7g 89s 99c | 7g 89s 99c | steady | 6 of 12 | 2 | -2% |
+| Felstone Reaver of the Defender | 15239 | 7g 90s 0c | 2026-12-22 13:14 UTC | 7g 92s 0c | 7g 95s 47c | steady | 10 of 12 | 2 | -9% |
+| Felstone Reaver of the Eagle | 15239 | 8g 85s 8c | 2026-12-22 13:14 UTC | 8g 85s 8c | 8g 20s 0c | steady | 9 of 12 | 2 | +11% |
+| Felstone Reaver of the Elder | 15239 | 8g 79s 99c | 2026-12-22 13:14 UTC | 7g 80s 42c | 7g 99s 99c | steady | 6 of 12 | 2 | -3% |
 | Felstone Reaver of the Falcon | 15239 | 7g 99s 99c | 2026-12-22 13:14 UTC | 7g 40s 86c | 7g 61s 95c | steady | 10 of 12 | 3 | -5% |
-| Felstone Reaver of the Gorilla | 15239 | 7g 80s 0c | 2026-12-21 15:43 UTC | 7g 80s 0c | 7g 80s 0c | steady | 9 of 12 | 2 | -2% |
-| Felstone Reaver of the Hierophant | 15239 | 7g 75s 0c | 2026-12-21 15:43 UTC | 7g 57s 49c | 7g 99s 99c | moving | 11 of 12 | 2 | -18% |
+| Felstone Reaver of the Gorilla | 15239 | 7g 90s 0c | 2026-12-22 13:14 UTC | 7g 85s 0c | 7g 85s 0c | steady | 10 of 12 | 2 | -1% |
+| Felstone Reaver of the Hierophant | 15239 | 9g 99s 99c | 2026-12-22 13:14 UTC | 7g 57s 49c | 7g 99s 99c | moving | 12 of 12 | 2 | -12% |
 | Felstone Reaver of the Monkey | 15239 | 7g 92s 0c | 2026-12-21 15:43 UTC | 7g 66s 40c | 7g 97s 49c | steady | 10 of 12 | 4 | -15% |
-| Felstone Reaver of the Owl | 15239 | 7g 94s 90c | 2026-12-22 13:14 UTC | 7g 48s 21c | 7g 94s 90c | steady | 9 of 12 | 3 | -13% |
-| Felstone Reaver of the Physician | 15239 | 7g 40s 85c | 2026-12-19 21:49 UTC | 7g 49s 0c | 7g 49s 0c | moving | 9 of 12 | 2 | -19% |
-| Felstone Reaver of the Prophet | 15239 | 11g 50s 27c | 2026-12-21 15:43 UTC | 8g 6s 33c | 8g 28s 32c | moving | 10 of 12 | 2 | -10% |
+| Felstone Reaver of the Owl | 15239 | 7g 94s 90c | 2026-12-22 13:14 UTC | 7g 48s 21c | 7g 90s 0c | steady | 9 of 12 | 3 | -13% |
+| Felstone Reaver of the Physician | 15239 | 7g 90s 0c | 2026-12-22 13:14 UTC | 7g 44s 92c | 7g 69s 50c | steady | 10 of 12 | 2 | -11% |
+| Felstone Reaver of the Prophet | 15239 | 11g 50s 27c | 2026-12-22 13:14 UTC | 9g 92s 96c | 8g 35s 66c | moving | 11 of 12 | 1 | +21% |
 | Felstone Reaver of the Sorcerer | 15239 | 7g 92s 0c | 2026-12-21 15:43 UTC | 8g 61s 9c | 8g 52s 82c | steady | 6 of 12 | 1 | +2% |
 | Felstone Reaver of the Tiger | 15239 | 7g 94s 90c | 2026-12-22 13:14 UTC | 7g 50s 55c | 7g 67s 0c | steady | 11 of 12 | 3 | -6% |
-| Felstone Reaver of the Whale | 15239 | 8g 0s 0c | 2026-12-22 13:14 UTC | 7g 90s 0c | 7g 90s 0c | moving | 12 of 12 | 1 | -1% |
-| Felstone Reaver of the Wolf | 15239 | 7g 94s 90c | 2026-12-22 13:14 UTC | 7g 94s 90c | 7g 94s 90c | steady | 11 of 12 | 2 | +2% |
+| Felstone Reaver of the Whale | 15239 | 8g 0s 0c | 2026-12-22 13:14 UTC | 7g 89s 99c | 7g 89s 99c | moving | 12 of 12 | 2 | -1% |
+| Felstone Reaver of the Wolf | 15239 | 7g 94s 90c | 2026-12-22 13:14 UTC | 7g 75s 0c | 7g 75s 0c | steady | 11 of 12 | 2 | -1% |
 | Fiery War Axe | 870 | 139g 0s 0c | 2026-12-22 13:14 UTC | 82g 0s 0c | 66g 8s 33c | moving | 12 of 12 | 12 | +37% |
 | Flesh Carver | 4445 | 77s 0c | 2026-12-22 13:14 UTC | 77s 0c | 84s 99c | moving | 11 of 12 | 2 | -22% |
 | Flurry Axe | 871 | 459g 99s 75c | 2026-12-22 13:14 UTC | 494g 48s 49c | 493g 97s 50c | moving | 12 of 12 | 12 | +4% |
-| Forest Defender's Axe | 279260 | 399g 67s 67c | 2026-12-22 13:14 UTC | 447g 13s 95c | 509g 94s 45c | moving | 10 of 12 | 5 | -36% |
+| Forest Defender's Axe | 279260 | 409g 0s 0c | 2026-12-22 13:14 UTC | 447g 13s 95c | 509g 94s 45c | moving | 10 of 12 | 5 | -36% |
 | Forester's Axe | 790 | 20s 17c | 2026-12-22 13:14 UTC | 20s 15c | 20s 13c | steady | 12 of 12 | 59 | +0% |
 | Forester's Axe of Agility | 790 | 20s 17c | 2026-12-22 13:14 UTC | 20s 30c | 22s 87c | volatile | 12 of 12 | 2 | -42% |
 | Forester's Axe of Arcane Protection | 790 | 20s 90c | 2026-12-21 15:43 UTC | 20s 30c | 20s 30c | steady | 9 of 12 | 1 | +0% |
@@ -624,7 +624,7 @@
 | Greater Scythe of the Tiger | 15234 | 2g 0s 0c | 2026-12-22 13:14 UTC | 2g 0s 0c | 1g 45s 9c | moving | 11 of 12 | 2 | +40% |
 | Greater Scythe of the Whale | 15234 | 1g 50s 0c | 2026-12-22 13:14 UTC | 1g 21s 76c | 1g 13s 54c | steady | 11 of 12 | 2 | +7% |
 | Greater Scythe of the Wolf | 15234 | 1g 13s 55c | 2026-12-21 15:43 UTC | 1g 13s 77c | 1g 14s 0c | volatile | 9 of 12 | 3 | -17% |
-| Grimclaw | 1481 | 9g 80s 0c | 2026-12-22 13:14 UTC | 10g 23s 0c | 8g 90s 49c | moving | 12 of 12 | 6 | +43% |
+| Grimclaw | 1481 | 9g 80s 0c | 2026-12-22 13:14 UTC | 10g 22s 0c | 8g 89s 49c | moving | 12 of 12 | 6 | +43% |
 | Grinning Axe | 1639 | 2g 99s 90c | 2026-12-22 13:14 UTC | 2g 84s 94c | 2g 84s 95c | steady | 12 of 12 | 45 | -3% |
 | Grinning Axe of Agility | 1639 | 7g 59s 0c | 2026-12-22 13:14 UTC | 5g 80s 0c | 5g 80s 0c | moving | 11 of 12 | 1 | +39% |
 | Grinning Axe of Arcane Protection | 1639 | 2g 85s 0c | 2026-12-18 10:37 UTC | 2g 92s 50c | 3g 25s 38c | moving | 6 of 12 | 1 | -17% |
@@ -738,7 +738,7 @@
 | Heavy Flint Axe | 4019 | 88s 0c | 2026-12-22 13:14 UTC | 83s 66c | 83s 71c | steady | 12 of 12 | 8 | +0% |
 | Heavy Mithril Axe | 7941 | 2g 89s 94c | 2026-12-22 13:14 UTC | 1g 57s 50c | 1g 80s 42c | moving | 12 of 12 | 72 | -16% |
 | Hefty War Axe | 3779 | 28s 48c | 2026-12-22 13:14 UTC | 28s 65c | 28s 65c | steady | 12 of 12 | 16 | +1% |
-| Hellslayer Battle Axe | 13017 | 3g 18s 0c | 2026-12-22 13:14 UTC | 3g 15s 0c | 3g 15s 0c | moving | 12 of 12 | 16 | -3% |
+| Hellslayer Battle Axe | 13017 | 6g 30s 0c | 2026-12-22 13:14 UTC | 3g 15s 0c | 3g 15s 0c | moving | 12 of 12 | 16 | -3% |
 | Hillborne Axe | 2080 | 70s 0c | 2026-12-22 13:14 UTC | 65s 81c | 65s 79c | steady | 12 of 12 | 48 | +0% |
 | Hillborne Axe of Agility | 2080 | 65s 68c | 2026-12-19 21:49 UTC | 1g 0s 0c | 1g 0s 0c | moving | 9 of 12 | 2 | +0% |
 | Hillborne Axe of Arcane Protection | 2080 | 65s 80c | 2026-12-19 21:49 UTC | 1g 66s 79c | 68s 39c | volatile | 6 of 12 | 1 | +139% |
@@ -778,17 +778,17 @@
 | Hillborne Axe of the Tiger | 2080 | 99s 90c | 2026-12-22 13:14 UTC | 1g 64s 94c | 79s 41c | volatile | 12 of 12 | 3 | +147% |
 | Hillborne Axe of the Whale | 2080 | 65s 84c | 2026-12-21 15:43 UTC | 65s 84c | 65s 82c | steady | 7 of 12 | 2 | +0% |
 | Hillborne Axe of the Wolf | 2080 | 65s 68c | 2026-12-19 21:49 UTC | 65s 79c | 65s 79c | moving | 9 of 12 | 3 | -34% |
-| Huge Thorium Battleaxe | 12775 | 9g 46s 49c | 2026-12-22 13:14 UTC | 8g 97s 22c | 9g 58s 74c | moving | 12 of 12 | 23 | -9% |
-| Jagged Axe | 13818 | 1g 35s 0c | 2026-12-22 13:14 UTC | 1g 37s 0c | 1g 39s 43c | steady | 12 of 12 | 14 | -6% |
+| Huge Thorium Battleaxe | 12775 | 9g 46s 49c | 2026-12-22 13:14 UTC | 8g 96s 91c | 9g 58s 42c | moving | 12 of 12 | 23 | -9% |
+| Jagged Axe | 13818 | 1g 35s 0c | 2026-12-22 13:14 UTC | 1g 37s 0c | 1g 39s 43c | steady | 12 of 12 | 15 | -6% |
 | Kang the Decapitator | 2291 | 65g 0s 0c | 2026-12-22 13:14 UTC | 66g 99s 98c | 64g 50s 0c | steady | 12 of 12 | 13 | +7% |
 | Keen Axe | 3785 | 37s 0c | 2026-12-22 13:14 UTC | 36s 50c | 36s 50c | steady | 12 of 12 | 13 | +0% |
-| Killmaim | 13016 | 1g 28s 0c | 2026-12-22 13:14 UTC | 1g 69s 50c | 1g 70s 49c | volatile | 12 of 12 | 18 | -1% |
+| Killmaim | 13016 | 1g 99s 90c | 2026-12-22 13:14 UTC | 1g 69s 50c | 1g 70s 49c | volatile | 12 of 12 | 18 | -1% |
 | Large Axe | 2491 | 99s 98c | 2026-12-22 13:14 UTC | 11s 10c | 24s 38c | volatile | 12 of 12 | 16 | -55% |
-| Lord Alexander's Battle Axe | 13003 | 7g 19s 0c | 2026-12-22 13:14 UTC | 6g 84s 50c | 6g 92s 83c | moving | 12 of 12 | 23 | -1% |
+| Lord Alexander's Battle Axe | 13003 | 7g 19s 0c | 2026-12-22 13:14 UTC | 6g 43s 99c | 6g 66s 65c | moving | 12 of 12 | 26 | -7% |
 | Lumbering Ogre Axe | 1521 | 3g 94s 98c | 2026-12-22 13:14 UTC | 2g 89s 0c | 3g 0s 0c | moving | 9 of 12 | 6 | -4% |
 | Lumberjack Axe | 768 | 3s 0c | 2026-12-22 13:14 UTC | 1s 53c | 1s 78c | moving | 12 of 12 | 12 | -16% |
 | Lupine Axe | 1220 | 5g 99s 0c | 2026-12-22 13:14 UTC | 5g 99s 0c | 5g 99s 0c | steady | 5 of 12 | 1 |  |
-| Manslayer | 10570 | 28g 66s 98c | 2026-12-22 13:14 UTC | 34g 95s 50c | 31g 78s 98c | volatile | 12 of 12 | 6 | +39% |
+| Manslayer | 10570 | 28g 66s 98c | 2026-12-22 13:14 UTC | 34g 95s 50c | 31g 28s 98c | volatile | 12 of 12 | 7 | +39% |
 | Marauder Axe | 4826 | 1g 0s 0c | 2026-12-14 19:00 UTC | 2g 0s 0c | 1g 80s 0c | volatile | 4 of 12 | 1 | +62% |
 | Massive Battle Axe | 15269 | 30s 35c | 2026-12-22 13:14 UTC | 30s 31c | 30s 28c | steady | 12 of 12 | 56 | +0% |
 | Massive Battle Axe of Agility | 15269 | 80s 0c | 2026-12-22 13:14 UTC | 73s 0c | 95s 0c | volatile | 11 of 12 | 5 | -36% |
@@ -860,38 +860,38 @@
 | Monstrous War Axe of the Tiger | 1640 | 1g 56s 70c | 2026-12-22 13:14 UTC | 1g 57s 34c | 1g 91s 50c | volatile | 12 of 12 | 4 | -56% |
 | Monstrous War Axe of the Whale | 1640 | 1g 57s 98c | 2026-12-21 15:43 UTC | 1g 59s 85c | 1g 63s 0c | moving | 9 of 12 | 1 | -2% |
 | Monstrous War Axe of the Wolf | 1640 | 3g 99s 98c | 2026-12-19 21:49 UTC | 2g 8s 4c | 1g 72s 13c | volatile | 10 of 12 | 3 | +21% |
-| Moon Cleaver | 15236 | 2g 75s 0c | 2026-12-22 13:14 UTC | 2g 74s 83c | 2g 74s 96c | steady | 12 of 12 | 37 | +0% |
+| Moon Cleaver | 15236 | 2g 85s 0c | 2026-12-22 13:14 UTC | 2g 74s 83c | 2g 74s 96c | steady | 12 of 12 | 37 | +0% |
 | Moon Cleaver of Agility | 15236 | 2g 75s 0c | 2026-12-22 13:14 UTC | 2g 75s 93c | 2g 80s 0c | moving | 7 of 12 | 2 | -21% |
 | Moon Cleaver of Arcane Protection | 15236 | 5g 13s 0c | 2026-12-22 13:14 UTC | 3g 93s 94c | 3g 14s 0c | volatile | 11 of 12 | 1 | +25% |
 | Moon Cleaver of Defense | 15236 | 2g 74s 79c | 2026-12-18 10:37 UTC | 2g 74s 92c | 2g 74s 96c | steady | 6 of 12 | 1 | -1% |
 | Moon Cleaver of Fire Protection | 15236 | 2g 74s 78c | 2026-12-19 21:49 UTC | 3g 47s 39c | 2g 75s 0c | steady | 3 of 12 | 1 | +21% |
 | Moon Cleaver of Frost Protection | 15236 | 3g 75s 0c | 2026-12-22 13:14 UTC | 3g 1s 93c | 2g 89s 96c | steady | 4 of 12 | 1 |  |
 | Moon Cleaver of Healing | 15236 | 5g 99s 99c | 2026-12-22 13:14 UTC | 3g 1s 95c | 3g 25s 97c | moving | 8 of 12 | 1 | -14% |
-| Moon Cleaver of Holy Wrath | 15236 | 4g 12s 28c | 2026-12-22 13:14 UTC | 3g 54s 9c | 4g 76s 0c | moving | 9 of 12 | 1 | -38% |
-| Moon Cleaver of Intellect (2) | 15236 | 2g 76s 84c | 2026-12-22 13:14 UTC | 2g 76s 84c | 2g 76s 0c | steady | 9 of 12 | 1 | +1% |
+| Moon Cleaver of Holy Wrath | 15236 | 4g 12s 28c | 2026-12-22 13:14 UTC | 2g 90s 45c | 4g 76s 0c | moving | 9 of 12 | 1 | -49% |
+| Moon Cleaver of Intellect (2) | 15236 | 9g 74s 79c | 2026-12-22 13:14 UTC | 2g 76s 84c | 2g 76s 0c | steady | 9 of 12 | 1 | +1% |
 | Moon Cleaver of Magic | 15236 | 4g 69s 69c | 2026-12-21 15:43 UTC | 4g 69s 69c | 3g 97s 44c | moving | 8 of 12 | 1 | +71% |
-| Moon Cleaver of Nature Protection | 15236 | 2g 76s 85c | 2026-12-21 15:43 UTC | 2g 74s 87c | 2g 74s 92c | steady | 7 of 12 | 1 | +0% |
+| Moon Cleaver of Nature Protection | 15236 | 2g 85s 0c | 2026-12-22 13:14 UTC | 2g 74s 87c | 2g 75s 46c | steady | 8 of 12 | 1 | +0% |
 | Moon Cleaver of Power | 15236 | 2g 74s 78c | 2026-12-19 08:23 UTC | 2g 74s 92c | 2g 74s 96c | steady | 8 of 12 | 2 | -6% |
 | Moon Cleaver of Shadow Protection | 15236 | 2g 74s 92c | 2026-12-15 20:23 UTC | 2g 76s 96c |  | steady | 2 of 12 | 1 | -2% |
-| Moon Cleaver of Spirit (2) | 15236 | 2g 76s 85c | 2026-12-21 15:43 UTC | 2g 74s 92c | 2g 76s 85c | moving | 9 of 12 | 2 | -20% |
+| Moon Cleaver of Spirit (2) | 15236 | 2g 99s 0c | 2026-12-22 13:14 UTC | 2g 75s 88c | 2g 87s 92c | steady | 10 of 12 | 2 | -9% |
 | Moon Cleaver of Stamina | 15236 | 2g 97s 0c | 2026-11-24 16:00 UTC | 2g 90s 50c |  | too new | 0 of 12 |  |  |
-| Moon Cleaver of Stamina (2) | 15236 | 2g 76s 85c | 2026-12-21 15:43 UTC | 2g 75s 86c | 2g 78s 90c | steady | 9 of 12 | 1 | -6% |
+| Moon Cleaver of Stamina (2) | 15236 | 2g 85s 0c | 2026-12-22 13:14 UTC | 2g 75s 86c | 2g 81s 95c | steady | 10 of 12 | 1 | -9% |
 | Moon Cleaver of Strength | 15236 | 3g 50s 0c | 2026-12-22 13:14 UTC | 2g 85s 38c | 2g 76s 0c | steady | 11 of 12 | 2 | +3% |
-| Moon Cleaver of the Bandit | 15236 | 2g 76s 85c | 2026-12-22 13:14 UTC | 2g 74s 88c | 2g 76s 0c | steady | 11 of 12 | 4 | -1% |
+| Moon Cleaver of the Bandit | 15236 | 3g 60s 0c | 2026-12-22 13:14 UTC | 2g 74s 88c | 2g 76s 0c | steady | 11 of 12 | 4 | -1% |
 | Moon Cleaver of the Bear | 15236 | 2g 76s 84c | 2026-12-22 13:14 UTC | 2g 76s 84c | 2g 77s 92c | volatile | 10 of 12 | 2 | -1% |
 | Moon Cleaver of the Beast | 15236 | 9g 49s 0c | 2026-12-22 13:14 UTC | 2g 74s 88c | 2g 75s 0c | moving | 11 of 12 | 2 | -1% |
-| Moon Cleaver of the Boar | 15236 | 2g 76s 85c | 2026-12-21 15:43 UTC | 2g 75s 88c | 2g 76s 85c | moving | 9 of 12 | 2 | -2% |
+| Moon Cleaver of the Boar | 15236 | 2g 85s 0c | 2026-12-22 13:14 UTC | 2g 80s 92c | 2g 78s 42c | moving | 10 of 12 | 2 | +1% |
 | Moon Cleaver of the Champion | 15236 | 2g 75s 0c | 2026-12-22 13:14 UTC | 2g 85s 45c | 2g 87s 40c | steady | 8 of 12 | 2 | -7% |
 | Moon Cleaver of the Channeler | 15236 | 6g 76s 85c | 2026-12-22 13:14 UTC | 5g 73s 0c | 5g 73s 0c | moving | 7 of 12 | 1 | +35% |
-| Moon Cleaver of the Defender | 15236 | 2g 75s 0c | 2026-12-22 13:14 UTC | 2g 75s 92c | 2g 76s 42c | volatile | 12 of 12 | 2 | +0% |
+| Moon Cleaver of the Defender | 15236 | 4g 0s 0c | 2026-12-22 13:14 UTC | 2g 75s 92c | 2g 76s 42c | volatile | 12 of 12 | 2 | +0% |
 | Moon Cleaver of the Eagle | 15236 | 2g 76s 85c | 2026-12-21 15:43 UTC | 2g 76s 85c | 2g 77s 92c | moving | 8 of 12 | 1 | -1% |
 | Moon Cleaver of the Elder | 15236 | 2g 74s 78c | 2026-12-19 08:23 UTC | 2g 74s 79c | 2g 74s 83c | steady | 4 of 12 | 1 | -7% |
-| Moon Cleaver of the Falcon | 15236 | 2g 95s 88c | 2026-12-21 15:43 UTC | 2g 74s 88c | 2g 76s 44c | steady | 6 of 12 | 1 | -4% |
-| Moon Cleaver of the Gorilla | 15236 | 2g 74s 78c | 2026-12-19 21:49 UTC | 2g 74s 85c | 2g 74s 92c | steady | 10 of 12 | 2 | -1% |
-| Moon Cleaver of the Hierophant | 15236 | 2g 95s 90c | 2026-12-21 15:43 UTC | 2g 85s 41c | 2g 85s 49c | steady | 8 of 12 | 1 | +0% |
-| Moon Cleaver of the Monkey | 15236 | 3g 0s 0c | 2026-12-18 10:37 UTC | 2g 89s 0c | 2g 99s 99c | moving | 6 of 12 | 1 | -3% |
+| Moon Cleaver of the Falcon | 15236 | 2g 85s 0c | 2026-12-22 13:14 UTC | 2g 79s 94c | 2g 78s 0c | steady | 7 of 12 | 1 |  |
+| Moon Cleaver of the Gorilla | 15236 | 2g 85s 0c | 2026-12-22 13:14 UTC | 2g 74s 79c | 2g 74s 93c | steady | 11 of 12 | 2 | +0% |
+| Moon Cleaver of the Hierophant | 15236 | 2g 85s 0c | 2026-12-22 13:14 UTC | 2g 90s 45c | 2g 85s 0c | steady | 9 of 12 | 1 | +5% |
+| Moon Cleaver of the Monkey | 15236 | 3g 80s 0c | 2026-12-22 13:14 UTC | 3g 40s 0c | 3g 0s 0c | moving | 7 of 12 | 1 | +13% |
 | Moon Cleaver of the Owl | 15236 | 4g 12s 28c | 2026-12-22 13:14 UTC | 2g 74s 84c | 2g 78s 0c | moving | 11 of 12 | 2 | -1% |
-| Moon Cleaver of the Physician | 15236 | 2g 78s 0c | 2026-12-19 21:49 UTC | 3g 41s 52c | 4g 5s 5c | moving | 7 of 12 | 2 | -23% |
+| Moon Cleaver of the Physician | 15236 | 4g 27s 50c | 2026-12-22 13:14 UTC | 4g 5s 5c | 4g 16s 27c | moving | 8 of 12 | 2 | -9% |
 | Moon Cleaver of the Prophet | 15236 | 20g 98s 20c | 2026-12-22 13:14 UTC | 3g 66s 99c | 3g 82s 99c | moving | 10 of 12 | 2 | -8% |
 | Moon Cleaver of the Sorcerer | 15236 | 3g 0s 0c | 2026-12-22 13:14 UTC | 3g 56s 14c | 3g 0s 0c | moving | 9 of 12 | 1 | +19% |
 | Moon Cleaver of the Tiger | 15236 | 2g 76s 85c | 2026-12-21 15:43 UTC | 2g 74s 92c | 2g 74s 97c | moving | 8 of 12 | 2 | -16% |
@@ -900,64 +900,64 @@
 | Night Reaver | 1318 | 18g 86s 0c | 2026-12-22 13:14 UTC | 7g 8s 26c | 6g 58s 33c | volatile | 12 of 12 | 14 | +13% |
 | Obsidian Cleaver | 9383 | 40g 0s 0c | 2026-12-22 13:14 UTC | 20g 81s 27c | 14g 73s 98c | volatile | 12 of 12 | 4 | +74% |
 | Orcish Cleaver | 4949 | 6g 99s 0c | 2026-12-22 13:14 UTC | 4g 99s 0c | 4g 99s 0c | moving | 5 of 12 | 2 |  |
-| Prospector Axe | 12975 | 5g 80s 0c | 2026-12-22 13:14 UTC | 5g 99s 99c | 5g 89s 99c | moving | 12 of 12 | 20 | +33% |
-| Razor Axe | 15272 | 5g 30s 0c | 2026-12-22 13:14 UTC | 5g 17s 61c | 5g 17s 84c | steady | 12 of 12 | 62 | -3% |
+| Prospector Axe | 12975 | 5g 80s 0c | 2026-12-22 13:14 UTC | 5g 99s 99c | 5g 60s 10c | moving | 12 of 12 | 21 | +33% |
+| Razor Axe | 15272 | 5g 30s 0c | 2026-12-22 13:14 UTC | 5g 17s 61c | 5g 17s 84c | steady | 12 of 12 | 70 | -3% |
 | Razor Axe of Agility | 15272 | 7g 0s 0c | 2026-12-22 13:14 UTC | 6g 19s 97c | 6g 7s 69c | moving | 10 of 12 | 2 | +12% |
-| Razor Axe of Arcane Protection | 15272 | 5g 29s 0c | 2026-12-21 15:43 UTC | 5g 17s 84c | 5g 18s 30c | steady | 9 of 12 | 1 | -15% |
+| Razor Axe of Arcane Protection | 15272 | 5g 20s 0c | 2026-12-22 13:14 UTC | 5g 18s 92c | 5g 19s 15c | steady | 10 of 12 | 1 | -7% |
 | Razor Axe of Fire Protection | 15272 | 5g 17s 84c | 2026-12-16 04:15 UTC | 5g 54s 0c | 5g 77s 0c | moving | 6 of 12 | 1 | -18% |
-| Razor Axe of Frost Protection | 15272 | 5g 29s 99c | 2026-12-21 15:43 UTC | 5g 23s 91c | 5g 97s 0c | volatile | 7 of 12 | 3 | -52% |
+| Razor Axe of Frost Protection | 15272 | 8g 0s 0c | 2026-12-22 13:14 UTC | 5g 73s 91c | 6g 7s 42c | volatile | 8 of 12 | 2 | -32% |
 | Razor Axe of Healing | 15272 | 5g 18s 20c | 2026-12-21 15:43 UTC | 5g 50s 0c | 5g 52s 0c | moving | 10 of 12 | 2 | -6% |
 | Razor Axe of Holy Wrath | 15272 | 6g 44s 3c | 2026-12-22 13:14 UTC | 5g 17s 84c | 5g 18s 20c | steady | 11 of 12 | 3 | -7% |
 | Razor Axe of Intellect | 15272 | 8g 49s 0c | 2026-11-24 16:00 UTC | 6g 99s 50c |  | too new | 0 of 12 |  |  |
 | Razor Axe of Intellect (2) | 15272 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 50s 0c | 6g 15s 50c | volatile | 11 of 12 | 5 | -12% |
-| Razor Axe of Magic | 15272 | 5g 40s 0c | 2026-12-22 13:14 UTC | 5g 17s 84c | 5g 29s 11c | steady | 10 of 12 | 3 | -16% |
+| Razor Axe of Magic | 15272 | 5g 40s 0c | 2026-12-22 13:14 UTC | 5g 17s 84c | 5g 24s 11c | steady | 10 of 12 | 3 | -16% |
 | Razor Axe of Nature Protection | 15272 | 5g 18s 20c | 2026-12-21 15:43 UTC | 8g 0s 0c | 8g 0s 0c | volatile | 8 of 12 | 2 | +29% |
 | Razor Axe of Power | 15272 | 7g 7s 7c | 2026-12-22 13:14 UTC | 5g 17s 49c | 5g 17s 85c | steady | 11 of 12 | 2 | -12% |
 | Razor Axe of Shadow Protection | 15272 | 15g 7s 0c | 2026-12-22 13:14 UTC | 5g 17s 65c | 5g 17s 84c | steady | 9 of 12 | 1 | -18% |
 | Razor Axe of Spirit | 15272 | 6g 0s 0c | 2026-11-22 | 6g 0s 0c |  | too new | 0 of 12 |  |  |
-| Razor Axe of Spirit (2) | 15272 | 5g 30s 0c | 2026-12-21 15:43 UTC | 6g 32s 0c | 6g 18s 99c | moving | 11 of 12 | 3 | +1% |
+| Razor Axe of Spirit (2) | 15272 | 9g 0s 0c | 2026-12-22 13:14 UTC | 7g 15s 0c | 6g 25s 49c | moving | 12 of 12 | 3 | +14% |
 | Razor Axe of Stamina | 15272 | 5g 99s 0c | 2026-11-22 | 5g 99s 0c |  | too new | 0 of 12 |  |  |
 | Razor Axe of Stamina (2) | 15272 | 5g 18s 20c | 2026-12-21 15:43 UTC | 5g 17s 85c | 5g 18s 22c | steady | 8 of 12 | 2 | -12% |
 | Razor Axe of Strength | 15272 | 5g 75s 0c | 2026-12-22 13:14 UTC | 5g 46s 60c | 5g 81s 50c | moving | 12 of 12 | 2 | -10% |
 | Razor Axe of the Bandit | 15272 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 17s 61c | 5g 18s 2c | steady | 12 of 12 | 5 | -6% |
-| Razor Axe of the Bear | 15272 | 12g 34s 0c | 2026-12-22 13:14 UTC | 5g 17s 66c | 5g 36s 15c | steady | 10 of 12 | 1 | -11% |
+| Razor Axe of the Bear | 15272 | 12g 34s 0c | 2026-12-22 13:14 UTC | 5g 17s 66c | 5g 36s 15c | steady | 10 of 12 | 2 | -11% |
 | Razor Axe of the Beast | 15272 | 5g 75s 0c | 2026-12-22 13:14 UTC | 5g 17s 61c | 5g 18s 2c | steady | 12 of 12 | 4 | -3% |
-| Razor Axe of the Boar | 15272 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 17s 66c | 5g 23s 92c | steady | 12 of 12 | 1 | -12% |
+| Razor Axe of the Boar | 15272 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 17s 66c | 5g 18s 91c | steady | 12 of 12 | 2 | -12% |
 | Razor Axe of the Channeler | 15272 | 7g 0s 0c | 2026-12-19 21:49 UTC | 6g 0s 0c | 6g 0s 0c | moving | 9 of 12 | 2 | +0% |
 | Razor Axe of the Eagle | 15272 | 5g 99s 0c | 2026-12-22 13:14 UTC | 5g 18s 2c | 5g 18s 22c | steady | 10 of 12 | 2 | -6% |
-| Razor Axe of the Elder | 15272 | 6g 29s 0c | 2026-12-22 13:14 UTC | 5g 30s 0c | 6g 19s 99c | steady | 9 of 12 | 1 | -16% |
+| Razor Axe of the Elder | 15272 | 6g 29s 0c | 2026-12-22 13:14 UTC | 5g 20s 0c | 6g 8s 80c | steady | 9 of 12 | 2 | -17% |
 | Razor Axe of the Falcon | 15272 | 50g 34s 0c | 2026-12-22 13:14 UTC | 7g 17s 50c | 5g 97s 0c | moving | 9 of 12 | 3 | +29% |
 | Razor Axe of the Gorilla | 15272 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 17s 39c | 6g 0s 80c | steady | 9 of 12 | 3 | -17% |
-| Razor Axe of the Hierophant | 15272 | 5g 17s 39c | 2026-12-19 21:49 UTC | 5g 17s 39c | 5g 17s 84c | steady | 9 of 12 | 2 | -16% |
-| Razor Axe of the Knight | 15272 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 17s 84c | 5g 33s 92c | steady | 12 of 12 | 3 | -11% |
-| Razor Axe of the Monkey | 15272 | 5g 65s 0c | 2026-12-22 13:14 UTC | 5g 41s 60c | 5g 77s 52c | volatile | 12 of 12 | 4 | -11% |
+| Razor Axe of the Hierophant | 15272 | 5g 30s 0c | 2026-12-22 13:14 UTC | 5g 17s 61c | 5g 23s 92c | steady | 10 of 12 | 2 | -7% |
+| Razor Axe of the Knight | 15272 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 17s 84c | 5g 18s 92c | steady | 12 of 12 | 3 | -11% |
+| Razor Axe of the Monkey | 15272 | 5g 65s 0c | 2026-12-22 13:14 UTC | 5g 19s 10c | 5g 55s 2c | volatile | 12 of 12 | 4 | -15% |
 | Razor Axe of the Owl | 15272 | 5g 30s 0c | 2026-12-22 13:14 UTC | 5g 17s 84c | 5g 28s 44c | steady | 11 of 12 | 2 | -11% |
-| Razor Axe of the Physician | 15272 | 9g 99s 99c | 2026-12-22 13:14 UTC | 5g 18s 20c | 5g 34s 14c | steady | 10 of 12 | 2 | -16% |
-| Razor Axe of the Prophet | 15272 | 6g 29s 0c | 2026-12-22 13:14 UTC | 6g 29s 0c | 6g 22s 99c | steady | 11 of 12 | 2 | +4% |
+| Razor Axe of the Physician | 15272 | 9g 99s 99c | 2026-12-22 13:14 UTC | 5g 18s 20c | 5g 19s 15c | steady | 10 of 12 | 2 | -16% |
+| Razor Axe of the Prophet | 15272 | 6g 29s 0c | 2026-12-22 13:14 UTC | 6g 15s 0c | 6g 15s 0c | steady | 11 of 12 | 2 | +1% |
 | Razor Axe of the Sorcerer | 15272 | 5g 40s 0c | 2026-12-22 13:14 UTC | 6g 75s 14c | 5g 75s 14c | moving | 8 of 12 | 2 | +21% |
-| Razor Axe of the Tiger | 15272 | 5g 18s 20c | 2026-12-21 15:43 UTC | 6g 89s 79c | 6g 15s 99c | moving | 11 of 12 | 2 | +25% |
+| Razor Axe of the Tiger | 15272 | 7g 77s 0c | 2026-12-22 13:14 UTC | 6g 89s 79c | 6g 52s 89c | moving | 12 of 12 | 2 | +18% |
 | Razor Axe of the Whale | 15272 | 6g 30s 0c | 2026-12-22 13:14 UTC | 5g 17s 84c | 5g 18s 20c | steady | 11 of 12 | 3 | -10% |
-| Razor Axe of the Wolf | 15272 | 5g 65s 0c | 2026-12-22 13:14 UTC | 5g 17s 80c | 5g 18s 26c | steady | 10 of 12 | 2 | -3% |
-| Razor's Edge | 12990 | 2g 45s 98c | 2026-12-22 13:14 UTC | 2g 41s 79c | 1g 94s 74c | moving | 12 of 12 | 18 | +66% |
-| Resurged Axe | 287006 | 5g 86s 67c | 2026-12-22 13:14 UTC | 5g 88s 17c | 4g 43s 0c | volatile | 12 of 12 | 10 | +60% |
+| Razor Axe of the Wolf | 15272 | 6g 20s 0c | 2026-12-22 13:14 UTC | 5g 17s 80c | 5g 18s 26c | steady | 10 of 12 | 2 | -3% |
+| Razor's Edge | 12990 | 2g 47s 98c | 2026-12-22 13:14 UTC | 2g 41s 79c | 1g 94s 74c | moving | 12 of 12 | 18 | +66% |
+| Resurged Axe | 287006 | 5g 86s 67c | 2026-12-22 13:14 UTC | 5g 87s 67c | 4g 43s 0c | volatile | 12 of 12 | 10 | +60% |
 | Ribsplitter | 12527 | 11g 94s 89c | 2026-12-22 13:14 UTC | 9g 99s 0c | 9g 99s 0c | moving | 12 of 12 | 26 | +5% |
 | Ribsplitter of Agility | 12527 | 49g 99s 99c | 2026-12-22 13:14 UTC | 24g 99s 99c | 30g 99s 99c | volatile | 9 of 12 | 2 | -25% |
 | Ribsplitter of Holy Wrath | 12527 | 29g 99s 99c | 2026-12-22 13:14 UTC | 22g 99s 99c | 14g 44s 98c | moving | 8 of 12 | 2 | +93% |
 | Ribsplitter of Power | 12527 | 24g 99s 99c | 2026-12-22 13:14 UTC | 24g 99s 99c | 23g 97s 60c | volatile | 11 of 12 | 2 | +22% |
 | Ribsplitter of Stamina | 12527 | 12g 99s 0c | 2026-11-24 16:00 UTC | 12g 99s 0c |  | too new | 0 of 12 |  |  |
-| Ribsplitter of Stamina (2) | 12527 | 11g 94s 89c | 2026-12-22 13:14 UTC | 13g 34s 94c | 14g 37s 48c | moving | 10 of 12 | 2 | -13% |
+| Ribsplitter of Stamina (2) | 12527 | 13g 0s 0c | 2026-12-22 13:14 UTC | 13g 34s 94c | 14g 37s 48c | moving | 10 of 12 | 2 | -13% |
 | Ribsplitter of Strength | 12527 | 27g 99s 90c | 2026-12-22 13:14 UTC | 40g 0s 0c | 20g 99s 99c | volatile | 11 of 12 | 2 | +141% |
-| Ribsplitter of the Bandit | 12527 | 22g 0s 0c | 2026-12-22 13:14 UTC | 18g 99s 98c | 18g 55s 43c | moving | 12 of 12 | 3 | +4% |
+| Ribsplitter of the Bandit | 12527 | 24g 99s 99c | 2026-12-22 13:14 UTC | 18g 99s 98c | 18g 55s 43c | moving | 12 of 12 | 3 | +4% |
 | Ribsplitter of the Bear | 12527 | 25g 0s 0c | 2026-12-22 13:14 UTC | 24g 73s 98c | 24g 73s 98c | volatile | 11 of 12 | 2 | -5% |
-| Ribsplitter of the Beast | 12527 | 15g 0s 0c | 2026-12-22 13:14 UTC | 17g 9s 99c | 16g 59s 99c | moving | 11 of 12 | 3 | +3% |
-| Ribsplitter of the Boar | 12527 | 24g 49s 98c | 2026-12-21 15:43 UTC | 17g 24s 98c | 12g 14s 99c | volatile | 7 of 12 | 2 | +42% |
-| Ribsplitter of the Champion | 12527 | 25g 0s 0c | 2026-12-22 13:14 UTC | 25g 0s 0c | 19g 49s 99c | volatile | 8 of 12 | 2 | +39% |
-| Ribsplitter of the Defender | 12527 | 18g 68s 99c | 2026-12-19 21:49 UTC | 21g 49s 99c | 18g 68s 99c | moving | 7 of 12 | 1 | +113% |
-| Ribsplitter of the Eagle | 12527 | 11g 94s 99c | 2026-12-22 13:14 UTC | 9g 99s 99c | 10g 75s 49c | moving | 6 of 12 | 1 | -13% |
+| Ribsplitter of the Beast | 12527 | 29g 99s 99c | 2026-12-22 13:14 UTC | 17g 9s 99c | 16g 59s 99c | moving | 11 of 12 | 3 | +3% |
+| Ribsplitter of the Boar | 12527 | 11g 49s 97c | 2026-12-22 13:14 UTC | 17g 99s 97c | 11g 82s 48c | volatile | 8 of 12 | 2 | +62% |
+| Ribsplitter of the Champion | 12527 | 25g 0s 0c | 2026-12-22 13:14 UTC | 24g 99s 99c | 19g 49s 99c | volatile | 8 of 12 | 2 | +39% |
+| Ribsplitter of the Defender | 12527 | 18g 0s 0c | 2026-12-22 13:14 UTC | 18g 68s 99c | 18g 34s 49c | volatile | 8 of 12 | 1 | +49% |
+| Ribsplitter of the Eagle | 12527 | 11g 95s 0c | 2026-12-22 13:14 UTC | 9g 99s 99c | 10g 75s 49c | moving | 6 of 12 | 1 | -13% |
 | Ribsplitter of the Monkey | 12527 | 29g 99s 33c | 2026-12-22 13:14 UTC | 29g 99s 33c | 29g 99s 33c | volatile | 11 of 12 | 3 | -16% |
-| Ribsplitter of the Tiger | 12527 | 25g 0s 0c | 2026-12-22 13:14 UTC | 25g 49s 99c | 25g 99s 99c | moving | 9 of 12 | 1 | -15% |
+| Ribsplitter of the Tiger | 12527 | 29g 99s 99c | 2026-12-22 13:14 UTC | 25g 49s 99c | 25g 99s 99c | moving | 9 of 12 | 1 | -15% |
 | Ribsplitter of the Whale | 12527 | 9g 68s 99c | 2026-12-19 21:49 UTC | 9g 99s 0c | 9g 99s 0c | moving | 9 of 12 | 1 | +11% |
-| Ribsplitter of the Wolf | 12527 | 11g 94s 90c | 2026-12-22 13:14 UTC | 15g 99s 99c | 14g 35s 63c | volatile | 8 of 12 | 2 | +11% |
+| Ribsplitter of the Wolf | 12527 | 50g 49s 97c | 2026-12-22 13:14 UTC | 15g 99s 99c | 14g 35s 63c | volatile | 8 of 12 | 2 | +11% |
 | Ridge Cleaver | 15230 | 27s 57c | 2026-12-22 13:14 UTC | 27s 53c | 27s 49c | steady | 12 of 12 | 46 | +0% |
 | Ridge Cleaver of Agility | 15230 | 27s 51c | 2026-12-19 08:23 UTC | 50s 70c | 50s 70c | volatile | 6 of 12 | 2 | +64% |
 | Ridge Cleaver of Arcane Protection | 15230 | 27s 50c | 2026-12-19 08:23 UTC | 34s 82c | 42s 0c | volatile | 7 of 12 | 2 | -84% |
@@ -1059,7 +1059,7 @@
 | Scalping Tomahawk of the Whale | 4561 | 75s 0c | 2026-12-19 21:49 UTC | 60s 22c | 45s 47c | volatile | 8 of 12 | 3 | +168% |
 | Scalping Tomahawk of the Wolf | 4561 | 49s 99c | 2026-12-21 15:43 UTC | 37s 0c | 37s 93c | volatile | 11 of 12 | 5 | -5% |
 | Scythe Axe | 5749 | 2g 9s 99c | 2026-12-19 21:49 UTC | 4g 84s 98c | 6g 45s 0c | volatile | 10 of 12 | 2 | -10% |
-| Serathil | 13015 | 6g 59s 97c | 2026-12-22 13:14 UTC | 7g 0s 0c | 7g 75s 0c | moving | 12 of 12 | 12 | -14% |
+| Serathil | 13015 | 6g 59s 97c | 2026-12-22 13:14 UTC | 7g 0s 0c | 7g 75s 0c | moving | 12 of 12 | 14 | -14% |
 | Severing Axe | 4562 | 5s 70c | 2026-12-22 13:14 UTC | 3s 71c | 3s 52c | moving | 12 of 12 | 112 | +5% |
 | Severing Axe of Agility | 4562 | 48s 99c | 2026-12-22 13:14 UTC | 18s 24c | 18s 80c | volatile | 12 of 12 | 5 | -6% |
 | Severing Axe of Arcane Protection | 4562 | 6s 7c | 2026-12-22 13:14 UTC | 5s 60c | 5s 83c | volatile | 10 of 12 | 3 | -29% |
@@ -1093,7 +1093,7 @@
 | Shiny War Axe | 1824 | 12s 0c | 2026-12-21 15:43 UTC | 13s 48c | 13s 98c | moving | 11 of 12 | 11 | -4% |
 | Short-handled Battle Axe | 1812 | 4s 55c | 2026-12-22 13:14 UTC | 4s 62c | 4s 53c | steady | 12 of 12 | 9 | +3% |
 | Shovelphlange's Mining Axe | 9378 | 35g 71s 65c | 2026-12-09 09:37 UTC | 35g 71s 65c |  | too new | 1 of 12 | 1 |  |
-| Sickle Axe | 1602 | 18g 0s 0c | 2026-12-19 21:49 UTC | 18g 25s 0c | 18g 25s 0c | moving | 10 of 12 | 5 | +7% |
+| Sickle Axe | 1602 | 24g 76s 0c | 2026-12-22 13:14 UTC | 24g 75s 98c | 18g 50s 0c | moving | 11 of 12 | 5 | +50% |
 | Skull Hatchet | 2066 | 6g 99s 0c | 2026-12-22 13:14 UTC | 6g 99s 0c | 6g 99s 0c | moving | 7 of 12 | 1 | +250% |
 | Slayer's Battle Axe | 1461 | 6g 99s 0c | 2026-12-22 13:14 UTC | 6g 99s 0c | 6g 99s 0c | steady | 5 of 12 | 1 |  |
 | Splintering Battle Axe | 4020 | 1g 11s 88c | 2026-12-22 13:14 UTC | 1g 11s 89c | 1g 11s 90c | steady | 12 of 12 | 8 | +0% |
@@ -1136,10 +1136,10 @@
 | Splitting Hatchet of the Tiger | 15231 | 70s 85c | 2026-12-22 13:14 UTC | 51s 98c | 51s 89c | moving | 10 of 12 | 2 | +0% |
 | Splitting Hatchet of the Whale | 15231 | 50s 48c | 2026-12-22 13:14 UTC | 50s 48c | 50s 48c | steady | 10 of 12 | 2 | +0% |
 | Splitting Hatchet of the Wolf | 15231 | 50s 38c | 2026-12-22 13:14 UTC | 50s 38c | 59s 56c | volatile | 10 of 12 | 2 | -24% |
-| Stalvan's Reaper | 934 | 4g 0s 0c | 2026-12-22 13:14 UTC | 4g 14s 50c | 2g 42s 50c | volatile | 12 of 12 | 13 | +88% |
-| Steelclaw Reaver | 7761 | 7g 48s 0c | 2026-12-22 13:14 UTC | 6g 49s 0c | 5g 4s 50c | volatile | 12 of 12 | 9 | +65% |
+| Stalvan's Reaper | 934 | 4g 0s 0c | 2026-12-22 13:14 UTC | 4g 9s 50c | 2g 42s 50c | volatile | 12 of 12 | 13 | +86% |
+| Steelclaw Reaver | 7761 | 7g 48s 0c | 2026-12-22 13:14 UTC | 6g 47s 0c | 5g 4s 50c | volatile | 12 of 12 | 9 | +64% |
 | Stone War Axe | 1828 | 17s 0c | 2026-12-22 13:14 UTC | 17s 0c | 16s 65c | steady | 12 of 12 | 7 | +3% |
-| Supercharger Battle Axe | 9486 | 7g 15s 99c | 2026-12-22 13:14 UTC | 8g 57s 49c | 7g 0s 0c | volatile | 11 of 12 | 6 | +79% |
+| Supercharger Battle Axe | 9486 | 7g 15s 99c | 2026-12-22 13:14 UTC | 8g 51s 49c | 7g 0s 0c | volatile | 11 of 12 | 6 | +77% |
 | Tabar | 1196 | 29s 99c | 2026-12-22 13:14 UTC | 50s 50c | 67s 72c | volatile | 12 of 12 | 10 | -43% |
 | The Minotaur | 9481 | 7g 1s 99c | 2026-12-22 13:14 UTC | 7g 20s 99c | 15g 12s 6c | volatile | 12 of 12 | 6 | -64% |
 | Thick War Axe | 3489 | 92s 51c | 2026-12-22 13:14 UTC | 52s 1c | 49s 73c | volatile | 12 of 12 | 8 | +7% |
@@ -1177,44 +1177,44 @@
 | Unbalanced Axe | 1816 | 4s 90c | 2026-12-22 13:14 UTC | 4s 90c | 4s 90c | steady | 12 of 12 | 11 | -1% |
 | Vibroblade | 9485 | 15g 50s 0c | 2026-12-22 13:14 UTC | 19g 99s 0c | 16g 25s 0c | volatile | 10 of 12 | 3 | +100% |
 | Vile Fin Battle Axe | 3325 | 23s 23c | 2026-12-22 13:14 UTC | 13s 98c | 5s 98c | volatile | 12 of 12 | 9 | +211% |
-| Warlord's Axe | 15238 | 5g 20s 88c | 2026-12-22 13:14 UTC | 4g 86s 49c | 4g 93s 50c | steady | 12 of 12 | 74 | -7% |
-| Warlord's Axe of Agility | 15238 | 5g 20s 90c | 2026-12-22 13:14 UTC | 4g 88s 48c | 5g 5s 44c | moving | 12 of 12 | 2 | -8% |
-| Warlord's Axe of Arcane Protection | 15238 | 5g 20s 95c | 2026-12-22 13:14 UTC | 5g 19s 0c | 5g 20s 95c | steady | 9 of 12 | 2 | -3% |
-| Warlord's Axe of Defense | 15238 | 5g 20s 90c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 0s 0c | steady | 11 of 12 | 3 | -5% |
+| Warlord's Axe | 15238 | 7g 0s 0c | 2026-12-22 13:14 UTC | 4g 86s 49c | 4g 93s 50c | steady | 12 of 12 | 76 | -7% |
+| Warlord's Axe of Agility | 15238 | 5g 24s 0c | 2026-12-22 13:14 UTC | 4g 88s 48c | 5g 5s 44c | moving | 12 of 12 | 2 | -8% |
+| Warlord's Axe of Arcane Protection | 15238 | 5g 25s 0c | 2026-12-22 13:14 UTC | 5g 19s 0c | 5g 20s 95c | steady | 9 of 12 | 2 | -3% |
+| Warlord's Axe of Defense | 15238 | 5g 25s 96c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 0s 0c | steady | 11 of 12 | 3 | -5% |
 | Warlord's Axe of Fire Protection | 15238 | 4g 90s 0c | 2026-12-19 21:49 UTC | 4g 90s 0c | 5g 0s 0c | steady | 10 of 12 | 2 | -16% |
 | Warlord's Axe of Frost Protection | 15238 | 4g 99s 0c | 2026-12-21 15:43 UTC | 4g 95s 0c | 5g 2s 43c | moving | 10 of 12 | 3 | -21% |
-| Warlord's Axe of Healing | 15238 | 5g 20s 89c | 2026-12-22 13:14 UTC | 4g 95s 0c | 5g 47s 0c | moving | 11 of 12 | 2 | -21% |
-| Warlord's Axe of Holy Wrath | 15238 | 5g 20s 88c | 2026-12-22 13:14 UTC | 5g 20s 88c | 5g 49s 48c | moving | 10 of 12 | 2 | -5% |
+| Warlord's Axe of Healing | 15238 | 5g 21s 50c | 2026-12-22 13:14 UTC | 4g 95s 0c | 5g 47s 0c | moving | 11 of 12 | 2 | -21% |
+| Warlord's Axe of Holy Wrath | 15238 | 5g 30s 0c | 2026-12-22 13:14 UTC | 5g 20s 88c | 5g 49s 48c | moving | 10 of 12 | 2 | -5% |
 | Warlord's Axe of Intellect | 15238 | 4g 99s 0c | 2026-11-24 16:00 UTC | 4g 99s 0c |  | too new | 0 of 12 |  |  |
-| Warlord's Axe of Intellect (2) | 15238 | 5g 20s 95c | 2026-12-22 13:14 UTC | 5g 5s 47c | 5g 15s 72c | moving | 12 of 12 | 2 | -9% |
-| Warlord's Axe of Magic | 15238 | 5g 20s 89c | 2026-12-22 13:14 UTC | 5g 20s 89c | 5g 60s 44c | volatile | 10 of 12 | 3 | -13% |
-| Warlord's Axe of Nature Protection | 15238 | 5g 0s 0c | 2026-12-19 21:49 UTC | 4g 99s 49c | 5g 10s 50c | moving | 7 of 12 | 2 | -20% |
-| Warlord's Axe of Power | 15238 | 5g 20s 95c | 2026-12-22 13:14 UTC | 4g 93s 99c | 5g 20s 95c | moving | 11 of 12 | 3 | -16% |
+| Warlord's Axe of Intellect (2) | 15238 | 5g 24s 0c | 2026-12-22 13:14 UTC | 5g 5s 47c | 5g 15s 72c | moving | 12 of 12 | 2 | -9% |
+| Warlord's Axe of Magic | 15238 | 5g 22s 0c | 2026-12-22 13:14 UTC | 5g 20s 89c | 5g 60s 44c | volatile | 10 of 12 | 4 | -13% |
+| Warlord's Axe of Nature Protection | 15238 | 5g 21s 50c | 2026-12-22 13:14 UTC | 5g 0s 0c | 5g 16s 0c | moving | 8 of 12 | 2 | -18% |
+| Warlord's Axe of Power | 15238 | 5g 21s 50c | 2026-12-22 13:14 UTC | 4g 93s 99c | 5g 20s 95c | moving | 11 of 12 | 3 | -16% |
 | Warlord's Axe of Shadow Protection | 15238 | 5g 20s 89c | 2026-12-22 13:14 UTC | 4g 94s 99c | 5g 20s 89c | steady | 11 of 12 | 2 | -16% |
 | Warlord's Axe of Spirit (2) | 15238 | 43g 79s 52c | 2026-12-22 13:14 UTC | 5g 6s 48c | 5g 28s 97c | steady | 11 of 12 | 2 | -5% |
 | Warlord's Axe of Stamina | 15238 | 4g 98s 0c | 2026-11-24 16:00 UTC | 4g 98s 0c |  | too new | 0 of 12 |  |  |
-| Warlord's Axe of Stamina (2) | 15238 | 4g 90s 0c | 2026-12-19 21:49 UTC | 4g 90s 0c | 5g 5s 70c | moving | 9 of 12 | 5 | -21% |
-| Warlord's Axe of Strength | 15238 | 4g 95s 0c | 2026-12-19 21:49 UTC | 4g 90s 0c | 5g 4s 77c | moving | 10 of 12 | 2 | -19% |
-| Warlord's Axe of the Bandit | 15238 | 5g 20s 89c | 2026-12-22 13:14 UTC | 4g 84s 0c | 5g 20s 89c | moving | 11 of 12 | 10 | -16% |
+| Warlord's Axe of Stamina (2) | 15238 | 5g 21s 50c | 2026-12-22 13:14 UTC | 4g 87s 0c | 5g 13s 60c | moving | 10 of 12 | 5 | -15% |
+| Warlord's Axe of Strength | 15238 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 95s 0c | 5g 10s 50c | moving | 11 of 12 | 3 | -14% |
+| Warlord's Axe of the Bandit | 15238 | 5g 24s 0c | 2026-12-22 13:14 UTC | 4g 84s 0c | 5g 20s 89c | moving | 11 of 12 | 10 | -16% |
 | Warlord's Axe of the Bear | 15238 | 4g 91s 98c | 2026-12-19 21:49 UTC | 4g 91s 98c | 4g 97s 3c | steady | 7 of 12 | 3 | -13% |
-| Warlord's Axe of the Beast | 15238 | 5g 20s 96c | 2026-12-22 13:14 UTC | 4g 91s 98c | 4g 99s 5c | moving | 11 of 12 | 4 | -6% |
-| Warlord's Axe of the Boar | 15238 | 6g 0s 95c | 2026-12-21 15:43 UTC | 5g 42s 47c | 5g 48s 0c | moving | 11 of 12 | 3 | -6% |
-| Warlord's Axe of the Champion | 15238 | 5g 20s 88c | 2026-12-22 13:14 UTC | 4g 91s 99c | 5g 2s 43c | steady | 10 of 12 | 3 | -8% |
+| Warlord's Axe of the Beast | 15238 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 91s 98c | 4g 99s 5c | moving | 11 of 12 | 4 | -6% |
+| Warlord's Axe of the Boar | 15238 | 5g 21s 50c | 2026-12-22 13:14 UTC | 5g 61s 22c | 5g 34s 75c | moving | 12 of 12 | 3 | +6% |
+| Warlord's Axe of the Champion | 15238 | 5g 24s 0c | 2026-12-22 13:14 UTC | 4g 91s 99c | 5g 2s 43c | steady | 10 of 12 | 3 | -8% |
 | Warlord's Axe of the Channeler | 15238 | 8g 0s 0c | 2026-12-22 13:14 UTC | 5g 14s 50c | 6g 19s 94c | moving | 10 of 12 | 1 | -24% |
-| Warlord's Axe of the Defender | 15238 | 5g 20s 90c | 2026-12-22 13:14 UTC | 5g 10s 44c | 5g 25s 93c | steady | 12 of 12 | 4 | -6% |
-| Warlord's Axe of the Eagle | 15238 | 5g 20s 88c | 2026-12-22 13:14 UTC | 4g 95s 98c | 5g 20s 88c | moving | 11 of 12 | 3 | -20% |
-| Warlord's Axe of the Elder | 15238 | 7g 10s 19c | 2026-12-21 15:43 UTC | 7g 10s 19c | 6g 10s 33c | moving | 8 of 12 | 1 | +16% |
+| Warlord's Axe of the Defender | 15238 | 5g 24s 0c | 2026-12-22 13:14 UTC | 5g 10s 44c | 5g 25s 93c | steady | 12 of 12 | 4 | -6% |
+| Warlord's Axe of the Eagle | 15238 | 5g 24s 0c | 2026-12-22 13:14 UTC | 4g 95s 98c | 5g 20s 88c | moving | 11 of 12 | 3 | -20% |
+| Warlord's Axe of the Elder | 15238 | 6g 10s 19c | 2026-12-22 13:14 UTC | 6g 60s 19c | 6g 10s 19c | moving | 9 of 12 | 1 | +10% |
 | Warlord's Axe of the Falcon | 15238 | 5g 99s 0c | 2026-12-22 13:14 UTC | 4g 87s 49c | 4g 99s 98c | steady | 9 of 12 | 5 | -7% |
-| Warlord's Axe of the Gorilla | 15238 | 5g 30s 94c | 2026-12-21 15:43 UTC | 4g 99s 5c | 5g 40s 42c | moving | 8 of 12 | 2 | -17% |
-| Warlord's Axe of the Hierophant | 15238 | 5g 54s 0c | 2026-12-19 21:49 UTC | 5g 26s 49c | 5g 51s 50c | moving | 8 of 12 | 4 | -15% |
+| Warlord's Axe of the Gorilla | 15238 | 5g 21s 50c | 2026-12-22 13:14 UTC | 5g 21s 50c | 5g 30s 94c | steady | 9 of 12 | 3 | -9% |
+| Warlord's Axe of the Hierophant | 15238 | 7g 28s 0c | 2026-12-22 13:14 UTC | 5g 54s 0c | 5g 54s 0c | moving | 9 of 12 | 3 | -3% |
 | Warlord's Axe of the Monkey | 15238 | 5g 20s 88c | 2026-12-22 13:14 UTC | 4g 91s 51c | 5g 2s 43c | steady | 12 of 12 | 2 | -11% |
-| Warlord's Axe of the Owl | 15238 | 5g 20s 96c | 2026-12-22 13:14 UTC | 4g 95s 0c | 5g 3s 99c | steady | 10 of 12 | 2 | -10% |
-| Warlord's Axe of the Physician | 15238 | 7g 0s 0c | 2026-12-21 15:43 UTC | 7g 0s 0c | 6g 60s 0c | moving | 10 of 12 | 2 | -10% |
-| Warlord's Axe of the Prophet | 15238 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 50s 0c | 5g 50s 0c | steady | 9 of 12 | 2 | -4% |
+| Warlord's Axe of the Owl | 15238 | 6g 66s 66c | 2026-12-22 13:14 UTC | 4g 95s 0c | 5g 3s 99c | steady | 10 of 12 | 3 | -10% |
+| Warlord's Axe of the Physician | 15238 | 6g 0s 68c | 2026-12-22 13:14 UTC | 6g 0s 68c | 6g 20s 0c | moving | 11 of 12 | 2 | -18% |
+| Warlord's Axe of the Prophet | 15238 | 5g 50s 0c | 2026-12-22 13:14 UTC | 5g 22s 0c | 5g 49s 99c | steady | 9 of 12 | 2 | -9% |
 | Warlord's Axe of the Sorcerer | 15238 | 8g 0s 0c | 2026-12-22 13:14 UTC | 6g 50s 0c | 6g 22s 49c | steady | 10 of 12 | 2 | +8% |
-| Warlord's Axe of the Tiger | 15238 | 5g 20s 89c | 2026-12-22 13:14 UTC | 5g 20s 89c | 5g 33s 41c | moving | 11 of 12 | 3 | -4% |
-| Warlord's Axe of the Whale | 15238 | 5g 18s 97c | 2026-12-21 15:43 UTC | 4g 88s 49c | 5g 11s 90c | moving | 9 of 12 | 3 | -19% |
-| Warlord's Axe of the Wolf | 15238 | 5g 50s 62c | 2026-12-21 15:43 UTC | 5g 3s 51c | 5g 48s 0c | moving | 11 of 12 | 4 | -13% |
+| Warlord's Axe of the Tiger | 15238 | 6g 29s 0c | 2026-12-22 13:14 UTC | 5g 20s 89c | 5g 33s 41c | moving | 11 of 12 | 3 | -4% |
+| Warlord's Axe of the Whale | 15238 | 5g 21s 50c | 2026-12-22 13:14 UTC | 5g 5s 48c | 5g 15s 43c | moving | 10 of 12 | 4 | -9% |
+| Warlord's Axe of the Wolf | 15238 | 5g 22s 0c | 2026-12-22 13:14 UTC | 5g 19s 99c | 5g 35s 0c | moving | 12 of 12 | 4 | -5% |
 | Winter's Bite | 10623 | 5g 99s 0c | 2026-12-22 13:14 UTC | 3g 60s 47c | 4g 44s 26c | moving | 12 of 12 | 8 | -28% |
 | Witherbark Hatecleaver | 284063 | 3g 89s 0c | 2026-12-22 13:14 UTC | 4g 45s 0c | 3g 97s 0c | moving | 10 of 12 | 2 | +50% |
 | Wood Chopper | 3189 | 1s 50c | 2026-12-22 13:14 UTC | 1s 40c | 1s 45c | volatile | 12 of 12 | 12 | -11% |

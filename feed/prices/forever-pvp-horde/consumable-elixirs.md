@@ -48,12 +48,12 @@
 | Elixir of Nature Power | 250343 | 63s 62c | 2026-12-22 13:14 UTC | 63s 71c | 1g 31s 35c | volatile | 12 of 12 | 1050 | -57% |
 | Elixir of Ogre Strength | 3391 | 5s 0c | 2026-12-22 13:14 UTC | 5s 61c | 8s 85c | volatile | 12 of 12 | 3766 | -46% |
 | Elixir of Sages | 250338 | 1g 70s 61c | 2026-12-22 13:14 UTC | 1g 81s 56c | 2g 78s 32c | volatile | 12 of 12 | 480 | -49% |
-| Elixir of Shadow Power | 9264 | 63s 5c | 2026-12-22 13:14 UTC | 67s 22c | 1g 42s 34c | volatile | 12 of 12 | 2843 | -64% |
+| Elixir of Shadow Power | 9264 | 63s 5c | 2026-12-22 13:14 UTC | 67s 22c | 1g 42s 34c | volatile | 12 of 12 | 2864 | -64% |
 | Elixir of Spirit | 250346 | 10s 31c | 2026-12-22 13:14 UTC | 12s 53c | 25s 0c | volatile | 12 of 12 | 792 | -58% |
 | Elixir of Strength | 250349 | 12s 99c | 2026-12-22 13:14 UTC | 12s 99c | 18s 50c | moving | 12 of 12 | 1194 | -39% |
 | Elixir of the Grizzly | 250351 | 1g 32s 87c | 2026-12-22 13:14 UTC | 1g 35s 80c | 2g 25s 42c | moving | 12 of 12 | 1490 | -50% |
 | Elixir of the Mongoose | 13452 | 49s 53c | 2026-12-22 13:14 UTC | 51s 82c | 81s 9c | volatile | 12 of 12 | 4842 | -47% |
-| Elixir of the Owl | 250337 | 1g 45s 69c | 2026-12-22 13:14 UTC | 1g 54s 49c | 2g 97s 91c | moving | 12 of 12 | 1398 | -57% |
+| Elixir of the Owl | 250337 | 1g 58s 61c | 2026-12-22 13:14 UTC | 1g 54s 49c | 2g 97s 91c | moving | 12 of 12 | 1398 | -57% |
 | Elixir of the Phalanx | 250329 | 59s 83c | 2026-12-22 13:14 UTC | 60s 66c | 1g 24s 32c | volatile | 12 of 12 | 2941 | -60% |
 | Elixir of the Sages | 13447 | 51s 99c | 2026-12-22 13:14 UTC | 53s 23c | 53s 23c | moving | 12 of 12 | 780 | -1% |
 | Elixir of the Whale | 250348 | 1g 48s 46c | 2026-12-22 13:14 UTC | 1g 46s 0c | 2g 52s 39c | moving | 12 of 12 | 958 | -50% |

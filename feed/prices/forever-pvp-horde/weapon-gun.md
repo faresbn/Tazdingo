@@ -10,43 +10,43 @@
 | BKP "Sparrow" Smallbore | 3042 | 98s 98c | 2026-12-22 13:14 UTC | 45s 73c | 45s 73c | steady | 12 of 12 | 40 | +0% |
 | BKP 2700 "Enforcer" | 3024 | 25s 0c | 2026-12-21 15:43 UTC | 49s 98c | 50s 0c | volatile | 9 of 12 | 2 | -49% |
 | BKP 42 "Ultra" | 3025 | 1g 99s 0c | 2026-12-16 04:15 UTC | 1g 99s 0c |  | too new | 1 of 12 | 1 |  |
-| Burnside Rifle | 15324 | 5g 20s 0c | 2026-12-22 13:14 UTC | 4g 87s 98c | 4g 96s 99c | steady | 12 of 12 | 80 | -5% |
-| Burnside Rifle of Agility | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 5g 10s 99c | 5g 57s 52c | moving | 12 of 12 | 2 | -15% |
+| Burnside Rifle | 15324 | 5g 20s 0c | 2026-12-22 13:14 UTC | 4g 87s 98c | 4g 96s 99c | steady | 12 of 12 | 89 | -5% |
+| Burnside Rifle of Agility | 15324 | 5g 39s 0c | 2026-12-22 13:14 UTC | 5g 10s 99c | 5g 57s 52c | moving | 12 of 12 | 2 | -15% |
 | Burnside Rifle of Arcane Protection | 15324 | 5g 71s 0c | 2026-12-22 13:14 UTC | 4g 94s 98c | 4g 99s 99c | steady | 8 of 12 | 4 | -1% |
-| Burnside Rifle of Defense | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 91s 49c | 5g 18s 88c | steady | 12 of 12 | 6 | -9% |
+| Burnside Rifle of Defense | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 91s 49c | 5g 17s 38c | steady | 12 of 12 | 8 | -9% |
 | Burnside Rifle of Fire Protection | 15324 | 5g 99s 99c | 2026-12-22 13:14 UTC | 7g 50s 0c | 7g 0s 0c | moving | 9 of 12 | 2 | +34% |
 | Burnside Rifle of Frost Protection | 15324 | 4g 74s 74c | 2026-12-19 08:23 UTC | 4g 80s 99c | 5g 21s 0c | moving | 8 of 12 | 2 | -19% |
 | Burnside Rifle of Intellect | 15324 | 6g 66s 0c | 2026-11-24 16:00 UTC | 6g 66s 0c |  | too new | 0 of 12 |  |  |
-| Burnside Rifle of Intellect (2) | 15324 | 25g 0s 0c | 2026-12-22 13:14 UTC | 5g 26s 9c | 5g 53s 19c | moving | 9 of 12 | 3 | -14% |
+| Burnside Rifle of Intellect (2) | 15324 | 25g 0s 0c | 2026-12-22 13:14 UTC | 5g 9s 49c | 5g 44s 0c | moving | 9 of 12 | 3 | -17% |
 | Burnside Rifle of Nature Protection | 15324 | 5g 88s 1c | 2026-12-22 13:14 UTC | 4g 86s 64c | 4g 99s 0c | moving | 9 of 12 | 2 | -22% |
-| Burnside Rifle of Power | 15324 | 4g 99s 95c | 2026-12-21 15:43 UTC | 4g 80s 99c | 5g 4s 47c | moving | 10 of 12 | 3 | -18% |
-| Burnside Rifle of Shadow Protection | 15324 | 5g 54s 0c | 2026-12-22 13:14 UTC | 5g 24s 49c | 5g 77s 1c | moving | 10 of 12 | 1 | -14% |
+| Burnside Rifle of Power | 15324 | 5g 18s 98c | 2026-12-22 13:14 UTC | 4g 99s 95c | 5g 9s 0c | steady | 11 of 12 | 3 | -6% |
+| Burnside Rifle of Shadow Protection | 15324 | 5g 54s 0c | 2026-12-22 13:14 UTC | 5g 6s 98c | 5g 77s 1c | moving | 10 of 12 | 2 | -17% |
 | Burnside Rifle of Spirit | 15324 | 5g 0s 55c | 2026-11-23 15:16 UTC | 4g 77s 77c |  | too new | 0 of 12 |  |  |
-| Burnside Rifle of Spirit (2) | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 5g 71s 46c | 5g 22s 0c | moving | 9 of 12 | 3 | +10% |
+| Burnside Rifle of Spirit (2) | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 5g 70s 46c | 5g 20s 79c | moving | 9 of 12 | 3 | +10% |
 | Burnside Rifle of Stamina | 15324 | 5g 55s 0c | 2026-11-23 15:16 UTC | 5g 55s 0c |  | too new | 0 of 12 |  |  |
-| Burnside Rifle of Stamina (2) | 15324 | 5g 45s 18c | 2026-12-21 15:43 UTC | 5g 11s 87c | 5g 17s 44c | moving | 10 of 12 | 4 | -15% |
+| Burnside Rifle of Stamina (2) | 15324 | 5g 19s 99c | 2026-12-22 13:14 UTC | 5g 11s 90c | 5g 19s 99c | moving | 11 of 12 | 4 | -9% |
 | Burnside Rifle of Strength | 15324 | 6g 99s 0c | 2026-12-22 13:14 UTC | 4g 99s 27c | 5g 9s 0c | moving | 11 of 12 | 3 | -4% |
-| Burnside Rifle of the Bandit | 15324 | 5g 20s 0c | 2026-12-22 13:14 UTC | 5g 1s 80c | 5g 2s 2c | steady | 12 of 12 | 10 | -4% |
-| Burnside Rifle of the Bear | 15324 | 7g 51s 0c | 2026-12-22 13:14 UTC | 4g 99s 98c | 4g 99s 98c | moving | 11 of 12 | 3 | -3% |
-| Burnside Rifle of the Beast | 15324 | 5g 20s 0c | 2026-12-22 13:14 UTC | 5g 0s 46c | 5g 10s 47c | moving | 12 of 12 | 6 | -12% |
+| Burnside Rifle of the Bandit | 15324 | 5g 20s 0c | 2026-12-22 13:14 UTC | 5g 1s 80c | 5g 2s 2c | steady | 12 of 12 | 11 | -4% |
+| Burnside Rifle of the Bear | 15324 | 7g 51s 0c | 2026-12-22 13:14 UTC | 4g 99s 98c | 4g 99s 98c | steady | 11 of 12 | 5 | -3% |
+| Burnside Rifle of the Beast | 15324 | 5g 20s 0c | 2026-12-22 13:14 UTC | 5g 0s 46c | 5g 10s 36c | moving | 12 of 12 | 6 | -12% |
 | Burnside Rifle of the Boar | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 99s 89c | 4g 99s 98c | moving | 11 of 12 | 3 | -10% |
-| Burnside Rifle of the Champion | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 99s 66c | 5g 36s 0c | steady | 12 of 12 | 4 | -17% |
-| Burnside Rifle of the Eagle | 15324 | 5g 48s 80c | 2026-12-22 13:14 UTC | 4g 96s 98c | 4g 98s 99c | moving | 12 of 12 | 2 | -10% |
-| Burnside Rifle of the Falcon | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 98s 97c | 5g 22s 0c | steady | 11 of 12 | 4 | -14% |
-| Burnside Rifle of the Gorilla | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 98s 36c | 5g 22s 0c | steady | 9 of 12 | 4 | -17% |
-| Burnside Rifle of the Monkey | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 5g 10s 99c | 5g 21s 99c | moving | 12 of 12 | 5 | -5% |
-| Burnside Rifle of the Owl | 15324 | 6g 11s 98c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 78s 0c | moving | 11 of 12 | 2 | -17% |
-| Burnside Rifle of the Tiger | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 99s 99c | 5g 22s 0c | steady | 11 of 12 | 3 | -13% |
+| Burnside Rifle of the Champion | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 99s 66c | 5g 34s 49c | steady | 12 of 12 | 4 | -17% |
+| Burnside Rifle of the Eagle | 15324 | 5g 48s 80c | 2026-12-22 13:14 UTC | 4g 96s 98c | 4g 98s 99c | moving | 12 of 12 | 4 | -10% |
+| Burnside Rifle of the Falcon | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 98s 97c | 5g 19s 99c | moving | 11 of 12 | 4 | -14% |
+| Burnside Rifle of the Gorilla | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 97s 36c | 5g 19s 99c | moving | 9 of 12 | 4 | -17% |
+| Burnside Rifle of the Monkey | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 5g 9s 99c | 5g 20s 99c | moving | 12 of 12 | 5 | -5% |
+| Burnside Rifle of the Owl | 15324 | 6g 11s 98c | 2026-12-22 13:14 UTC | 4g 99s 0c | 5g 50s 99c | moving | 11 of 12 | 2 | -17% |
+| Burnside Rifle of the Tiger | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 99s 99c | 5g 19s 99c | steady | 11 of 12 | 3 | -13% |
 | Burnside Rifle of the Whale | 15324 | 6g 18s 0c | 2026-12-22 13:14 UTC | 4g 97s 98c | 5g 42s 6c | moving | 12 of 12 | 2 | -17% |
-| Burnside Rifle of the Wolf | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 99s 89c | 5g 22s 0c | moving | 11 of 12 | 3 | -15% |
+| Burnside Rifle of the Wolf | 15324 | 5g 22s 0c | 2026-12-22 13:14 UTC | 4g 99s 89c | 5g 19s 99c | moving | 11 of 12 | 4 | -15% |
 | Cheap Blunderbuss | 2778 | 1s 99c | 2026-12-22 13:14 UTC | 1s 47c | 1s 48c | steady | 12 of 12 | 14 | -1% |
-| Chesterfall Musket | 7729 | 3g 0s 0c | 2026-12-21 15:43 UTC | 3g 17s 3c | 2g 99s 94c | moving | 11 of 12 | 11 | +38% |
+| Chesterfall Musket | 7729 | 2g 65s 69c | 2026-12-22 13:14 UTC | 3g 7s 3c | 2g 93s 97c | moving | 12 of 12 | 12 | +33% |
 | Compact Shotgun | 4577 | 3s 60c | 2026-12-22 13:14 UTC | 3s 73c | 3s 78c | steady | 12 of 12 | 46 | -4% |
 | Dark Iron Rifle | 16004 | 35g 0s 0c | 2026-12-22 13:14 UTC | 25g 49s 99c | 26g 0s 48c | moving | 10 of 12 | 2 | -2% |
 | Deadly Blunderbuss | 4369 | 47s 55c | 2026-12-22 13:14 UTC | 44s 41c | 43s 29c | moving | 12 of 12 | 232 | +9% |
 | Dirty Blunderbuss | 2781 | 3s 65c | 2026-12-22 13:14 UTC | 3s 67c | 3s 37c | steady | 12 of 12 | 10 | +9% |
-| Double-barreled Shotgun | 2098 | 5g 0s 0c | 2026-12-22 13:14 UTC | 4g 75s 0c | 5g 0s 0c | steady | 12 of 12 | 14 | -6% |
-| Dwarven Hand Cannon | 2099 | 38g 99s 99c | 2026-12-22 13:14 UTC | 47g 44s 98c | 49g 94s 49c | moving | 12 of 12 | 25 | -6% |
+| Double-barreled Shotgun | 2098 | 7g 33s 0c | 2026-12-22 13:14 UTC | 4g 75s 0c | 5g 0s 0c | steady | 12 of 12 | 14 | -6% |
+| Dwarven Hand Cannon | 2099 | 56g 56s 56c | 2026-12-22 13:14 UTC | 47g 44s 98c | 49g 94s 49c | moving | 12 of 12 | 26 | -6% |
 | Escape Plan | 287026 | 249g 4s 99c | 2026-12-22 13:14 UTC | 165g 99s 0c | 41g 97s 29c | volatile | 12 of 12 | 6 | +309% |
 | Explosive Shotgun | 8188 | 65s 0c | 2026-12-22 13:14 UTC | 64s 6c | 64s 6c | steady | 12 of 12 | 36 | +0% |
 | Guttbuster | 13139 | 6g 19s 0c | 2026-12-22 13:14 UTC | 6g 8s 50c | 6g 47s 48c | moving | 12 of 12 | 16 | -12% |
@@ -57,7 +57,7 @@
 | Hyper Deluxe Sniper Rifle Mk XVII | 279273 | 528g 99s 92c | 2026-12-22 13:14 UTC | 570g 49s 40c | 572g 99s 95c | steady | 10 of 12 | 6 | -5% |
 | Ironweaver | 13137 | 4g 0s 0c | 2026-12-22 13:14 UTC | 2g 14s 49c | 2g 0s 48c | volatile | 12 of 12 | 16 | +20% |
 | Large Bore Blunderbuss | 3023 | 48s 0c | 2026-12-22 13:14 UTC | 48s 0c | 48s 99c | volatile | 11 of 12 | 7 | -20% |
-| Lil Timmy's Peashooter | 13136 | 6g 97s 0c | 2026-12-22 13:14 UTC | 6g 98s 49c | 6g 97s 50c | moving | 12 of 12 | 17 | +5% |
+| Lil Timmy's Peashooter | 13136 | 12g 0s 0c | 2026-12-22 13:14 UTC | 6g 98s 49c | 6g 97s 50c | moving | 12 of 12 | 18 | +5% |
 | Long-barreled Musket | 3780 | 18s 77c | 2026-12-22 13:14 UTC | 18s 88c | 18s 86c | steady | 12 of 12 | 13 | +0% |
 | Lovingly Crafted Boomstick | 4372 | 1g 0s 0c | 2026-12-22 13:14 UTC | 81s 49c | 95s 94c | steady | 12 of 12 | 10 | -15% |
 | Mithril Blunderbuss | 10508 | 99s 99c | 2026-12-22 13:14 UTC | 1g 23s 75c | 1g 24s 0c | moving | 12 of 12 | 14 | +0% |
@@ -130,35 +130,35 @@
 | Rust-covered Blunderbuss | 2774 | 30c | 2026-12-22 13:14 UTC | 29c | 30c | moving | 12 of 12 | 7 | -15% |
 | Sentinel Musket | 4026 | 44s 0c | 2026-12-22 13:14 UTC | 47s 0c | 43s 75c | steady | 12 of 12 | 10 | +8% |
 | Shadowforge Bushmaster | 9422 | 9g 92s 0c | 2026-12-22 13:14 UTC | 9g 68s 50c | 9g 68s 50c | volatile | 12 of 12 | 5 | -10% |
-| Sharpshooter Harquebus | 15325 | 5g 20s 97c | 2026-12-22 13:14 UTC | 4g 86s 0c | 4g 95s 47c | steady | 12 of 12 | 84 | -6% |
-| Sharpshooter Harquebus of Agility | 15325 | 4g 99s 99c | 2026-12-21 15:43 UTC | 4g 92s 49c | 4g 99s 99c | moving | 11 of 12 | 4 | -20% |
-| Sharpshooter Harquebus of Arcane Protection | 15325 | 5g 76s 45c | 2026-12-19 21:49 UTC | 4g 99s 98c | 5g 76s 45c | moving | 7 of 12 | 2 | -26% |
+| Sharpshooter Harquebus | 15325 | 5g 37s 0c | 2026-12-22 13:14 UTC | 4g 86s 0c | 4g 95s 47c | steady | 12 of 12 | 84 | -6% |
+| Sharpshooter Harquebus of Agility | 15325 | 5g 59s 35c | 2026-12-22 13:14 UTC | 4g 97s 49c | 5g 5s 69c | moving | 12 of 12 | 4 | -13% |
+| Sharpshooter Harquebus of Arcane Protection | 15325 | 5g 50s 45c | 2026-12-22 13:14 UTC | 5g 50s 45c | 5g 63s 45c | moving | 8 of 12 | 2 | -11% |
 | Sharpshooter Harquebus of Defense | 15325 | 5g 25s 0c | 2026-12-22 13:14 UTC | 4g 95s 0c | 4g 99s 99c | steady | 11 of 12 | 6 | -6% |
 | Sharpshooter Harquebus of Fire Protection | 15325 | 4g 99s 99c | 2026-12-21 15:43 UTC | 4g 99s 0c | 5g 37s 50c | moving | 10 of 12 | 3 | -19% |
-| Sharpshooter Harquebus of Frost Protection | 15325 | 5g 20s 97c | 2026-12-22 13:14 UTC | 5g 45s 98c | 5g 70s 99c | steady | 11 of 12 | 2 | -9% |
+| Sharpshooter Harquebus of Frost Protection | 15325 | 5g 70s 99c | 2026-12-22 13:14 UTC | 5g 45s 98c | 5g 70s 99c | steady | 11 of 12 | 2 | -9% |
 | Sharpshooter Harquebus of Intellect | 15325 | 4g 95s 0c | 2026-11-24 16:00 UTC | 4g 95s 0c |  | volatile | 0 of 12 |  |  |
 | Sharpshooter Harquebus of Intellect (2) | 15325 | 5g 0s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c | 5g 24s 19c | moving | 10 of 12 | 4 | -13% |
 | Sharpshooter Harquebus of Nature Protection | 15325 | 5g 25s 0c | 2026-12-22 13:14 UTC | 5g 12s 49c | 5g 80s 99c | moving | 11 of 12 | 2 | -20% |
-| Sharpshooter Harquebus of Power | 15325 | 5g 25s 0c | 2026-12-22 13:14 UTC | 5g 12s 0c | 5g 22s 94c | steady | 12 of 12 | 3 | -4% |
+| Sharpshooter Harquebus of Power | 15325 | 5g 79s 0c | 2026-12-22 13:14 UTC | 5g 12s 0c | 5g 22s 94c | steady | 12 of 12 | 4 | -4% |
 | Sharpshooter Harquebus of Shadow Protection | 15325 | 5g 98s 96c | 2026-12-22 13:14 UTC | 5g 94s 43c | 5g 89s 91c | moving | 12 of 12 | 1 | +1% |
 | Sharpshooter Harquebus of Spirit | 15325 | 5g 66s 0c | 2026-11-23 15:16 UTC | 5g 66s 0c |  | too new | 0 of 12 |  |  |
 | Sharpshooter Harquebus of Spirit (2) | 15325 | 5g 25s 44c | 2026-12-22 13:14 UTC | 5g 9s 72c | 5g 37s 0c | moving | 11 of 12 | 3 | -6% |
 | Sharpshooter Harquebus of Stamina | 15325 | 4g 90s 0c | 2026-11-24 16:00 UTC | 4g 90s 0c |  | volatile | 0 of 12 |  |  |
-| Sharpshooter Harquebus of Stamina (2) | 15325 | 4g 99s 99c | 2026-12-21 15:43 UTC | 4g 99s 99c | 5g 0s 39c | moving | 11 of 12 | 4 | -15% |
-| Sharpshooter Harquebus of Strength | 15325 | 5g 11s 40c | 2026-12-21 15:43 UTC | 5g 10s 60c | 5g 11s 40c | steady | 11 of 12 | 4 | -12% |
-| Sharpshooter Harquebus of the Bandit | 15325 | 5g 25s 0c | 2026-12-22 13:14 UTC | 5g 7s 99c | 5g 18s 19c | steady | 10 of 12 | 15 | -3% |
+| Sharpshooter Harquebus of Stamina (2) | 15325 | 5g 59s 34c | 2026-12-22 13:14 UTC | 5g 11s 49c | 5g 11s 69c | steady | 12 of 12 | 4 | -3% |
+| Sharpshooter Harquebus of Strength | 15325 | 5g 99s 99c | 2026-12-22 13:14 UTC | 5g 10s 60c | 5g 33s 20c | steady | 12 of 12 | 4 | -11% |
+| Sharpshooter Harquebus of the Bandit | 15325 | 5g 37s 0c | 2026-12-22 13:14 UTC | 5g 7s 99c | 5g 18s 19c | steady | 10 of 12 | 15 | -3% |
 | Sharpshooter Harquebus of the Bear | 15325 | 6g 45s 8c | 2026-12-22 13:14 UTC | 5g 9s 45c | 5g 37s 50c | steady | 10 of 12 | 4 | -11% |
 | Sharpshooter Harquebus of the Beast | 15325 | 5g 98s 96c | 2026-12-22 13:14 UTC | 4g 95s 0c | 4g 99s 99c | steady | 11 of 12 | 7 | -5% |
 | Sharpshooter Harquebus of the Boar | 15325 | 5g 25s 0c | 2026-12-22 13:14 UTC | 4g 95s 99c | 5g 10s 60c | steady | 10 of 12 | 3 | -11% |
-| Sharpshooter Harquebus of the Champion | 15325 | 5g 99s 0c | 2026-12-22 13:14 UTC | 5g 9s 80c | 5g 9s 80c | moving | 11 of 12 | 5 | -4% |
+| Sharpshooter Harquebus of the Champion | 15325 | 5g 99s 0c | 2026-12-22 13:14 UTC | 5g 9s 80c | 5g 9s 80c | steady | 11 of 12 | 5 | -4% |
 | Sharpshooter Harquebus of the Eagle | 15325 | 5g 90s 0c | 2026-12-22 13:14 UTC | 5g 45s 47c | 5g 44s 24c | moving | 10 of 12 | 4 | +0% |
-| Sharpshooter Harquebus of the Falcon | 15325 | 5g 25s 0c | 2026-12-22 13:14 UTC | 5g 4s 19c | 5g 32s 50c | steady | 10 of 12 | 4 | -8% |
+| Sharpshooter Harquebus of the Falcon | 15325 | 6g 99s 97c | 2026-12-22 13:14 UTC | 5g 4s 19c | 5g 32s 50c | steady | 10 of 12 | 4 | -8% |
 | Sharpshooter Harquebus of the Gorilla | 15325 | 5g 25s 44c | 2026-12-22 13:14 UTC | 4g 97s 99c | 5g 12s 91c | moving | 12 of 12 | 2 | -15% |
-| Sharpshooter Harquebus of the Monkey | 15325 | 5g 25s 44c | 2026-12-22 13:14 UTC | 4g 95s 0c | 5g 12s 71c | moving | 10 of 12 | 4 | -15% |
+| Sharpshooter Harquebus of the Monkey | 15325 | 5g 37s 0c | 2026-12-22 13:14 UTC | 4g 95s 0c | 5g 12s 71c | moving | 10 of 12 | 4 | -15% |
 | Sharpshooter Harquebus of the Owl | 15325 | 38g 14s 8c | 2026-12-22 13:14 UTC | 5g 25s 0c | 5g 39s 99c | moving | 10 of 12 | 3 | -5% |
 | Sharpshooter Harquebus of the Tiger | 15325 | 5g 50s 0c | 2026-12-19 21:49 UTC | 5g 0s 0c | 5g 11s 42c | steady | 9 of 12 | 3 | -18% |
 | Sharpshooter Harquebus of the Whale | 15325 | 5g 38s 40c | 2026-12-22 13:14 UTC | 5g 14s 69c | 5g 20s 99c | steady | 9 of 12 | 2 | -1% |
-| Sharpshooter Harquebus of the Wolf | 15325 | 38g 14s 8c | 2026-12-22 13:14 UTC | 6g 22s 0c | 6g 15s 97c | steady | 11 of 12 | 3 | +9% |
+| Sharpshooter Harquebus of the Wolf | 15325 | 38g 14s 8c | 2026-12-22 13:14 UTC | 5g 70s 0c | 5g 70s 0c | moving | 11 of 12 | 3 | +0% |
 | Shell Launcher Shotgun | 13146 | 7g 49s 98c | 2026-12-22 13:14 UTC | 3g 53s 49c | 3g 53s 49c | steady | 12 of 12 | 24 | +0% |
 | Shoddy Blunderbuss | 2783 | 5s 96c | 2026-12-22 13:14 UTC | 6s 0c | 5s 93c | steady | 12 of 12 | 8 | +2% |
 | Silver-plated Shotgun | 4379 | 60s 99c | 2026-12-22 13:14 UTC | 52s 0c | 57s 0c | moving | 11 of 12 | 61 | -15% |
@@ -194,7 +194,7 @@
 | Sniper Rifle of the Whale | 3430 | 1g 12s 42c | 2026-12-22 13:14 UTC | 1g 12s 62c | 1g 12s 75c | steady | 11 of 12 | 1 | -7% |
 | Sniper Rifle of the Wolf | 3430 | 1g 12s 42c | 2026-12-22 13:14 UTC | 1g 12s 72c | 1g 12s 97c | volatile | 11 of 12 | 2 | -50% |
 | Solid Blunderbuss | 2510 | 1g 20s 82c | 2026-12-22 13:14 UTC | 76s 74c | 49s 98c | volatile | 12 of 12 | 4 | +54% |
-| The Silencer | 13138 | 3g 9s 0c | 2026-12-22 13:14 UTC | 3g 32s 33c | 3g 17s 0c | volatile | 12 of 12 | 16 | +7% |
+| The Silencer | 13138 | 5g 96s 0c | 2026-12-22 13:14 UTC | 3g 32s 33c | 3g 17s 0c | volatile | 12 of 12 | 16 | +7% |
 | Thorium Rifle | 15995 | 3g 97s 0c | 2026-12-22 13:14 UTC | 2g 89s 99c | 3g 27s 0c | moving | 12 of 12 | 8 | -25% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

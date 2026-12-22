@@ -19,9 +19,9 @@
 | Hexed Pendant | 275724 | 20s 0c | 2026-12-22 13:14 UTC | 3s 69c | 3s 69c | volatile | 12 of 12 | 76 | +19% |
 | Illusion Dust | 16204 | 21s 13c | 2026-12-22 13:14 UTC | 19s 60c | 16s 75c | moving | 12 of 12 | 13291 | +34% |
 | Large Brilliant Shard | 14344 | 2g 1s 93c | 2026-12-22 13:14 UTC | 2g 1s 45c | 1g 97s 87c | moving | 12 of 12 | 3144 | +4% |
-| Large Glimmering Shard | 11084 | 67s 98c | 2026-12-22 13:14 UTC | 67s 99c | 77s 22c | moving | 12 of 12 | 3143 | -20% |
-| Large Glowing Shard | 11139 | 24s 90c | 2026-12-22 13:14 UTC | 23s 95c | 25s 21c | moving | 12 of 12 | 918 | -16% |
-| Large Radiant Shard | 11178 | 90s 39c | 2026-12-22 13:14 UTC | 92s 12c | 96s 61c | moving | 12 of 12 | 4242 | -14% |
+| Large Glimmering Shard | 11084 | 67s 98c | 2026-12-22 13:14 UTC | 67s 99c | 77s 22c | moving | 12 of 12 | 3163 | -20% |
+| Large Glowing Shard | 11139 | 53s 99c | 2026-12-22 13:14 UTC | 23s 95c | 25s 21c | moving | 12 of 12 | 918 | -16% |
+| Large Radiant Shard | 11178 | 90s 39c | 2026-12-22 13:14 UTC | 92s 0c | 96s 61c | moving | 12 of 12 | 4242 | -14% |
 | Lesser Astral Essence | 10998 | 9s 91c | 2026-12-22 13:14 UTC | 9s 96c | 9s 96c | moving | 12 of 12 | 1542 | +0% |
 | Lesser Eternal Essence | 16202 | 1g 18s 89c | 2026-12-22 13:14 UTC | 1g 9s 92c | 1g 14s 7c | steady | 12 of 12 | 2334 | -9% |
 | Lesser Magic Essence | 10938 | 2s 15c | 2026-12-22 13:14 UTC | 2s 13c | 2s 14c | moving | 12 of 12 | 9444 | -2% |
@@ -30,14 +30,14 @@
 | Lesser Nether Essence | 11174 | 60s 60c | 2026-12-22 13:14 UTC | 58s 40c | 59s 78c | steady | 12 of 12 | 1741 | -11% |
 | Lesser Wizard Oil | 20746 | 13s 0c | 2026-12-22 13:14 UTC | 13s 79c | 13s 0c | moving | 12 of 12 | 522 | +16% |
 | Luminous Residue | 247884 | 98c | 2026-12-22 13:14 UTC | 1s 27c | 1s 18c | volatile | 12 of 12 | 530 | +81% |
-| Malleable Essence of Nature | 274030 | 80g 96s 94c | 2026-12-22 13:14 UTC | 72g 90s 59c | 80g 96s 94c | moving | 11 of 12 | 136 | -14% |
+| Malleable Essence of Nature | 274030 | 80g 96s 94c | 2026-12-22 13:14 UTC | 72g 90s 59c | 77g 87s 98c | moving | 11 of 12 | 156 | -14% |
 | Mote of Magic | 247786 | 35c | 2026-12-22 13:14 UTC | 11c | 10c | volatile | 12 of 12 | 2800 | +22% |
-| Nexus Crystal | 20725 | 38g 89s 97c | 2026-12-22 13:14 UTC | 39g 42s 98c | 44g 0s 0c | moving | 12 of 12 | 244 | -21% |
+| Nexus Crystal | 20725 | 43g 54s 0c | 2026-12-22 13:14 UTC | 39g 42s 98c | 44g 0s 0c | moving | 12 of 12 | 244 | -21% |
 | Silver Rod | 6338 | 9s 90c | 2026-12-22 13:14 UTC | 8s 70c | 8s 64c | moving | 12 of 12 | 290 | +3% |
-| Small Brilliant Shard | 14343 | 88s 96c | 2026-12-22 13:14 UTC | 74s 63c | 65s 78c | moving | 12 of 12 | 972 | +18% |
-| Small Glimmering Shard | 10978 | 4s 79c | 2026-12-22 13:14 UTC | 5s 30c | 5s 4c | moving | 12 of 12 | 2790 | +10% |
-| Small Glowing Shard | 11138 | 14s 50c | 2026-12-22 13:14 UTC | 8s 74c | 9s 10c | moving | 12 of 12 | 1318 | -14% |
-| Small Radiant Shard | 11177 | 1g 24s 78c | 2026-12-22 13:14 UTC | 1g 5s 98c | 1g 5s 98c | steady | 12 of 12 | 1605 | +0% |
+| Small Brilliant Shard | 14343 | 88s 96c | 2026-12-22 13:14 UTC | 74s 63c | 65s 78c | moving | 12 of 12 | 992 | +18% |
+| Small Glimmering Shard | 10978 | 4s 79c | 2026-12-22 13:14 UTC | 5s 15c | 4s 89c | moving | 12 of 12 | 2790 | +7% |
+| Small Glowing Shard | 11138 | 14s 50c | 2026-12-22 13:14 UTC | 8s 74c | 9s 10c | moving | 12 of 12 | 1457 | -14% |
+| Small Radiant Shard | 11177 | 1g 24s 78c | 2026-12-22 13:14 UTC | 1g 5s 98c | 1g 5s 98c | steady | 12 of 12 | 1660 | +0% |
 | Soul Dust | 11083 | 6s 37c | 2026-12-22 13:14 UTC | 5s 21c | 5s 3c | steady | 12 of 12 | 7309 | +4% |
 | Strange Dust | 10940 | 1s 60c | 2026-12-22 13:14 UTC | 1s 43c | 1s 45c | moving | 12 of 12 | 18920 | -8% |
 | Truesilver Rod | 11144 | 42s 0c | 2026-12-22 13:14 UTC | 37s 43c | 36s 28c | steady | 12 of 12 | 226 | +3% |

@@ -6,11 +6,11 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Ankle Slicers | 284587 | 325g 99s 98c | 2026-12-22 13:14 UTC | 307g 92s 98c | 287g 42s 99c | moving | 12 of 12 | 6 | +15% |
-| Balanced Knives | 285284 | 19g 11s 52c | 2026-12-22 13:14 UTC | 10g 87s 50c | 7g 49s 98c | volatile | 12 of 12 | 4 | +45% |
+| Ankle Slicers | 284587 | 325g 99s 98c | 2026-12-22 13:14 UTC | 307g 42s 98c | 287g 42s 99c | moving | 12 of 12 | 6 | +15% |
+| Balanced Knives | 285284 | 19g 11s 52c | 2026-12-22 13:14 UTC | 6g 98s 99c | 6g 99s 99c | volatile | 12 of 12 | 4 | -7% |
 | Balanced Knives of Agility | 285284 | 7g 49s 99c | 2026-12-02 | 8g 99s 99c |  | moving | 0 of 12 |  |  |
 | Balanced Knives of Arcane Protection | 285284 | 8g 77s 0c | 2026-12-04 | 8g 38s 49c |  | too new | 0 of 12 |  |  |
-| Balanced Knives of Defense | 285284 | 19g 11s 52c | 2026-12-22 13:14 UTC | 21g 11s 52c | 19g 11s 52c | moving | 3 of 12 | 1 |  |
+| Balanced Knives of Defense | 285284 | 19g 11s 52c | 2026-12-22 13:14 UTC | 16g 55s 75c | 9g 99s 99c | volatile | 3 of 12 | 1 |  |
 | Balanced Knives of Fire Protection | 285284 | 22g 77s 0c | 2026-12-19 21:49 UTC | 22g 77s 0c |  | too new | 2 of 12 | 1 |  |
 | Balanced Knives of Intellect (2) | 285284 | 7g 77s 76c | 2026-12-19 08:23 UTC | 6g 88s 88c | 6g 88s 88c | moving | 4 of 12 | 1 |  |
 | Balanced Knives of Nature Protection | 285284 | 7g 99s 99c | 2026-12-02 | 8g 99s 99c |  | too new | 0 of 12 |  |  |
@@ -22,7 +22,7 @@
 | Balanced Knives of the Beast | 285284 | 19g 11s 52c | 2026-12-22 13:14 UTC | 19g 11s 52c |  | too new | 1 of 12 | 1 |  |
 | Balanced Knives of the Boar | 285284 | 5g 0s 0c | 2026-12-19 08:23 UTC | 6g 50s 0c |  | too new | 2 of 12 | 2 |  |
 | Balanced Knives of the Champion | 285284 | 15g 77s 0c | 2026-12-19 21:49 UTC | 15g 77s 0c |  | too new | 1 of 12 | 1 |  |
-| Balanced Knives of the Eagle | 285284 | 21g 11s 52c | 2026-12-22 13:14 UTC | 14g 55s 76c | 14g 55s 76c | volatile | 4 of 12 | 1 |  |
+| Balanced Knives of the Eagle | 285284 | 21g 11s 52c | 2026-12-22 13:14 UTC | 7g 99s 99c | 7g 99s 99c | steady | 4 of 12 | 1 |  |
 | Balanced Knives of the Gorilla | 285284 | 5g 0s 0c | 2026-12-18 20:18 UTC | 5g 0s 0c |  | too new | 2 of 12 | 1 |  |
 | Balanced Knives of the Monkey | 285284 | 8g 79s 99c | 2026-12-01 | 8g 79s 99c |  | too new | 0 of 12 |  |  |
 | Balanced Knives of the Owl | 285284 | 7g 60s 0c | 2026-12-05 17:01 UTC | 12g 99s 98c |  | steady | 1 of 12 | 1 |  |

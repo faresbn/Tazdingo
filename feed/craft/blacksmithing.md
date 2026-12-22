@@ -11,7 +11,10 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Azure Skyforged Pauldrons | 175 | 277049 | 1 | 57g 16s 8c | 99s 43c | 56g 16s 65c | Auctionator |
 | Lionheart Helm | 300 | 12640 | 1 | 434g 99s 44c | 382g 19s 60c | 52g 79s 84c | Auctionator |
 | Stalwart Helm | 300 | 250599 | 1 | 440g 20s 17c | 388g 13s 74c | 52g 6s 43c | Auctionator |
+| Greenhammer | 300 | 279261 | 1 | 229g 49s 99c | 181g 9s 45c | 48g 40s 54c | Auctionator |
+| Dark Iron Sunderer | 250 | 11607 | 1 | 125g 99s 95c | 106g 39s 66c | 19g 60s 29c | Auctionator |
 | Azure Skyforged Helm | 175 | 277048 | 1 | 15g 29s 0c | 1g 35s 49c | 13g 93s 51c | Auctionator |
+| Dark Iron Pulverizer | 240 | 11608 | 1 | 82g 43s 0c | 74g 40s 70c | 8g 2s 30c | Auctionator |
 | Arcanite Rod | 250 | 16206 | 1 | 82g 42s 46c | 75g 84s 55c | 6g 57s 91c | Auctionator |
 | Darkrune Breastplate | 300 | 20550 | 1 | 32g 0s 0c | 25g 61s 90c | 6g 38s 10c | Auctionator |
 | Thorium Poleaxe | 260 | 250615 | 1 | 34g 0s 47c | 28g 90s 76c | 5g 9s 71c | Auctionator |

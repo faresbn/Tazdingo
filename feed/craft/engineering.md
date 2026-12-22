@@ -76,6 +76,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Crafted Heavy Shot | 75 | 8068 | 200 | 4s 0c | 3s 31c | 69c | Auctionator |
 | Handful of Copper Bolts | 30 | 4359 | 1 | 3s 38c | 2s 83c | 55c | Auctionator |
 | Rough Dynamite | 1 | 4358 | 2 | 60c | 35c | 25c | Auctionator |
-| Voice Amplification Modulator | 290 | 16009 | 1 | 65g 99s 99c | 58g 63s 81c | 7g 36s 18c | Auctionator snapshot |
+| Voice Amplification Modulator | 290 | 16009 | 1 | 59g 99s 98c | 58g 63s 81c | 1g 36s 17c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

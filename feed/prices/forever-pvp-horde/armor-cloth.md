@@ -164,34 +164,34 @@
 | Abjurer's Hood of the Prophet | 9940 | 2g 46s 50c | 2026-12-21 15:43 UTC | 2g 19s 99c | 1g 99s 99c | moving | 10 of 12 | 2 | +16% |
 | Abjurer's Hood of the Sorcerer | 9940 | 1g 45s 20c | 2026-12-21 15:43 UTC | 1g 46s 85c | 1g 45s 20c | moving | 11 of 12 | 5 | +11% |
 | Abjurer's Hood of the Whale | 9940 | 1g 8s 0c | 2026-12-22 13:14 UTC | 1g 9s 90c | 1g 9s 90c | steady | 11 of 12 | 2 | +2% |
-| Abjurer's Mantle | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 0s 49c | 99s 99c | steady | 12 of 12 | 38 | +1% |
+| Abjurer's Mantle | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 0s 49c | 99s 99c | steady | 12 of 12 | 44 | +1% |
 | Abjurer's Mantle of Arcane Protection | 9941 | 1g 8s 99c | 2026-12-22 13:14 UTC | 2g 0s 0c | 1g 15s 0c | volatile | 9 of 12 | 1 | +79% |
-| Abjurer's Mantle of Arcane Wrath | 9941 | 3g 50s 0c | 2026-12-19 21:49 UTC | 1g 66s 45c | 1g 99s 0c | volatile | 7 of 12 | 2 | -36% |
+| Abjurer's Mantle of Arcane Wrath | 9941 | 1g 82s 76c | 2026-12-22 13:14 UTC | 1g 74s 60c | 1g 90s 88c | volatile | 8 of 12 | 2 | -12% |
 | Abjurer's Mantle of Fiery Wrath | 9941 | 1g 8s 42c | 2026-12-22 13:14 UTC | 1g 8s 42c | 1g 21s 87c | moving | 11 of 12 | 2 | -40% |
 | Abjurer's Mantle of Fire Protection | 9941 | 1g 10s 0c | 2026-12-22 13:14 UTC | 1g 6s 49c | 1g 6s 99c | moving | 7 of 12 | 1 | +0% |
-| Abjurer's Mantle of Frost Protection | 9941 | 7g 0s 0c | 2026-12-19 21:49 UTC | 1g 0s 0c | 1g 0s 0c | moving | 5 of 12 | 1 | -41% |
+| Abjurer's Mantle of Frost Protection | 9941 | 4g 0s 0c | 2026-12-22 13:14 UTC | 4g 0s 0c | 1g 34s 98c | volatile | 6 of 12 | 1 | +300% |
 | Abjurer's Mantle of Frozen Wrath | 9941 | 3g 95s 0c | 2026-12-19 21:49 UTC | 7g 22s 0c | 4g 71s 83c | volatile | 9 of 12 | 3 | +53% |
-| Abjurer's Mantle of Healing | 9941 | 2g 10s 3c | 2026-12-22 13:14 UTC | 1g 82s 51c | 1g 84s 50c | moving | 12 of 12 | 2 | -10% |
+| Abjurer's Mantle of Healing | 9941 | 2g 10s 3c | 2026-12-22 13:14 UTC | 1g 43s 0c | 1g 69s 98c | volatile | 12 of 12 | 2 | -29% |
 | Abjurer's Mantle of Holy Wrath | 9941 | 2g 0s 0c | 2026-12-22 13:14 UTC | 1g 42s 10c | 1g 43s 55c | steady | 6 of 12 | 1 | -2% |
 | Abjurer's Mantle of Intellect | 9941 | 1g 50s 0c | 2026-11-24 16:00 UTC | 1g 17s 50c |  | too new | 0 of 12 |  |  |
-| Abjurer's Mantle of Intellect (2) | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 5s 95c | 1g 6s 95c | steady | 10 of 12 | 3 | -2% |
+| Abjurer's Mantle of Intellect (2) | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 3s 77c | 1g 6s 0c | steady | 10 of 12 | 3 | -4% |
 | Abjurer's Mantle of Magic | 9941 | 3g 75s 0c | 2026-12-21 15:43 UTC | 5g 78s 50c | 3g 75s 0c | moving | 9 of 12 | 5 | +66% |
 | Abjurer's Mantle of Nature Protection | 9941 | 1g 5s 93c | 2026-12-18 20:18 UTC | 99s 98c | 1g 2s 95c | moving | 6 of 12 | 2 | -19% |
 | Abjurer's Mantle of Shadow Protection | 9941 | 1g 2s 99c | 2026-12-19 21:49 UTC | 1g 1s 49c | 1g 0s 0c | moving | 7 of 12 | 1 | +1% |
 | Abjurer's Mantle of Shadow Wrath | 9941 | 13g 6s 98c | 2026-12-22 13:14 UTC | 10g 59s 0c | 9g 11s 81c | moving | 8 of 12 | 2 | +40% |
 | Abjurer's Mantle of Spirit | 9941 | 80s 0c | 2026-11-23 15:51 UTC | 1g 7s 50c |  | too new | 0 of 12 |  |  |
-| Abjurer's Mantle of Spirit (2) | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 4s 94c | 99s 97c | steady | 9 of 12 | 3 | +6% |
+| Abjurer's Mantle of Spirit (2) | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 4s 26c | 99s 97c | steady | 9 of 12 | 4 | +5% |
 | Abjurer's Mantle of Stamina | 9941 | 84s 99c | 2026-11-23 15:51 UTC | 84s 99c |  | too new | 0 of 12 |  |  |
 | Abjurer's Mantle of Stamina (2) | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 3s 99c | 1g 3s 99c | steady | 12 of 12 | 2 | +0% |
 | Abjurer's Mantle of the Channeler | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 2s 50c | 1g 3s 39c | steady | 10 of 12 | 2 | -2% |
-| Abjurer's Mantle of the Eagle | 9941 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 6s 99c | 1g 6s 0c | steady | 11 of 12 | 3 | +4% |
-| Abjurer's Mantle of the Elder | 9941 | 2g 21s 0c | 2026-12-21 15:43 UTC | 1g 0s 0c | 1g 0s 0c | steady | 11 of 12 | 3 | +0% |
-| Abjurer's Mantle of the Hierophant | 9941 | 2g 12s 0c | 2026-12-22 13:14 UTC | 1g 12s 50c | 1g 2s 50c | volatile | 10 of 12 | 1 | +13% |
+| Abjurer's Mantle of the Eagle | 9941 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 2s 54c | 1g 2s 54c | steady | 11 of 12 | 3 | +0% |
+| Abjurer's Mantle of the Elder | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 2s 50c | 1g 0s 0c | steady | 12 of 12 | 3 | +3% |
+| Abjurer's Mantle of the Hierophant | 9941 | 2g 12s 0c | 2026-12-22 13:14 UTC | 1g 5s 95c | 1g 2s 50c | steady | 10 of 12 | 2 | +6% |
 | Abjurer's Mantle of the Owl | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 0s 0c | 1g 0s 0c | steady | 11 of 12 | 3 | -3% |
 | Abjurer's Mantle of the Physician | 9941 | 1g 10s 0c | 2026-12-22 13:14 UTC | 1g 22s 98c | 1g 22s 98c | volatile | 7 of 12 | 1 | -39% |
 | Abjurer's Mantle of the Prophet | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 1g 6s 90c | 1g 6s 90c | steady | 5 of 12 | 1 |  |
 | Abjurer's Mantle of the Sorcerer | 9941 | 1g 6s 90c | 2026-12-22 13:14 UTC | 3g 0s 98c | 1g 10s 0c | volatile | 11 of 12 | 4 | +184% |
-| Abjurer's Mantle of the Whale | 9941 | 1g 9s 0c | 2026-12-22 13:14 UTC | 1g 2s 86c | 1g 3s 79c | steady | 12 of 12 | 2 | -1% |
+| Abjurer's Mantle of the Whale | 9941 | 1g 9s 0c | 2026-12-22 13:14 UTC | 1g 2s 77c | 1g 3s 69c | steady | 12 of 12 | 2 | -1% |
 | Abjurer's Pants | 9942 | 1g 6s 95c | 2026-12-22 13:14 UTC | 1g 3s 97c | 1g 4s 93c | steady | 12 of 12 | 34 | -2% |
 | Abjurer's Pants of Arcane Protection | 9942 | 1g 6s 99c | 2026-12-19 21:49 UTC | 1g 21s 45c | 1g 11s 0c | moving | 5 of 12 | 1 | +9% |
 | Abjurer's Pants of Arcane Wrath | 9942 | 2g 99s 0c | 2026-12-21 15:43 UTC | 2g 99s 0c | 2g 29s 49c | moving | 4 of 12 | 1 | +87% |
@@ -505,7 +505,7 @@
 | Al'Aketh Leggings | 277078 | 14g 0s 0c | 2026-12-22 13:14 UTC | 14g 54s 26c | 14g 56s 68c | steady | 6 of 12 | 1 |  |
 | Al'Aketh Shoes | 277079 | 12g 0s 0c | 2026-12-21 15:43 UTC | 9g 76s 10c | 12g 0s 0c | volatile | 7 of 12 | 1 | -51% |
 | Al'Aketh Vestments | 277074 | 30g 2s 0c | 2026-12-19 21:49 UTC | 30g 2s 0c | 30g 2s 0c | steady | 4 of 12 | 2 |  |
-| Amy's Blanket | 13005 | 90s 96c | 2026-12-22 13:14 UTC | 84s 46c | 89s 97c | moving | 12 of 12 | 16 | -10% |
+| Amy's Blanket | 13005 | 90s 96c | 2026-12-22 13:14 UTC | 81s 48c | 88s 93c | moving | 12 of 12 | 16 | -13% |
 | Ancestral Belt | 4672 | 58c | 2026-12-22 13:14 UTC | 89c | 1s 83c | volatile | 12 of 12 | 13 | -68% |
 | Ancestral Boots | 3289 | 4s 10c | 2026-12-22 13:14 UTC | 5s 86c | 4s 10c | volatile | 9 of 12 | 6 | +143% |
 | Ancestral Bracers | 3642 | 2s 89c | 2026-12-22 13:14 UTC | 2s 94c | 2s 99c | volatile | 12 of 12 | 8 | -41% |
@@ -801,17 +801,17 @@
 | Arachnidian Legguards of the Prophet | 14295 | 3g 20s 0c | 2026-12-21 15:43 UTC | 3g 20s 0c | 4g 40s 0c | moving | 5 of 12 | 2 |  |
 | Arachnidian Legguards of the Sorcerer | 14295 | 1g 99s 99c | 2026-12-22 13:14 UTC | 2g 82s 48c | 2g 91s 49c | moving | 10 of 12 | 2 | -3% |
 | Arachnidian Legguards of the Whale | 14295 | 1g 32s 39c | 2026-12-22 13:14 UTC | 1g 32s 45c | 1g 35s 32c | steady | 9 of 12 | 2 | -4% |
-| Arachnidian Pauldrons | 14296 | 1g 26s 59c | 2026-12-22 13:14 UTC | 1g 25s 4c | 1g 22s 5c | steady | 12 of 12 | 28 | +13% |
-| Arachnidian Pauldrons of Arcane Protection | 14296 | 1g 39s 99c | 2026-12-11 15:28 UTC | 2g 19s 49c |  | volatile | 2 of 12 | 1 | +122% |
+| Arachnidian Pauldrons | 14296 | 1g 26s 59c | 2026-12-22 13:14 UTC | 1g 23s 74c | 1g 22s 5c | steady | 12 of 12 | 32 | +12% |
+| Arachnidian Pauldrons of Arcane Protection | 14296 | 1g 23s 98c | 2026-12-22 13:14 UTC | 1g 23s 98c | 1g 39s 99c | volatile | 3 of 12 | 1 |  |
 | Arachnidian Pauldrons of Arcane Wrath | 14296 | 2g 92s 1c | 2026-12-22 13:14 UTC | 2g 4s 85c | 2g 21s 99c | volatile | 12 of 12 | 2 | -8% |
 | Arachnidian Pauldrons of Fiery Wrath | 14296 | 1g 23s 50c | 2026-12-19 21:49 UTC | 3g 26s 46c | 1g 96s 77c | volatile | 7 of 12 | 1 | +113% |
-| Arachnidian Pauldrons of Fire Protection | 14296 | 1g 20s 60c | 2026-12-19 08:23 UTC | 1g 23s 65c | 1g 20s 60c | steady | 3 of 12 | 1 | +24% |
+| Arachnidian Pauldrons of Fire Protection | 14296 | 1g 24s 0c | 2026-12-22 13:14 UTC | 1g 24s 0c | 1g 22s 30c | steady | 4 of 12 | 2 |  |
 | Arachnidian Pauldrons of Frost Protection | 14296 | 1g 26s 60c | 2026-12-18 20:18 UTC | 1g 19s 79c | 1g 26s 60c | steady | 7 of 12 | 1 | -5% |
 | Arachnidian Pauldrons of Frozen Wrath | 14296 | 7g 1s 86c | 2026-12-15 20:23 UTC | 5g 0s 0c | 4g 99s 99c | moving | 4 of 12 | 1 | +53% |
 | Arachnidian Pauldrons of Healing | 14296 | 2g 94s 86c | 2026-12-22 13:14 UTC | 3g 9s 90c | 3g 18s 18c | volatile | 10 of 12 | 2 | -5% |
 | Arachnidian Pauldrons of Holy Wrath | 14296 | 1g 48s 99c | 2026-12-19 21:49 UTC | 1g 48s 99c | 1g 37s 79c | moving | 4 of 12 | 1 |  |
 | Arachnidian Pauldrons of Intellect | 14296 | 98s 0c | 2026-11-22 | 98s 0c |  | too new | 0 of 12 |  |  |
-| Arachnidian Pauldrons of Intellect (2) | 14296 | 1g 39s 99c | 2026-12-22 13:14 UTC | 1g 26s 10c | 1g 24s 55c | steady | 12 of 12 | 2 | +12% |
+| Arachnidian Pauldrons of Intellect (2) | 14296 | 2g 0s 0c | 2026-12-22 13:14 UTC | 1g 26s 10c | 1g 24s 55c | steady | 12 of 12 | 2 | +12% |
 | Arachnidian Pauldrons of Magic | 14296 | 4g 38s 0c | 2026-12-18 20:18 UTC | 5g 23s 8c | 4g 87s 71c | moving | 3 of 12 | 2 | -35% |
 | Arachnidian Pauldrons of Nature Protection | 14296 | 1g 20s 60c | 2026-12-19 08:23 UTC | 1g 16s 29c | 1g 16s 29c | steady | 4 of 12 | 1 | +10% |
 | Arachnidian Pauldrons of Shadow Protection | 14296 | 2g 16s 50c | 2026-12-22 13:14 UTC | 1g 58s 54c | 1g 51s 26c | moving | 10 of 12 | 2 | +10% |
@@ -819,16 +819,16 @@
 | Arachnidian Pauldrons of Spirit | 14296 | 98s 0c | 2026-11-24 16:00 UTC | 98s 0c |  | too new | 0 of 12 |  |  |
 | Arachnidian Pauldrons of Spirit (2) | 14296 | 2g 0s 0c | 2026-12-22 13:14 UTC | 1g 25s 5c | 1g 23s 50c | moving | 9 of 12 | 2 | +4% |
 | Arachnidian Pauldrons of Stamina | 14296 | 98s 0c | 2026-11-24 16:00 UTC | 98s 0c |  | too new | 0 of 12 |  |  |
-| Arachnidian Pauldrons of Stamina (2) | 14296 | 1g 30s 99c | 2026-12-21 15:43 UTC | 1g 22s 55c | 1g 24s 50c | steady | 11 of 12 | 2 | -5% |
-| Arachnidian Pauldrons of the Channeler | 14296 | 1g 39s 99c | 2026-12-21 15:43 UTC | 1g 23s 74c | 1g 23s 99c | steady | 11 of 12 | 2 | -12% |
-| Arachnidian Pauldrons of the Eagle | 14296 | 1g 24s 60c | 2026-12-19 21:49 UTC | 1g 18s 27c | 1g 25s 60c | moving | 10 of 12 | 3 | -29% |
-| Arachnidian Pauldrons of the Elder | 14296 | 1g 58s 54c | 2026-12-21 15:43 UTC | 1g 24s 50c | 1g 25s 60c | moving | 10 of 12 | 2 | -8% |
-| Arachnidian Pauldrons of the Hierophant | 14296 | 1g 30s 99c | 2026-12-21 15:43 UTC | 1g 26s 60c | 1g 26s 60c | steady | 5 of 12 | 1 | -11% |
+| Arachnidian Pauldrons of Stamina (2) | 14296 | 1g 23s 98c | 2026-12-22 13:14 UTC | 1g 24s 24c | 1g 24s 24c | steady | 12 of 12 | 2 | -4% |
+| Arachnidian Pauldrons of the Channeler | 14296 | 1g 23s 98c | 2026-12-22 13:14 UTC | 1g 23s 98c | 1g 23s 98c | steady | 12 of 12 | 2 | -2% |
+| Arachnidian Pauldrons of the Eagle | 14296 | 1g 23s 98c | 2026-12-22 13:14 UTC | 1g 24s 60c | 1g 24s 60c | moving | 11 of 12 | 3 | -2% |
+| Arachnidian Pauldrons of the Elder | 14296 | 1g 26s 59c | 2026-12-22 13:14 UTC | 1g 26s 59c | 1g 26s 59c | moving | 11 of 12 | 2 | +3% |
+| Arachnidian Pauldrons of the Hierophant | 14296 | 1g 26s 0c | 2026-12-22 13:14 UTC | 1g 26s 60c | 1g 26s 30c | steady | 6 of 12 | 1 | +12% |
 | Arachnidian Pauldrons of the Owl | 14296 | 4g 26s 60c | 2026-12-22 13:14 UTC | 1g 23s 60c | 1g 20s 60c | moving | 9 of 12 | 3 | +11% |
 | Arachnidian Pauldrons of the Physician | 14296 | 1g 20s 60c | 2026-12-19 08:23 UTC | 1g 60s 79c | 1g 99s 99c | moving | 7 of 12 | 1 | +5% |
-| Arachnidian Pauldrons of the Prophet | 14296 | 1g 20s 60c | 2026-12-19 08:23 UTC | 1g 26s 60c | 1g 26s 60c | volatile | 3 of 12 | 2 |  |
+| Arachnidian Pauldrons of the Prophet | 14296 | 5g 98s 0c | 2026-12-22 13:14 UTC | 1g 26s 60c | 3g 18s 76c | volatile | 4 of 12 | 2 |  |
 | Arachnidian Pauldrons of the Sorcerer | 14296 | 5g 42s 0c | 2026-12-22 13:14 UTC | 2g 0s 46c | 2g 79s 53c | volatile | 10 of 12 | 2 | -34% |
-| Arachnidian Pauldrons of the Whale | 14296 | 1g 26s 59c | 2026-12-22 13:14 UTC | 1g 26s 59c | 1g 25s 4c | moving | 10 of 12 | 2 | +13% |
+| Arachnidian Pauldrons of the Whale | 14296 | 1g 26s 59c | 2026-12-22 13:14 UTC | 1g 23s 98c | 1g 23s 74c | moving | 10 of 12 | 4 | +11% |
 | Arachnidian Robes | 14297 | 1g 80s 80c | 2026-12-22 13:14 UTC | 1g 65s 89c | 1g 65s 94c | steady | 12 of 12 | 24 | -3% |
 | Arachnidian Robes of Arcane Protection | 14297 | 1g 65s 90c | 2026-12-16 04:15 UTC | 1g 65s 90c |  | steady | 1 of 12 | 1 |  |
 | Arachnidian Robes of Arcane Wrath | 14297 | 15g 0s 99c | 2026-12-22 13:14 UTC | 30g 51s 0c | 16g 26s 72c | volatile | 10 of 12 | 2 | +95% |
@@ -928,7 +928,7 @@
 | Aurora Pants | 4044 | 45s 80c | 2026-12-22 13:14 UTC | 45s 82c | 45s 82c | steady | 12 of 12 | 24 | +0% |
 | Aurora Robe | 6415 | 67s 57c | 2026-12-22 13:14 UTC | 52s 29c | 48s 39c | steady | 12 of 12 | 14 | +10% |
 | Aurora Sash | 6418 | 18s 98c | 2026-12-22 13:14 UTC | 19s 8c | 18s 53c | steady | 12 of 12 | 39 | +6% |
-| Azure Shoulders | 7060 | 60s 0c | 2026-12-22 13:14 UTC | 62s 50c | 42s 27c | moving | 12 of 12 | 28 | +52% |
+| Azure Shoulders | 7060 | 60s 0c | 2026-12-22 13:14 UTC | 62s 49c | 42s 27c | moving | 12 of 12 | 30 | +52% |
 | Azure Silk Belt | 7052 | 24s 98c | 2026-12-22 13:14 UTC | 29s 51c | 29s 54c | moving | 12 of 12 | 24 | -14% |
 | Azure Silk Cloak | 7053 | 22s 38c | 2026-12-22 13:14 UTC | 22s 38c | 22s 40c | steady | 12 of 12 | 128 | -1% |
 | Azure Silk Gloves | 4319 | 45s 83c | 2026-12-22 13:14 UTC | 57s 39c | 59s 0c | moving | 11 of 12 | 20 | -5% |
@@ -1167,7 +1167,7 @@
 | Black Mageweave Headband | 10024 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 4s 97c | 1g 3s 33c | steady | 12 of 12 | 63 | +5% |
 | Black Mageweave Leggings | 9999 | 48s 28c | 2026-12-22 13:14 UTC | 48s 29c | 48s 30c | steady | 12 of 12 | 157 | +0% |
 | Black Mageweave Robe | 10001 | 76s 99c | 2026-12-22 13:14 UTC | 52s 64c | 52s 99c | steady | 12 of 12 | 38 | -4% |
-| Black Mageweave Shoulders | 10027 | 1g 5s 0c | 2026-12-22 13:14 UTC | 1g 0s 97c | 99s 92c | steady | 12 of 12 | 160 | +3% |
+| Black Mageweave Shoulders | 10027 | 1g 5s 0c | 2026-12-22 13:14 UTC | 1g 0s 49c | 99s 92c | steady | 12 of 12 | 160 | +3% |
 | Black Mageweave Vest | 9998 | 50s 45c | 2026-12-22 13:14 UTC | 51s 88c | 51s 88c | steady | 12 of 12 | 124 | +0% |
 | Black Velvet Robes | 2800 | 1g 0s 0c | 2026-12-22 13:14 UTC | 1g 47s 99c | 1g 23s 24c | volatile | 12 of 12 | 23 | +20% |
 | Black Whelp Cloak | 7283 | 72s 63c | 2026-12-22 13:14 UTC | 63s 96c | 69s 98c | volatile | 8 of 12 | 6 | -9% |
@@ -1388,31 +1388,31 @@
 | Bloodwoven Mitts of the Prophet | 14262 | 1g 44s 0c | 2026-12-22 13:14 UTC | 1g 47s 36c | 1g 51s 89c | steady | 8 of 12 | 2 | -6% |
 | Bloodwoven Mitts of the Sorcerer | 14262 | 84s 0c | 2026-12-22 13:14 UTC | 1g 38s 99c | 1g 5s 99c | volatile | 12 of 12 | 3 | +32% |
 | Bloodwoven Mitts of the Whale | 14262 | 55s 88c | 2026-12-19 21:49 UTC | 44s 82c | 45s 98c | moving | 9 of 12 | 3 | -5% |
-| Bloodwoven Pads | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 0s 44c | 99s 98c | steady | 12 of 12 | 33 | +1% |
+| Bloodwoven Pads | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 0s 44c | 99s 98c | steady | 12 of 12 | 34 | +1% |
 | Bloodwoven Pads of Arcane Protection | 14266 | 1g 7s 0c | 2026-12-21 15:43 UTC | 1g 3s 50c | 1g 3s 50c | steady | 4 of 12 | 1 | +0% |
 | Bloodwoven Pads of Arcane Wrath | 14266 | 1g 5s 99c | 2026-12-19 21:49 UTC | 2g 42s 17c | 2g 42s 17c | moving | 6 of 12 | 1 | +0% |
-| Bloodwoven Pads of Fiery Wrath | 14266 | 5g 6s 0c | 2026-12-21 15:43 UTC | 3g 3s 45c | 1g 54s 50c | volatile | 6 of 12 | 1 | +102% |
-| Bloodwoven Pads of Fire Protection | 14266 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 5s 99c | 1g 5s 99c | steady | 6 of 12 | 1 | -2% |
+| Bloodwoven Pads of Fiery Wrath | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 4s 99c | 1g 50s 0c | volatile | 7 of 12 | 1 | -32% |
+| Bloodwoven Pads of Fire Protection | 14266 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 5s 47c | 1g 5s 47c | steady | 6 of 12 | 1 | -2% |
 | Bloodwoven Pads of Frost Protection | 14266 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 28s 50c | 1g 7s 0c | moving | 5 of 12 | 1 |  |
 | Bloodwoven Pads of Frozen Wrath | 14266 | 4g 60s 0c | 2026-12-22 13:14 UTC | 5g 57s 88c | 5g 55s 74c | moving | 9 of 12 | 1 | +14% |
 | Bloodwoven Pads of Healing | 14266 | 2g 53s 52c | 2026-12-22 13:14 UTC | 2g 7s 8c | 2g 8s 55c | moving | 10 of 12 | 2 | -1% |
 | Bloodwoven Pads of Holy Wrath | 14266 | 1g 6s 0c | 2026-12-21 15:43 UTC | 1g 6s 0c | 1g 6s 0c | volatile | 7 of 12 | 1 | -4% |
 | Bloodwoven Pads of Intellect | 14266 | 79s 68c | 2026-11-23 15:51 UTC | 80s 29c |  | too new | 0 of 12 |  |  |
-| Bloodwoven Pads of Intellect (2) | 14266 | 1g 6s 0c | 2026-12-21 15:43 UTC | 1g 0s 44c | 1g 0s 90c | steady | 11 of 12 | 3 | +0% |
+| Bloodwoven Pads of Intellect (2) | 14266 | 1g 4s 96c | 2026-12-22 13:14 UTC | 1g 2s 93c | 1g 0s 94c | steady | 12 of 12 | 2 | +2% |
 | Bloodwoven Pads of Magic | 14266 | 10g 25s 20c | 2026-12-22 13:14 UTC | 4g 34s 73c | 4g 34s 72c | volatile | 8 of 12 | 2 | +0% |
-| Bloodwoven Pads of Nature Protection | 14266 | 1g 6s 0c | 2026-12-19 21:49 UTC | 1g 0s 0c | 1g 0s 0c | steady | 8 of 12 | 1 | +0% |
+| Bloodwoven Pads of Nature Protection | 14266 | 1g 2s 96c | 2026-12-22 13:14 UTC | 1g 0s 0c | 1g 0s 0c | steady | 9 of 12 | 1 | +1% |
 | Bloodwoven Pads of Shadow Protection | 14266 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 8s 49c | 1g 11s 0c | steady | 7 of 12 | 1 | -4% |
 | Bloodwoven Pads of Shadow Wrath | 14266 | 6g 69s 69c | 2026-12-19 21:49 UTC | 10g 35s 45c | 10g 35s 45c | moving | 6 of 12 | 1 | +0% |
 | Bloodwoven Pads of Spirit | 14266 | 99s 95c | 2026-11-24 16:00 UTC | 99s 95c |  | volatile | 0 of 12 |  |  |
-| Bloodwoven Pads of Spirit (2) | 14266 | 1g 6s 0c | 2026-12-21 15:43 UTC | 99s 98c | 99s 99c | steady | 11 of 12 | 2 | +0% |
+| Bloodwoven Pads of Spirit (2) | 14266 | 1g 4s 96c | 2026-12-22 13:14 UTC | 1g 2s 47c | 99s 99c | steady | 12 of 12 | 2 | +3% |
 | Bloodwoven Pads of Stamina | 14266 | 85s 98c | 2026-11-24 16:00 UTC | 79s 90c |  | steady | 0 of 12 |  |  |
-| Bloodwoven Pads of Stamina (2) | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 4s 99c | 1g 2s 49c | steady | 10 of 12 | 2 | +5% |
+| Bloodwoven Pads of Stamina (2) | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 4s 96c | 1g 2s 48c | steady | 10 of 12 | 3 | +5% |
 | Bloodwoven Pads of the Channeler | 14266 | 1g 5s 98c | 2026-12-22 13:14 UTC | 1g 0s 90c | 1g 0s 89c | steady | 11 of 12 | 3 | +1% |
-| Bloodwoven Pads of the Eagle | 14266 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 5s 99c | 1g 0s 86c | steady | 9 of 12 | 2 | +6% |
-| Bloodwoven Pads of the Elder | 14266 | 1g 99s 0c | 2026-12-22 13:14 UTC | 1g 49s 49c | 1g 9s 49c | moving | 10 of 12 | 3 | +37% |
+| Bloodwoven Pads of the Eagle | 14266 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 4s 96c | 1g 0s 86c | steady | 9 of 12 | 2 | +5% |
+| Bloodwoven Pads of the Elder | 14266 | 1g 99s 0c | 2026-12-22 13:14 UTC | 1g 23s 99c | 1g 9s 49c | moving | 10 of 12 | 3 | +13% |
 | Bloodwoven Pads of the Hierophant | 14266 | 1g 90s 0c | 2026-12-22 13:14 UTC | 1g 6s 0c | 1g 6s 0c | volatile | 7 of 12 | 1 | -27% |
-| Bloodwoven Pads of the Owl | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 2s 49c | 99s 89c | steady | 10 of 12 | 4 | +3% |
-| Bloodwoven Pads of the Physician | 14266 | 99s 98c | 2026-12-19 08:23 UTC | 99s 98c | 1g 39s 83c | volatile | 8 of 12 | 1 | -44% |
+| Bloodwoven Pads of the Owl | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 2s 47c | 99s 89c | steady | 10 of 12 | 4 | +3% |
+| Bloodwoven Pads of the Physician | 14266 | 2g 0s 0c | 2026-12-22 13:14 UTC | 2g 0s 0c | 1g 79s 68c | moving | 9 of 12 | 1 | +43% |
 | Bloodwoven Pads of the Prophet | 14266 | 2g 72s 71c | 2026-12-21 15:43 UTC | 2g 72s 72c | 2g 31s 35c | moving | 6 of 12 | 1 | +47% |
 | Bloodwoven Pads of the Sorcerer | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 5s 49c | 1g 5s 49c | moving | 12 of 12 | 4 | -15% |
 | Bloodwoven Pads of the Whale | 14266 | 1g 4s 99c | 2026-12-22 13:14 UTC | 1g 5s 99c | 1g 5s 99c | moving | 9 of 12 | 2 | -15% |
@@ -1716,33 +1716,33 @@
 | Bonecaster's Shroud of the Prophet | 14303 | 5g 0s 0c | 2026-12-18 10:37 UTC | 5g 0s 0c |  | moving | 1 of 12 | 2 |  |
 | Bonecaster's Shroud of the Sorcerer | 14303 | 4g 25s 51c | 2026-12-22 13:14 UTC | 4g 25s 25c | 5g 39s 74c | moving | 12 of 12 | 6 | -31% |
 | Bonecaster's Shroud of the Whale | 14303 | 1g 70s 0c | 2026-12-19 21:49 UTC | 1g 84s 99c | 2g 6s 69c | moving | 8 of 12 | 2 | -13% |
-| Bonecaster's Spaulders | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 58s 43c | 1g 64s 90c | steady | 12 of 12 | 40 | -8% |
+| Bonecaster's Spaulders | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 58s 43c | 1g 64s 90c | steady | 12 of 12 | 43 | -8% |
 | Bonecaster's Spaulders of Arcane Protection | 14298 | 1g 56s 0c | 2026-12-19 08:23 UTC | 1g 56s 43c | 1g 56s 43c | steady | 4 of 12 | 1 |  |
 | Bonecaster's Spaulders of Arcane Wrath | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 89s 51c | 1g 99s 99c | steady | 9 of 12 | 3 | -5% |
 | Bonecaster's Spaulders of Fiery Wrath | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 2g 0s 99c | 1g 80s 47c | volatile | 8 of 12 | 1 | +20% |
 | Bonecaster's Spaulders of Fire Protection | 14298 | 1g 99s 88c | 2026-12-21 15:43 UTC | 1g 99s 88c | 1g 80s 0c | steady | 7 of 12 | 2 | +14% |
 | Bonecaster's Spaulders of Frost Protection | 14298 | 1g 77s 98c | 2026-12-22 13:14 UTC | 1g 77s 98c | 1g 77s 98c | steady | 9 of 12 | 2 | -4% |
-| Bonecaster's Spaulders of Frozen Wrath | 14298 | 8g 72s 95c | 2026-12-22 13:14 UTC | 6g 96s 97c | 5g 42s 49c | steady | 10 of 12 | 3 | +28% |
-| Bonecaster's Spaulders of Healing | 14298 | 1g 56s 87c | 2026-12-15 20:23 UTC | 2g 31s 55c |  | volatile | 2 of 12 | 2 | -42% |
+| Bonecaster's Spaulders of Frozen Wrath | 14298 | 8g 72s 95c | 2026-12-22 13:14 UTC | 6g 9s 99c | 5g 42s 49c | steady | 10 of 12 | 3 | +12% |
+| Bonecaster's Spaulders of Healing | 14298 | 1g 72s 98c | 2026-12-22 13:14 UTC | 1g 64s 92c | 1g 72s 98c | volatile | 3 of 12 | 2 |  |
 | Bonecaster's Spaulders of Holy Wrath | 14298 | 1g 92s 99c | 2026-12-22 13:14 UTC | 1g 74s 93c | 1g 92s 99c | moving | 7 of 12 | 1 | -38% |
 | Bonecaster's Spaulders of Intellect | 14298 | 1g 70s 98c | 2026-11-24 16:00 UTC | 1g 75s 49c |  | too new | 0 of 12 |  |  |
 | Bonecaster's Spaulders of Intellect (2) | 14298 | 1g 75s 80c | 2026-12-22 13:14 UTC | 1g 57s 0c | 1g 65s 48c | steady | 10 of 12 | 4 | -13% |
 | Bonecaster's Spaulders of Magic | 14298 | 6g 48s 99c | 2026-12-22 13:14 UTC | 6g 48s 99c | 6g 48s 99c | volatile | 11 of 12 | 2 | -18% |
-| Bonecaster's Spaulders of Nature Protection | 14298 | 1g 75s 80c | 2026-12-22 13:14 UTC | 1g 85s 95c | 1g 81s 97c | steady | 6 of 12 | 1 | +4% |
+| Bonecaster's Spaulders of Nature Protection | 14298 | 1g 80s 0c | 2026-12-22 13:14 UTC | 1g 85s 95c | 1g 81s 97c | steady | 6 of 12 | 1 | +4% |
 | Bonecaster's Spaulders of Shadow Protection | 14298 | 1g 75s 95c | 2026-12-22 13:14 UTC | 1g 57s 0c | 1g 57s 0c | steady | 5 of 12 | 2 | -2% |
 | Bonecaster's Spaulders of Shadow Wrath | 14298 | 26g 10s 0c | 2026-12-22 13:14 UTC | 16g 36s 18c | 15g 56s 68c | moving | 9 of 12 | 1 | +5% |
 | Bonecaster's Spaulders of Spirit | 14298 | 1g 78s 0c | 2026-11-24 16:00 UTC | 1g 79s 0c |  | too new | 0 of 12 |  |  |
 | Bonecaster's Spaulders of Spirit (2) | 14298 | 2g 79s 4c | 2026-12-22 13:14 UTC | 1g 57s 0c | 1g 67s 0c | steady | 9 of 12 | 2 | -9% |
 | Bonecaster's Spaulders of Stamina | 14298 | 1g 70s 98c | 2026-11-24 16:00 UTC | 1g 78s 99c |  | steady | 0 of 12 |  |  |
-| Bonecaster's Spaulders of Stamina (2) | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 59s 99c | 1g 75s 0c | steady | 11 of 12 | 2 | -12% |
+| Bonecaster's Spaulders of Stamina (2) | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 59s 99c | 1g 73s 99c | steady | 11 of 12 | 2 | -12% |
 | Bonecaster's Spaulders of the Channeler | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 58s 49c | 1g 66s 98c | steady | 12 of 12 | 4 | -9% |
-| Bonecaster's Spaulders of the Eagle | 14298 | 1g 75s 93c | 2026-12-22 13:14 UTC | 1g 75s 93c | 1g 75s 93c | steady | 9 of 12 | 4 | +2% |
-| Bonecaster's Spaulders of the Elder | 14298 | 1g 77s 97c | 2026-12-21 15:43 UTC | 1g 59s 72c | 1g 72s 48c | steady | 10 of 12 | 5 | -12% |
-| Bonecaster's Spaulders of the Hierophant | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 75s 0c | 1g 76s 49c | steady | 8 of 12 | 2 | -8% |
-| Bonecaster's Spaulders of the Owl | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 65s 93c | 1g 75s 0c | moving | 9 of 12 | 3 | -7% |
+| Bonecaster's Spaulders of the Eagle | 14298 | 1g 75s 93c | 2026-12-22 13:14 UTC | 1g 74s 0c | 1g 74s 0c | steady | 9 of 12 | 4 | +1% |
+| Bonecaster's Spaulders of the Elder | 14298 | 1g 72s 99c | 2026-12-22 13:14 UTC | 1g 72s 99c | 1g 72s 99c | steady | 11 of 12 | 5 | +0% |
+| Bonecaster's Spaulders of the Hierophant | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 74s 0c | 1g 75s 99c | steady | 8 of 12 | 2 | -8% |
+| Bonecaster's Spaulders of the Owl | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 64s 93c | 1g 72s 99c | moving | 9 of 12 | 3 | -7% |
 | Bonecaster's Spaulders of the Physician | 14298 | 1g 68s 99c | 2026-12-19 21:49 UTC | 1g 65s 66c | 1g 68s 99c | steady | 7 of 12 | 2 | -13% |
 | Bonecaster's Spaulders of the Prophet | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 75s 0c | 1g 85s 97c | steady | 5 of 12 | 1 |  |
-| Bonecaster's Spaulders of the Sorcerer | 14298 | 2g 28s 0c | 2026-12-22 13:14 UTC | 3g 52s 99c | 1g 99s 49c | volatile | 11 of 12 | 4 | +79% |
+| Bonecaster's Spaulders of the Sorcerer | 14298 | 2g 28s 0c | 2026-12-22 13:14 UTC | 3g 52s 99c | 1g 98s 99c | volatile | 11 of 12 | 4 | +79% |
 | Bonecaster's Spaulders of the Whale | 14298 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 59s 99c | 1g 66s 99c | steady | 12 of 12 | 3 | -10% |
 | Bonecaster's Vest | 14306 | 2g 0s 0c | 2026-12-22 13:14 UTC | 1g 81s 0c | 1g 90s 0c | steady | 12 of 12 | 27 | -10% |
 | Bonecaster's Vest of Arcane Protection | 14306 | 1g 81s 0c | 2026-12-19 21:49 UTC | 1g 81s 0c |  | too new | 2 of 12 | 2 |  |
@@ -2386,17 +2386,17 @@
 | Celestial Kilt of the Prophet | 14315 | 3g 99s 99c | 2026-12-16 04:15 UTC | 3g 49s 73c | 3g 49s 73c | moving | 4 of 12 | 1 | -13% |
 | Celestial Kilt of the Sorcerer | 14315 | 10g 8s 27c | 2026-12-22 13:14 UTC | 3g 99s 50c | 3g 99s 50c | volatile | 12 of 12 | 4 | -9% |
 | Celestial Kilt of the Whale | 14315 | 1g 78s 0c | 2026-12-19 21:49 UTC | 1g 78s 0c | 1g 79s 0c | steady | 9 of 12 | 2 | -11% |
-| Celestial Pauldrons | 14316 | 1g 74s 24c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 72s 10c | steady | 12 of 12 | 34 | -11% |
+| Celestial Pauldrons | 14316 | 1g 74s 24c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 71s 98c | steady | 12 of 12 | 34 | -11% |
 | Celestial Pauldrons of Arcane Protection | 14316 | 1g 95s 0c | 2026-12-11 15:28 UTC | 1g 88s 98c |  | steady | 1 of 12 | 1 |  |
 | Celestial Pauldrons of Arcane Wrath | 14316 | 1g 74s 24c | 2026-12-22 13:14 UTC | 1g 75s 27c | 1g 76s 31c | steady | 11 of 12 | 1 | -3% |
 | Celestial Pauldrons of Fiery Wrath | 14316 | 3g 51s 38c | 2026-12-22 13:14 UTC | 3g 54s 30c | 4g 25s 97c | moving | 11 of 12 | 1 | -27% |
 | Celestial Pauldrons of Fire Protection | 14316 | 1g 78s 96c | 2026-12-21 15:43 UTC | 1g 78s 96c | 2g 99s 0c | moving | 5 of 12 | 1 | -84% |
-| Celestial Pauldrons of Frost Protection | 14316 | 1g 78s 97c | 2026-12-21 15:43 UTC | 1g 67s 98c | 1g 78s 98c | steady | 4 of 12 | 1 | -11% |
+| Celestial Pauldrons of Frost Protection | 14316 | 1g 74s 24c | 2026-12-22 13:14 UTC | 1g 74s 24c | 1g 78s 97c | steady | 5 of 12 | 1 | -8% |
 | Celestial Pauldrons of Frozen Wrath | 14316 | 5g 99s 96c | 2026-12-22 13:14 UTC | 5g 99s 96c | 5g 99s 96c | moving | 12 of 12 | 6 | +3% |
 | Celestial Pauldrons of Healing | 14316 | 4g 21s 0c | 2026-12-22 13:14 UTC | 4g 21s 0c | 4g 21s 50c | moving | 8 of 12 | 1 | -12% |
 | Celestial Pauldrons of Holy Wrath | 14316 | 1g 83s 0c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 59s 0c | volatile | 7 of 12 | 1 | -70% |
 | Celestial Pauldrons of Intellect | 14316 | 1g 70s 0c | 2026-11-23 15:51 UTC | 1g 84s 99c |  | too new | 0 of 12 |  |  |
-| Celestial Pauldrons of Intellect (2) | 14316 | 1g 74s 55c | 2026-12-22 13:14 UTC | 1g 62s 7c | 1g 69s 84c | steady | 10 of 12 | 2 | -10% |
+| Celestial Pauldrons of Intellect (2) | 14316 | 1g 74s 55c | 2026-12-22 13:14 UTC | 1g 62s 7c | 1g 69s 69c | steady | 10 of 12 | 2 | -10% |
 | Celestial Pauldrons of Magic | 14316 | 13g 21s 9c | 2026-12-22 13:14 UTC | 7g 12s 7c | 7g 45s 58c | moving | 12 of 12 | 2 | -4% |
 | Celestial Pauldrons of Nature Protection | 14316 | 20g 78s 96c | 2026-12-21 15:43 UTC | 11g 39s 35c | 11g 39s 35c | volatile | 4 of 12 | 1 |  |
 | Celestial Pauldrons of Shadow Protection | 14316 | 1g 88s 50c | 2026-12-07 13:15 UTC | 1g 88s 50c |  | too new | 0 of 12 |  |  |
@@ -2404,12 +2404,12 @@
 | Celestial Pauldrons of Spirit | 14316 | 1g 99s 99c | 2026-11-24 16:00 UTC | 1g 84s 99c |  | too new | 0 of 12 |  |  |
 | Celestial Pauldrons of Spirit (2) | 14316 | 1g 74s 24c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 64s 99c | steady | 10 of 12 | 1 | -9% |
 | Celestial Pauldrons of Stamina | 14316 | 1g 80s 0c | 2026-11-23 15:16 UTC | 1g 89s 99c |  | too new | 0 of 12 |  |  |
-| Celestial Pauldrons of Stamina (2) | 14316 | 1g 78s 96c | 2026-12-21 15:43 UTC | 1g 60s 97c | 1g 78s 96c | steady | 11 of 12 | 2 | -13% |
-| Celestial Pauldrons of the Channeler | 14316 | 1g 74s 24c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 74s 24c | steady | 11 of 12 | 3 | -12% |
+| Celestial Pauldrons of Stamina (2) | 14316 | 1g 74s 0c | 2026-12-22 13:14 UTC | 1g 67s 48c | 1g 76s 48c | steady | 12 of 12 | 2 | -7% |
+| Celestial Pauldrons of the Channeler | 14316 | 1g 78s 97c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 74s 24c | steady | 11 of 12 | 3 | -12% |
 | Celestial Pauldrons of the Eagle | 14316 | 1g 74s 24c | 2026-12-22 13:14 UTC | 1g 60s 0c | 1g 74s 24c | steady | 11 of 12 | 2 | -16% |
-| Celestial Pauldrons of the Elder | 14316 | 1g 78s 96c | 2026-12-21 15:43 UTC | 1g 63s 5c | 1g 69s 99c | moving | 11 of 12 | 3 | -19% |
-| Celestial Pauldrons of the Hierophant | 14316 | 1g 78s 97c | 2026-12-21 15:43 UTC | 1g 57s 0c | 1g 99s 0c | moving | 7 of 12 | 2 | -36% |
-| Celestial Pauldrons of the Owl | 14316 | 10g 0s 0c | 2026-12-22 13:14 UTC | 5g 87s 50c | 1g 80s 0c | steady | 8 of 12 | 1 | +226% |
+| Celestial Pauldrons of the Elder | 14316 | 1g 74s 0c | 2026-12-22 13:14 UTC | 1g 67s 41c | 1g 71s 99c | moving | 12 of 12 | 2 | -15% |
+| Celestial Pauldrons of the Hierophant | 14316 | 1g 74s 0c | 2026-12-22 13:14 UTC | 1g 74s 0c | 1g 88s 98c | moving | 8 of 12 | 2 | -13% |
+| Celestial Pauldrons of the Owl | 14316 | 10g 0s 0c | 2026-12-22 13:14 UTC | 1g 74s 62c | 1g 77s 50c | steady | 8 of 12 | 1 | -3% |
 | Celestial Pauldrons of the Physician | 14316 | 1g 60s 0c | 2026-12-19 21:49 UTC | 1g 60s 0c | 1g 60s 0c | volatile | 5 of 12 | 1 | -87% |
 | Celestial Pauldrons of the Prophet | 14316 | 4g 77s 98c | 2026-12-22 13:14 UTC | 4g 45s 0c | 4g 45s 0c | volatile | 9 of 12 | 2 | -46% |
 | Celestial Pauldrons of the Sorcerer | 14316 | 8g 18s 50c | 2026-12-22 13:14 UTC | 2g 6s 7c | 3g 14s 98c | volatile | 12 of 12 | 4 | -46% |
@@ -2606,7 +2606,7 @@
 | Cloudy Stormsewn Cord | 277013 | 45s 45c | 2026-12-22 13:14 UTC | 45s 46c | 45s 83c | moving | 12 of 12 | 20 | -9% |
 | Cloudy Stormsewn Cowl | 277046 | 1g 5s 81c | 2026-12-22 13:14 UTC | 2g 14s 80c | 1g 56s 11c | volatile | 12 of 12 | 35 | +61% |
 | Cloudy Stormsewn Cuffs | 277011 | 45s 94c | 2026-12-22 13:14 UTC | 48s 4c | 48s 4c | moving | 12 of 12 | 20 | +0% |
-| Cloudy Stormsewn Epaulets | 277047 | 1g 96s 2c | 2026-12-22 13:14 UTC | 1g 22s 94c | 1g 27s 72c | volatile | 12 of 12 | 37 | -24% |
+| Cloudy Stormsewn Epaulets | 277047 | 1g 96s 2c | 2026-12-22 13:14 UTC | 1g 22s 94c | 1g 27s 72c | volatile | 12 of 12 | 39 | -24% |
 | Cloudy Stormsewn Handwraps | 277012 | 20s 18c | 2026-12-22 13:14 UTC | 25s 22c | 25s 59c | moving | 12 of 12 | 26 | -33% |
 | Cloudy Stormsewn Leggings | 277014 | 69s 30c | 2026-12-22 13:14 UTC | 67s 14c | 55s 65c | moving | 12 of 12 | 6 | +29% |
 | Cloudy Stormsewn Shoes | 277015 | 49s 92c | 2026-12-22 13:14 UTC | 48s 86c | 45s 92c | moving | 11 of 12 | 26 | +18% |
@@ -2800,33 +2800,33 @@
 | Conjurer's Hood of the Prophet | 9849 | 1g 57s 12c | 2026-12-22 13:14 UTC | 1g 57s 12c | 1g 57s 13c | volatile | 10 of 12 | 3 | -37% |
 | Conjurer's Hood of the Sorcerer | 9849 | 1g 50s 90c | 2026-12-22 13:14 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 12 of 12 | 6 | +0% |
 | Conjurer's Hood of the Whale | 9849 | 23s 99c | 2026-12-22 13:14 UTC | 23s 99c | 23s 99c | moving | 11 of 12 | 2 | +0% |
-| Conjurer's Mantle | 9850 | 39s 0c | 2026-12-22 13:14 UTC | 23s 99c | 23s 99c | steady | 12 of 12 | 50 | +0% |
-| Conjurer's Mantle of Arcane Protection | 9850 | 24s 0c | 2026-12-18 10:37 UTC | 23s 95c | 24s 0c | steady | 5 of 12 | 1 | -2% |
-| Conjurer's Mantle of Arcane Wrath | 9850 | 99s 99c | 2026-12-21 15:43 UTC | 42s 49c | 99s 96c | volatile | 8 of 12 | 2 | -69% |
-| Conjurer's Mantle of Fiery Wrath | 9850 | 1g 50s 99c | 2026-12-22 13:14 UTC | 80s 98c | 50s 0c | volatile | 7 of 12 | 1 | +62% |
-| Conjurer's Mantle of Fire Protection | 9850 | 24s 0c | 2026-12-15 20:23 UTC | 24s 0c | 24s 0c | steady | 5 of 12 | 2 | +0% |
+| Conjurer's Mantle | 9850 | 39s 0c | 2026-12-22 13:14 UTC | 23s 99c | 23s 99c | steady | 12 of 12 | 53 | +0% |
+| Conjurer's Mantle of Arcane Protection | 9850 | 24s 0c | 2026-12-22 13:14 UTC | 24s 0c | 24s 0c | steady | 6 of 12 | 1 | -1% |
+| Conjurer's Mantle of Arcane Wrath | 9850 | 40s 50c | 2026-12-22 13:14 UTC | 41s 49c | 99s 93c | volatile | 9 of 12 | 2 | -70% |
+| Conjurer's Mantle of Fiery Wrath | 9850 | 1g 50s 99c | 2026-12-22 13:14 UTC | 50s 98c | 50s 0c | volatile | 7 of 12 | 1 | +2% |
+| Conjurer's Mantle of Fire Protection | 9850 | 24s 0c | 2026-12-22 13:14 UTC | 24s 0c | 24s 0c | steady | 6 of 12 | 2 | -9% |
 | Conjurer's Mantle of Frost Protection | 9850 | 39s 0c | 2026-12-22 13:14 UTC | 99s 99c | 28s 79c | volatile | 11 of 12 | 1 | +280% |
-| Conjurer's Mantle of Frozen Wrath | 9850 | 3g 23s 98c | 2026-12-22 13:14 UTC | 4g 23s 98c | 3g 23s 98c | volatile | 11 of 12 | 2 | +58% |
-| Conjurer's Mantle of Healing | 9850 | 1g 65s 99c | 2026-12-22 13:14 UTC | 1g 22s 75c | 1g 18s 75c | moving | 12 of 12 | 3 | +24% |
-| Conjurer's Mantle of Holy Wrath | 9850 | 1g 17s 85c | 2026-12-22 13:14 UTC | 1g 17s 85c | 1g 17s 85c | volatile | 10 of 12 | 1 | +309% |
+| Conjurer's Mantle of Frozen Wrath | 9850 | 3g 23s 98c | 2026-12-22 13:14 UTC | 4g 23s 98c | 3g 23s 0c | volatile | 11 of 12 | 2 | +58% |
+| Conjurer's Mantle of Healing | 9850 | 1g 65s 99c | 2026-12-22 13:14 UTC | 1g 22s 25c | 1g 18s 75c | moving | 12 of 12 | 3 | +23% |
+| Conjurer's Mantle of Holy Wrath | 9850 | 1g 17s 85c | 2026-12-22 13:14 UTC | 1g 17s 85c | 73s 32c | volatile | 10 of 12 | 1 | +309% |
 | Conjurer's Mantle of Intellect | 9850 | 65s 88c | 2026-11-24 16:00 UTC | 60s 0c |  | moving | 0 of 12 |  |  |
-| Conjurer's Mantle of Intellect (2) | 9850 | 90s 0c | 2026-12-22 13:14 UTC | 63s 37c | 26s 89c | volatile | 12 of 12 | 3 | +153% |
+| Conjurer's Mantle of Intellect (2) | 9850 | 90s 0c | 2026-12-22 13:14 UTC | 42s 86c | 25s 0c | volatile | 12 of 12 | 4 | +71% |
 | Conjurer's Mantle of Magic | 9850 | 3g 74s 99c | 2026-12-22 13:14 UTC | 2g 93s 99c | 2g 99s 99c | moving | 9 of 12 | 1 | -2% |
 | Conjurer's Mantle of Nature Protection | 9850 | 39s 96c | 2026-12-22 13:14 UTC | 30s 80c | 24s 50c | moving | 11 of 12 | 2 | +27% |
-| Conjurer's Mantle of Shadow Protection | 9850 | 25s 21c | 2026-12-19 21:49 UTC | 24s 60c | 24s 0c | steady | 8 of 12 | 1 | +3% |
-| Conjurer's Mantle of Shadow Wrath | 9850 | 3g 97s 99c | 2026-12-22 13:14 UTC | 3g 97s 99c | 3g 97s 99c | moving | 11 of 12 | 2 | +1% |
+| Conjurer's Mantle of Shadow Protection | 9850 | 24s 99c | 2026-12-22 13:14 UTC | 24s 99c | 24s 0c | steady | 9 of 12 | 1 | +4% |
+| Conjurer's Mantle of Shadow Wrath | 9850 | 3g 97s 99c | 2026-12-22 13:14 UTC | 2g 99s 99c | 3g 90s 0c | moving | 11 of 12 | 2 | -24% |
 | Conjurer's Mantle of Spirit | 9850 | 23s 90c | 2026-11-24 16:00 UTC | 23s 95c |  | steady | 0 of 12 |  |  |
-| Conjurer's Mantle of Spirit (2) | 9850 | 23s 85c | 2026-12-21 15:43 UTC | 23s 99c | 23s 99c | steady | 11 of 12 | 2 | +0% |
+| Conjurer's Mantle of Spirit (2) | 9850 | 24s 98c | 2026-12-22 13:14 UTC | 23s 99c | 23s 99c | steady | 12 of 12 | 2 | +0% |
 | Conjurer's Mantle of Stamina | 9850 | 23s 90c | 2026-11-24 16:00 UTC | 23s 95c |  | steady | 0 of 12 |  |  |
-| Conjurer's Mantle of Stamina (2) | 9850 | 23s 98c | 2026-12-19 21:49 UTC | 24s 0c | 24s 0c | steady | 9 of 12 | 3 | +0% |
-| Conjurer's Mantle of the Channeler | 9850 | 60s 0c | 2026-12-22 13:14 UTC | 60s 0c | 60s 0c | volatile | 12 of 12 | 5 | +102% |
-| Conjurer's Mantle of the Eagle | 9850 | 64s 99c | 2026-12-22 13:14 UTC | 57s 49c | 44s 0c | volatile | 12 of 12 | 5 | +67% |
-| Conjurer's Mantle of the Elder | 9850 | 74s 84c | 2026-12-22 13:14 UTC | 37s 49c | 31s 89c | moving | 12 of 12 | 4 | +42% |
-| Conjurer's Mantle of the Hierophant | 9850 | 1g 48s 0c | 2026-12-22 13:14 UTC | 1g 48s 0c | 24s 50c | volatile | 9 of 12 | 1 | +510% |
-| Conjurer's Mantle of the Owl | 9850 | 50s 85c | 2026-12-22 13:14 UTC | 50s 85c | 24s 50c | volatile | 11 of 12 | 2 | +110% |
+| Conjurer's Mantle of Stamina (2) | 9850 | 24s 0c | 2026-12-22 13:14 UTC | 24s 0c | 24s 0c | steady | 10 of 12 | 3 | +0% |
+| Conjurer's Mantle of the Channeler | 9850 | 60s 0c | 2026-12-22 13:14 UTC | 60s 0c | 45s 35c | volatile | 12 of 12 | 5 | +102% |
+| Conjurer's Mantle of the Eagle | 9850 | 65s 0c | 2026-12-22 13:14 UTC | 57s 49c | 44s 0c | volatile | 12 of 12 | 5 | +67% |
+| Conjurer's Mantle of the Elder | 9850 | 74s 84c | 2026-12-22 13:14 UTC | 35s 49c | 31s 89c | moving | 12 of 12 | 5 | +34% |
+| Conjurer's Mantle of the Hierophant | 9850 | 1g 48s 0c | 2026-12-22 13:14 UTC | 1g 46s 52c | 24s 50c | volatile | 9 of 12 | 1 | +504% |
+| Conjurer's Mantle of the Owl | 9850 | 50s 85c | 2026-12-22 13:14 UTC | 24s 98c | 24s 50c | steady | 11 of 12 | 2 | +3% |
 | Conjurer's Mantle of the Physician | 9850 | 1g 29s 99c | 2026-12-22 13:14 UTC | 77s 24c | 59s 97c | volatile | 11 of 12 | 3 | +29% |
-| Conjurer's Mantle of the Prophet | 9850 | 39s 0c | 2026-12-22 13:14 UTC | 63s 99c | 78s 99c | volatile | 12 of 12 | 4 | -24% |
-| Conjurer's Mantle of the Sorcerer | 9850 | 1g 66s 0c | 2026-12-21 15:43 UTC | 86s 21c | 68s 50c | volatile | 10 of 12 | 7 | +22% |
+| Conjurer's Mantle of the Prophet | 9850 | 1g 50s 0c | 2026-12-22 13:14 UTC | 63s 99c | 78s 99c | volatile | 12 of 12 | 4 | -24% |
+| Conjurer's Mantle of the Sorcerer | 9850 | 24s 98c | 2026-12-22 13:14 UTC | 86s 21c | 50s 79c | volatile | 11 of 12 | 7 | +88% |
 | Conjurer's Mantle of the Whale | 9850 | 1g 99s 0c | 2026-12-22 13:14 UTC | 24s 0c | 24s 0c | steady | 11 of 12 | 3 | -1% |
 | Conjurer's Robe | 9852 | 38s 38c | 2026-12-22 13:14 UTC | 38s 23c | 38s 33c | steady | 12 of 12 | 39 | +0% |
 | Conjurer's Robe of Arcane Protection | 9852 | 1g 1s 0c | 2026-12-22 13:14 UTC | 1g 1s 0c | 80s 79c | volatile | 4 of 12 | 1 |  |
@@ -3155,32 +3155,32 @@
 | Councillor's Sash of the Prophet | 10103 | 1g 25s 0c | 2026-12-22 13:14 UTC | 1g 71s 40c | 1g 36s 95c | moving | 9 of 12 | 2 | +57% |
 | Councillor's Sash of the Sorcerer | 10103 | 1g 23s 0c | 2026-12-19 21:49 UTC | 1g 19s 83c | 1g 20s 70c | volatile | 9 of 12 | 4 | -47% |
 | Councillor's Sash of the Whale | 10103 | 1g 24s 0c | 2026-12-19 21:49 UTC | 1g 9s 91c | 1g 14s 94c | steady | 8 of 12 | 2 | -2% |
-| Councillor's Shoulders | 10100 | 1g 73s 95c | 2026-12-22 13:14 UTC | 1g 56s 50c | 1g 64s 97c | steady | 12 of 12 | 70 | -6% |
+| Councillor's Shoulders | 10100 | 1g 73s 95c | 2026-12-22 13:14 UTC | 1g 56s 50c | 1g 64s 97c | steady | 12 of 12 | 74 | -6% |
 | Councillor's Shoulders of Arcane Protection | 10100 | 12g 73s 0c | 2026-12-22 13:14 UTC | 11g 13s 49c | 1g 95s 97c | volatile | 7 of 12 | 1 | +468% |
-| Councillor's Shoulders of Arcane Wrath | 10100 | 1g 75s 75c | 2026-12-22 13:14 UTC | 1g 69s 0c | 1g 75s 75c | steady | 11 of 12 | 2 | -12% |
-| Councillor's Shoulders of Fiery Wrath | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 3g 36s 55c | 3g 36s 56c | volatile | 12 of 12 | 3 | -36% |
-| Councillor's Shoulders of Fire Protection | 10100 | 1g 74s 96c | 2026-12-21 15:43 UTC | 2g 27s 92c | 2g 28s 93c | moving | 8 of 12 | 2 | -19% |
-| Councillor's Shoulders of Frost Protection | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 57s 88c | 1g 71s 49c | steady | 10 of 12 | 2 | -19% |
+| Councillor's Shoulders of Arcane Wrath | 10100 | 1g 75s 75c | 2026-12-22 13:14 UTC | 1g 69s 0c | 1g 75s 74c | steady | 11 of 12 | 2 | -12% |
+| Councillor's Shoulders of Fiery Wrath | 10100 | 2g 5s 24c | 2026-12-22 13:14 UTC | 3g 36s 55c | 3g 36s 56c | volatile | 12 of 12 | 3 | -36% |
+| Councillor's Shoulders of Fire Protection | 10100 | 1g 72s 98c | 2026-12-22 13:14 UTC | 1g 73s 97c | 1g 76s 98c | moving | 9 of 12 | 2 | -38% |
+| Councillor's Shoulders of Frost Protection | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 57s 88c | 1g 70s 99c | steady | 10 of 12 | 2 | -19% |
 | Councillor's Shoulders of Frozen Wrath | 10100 | 8g 32s 73c | 2026-12-22 13:14 UTC | 4g 33s 45c | 4g 32s 46c | moving | 11 of 12 | 6 | +34% |
 | Councillor's Shoulders of Healing | 10100 | 2g 98s 99c | 2026-12-22 13:14 UTC | 2g 36s 97c | 2g 35s 0c | volatile | 12 of 12 | 4 | +1% |
 | Councillor's Shoulders of Holy Wrath | 10100 | 1g 75s 96c | 2026-12-21 15:43 UTC | 1g 75s 96c | 1g 85s 45c | volatile | 10 of 12 | 2 | -12% |
 | Councillor's Shoulders of Intellect | 10100 | 1g 60s 89c | 2026-11-24 16:00 UTC | 1g 61s 44c |  | too new | 0 of 12 |  |  |
 | Councillor's Shoulders of Intellect (2) | 10100 | 1g 73s 97c | 2026-12-22 13:14 UTC | 1g 57s 44c | 1g 65s 97c | steady | 12 of 12 | 4 | -8% |
-| Councillor's Shoulders of Magic | 10100 | 4g 20s 42c | 2026-12-22 13:14 UTC | 4g 23s 21c | 4g 19s 79c | moving | 12 of 12 | 4 | +3% |
-| Councillor's Shoulders of Nature Protection | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 57s 0c | 1g 68s 98c | steady | 10 of 12 | 2 | -11% |
+| Councillor's Shoulders of Magic | 10100 | 4g 38s 72c | 2026-12-22 13:14 UTC | 4g 23s 21c | 4g 19s 79c | moving | 12 of 12 | 4 | +3% |
+| Councillor's Shoulders of Nature Protection | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 57s 0c | 1g 68s 48c | steady | 10 of 12 | 2 | -11% |
 | Councillor's Shoulders of Shadow Protection | 10100 | 1g 55s 88c | 2026-12-18 10:37 UTC | 1g 63s 46c | 1g 79s 49c | steady | 6 of 12 | 2 | -15% |
-| Councillor's Shoulders of Shadow Wrath | 10100 | 20g 88s 0c | 2026-12-22 13:14 UTC | 16g 99s 9c | 16g 40s 54c | moving | 10 of 12 | 4 | +41% |
+| Councillor's Shoulders of Shadow Wrath | 10100 | 28g 72s 98c | 2026-12-22 13:14 UTC | 16g 99s 9c | 16g 40s 54c | moving | 10 of 12 | 4 | +41% |
 | Councillor's Shoulders of Spirit | 10100 | 1g 61s 0c | 2026-11-24 16:00 UTC | 1g 63s 0c |  | moving | 0 of 12 |  |  |
 | Councillor's Shoulders of Spirit (2) | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 57s 44c | 1g 64s 97c | moving | 12 of 12 | 4 | -8% |
 | Councillor's Shoulders of Stamina | 10100 | 1g 61s 0c | 2026-11-24 16:00 UTC | 1g 61s 0c |  | too new | 0 of 12 |  |  |
-| Councillor's Shoulders of Stamina (2) | 10100 | 1g 73s 95c | 2026-12-22 13:14 UTC | 1g 73s 95c | 1g 68s 98c | steady | 11 of 12 | 4 | +4% |
-| Councillor's Shoulders of the Channeler | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 65s 49c | 1g 71s 54c | steady | 12 of 12 | 5 | -4% |
-| Councillor's Shoulders of the Eagle | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 57s 44c | 1g 64s 97c | steady | 12 of 12 | 6 | -8% |
+| Councillor's Shoulders of Stamina (2) | 10100 | 1g 73s 95c | 2026-12-22 13:14 UTC | 1g 72s 98c | 1g 68s 98c | steady | 11 of 12 | 4 | +3% |
+| Councillor's Shoulders of the Channeler | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 64s 99c | 1g 71s 3c | steady | 12 of 12 | 6 | -4% |
+| Councillor's Shoulders of the Eagle | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 57s 44c | 1g 64s 97c | steady | 12 of 12 | 8 | -8% |
 | Councillor's Shoulders of the Elder | 10100 | 1g 73s 98c | 2026-12-22 13:14 UTC | 1g 57s 44c | 1g 64s 97c | steady | 12 of 12 | 4 | -8% |
-| Councillor's Shoulders of the Hierophant | 10100 | 1g 73s 97c | 2026-12-22 13:14 UTC | 1g 73s 97c | 1g 74s 46c | steady | 8 of 12 | 2 | -6% |
+| Councillor's Shoulders of the Hierophant | 10100 | 1g 73s 97c | 2026-12-22 13:14 UTC | 1g 72s 98c | 1g 73s 96c | steady | 8 of 12 | 2 | -6% |
 | Councillor's Shoulders of the Owl | 10100 | 1g 73s 97c | 2026-12-22 13:14 UTC | 1g 73s 97c | 1g 74s 95c | steady | 11 of 12 | 4 | -1% |
 | Councillor's Shoulders of the Physician | 10100 | 1g 73s 97c | 2026-12-22 13:14 UTC | 1g 74s 96c | 1g 74s 96c | steady | 9 of 12 | 1 | -4% |
-| Councillor's Shoulders of the Prophet | 10100 | 1g 90s 99c | 2026-12-22 13:14 UTC | 1g 57s 0c | 1g 75s 96c | steady | 11 of 12 | 2 | -15% |
+| Councillor's Shoulders of the Prophet | 10100 | 2g 44s 97c | 2026-12-22 13:14 UTC | 1g 57s 0c | 1g 75s 96c | steady | 11 of 12 | 2 | -15% |
 | Councillor's Shoulders of the Sorcerer | 10100 | 1g 73s 97c | 2026-12-22 13:14 UTC | 1g 57s 97c | 1g 65s 98c | steady | 11 of 12 | 6 | -8% |
 | Councillor's Shoulders of the Whale | 10100 | 1g 73s 99c | 2026-12-22 13:14 UTC | 1g 57s 44c | 1g 64s 97c | steady | 12 of 12 | 4 | -8% |
 | Councillor's Tunic | 10104 | 1g 74s 0c | 2026-12-22 13:14 UTC | 1g 58s 49c | 1g 67s 66c | steady | 12 of 12 | 58 | -8% |
@@ -3515,17 +3515,17 @@
 | Darkmist Handguards of the Prophet | 14241 | 49s 84c | 2026-12-08 13:05 UTC | 96s 25c |  | moving | 0 of 12 |  |  |
 | Darkmist Handguards of the Sorcerer | 14241 | 2g 40s 0c | 2026-12-21 15:43 UTC | 1g 92s 0c | 1g 20s 0c | volatile | 7 of 12 | 1 | +75% |
 | Darkmist Handguards of the Whale | 14241 | 50s 0c | 2026-12-19 21:49 UTC | 58s 0c | 58s 0c | moving | 9 of 12 | 1 | +14% |
-| Darkmist Mantle | 14243 | 49s 99c | 2026-12-22 13:14 UTC | 47s 77c | 47s 63c | steady | 12 of 12 | 30 | +0% |
+| Darkmist Mantle | 14243 | 50s 0c | 2026-12-22 13:14 UTC | 47s 77c | 47s 63c | steady | 12 of 12 | 30 | +0% |
 | Darkmist Mantle of Arcane Protection | 14243 | 62s 59c | 2026-12-18 20:18 UTC | 48s 29c | 54s 49c | moving | 6 of 12 | 1 | -53% |
 | Darkmist Mantle of Arcane Wrath | 14243 | 1g 97s 43c | 2026-12-22 13:14 UTC | 1g 49s 68c | 1g 31s 81c | volatile | 8 of 12 | 1 | +31% |
 | Darkmist Mantle of Fiery Wrath | 14243 | 1g 7s 0c | 2026-12-22 13:14 UTC | 1g 7s 0c |  | too new | 1 of 12 | 1 |  |
 | Darkmist Mantle of Fire Protection | 14243 | 46s 27c | 2026-12-19 21:49 UTC | 45s 48c | 48s 60c | steady | 4 of 12 | 1 | -22% |
 | Darkmist Mantle of Frost Protection | 14243 | 46s 27c | 2026-12-19 21:49 UTC | 46s 27c | 50s 93c | volatile | 3 of 12 | 1 |  |
-| Darkmist Mantle of Frozen Wrath | 14243 | 4g 99s 0c | 2026-12-19 21:49 UTC | 4g 99s 0c | 4g 99s 0c | moving | 6 of 12 | 2 | +1% |
-| Darkmist Mantle of Healing | 14243 | 1g 16s 82c | 2026-12-18 10:37 UTC | 1g 15s 33c | 1g 16s 0c | moving | 7 of 12 | 2 | +37% |
+| Darkmist Mantle of Frozen Wrath | 14243 | 4g 95s 0c | 2026-12-22 13:14 UTC | 4g 99s 0c | 4g 99s 0c | moving | 7 of 12 | 1 | +0% |
+| Darkmist Mantle of Healing | 14243 | 1g 18s 0c | 2026-12-22 13:14 UTC | 1g 16s 82c | 1g 16s 41c | steady | 8 of 12 | 2 | +1% |
 | Darkmist Mantle of Holy Wrath | 14243 | 1g 97s 89c | 2026-12-21 15:43 UTC | 61s 11c | 61s 0c | volatile | 5 of 12 | 1 | +0% |
 | Darkmist Mantle of Intellect | 14243 | 45s 90c | 2026-11-24 16:00 UTC | 46s 94c |  | too new | 0 of 12 |  |  |
-| Darkmist Mantle of Intellect (2) | 14243 | 60s 0c | 2026-12-22 13:14 UTC | 60s 54c | 60s 0c | volatile | 11 of 12 | 2 | +21% |
+| Darkmist Mantle of Intellect (2) | 14243 | 60s 0c | 2026-12-22 13:14 UTC | 57s 54c | 54s 0c | volatile | 11 of 12 | 2 | +15% |
 | Darkmist Mantle of Magic | 14243 | 6g 2s 61c | 2026-12-22 13:14 UTC | 4g 17s 76c | 2g 32s 93c | volatile | 5 of 12 | 1 |  |
 | Darkmist Mantle of Nature Protection | 14243 | 1g 79s 0c | 2026-12-21 15:43 UTC | 1g 79s 0c | 1g 25s 0c | volatile | 7 of 12 | 1 | +57% |
 | Darkmist Mantle of Shadow Protection | 14243 | 55s 0c | 2026-12-18 10:37 UTC | 55s 0c |  | too new | 1 of 12 | 1 |  |
@@ -3533,16 +3533,16 @@
 | Darkmist Mantle of Spirit | 14243 | 47s 99c | 2026-11-23 15:16 UTC | 47s 99c |  | too new | 0 of 12 |  |  |
 | Darkmist Mantle of Spirit (2) | 14243 | 54s 0c | 2026-12-22 13:14 UTC | 48s 77c | 48s 99c | steady | 11 of 12 | 3 | +0% |
 | Darkmist Mantle of Stamina | 14243 | 47s 99c | 2026-11-23 15:16 UTC | 73s 99c |  | too new | 0 of 12 |  |  |
-| Darkmist Mantle of Stamina (2) | 14243 | 55s 0c | 2026-12-22 13:14 UTC | 53s 99c | 53s 99c | volatile | 10 of 12 | 2 | -36% |
+| Darkmist Mantle of Stamina (2) | 14243 | 55s 0c | 2026-12-22 13:14 UTC | 53s 49c | 53s 49c | volatile | 10 of 12 | 2 | -36% |
 | Darkmist Mantle of the Channeler | 14243 | 1g 55s 0c | 2026-12-22 13:14 UTC | 52s 99c | 49s 13c | steady | 10 of 12 | 2 | +11% |
-| Darkmist Mantle of the Eagle | 14243 | 95s 27c | 2026-12-19 21:49 UTC | 1g 7s 63c | 1g 15s 55c | volatile | 10 of 12 | 4 | -7% |
-| Darkmist Mantle of the Elder | 14243 | 49s 99c | 2026-12-22 13:14 UTC | 49s 13c | 52s 49c | volatile | 12 of 12 | 2 | -37% |
+| Darkmist Mantle of the Eagle | 14243 | 50s 0c | 2026-12-22 13:14 UTC | 95s 27c | 1g 11s 11c | volatile | 11 of 12 | 3 | -29% |
+| Darkmist Mantle of the Elder | 14243 | 54s 0c | 2026-12-22 13:14 UTC | 49s 13c | 52s 49c | volatile | 12 of 12 | 2 | -37% |
 | Darkmist Mantle of the Hierophant | 14243 | 61s 13c | 2026-12-19 21:49 UTC | 61s 13c | 61s 13c | steady | 3 of 12 | 2 |  |
-| Darkmist Mantle of the Owl | 14243 | 55s 0c | 2026-12-22 13:14 UTC | 55s 0c | 50s 93c | moving | 11 of 12 | 3 | +14% |
+| Darkmist Mantle of the Owl | 14243 | 55s 0c | 2026-12-22 13:14 UTC | 52s 99c | 50s 0c | moving | 11 of 12 | 3 | +10% |
 | Darkmist Mantle of the Physician | 14243 | 60s 0c | 2026-12-21 15:43 UTC | 1g 28s 69c | 94s 0c | volatile | 11 of 12 | 2 | +34% |
 | Darkmist Mantle of the Prophet | 14243 | 46s 27c | 2026-12-19 08:23 UTC | 46s 93c | 88s 67c | volatile | 7 of 12 | 1 | -65% |
-| Darkmist Mantle of the Sorcerer | 14243 | 55s 0c | 2026-12-21 15:43 UTC | 84s 9c | 93s 55c | volatile | 10 of 12 | 4 | -35% |
-| Darkmist Mantle of the Whale | 14243 | 55s 0c | 2026-12-21 15:43 UTC | 49s 59c | 50s 93c | moving | 11 of 12 | 3 | -14% |
+| Darkmist Mantle of the Sorcerer | 14243 | 50s 0c | 2026-12-22 13:14 UTC | 84s 9c | 90s 11c | volatile | 11 of 12 | 4 | -19% |
+| Darkmist Mantle of the Whale | 14243 | 50s 0c | 2026-12-22 13:14 UTC | 51s 49c | 50s 46c | steady | 12 of 12 | 2 | +4% |
 | Darkmist Pants | 14242 | 56s 99c | 2026-12-22 13:14 UTC | 59s 0c | 57s 49c | steady | 12 of 12 | 23 | +9% |
 | Darkmist Pants of Arcane Protection | 14242 | 56s 99c | 2026-12-22 13:14 UTC | 56s 99c | 54s 83c | steady | 4 of 12 | 1 |  |
 | Darkmist Pants of Arcane Wrath | 14242 | 1g 99s 97c | 2026-12-19 08:23 UTC | 1g 99s 99c | 1g 99s 99c | moving | 7 of 12 | 2 | +0% |
@@ -3625,9 +3625,9 @@
 | Darkmist Wraps of the Prophet | 14244 | 1g 90s 0c | 2026-12-14 19:00 UTC | 1g 25s 0c | 1g 25s 0c | volatile | 5 of 12 | 1 | -23% |
 | Darkmist Wraps of the Sorcerer | 14244 | 1g 9s 0c | 2026-12-22 13:14 UTC | 1g 5s 99c | 1g 39s 99c | volatile | 12 of 12 | 4 | -47% |
 | Darkmist Wraps of the Whale | 14244 | 1g 25s 99c | 2026-12-21 15:43 UTC | 99s 99c | 99s 99c | steady | 11 of 12 | 2 | +0% |
-| Darkweave Breeches | 12987 | 2g 90s 0c | 2026-12-22 13:14 UTC | 2g 85s 49c | 2g 52s 50c | moving | 12 of 12 | 18 | +43% |
-| Death's Head Vestment | 10581 | 15g 0s 0c | 2026-12-22 13:14 UTC | 22g 96s 0c | 24g 79s 96c | volatile | 11 of 12 | 3 | -7% |
-| Deep Flora Bindings | 286998 | 14g 98s 0c | 2026-12-22 13:14 UTC | 11g 98s 99c | 8g 25s 22c | volatile | 12 of 12 | 5 | +60% |
+| Darkweave Breeches | 12987 | 7g 33s 0c | 2026-12-22 13:14 UTC | 2g 85s 49c | 2g 52s 50c | moving | 12 of 12 | 18 | +43% |
+| Death's Head Vestment | 10581 | 33g 24s 8c | 2026-12-22 13:14 UTC | 22g 96s 0c | 24g 79s 96c | volatile | 11 of 12 | 3 | -7% |
+| Deep Flora Bindings | 286998 | 14g 98s 0c | 2026-12-22 13:14 UTC | 11g 97s 99c | 8g 25s 22c | volatile | 12 of 12 | 5 | +60% |
 | Deepdive Helmet | 10506 | 1g 99s 98c | 2026-12-22 13:14 UTC | 4g 42s 75c | 3g 29s 97c | volatile | 12 of 12 | 6 | +53% |
 | Defender Cloak | 6575 | 12s 50c | 2026-12-22 13:14 UTC | 5s 19c | 5s 24c | moving | 12 of 12 | 56 | -4% |
 | Defender Cloak of Agility | 6575 | 40s 95c | 2026-12-22 13:14 UTC | 32s 25c | 35s 0c | volatile | 12 of 12 | 6 | -19% |
@@ -3664,7 +3664,7 @@
 | Defender Cloak of the Whale | 6575 | 12s 50c | 2026-12-22 13:14 UTC | 41s 68c | 12s 0c | volatile | 9 of 12 | 2 | +363% |
 | Defender Cloak of the Wolf | 6575 | 14s 99c | 2026-12-19 21:49 UTC | 14s 64c | 14s 30c | volatile | 9 of 12 | 2 | +63% |
 | Demonheart Leggings | 273940 | 520g 13s 0c | 2026-12-22 13:14 UTC | 499g 97s 0c | 599g 0s 0c | moving | 11 of 12 | 3 | -29% |
-| Demonheart Spaulders | 273942 | 469g 0s 0c | 2026-12-22 13:14 UTC | 483g 99s 81c | 483g 99s 81c | steady | 4 of 12 | 4 |  |
+| Demonheart Spaulders | 273942 | 469g 0s 0c | 2026-12-22 13:14 UTC | 478g 99s 81c | 478g 99s 81c | steady | 4 of 12 | 4 |  |
 | Denmother's Hide | 283253 | 38s 70c | 2026-12-22 13:14 UTC | 38s 70c | 36s 77c | moving | 11 of 12 | 5 | +13% |
 | Depth-Risen Leggings | 286997 | 7g 49s 99c | 2026-12-22 13:14 UTC | 7g 50s 98c | 7g 50s 98c | moving | 10 of 12 | 4 | +42% |
 | Dervish Cape | 6604 | 20s 0c | 2026-12-22 13:14 UTC | 19s 0c | 19s 0c | moving | 12 of 12 | 37 | -12% |
@@ -4036,34 +4036,34 @@
 | Durable Robe of the Prophet | 9826 | 75s 12c | 2026-12-22 13:14 UTC | 99s 49c | 97s 0c | moving | 9 of 12 | 1 | +34% |
 | Durable Robe of the Sorcerer | 9826 | 98s 99c | 2026-12-22 13:14 UTC | 95s 49c | 74s 50c | moving | 12 of 12 | 6 | +28% |
 | Durable Robe of the Whale | 9826 | 40s 0c | 2026-12-22 13:14 UTC | 40s 0c | 26s 55c | volatile | 11 of 12 | 2 | +54% |
-| Durable Shoulders | 9824 | 18s 99c | 2026-12-22 13:14 UTC | 18s 49c | 18s 44c | steady | 12 of 12 | 42 | +6% |
+| Durable Shoulders | 9824 | 23s 99c | 2026-12-22 13:14 UTC | 18s 49c | 18s 44c | steady | 12 of 12 | 42 | +6% |
 | Durable Shoulders of Arcane Protection | 9824 | 27s 98c | 2026-12-21 15:43 UTC | 17s 0c | 72s 50c | volatile | 8 of 12 | 1 | -79% |
 | Durable Shoulders of Arcane Wrath | 9824 | 86s 24c | 2026-12-19 21:49 UTC | 1g 19s 86c | 1g 0s 87c | moving | 7 of 12 | 2 | +28% |
-| Durable Shoulders of Fiery Wrath | 9824 | 1g 0s 0c | 2026-12-22 13:14 UTC | 77s 48c | 68s 74c | moving | 6 of 12 | 1 | +38% |
+| Durable Shoulders of Fiery Wrath | 9824 | 1g 0s 0c | 2026-12-22 13:14 UTC | 60s 0c | 59s 99c | moving | 6 of 12 | 2 | +7% |
 | Durable Shoulders of Fire Protection | 9824 | 26s 83c | 2026-12-19 21:49 UTC | 21s 91c | 17s 0c | steady | 5 of 12 | 1 | +26% |
 | Durable Shoulders of Frost Protection | 9824 | 75s 0c | 2026-12-21 15:43 UTC | 77s 46c | 75s 0c | volatile | 9 of 12 | 2 | +198% |
 | Durable Shoulders of Frozen Wrath | 9824 | 2g 49s 99c | 2026-12-19 21:49 UTC | 2g 49s 99c |  | too new | 2 of 12 | 1 |  |
 | Durable Shoulders of Healing | 9824 | 1g 0s 5c | 2026-12-15 20:23 UTC | 1g 2s 52c | 1g 2s 52c | moving | 4 of 12 | 1 | -18% |
-| Durable Shoulders of Holy Wrath | 9824 | 2g 15s 68c | 2026-12-22 13:14 UTC | 2g 15s 68c | 1g 66s 9c | volatile | 4 of 12 | 1 |  |
+| Durable Shoulders of Holy Wrath | 9824 | 5g 99s 99c | 2026-12-22 13:14 UTC | 2g 15s 68c | 1g 66s 9c | volatile | 4 of 12 | 1 |  |
 | Durable Shoulders of Intellect | 9824 | 23s 0c | 2026-11-24 16:00 UTC | 23s 0c |  | moving | 0 of 12 |  |  |
-| Durable Shoulders of Intellect (2) | 9824 | 24s 87c | 2026-12-22 13:14 UTC | 28s 28c | 28s 28c | volatile | 11 of 12 | 2 | +18% |
-| Durable Shoulders of Magic | 9824 | 2g 98s 99c | 2026-12-18 20:18 UTC | 3g 12s 74c |  | moving | 2 of 12 | 2 | -4% |
-| Durable Shoulders of Nature Protection | 9824 | 9g 20s 0c | 2026-12-21 15:43 UTC | 17s 0c | 18s 24c | moving | 8 of 12 | 1 | -8% |
+| Durable Shoulders of Intellect (2) | 9824 | 25s 0c | 2026-12-22 13:14 UTC | 28s 28c | 28s 28c | volatile | 11 of 12 | 2 | +18% |
+| Durable Shoulders of Magic | 9824 | 2g 50s 0c | 2026-12-22 13:14 UTC | 2g 98s 99c | 2g 98s 99c | moving | 3 of 12 | 2 |  |
+| Durable Shoulders of Nature Protection | 9824 | 23s 99c | 2026-12-22 13:14 UTC | 23s 99c | 18s 50c | moving | 9 of 12 | 1 | +32% |
 | Durable Shoulders of Shadow Protection | 9824 | 18s 99c | 2026-12-22 13:14 UTC | 18s 99c | 18s 0c | steady | 9 of 12 | 2 | +6% |
 | Durable Shoulders of Shadow Wrath | 9824 | 8g 57s 0c | 2026-12-22 13:14 UTC | 8g 57s 0c | 5g 98s 0c | volatile | 5 of 12 | 2 | +83% |
 | Durable Shoulders of Spirit | 9824 | 25s 95c | 2026-11-24 16:00 UTC | 20s 96c |  | too new | 0 of 12 |  |  |
 | Durable Shoulders of Spirit (2) | 9824 | 24s 0c | 2026-12-22 13:14 UTC | 20s 0c | 19s 0c | moving | 11 of 12 | 2 | +5% |
 | Durable Shoulders of Stamina | 9824 | 25s 94c | 2026-11-24 16:00 UTC | 25s 94c |  | moving | 0 of 12 |  |  |
-| Durable Shoulders of Stamina (2) | 9824 | 18s 99c | 2026-12-22 13:14 UTC | 18s 44c | 18s 44c | steady | 8 of 12 | 2 | +3% |
-| Durable Shoulders of the Channeler | 9824 | 98s 0c | 2026-12-22 13:14 UTC | 97s 99c | 97s 99c | volatile | 12 of 12 | 4 | +403% |
-| Durable Shoulders of the Eagle | 9824 | 97s 0c | 2026-12-22 13:14 UTC | 69s 69c | 74s 99c | moving | 9 of 12 | 4 | -8% |
+| Durable Shoulders of Stamina (2) | 9824 | 23s 99c | 2026-12-22 13:14 UTC | 18s 44c | 18s 44c | steady | 8 of 12 | 2 | +3% |
+| Durable Shoulders of the Channeler | 9824 | 98s 0c | 2026-12-22 13:14 UTC | 97s 99c | 96s 49c | volatile | 12 of 12 | 5 | +403% |
+| Durable Shoulders of the Eagle | 9824 | 97s 0c | 2026-12-22 13:14 UTC | 55s 0c | 69s 69c | moving | 9 of 12 | 4 | -27% |
 | Durable Shoulders of the Elder | 9824 | 55s 49c | 2026-12-22 13:14 UTC | 65s 0c | 55s 74c | volatile | 11 of 12 | 3 | +17% |
 | Durable Shoulders of the Hierophant | 9824 | 1g 56s 86c | 2026-12-22 13:14 UTC | 1g 56s 86c | 60s 0c | volatile | 7 of 12 | 1 | +274% |
-| Durable Shoulders of the Owl | 9824 | 32s 4c | 2026-12-21 15:43 UTC | 32s 4c | 30s 2c | moving | 10 of 12 | 2 | +34% |
+| Durable Shoulders of the Owl | 9824 | 25s 17c | 2026-12-22 13:14 UTC | 28s 0c | 28s 0c | moving | 11 of 12 | 2 | -4% |
 | Durable Shoulders of the Physician | 9824 | 2g 50s 0c | 2026-12-22 13:14 UTC | 88s 14c | 88s 14c | volatile | 12 of 12 | 2 | -1% |
-| Durable Shoulders of the Prophet | 9824 | 62s 60c | 2026-12-22 13:14 UTC | 1g 8s 25c | 1g 0s 0c | volatile | 9 of 12 | 2 | +9% |
-| Durable Shoulders of the Sorcerer | 9824 | 1g 4s 0c | 2026-12-22 13:14 UTC | 91s 89c | 90s 0c | moving | 11 of 12 | 3 | +2% |
-| Durable Shoulders of the Whale | 9824 | 18s 99c | 2026-12-22 13:14 UTC | 22s 49c | 18s 74c | moving | 12 of 12 | 4 | +23% |
+| Durable Shoulders of the Prophet | 9824 | 1g 28s 0c | 2026-12-22 13:14 UTC | 1g 8s 25c | 1g 0s 0c | volatile | 9 of 12 | 2 | +9% |
+| Durable Shoulders of the Sorcerer | 9824 | 1g 4s 0c | 2026-12-22 13:14 UTC | 87s 89c | 90s 0c | moving | 11 of 12 | 3 | -2% |
+| Durable Shoulders of the Whale | 9824 | 23s 99c | 2026-12-22 13:14 UTC | 22s 49c | 18s 74c | moving | 12 of 12 | 4 | +23% |
 | Durable Tunic | 9819 | 28s 0c | 2026-12-22 13:14 UTC | 28s 50c | 27s 80c | steady | 12 of 12 | 32 | +5% |
 | Durable Tunic of Arcane Protection | 9819 | 28s 0c | 2026-12-21 15:43 UTC | 63s 99c | 99s 99c | volatile | 6 of 12 | 1 | -36% |
 | Durable Tunic of Arcane Wrath | 9819 | 1g 90s 9c | 2026-12-21 15:43 UTC | 1g 90s 0c | 1g 90s 9c | moving | 7 of 12 | 1 | -10% |
@@ -4092,7 +4092,7 @@
 | Durable Tunic of the Prophet | 9819 | 1g 30s 0c | 2026-12-21 15:43 UTC | 78s 83c | 81s 84c | volatile | 9 of 12 | 1 | -4% |
 | Durable Tunic of the Sorcerer | 9819 | 99s 0c | 2026-12-22 13:14 UTC | 94s 50c | 89s 57c | volatile | 12 of 12 | 4 | +28% |
 | Durable Tunic of the Whale | 9819 | 30s 49c | 2026-12-21 15:43 UTC | 29s 0c | 27s 22c | steady | 9 of 12 | 3 | +7% |
-| Duskwoven Amice | 10063 | 1g 25s 96c | 2026-12-22 13:14 UTC | 1g 23s 31c | 1g 23s 15c | steady | 12 of 12 | 25 | +12% |
+| Duskwoven Amice | 10063 | 1g 25s 96c | 2026-12-22 13:14 UTC | 1g 23s 31c | 1g 23s 15c | steady | 12 of 12 | 27 | +12% |
 | Duskwoven Amice of Arcane Protection | 10063 | 2g 48s 51c | 2026-12-19 21:49 UTC | 1g 79s 20c | 1g 34s 95c | moving | 4 of 12 | 1 | +67% |
 | Duskwoven Amice of Arcane Wrath | 10063 | 1g 35s 0c | 2026-12-18 20:18 UTC | 1g 66s 49c | 1g 59s 0c | moving | 3 of 12 | 1 | +5% |
 | Duskwoven Amice of Fiery Wrath | 10063 | 1g 99s 33c | 2026-12-18 10:37 UTC | 1g 68s 86c | 1g 84s 9c | volatile | 6 of 12 | 1 | -57% |
@@ -4100,25 +4100,25 @@
 | Duskwoven Amice of Frost Protection | 10063 | 1g 11s 11c | 2026-12-14 19:00 UTC | 1g 11s 11c | 1g 11s 11c | steady | 3 of 12 | 1 |  |
 | Duskwoven Amice of Frozen Wrath | 10063 | 6g 59s 80c | 2026-12-21 15:43 UTC | 7g 59s 80c | 7g 59s 80c | moving | 6 of 12 | 2 | +12% |
 | Duskwoven Amice of Healing | 10063 | 3g 19s 69c | 2026-12-22 13:14 UTC | 3g 30s 14c | 3g 38s 28c | moving | 12 of 12 | 1 | -5% |
-| Duskwoven Amice of Holy Wrath | 10063 | 97s 86c | 2026-12-07 13:15 UTC | 98s 99c |  | moving | 1 of 12 | 1 |  |
+| Duskwoven Amice of Holy Wrath | 10063 | 1g 24s 96c | 2026-12-22 13:14 UTC | 1g 24s 96c |  | too new | 2 of 12 | 2 |  |
 | Duskwoven Amice of Intellect | 10063 | 91s 0c | 2026-11-24 16:00 UTC | 95s 86c |  | volatile | 0 of 12 |  |  |
 | Duskwoven Amice of Intellect (2) | 10063 | 1g 25s 97c | 2026-12-22 13:14 UTC | 1g 24s 31c | 1g 23s 30c | steady | 9 of 12 | 3 | +12% |
-| Duskwoven Amice of Magic | 10063 | 6g 10s 80c | 2026-12-19 21:49 UTC | 5g 31s 69c | 5g 28s 20c | moving | 6 of 12 | 2 | -5% |
+| Duskwoven Amice of Magic | 10063 | 3g 10s 80c | 2026-12-22 13:14 UTC | 4g 86s 66c | 4g 96s 60c | moving | 7 of 12 | 2 | -8% |
 | Duskwoven Amice of Nature Protection | 10063 | 1g 25s 32c | 2026-12-19 08:23 UTC | 1g 25s 32c | 1g 49s 0c | volatile | 7 of 12 | 1 | -44% |
 | Duskwoven Amice of Shadow Protection | 10063 | 97s 87c | 2026-12-07 13:15 UTC | 97s 87c |  | steady | 1 of 12 | 1 | -1% |
-| Duskwoven Amice of Shadow Wrath | 10063 | 15g 45s 0c | 2026-12-22 13:14 UTC | 15g 27s 40c | 15g 31s 50c | moving | 9 of 12 | 1 | -3% |
+| Duskwoven Amice of Shadow Wrath | 10063 | 21g 18s 0c | 2026-12-22 13:14 UTC | 15g 27s 40c | 15g 31s 50c | moving | 9 of 12 | 1 | -3% |
 | Duskwoven Amice of Spirit | 10063 | 95s 86c | 2026-11-23 15:16 UTC | 95s 86c |  | too new | 0 of 12 |  |  |
 | Duskwoven Amice of Spirit (2) | 10063 | 1g 25s 96c | 2026-12-22 13:14 UTC | 1g 23s 65c | 1g 23s 30c | steady | 9 of 12 | 3 | +13% |
 | Duskwoven Amice of Stamina | 10063 | 95s 86c | 2026-11-23 15:51 UTC | 95s 86c |  | too new | 0 of 12 |  |  |
 | Duskwoven Amice of Stamina (2) | 10063 | 1g 25s 96c | 2026-12-22 13:14 UTC | 1g 27s 98c | 1g 17s 98c | moving | 10 of 12 | 3 | +16% |
-| Duskwoven Amice of the Channeler | 10063 | 2g 46s 2c | 2026-12-22 13:14 UTC | 1g 25s 64c | 1g 23s 0c | moving | 11 of 12 | 2 | +14% |
+| Duskwoven Amice of the Channeler | 10063 | 2g 46s 2c | 2026-12-22 13:14 UTC | 1g 24s 63c | 1g 23s 0c | steady | 11 of 12 | 4 | +13% |
 | Duskwoven Amice of the Eagle | 10063 | 1g 25s 96c | 2026-12-22 13:14 UTC | 1g 24s 31c | 1g 24s 31c | steady | 10 of 12 | 2 | -3% |
-| Duskwoven Amice of the Elder | 10063 | 4g 8s 77c | 2026-12-19 21:49 UTC | 1g 23s 32c | 1g 33s 0c | volatile | 9 of 12 | 2 | -11% |
-| Duskwoven Amice of the Hierophant | 10063 | 2g 97s 0c | 2026-12-19 08:23 UTC | 2g 97s 0c | 3g 73s 50c | volatile | 6 of 12 | 1 | -15% |
-| Duskwoven Amice of the Owl | 10063 | 1g 23s 30c | 2026-12-19 08:23 UTC | 1g 9s 95c | 1g 16s 62c | moving | 8 of 12 | 2 | -13% |
+| Duskwoven Amice of the Elder | 10063 | 4g 99s 0c | 2026-12-22 13:14 UTC | 2g 66s 4c | 1g 46s 50c | volatile | 10 of 12 | 2 | +82% |
+| Duskwoven Amice of the Hierophant | 10063 | 1g 24s 96c | 2026-12-22 13:14 UTC | 2g 97s 0c | 2g 97s 0c | volatile | 7 of 12 | 1 | -16% |
+| Duskwoven Amice of the Owl | 10063 | 1g 24s 96c | 2026-12-22 13:14 UTC | 1g 24s 13c | 1g 23s 30c | moving | 9 of 12 | 2 | +13% |
 | Duskwoven Amice of the Physician | 10063 | 2g 0s 0c | 2026-12-22 13:14 UTC | 3g 50s 99c | 3g 50s 99c | moving | 10 of 12 | 1 | +0% |
-| Duskwoven Amice of the Prophet | 10063 | 2g 46s 2c | 2026-12-19 21:49 UTC | 1g 92s 50c | 1g 49s 99c | volatile | 6 of 12 | 2 | +60% |
-| Duskwoven Amice of the Sorcerer | 10063 | 8g 18s 83c | 2026-12-22 13:14 UTC | 2g 80s 0c | 2g 69s 40c | volatile | 10 of 12 | 2 | +76% |
+| Duskwoven Amice of the Prophet | 10063 | 1g 24s 96c | 2026-12-22 13:14 UTC | 1g 49s 99c | 1g 49s 99c | volatile | 7 of 12 | 1 | +25% |
+| Duskwoven Amice of the Sorcerer | 10063 | 8g 18s 83c | 2026-12-22 13:14 UTC | 2g 80s 0c | 2g 69s 40c | volatile | 10 of 12 | 3 | +76% |
 | Duskwoven Amice of the Whale | 10063 | 1g 27s 98c | 2026-12-22 13:14 UTC | 1g 27s 98c | 1g 27s 98c | moving | 11 of 12 | 2 | -5% |
 | Duskwoven Bracers | 10059 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 2s 99c | 1g 0s 48c | steady | 12 of 12 | 38 | +3% |
 | Duskwoven Bracers of Arcane Protection | 10059 | 1g 7s 1c | 2026-12-22 13:14 UTC | 1g 3s 50c | 1g 10s 99c | steady | 4 of 12 | 1 | -28% |
@@ -4402,11 +4402,11 @@
 | Earthenweave Cuffs | 254131 | 1g 69s 99c | 2026-12-22 13:14 UTC | 1g 57s 44c | 1g 67s 52c | steady | 12 of 12 | 174 | -11% |
 | Earthenweave Gloves | 254075 | 4g 76s 67c | 2026-12-22 13:14 UTC | 3g 93s 87c | 3g 96s 72c | moving | 12 of 12 | 13 | -7% |
 | Earthenweave Leggings | 254125 | 2g 52s 99c | 2026-12-22 13:14 UTC | 2g 38s 99c | 2g 70s 0c | moving | 12 of 12 | 22 | -20% |
-| Earthenweave Mantle | 254119 | 3g 77s 0c | 2026-12-22 13:14 UTC | 1g 97s 99c | 1g 98s 99c | moving | 12 of 12 | 20 | -1% |
+| Earthenweave Mantle | 254119 | 3g 77s 0c | 2026-12-22 13:14 UTC | 1g 97s 99c | 1g 98s 99c | moving | 12 of 12 | 23 | -1% |
 | Earthenweave Vest | 254121 | 2g 30s 97c | 2026-12-22 13:14 UTC | 2g 38s 98c | 2g 34s 97c | moving | 12 of 12 | 30 | +9% |
 | Ebonhold Cloak | 8266 | 1g 25s 96c | 2026-12-22 13:14 UTC | 1g 29s 97c | 1g 29s 97c | moving | 12 of 12 | 22 | +7% |
 | Eidolon Cloak | 18339 | 1g 76s 98c | 2026-12-22 13:14 UTC | 1g 65s 96c | 1g 73s 84c | steady | 12 of 12 | 12 | -11% |
-| Elder Wizard's Mantle | 13013 | 13g 85s 88c | 2026-12-22 13:14 UTC | 2g 75s 99c | 2g 88s 26c | volatile | 12 of 12 | 38 | -24% |
+| Elder Wizard's Mantle | 13013 | 13g 85s 88c | 2026-12-22 13:14 UTC | 2g 75s 99c | 2g 88s 26c | volatile | 12 of 12 | 39 | -24% |
 | Elder's Boots | 7354 | 20s 0c | 2026-12-22 13:14 UTC | 18s 87c | 18s 87c | steady | 12 of 12 | 42 | +0% |
 | Elder's Boots of Arcane Protection | 7354 | 21s 0c | 2026-12-22 13:14 UTC | 22s 37c | 23s 74c | moving | 7 of 12 | 1 | -12% |
 | Elder's Boots of Arcane Wrath | 7354 | 53s 0c | 2026-12-22 13:14 UTC | 77s 99c | 77s 99c | moving | 9 of 12 | 2 | -5% |
@@ -4564,34 +4564,34 @@
 | Elder's Hat of the Prophet | 7357 | 1g 19s 0c | 2026-12-22 13:14 UTC | 1g 22s 55c | 1g 18s 87c | moving | 12 of 12 | 2 | +27% |
 | Elder's Hat of the Sorcerer | 7357 | 32s 0c | 2026-12-22 13:14 UTC | 49s 0c | 90s 98c | volatile | 11 of 12 | 5 | -65% |
 | Elder's Hat of the Whale | 7357 | 23s 99c | 2026-12-22 13:14 UTC | 25s 47c | 23s 34c | moving | 12 of 12 | 3 | +23% |
-| Elder's Mantle | 7367 | 20s 0c | 2026-12-22 13:14 UTC | 19s 49c | 18s 79c | steady | 12 of 12 | 36 | +6% |
+| Elder's Mantle | 7367 | 20s 0c | 2026-12-22 13:14 UTC | 18s 99c | 18s 79c | steady | 12 of 12 | 40 | +3% |
 | Elder's Mantle of Arcane Protection | 7367 | 18s 98c | 2026-12-19 21:49 UTC | 21s 33c | 20s 16c | steady | 4 of 12 | 1 |  |
-| Elder's Mantle of Arcane Wrath | 7367 | 1g 50s 50c | 2026-12-21 15:43 UTC | 58s 72c | 63s 36c | volatile | 4 of 12 | 1 |  |
+| Elder's Mantle of Arcane Wrath | 7367 | 1g 50s 50c | 2026-12-22 13:14 UTC | 1g 4s 61c | 68s 0c | volatile | 5 of 12 | 1 |  |
 | Elder's Mantle of Fiery Wrath | 7367 | 1g 50s 28c | 2026-12-22 13:14 UTC | 1g 50s 28c | 1g 25s 13c | volatile | 4 of 12 | 2 |  |
 | Elder's Mantle of Fire Protection | 7367 | 18s 60c | 2026-12-15 20:23 UTC | 18s 42c | 18s 42c | volatile | 4 of 12 | 1 | -67% |
 | Elder's Mantle of Frost Protection | 7367 | 29s 0c | 2026-12-14 19:00 UTC | 18s 25c | 18s 25c | moving | 3 of 12 | 1 | -26% |
-| Elder's Mantle of Frozen Wrath | 7367 | 3g 62s 49c | 2026-12-19 21:49 UTC | 2g 16s 67c | 2g 57s 97c | moving | 6 of 12 | 2 | -28% |
-| Elder's Mantle of Healing | 7367 | 3g 0s 0c | 2026-12-18 20:18 UTC | 1g 32s 84c | 1g 48s 28c | moving | 6 of 12 | 1 | -17% |
+| Elder's Mantle of Frozen Wrath | 7367 | 3g 69s 89c | 2026-12-22 13:14 UTC | 3g 62s 49c | 2g 99s 28c | moving | 7 of 12 | 1 | +41% |
+| Elder's Mantle of Healing | 7367 | 1g 55s 71c | 2026-12-22 13:14 UTC | 1g 48s 0c | 1g 48s 56c | moving | 7 of 12 | 1 | +0% |
 | Elder's Mantle of Holy Wrath | 7367 | 89s 78c | 2026-12-19 21:49 UTC | 54s 38c | 89s 78c | volatile | 5 of 12 | 1 | -39% |
 | Elder's Mantle of Intellect | 7367 | 23s 90c | 2026-11-24 16:00 UTC | 23s 90c |  | volatile | 0 of 12 |  |  |
-| Elder's Mantle of Intellect (2) | 7367 | 20s 0c | 2026-12-22 13:14 UTC | 20s 67c | 20s 39c | volatile | 12 of 12 | 4 | +5% |
+| Elder's Mantle of Intellect (2) | 7367 | 20s 0c | 2026-12-22 13:14 UTC | 20s 17c | 19s 89c | volatile | 12 of 12 | 4 | +3% |
 | Elder's Mantle of Magic | 7367 | 1g 63s 47c | 2026-12-09 09:37 UTC | 2g 27s 94c |  | moving | 2 of 12 | 1 |  |
 | Elder's Mantle of Nature Protection | 7367 | 1g 10s 0c | 2026-12-15 20:23 UTC | 62s 58c | 72s 0c | volatile | 7 of 12 | 1 | +90% |
 | Elder's Mantle of Shadow Protection | 7367 | 1g 18s 16c | 2026-12-22 13:14 UTC | 61s 0c | 21s 75c | volatile | 6 of 12 | 1 | +235% |
-| Elder's Mantle of Shadow Wrath | 7367 | 5g 97s 99c | 2026-12-19 21:49 UTC | 5g 99s 0c | 5g 97s 99c | volatile | 7 of 12 | 1 | +50% |
+| Elder's Mantle of Shadow Wrath | 7367 | 4g 88s 98c | 2026-12-22 13:14 UTC | 5g 43s 48c | 5g 43s 48c | volatile | 8 of 12 | 1 | +3% |
 | Elder's Mantle of Spirit | 7367 | 23s 49c | 2026-11-24 16:00 UTC | 23s 49c |  | moving | 0 of 12 |  |  |
-| Elder's Mantle of Spirit (2) | 7367 | 25s 56c | 2026-12-21 15:43 UTC | 18s 98c | 18s 60c | steady | 9 of 12 | 3 | +3% |
+| Elder's Mantle of Spirit (2) | 7367 | 20s 0c | 2026-12-22 13:14 UTC | 20s 0c | 18s 79c | steady | 10 of 12 | 4 | +8% |
 | Elder's Mantle of Stamina | 7367 | 19s 99c | 2026-11-24 16:00 UTC | 29s 49c |  | volatile | 0 of 12 |  |  |
 | Elder's Mantle of Stamina (2) | 7367 | 50s 55c | 2026-12-22 13:14 UTC | 21s 50c | 18s 79c | steady | 10 of 12 | 3 | +18% |
-| Elder's Mantle of the Channeler | 7367 | 20s 0c | 2026-12-22 13:14 UTC | 45s 11c | 77s 62c | volatile | 12 of 12 | 4 | -53% |
-| Elder's Mantle of the Eagle | 7367 | 98s 99c | 2026-12-22 13:14 UTC | 99s 47c | 79s 0c | volatile | 11 of 12 | 5 | +42% |
+| Elder's Mantle of the Channeler | 7367 | 1g 20s 0c | 2026-12-22 13:14 UTC | 45s 11c | 77s 62c | volatile | 12 of 12 | 4 | -53% |
+| Elder's Mantle of the Eagle | 7367 | 98s 99c | 2026-12-22 13:14 UTC | 97s 97c | 79s 0c | volatile | 11 of 12 | 5 | +40% |
 | Elder's Mantle of the Elder | 7367 | 49s 0c | 2026-12-21 15:43 UTC | 52s 18c | 54s 38c | volatile | 11 of 12 | 3 | -21% |
 | Elder's Mantle of the Hierophant | 7367 | 34s 99c | 2026-12-22 13:14 UTC | 98s 0c | 89s 99c | moving | 11 of 12 | 2 | +31% |
-| Elder's Mantle of the Owl | 7367 | 75s 56c | 2026-12-22 13:14 UTC | 36s 43c | 30s 0c | volatile | 9 of 12 | 2 | +21% |
-| Elder's Mantle of the Physician | 7367 | 1g 18s 99c | 2026-12-22 13:14 UTC | 1g 18s 99c | 98s 0c | volatile | 11 of 12 | 2 | +21% |
-| Elder's Mantle of the Prophet | 7367 | 1g 99s 0c | 2026-12-22 13:14 UTC | 2g 18s 0c | 1g 99s 50c | volatile | 10 of 12 | 2 | +120% |
-| Elder's Mantle of the Sorcerer | 7367 | 1g 69s 0c | 2026-12-22 13:14 UTC | 1g 17s 24c | 99s 13c | volatile | 12 of 12 | 4 | +18% |
-| Elder's Mantle of the Whale | 7367 | 20s 0c | 2026-12-22 13:14 UTC | 19s 49c | 18s 99c | steady | 12 of 12 | 2 | +4% |
+| Elder's Mantle of the Owl | 7367 | 75s 56c | 2026-12-22 13:14 UTC | 23s 48c | 30s 0c | volatile | 9 of 12 | 2 | -22% |
+| Elder's Mantle of the Physician | 7367 | 1g 18s 99c | 2026-12-22 13:14 UTC | 1g 9s 50c | 98s 0c | volatile | 11 of 12 | 2 | +12% |
+| Elder's Mantle of the Prophet | 7367 | 1g 99s 0c | 2026-12-22 13:14 UTC | 2g 18s 0c | 1g 87s 50c | volatile | 10 of 12 | 2 | +120% |
+| Elder's Mantle of the Sorcerer | 7367 | 1g 69s 0c | 2026-12-22 13:14 UTC | 94s 66c | 99s 0c | volatile | 12 of 12 | 4 | -5% |
+| Elder's Mantle of the Whale | 7367 | 20s 0c | 2026-12-22 13:14 UTC | 19s 49c | 18s 99c | steady | 12 of 12 | 3 | +4% |
 | Elder's Padded Armor | 7353 | 33s 40c | 2026-12-22 13:14 UTC | 33s 45c | 30s 19c | steady | 12 of 12 | 30 | +12% |
 | Elder's Padded Armor of Arcane Protection | 7353 | 30s 0c | 2026-12-08 13:05 UTC | 30s 0c |  | steady | 1 of 12 | 1 | -14% |
 | Elder's Padded Armor of Arcane Wrath | 7353 | 3g 59s 76c | 2026-12-21 15:43 UTC | 45s 38c | 3g 33s 76c | volatile | 5 of 12 | 2 | -86% |
@@ -4917,34 +4917,34 @@
 | Elegant Leggings of the Prophet | 10217 | 5g 50s 97c | 2026-12-21 15:43 UTC | 4g 46s 0c | 4g 46s 0c | volatile | 11 of 12 | 2 | -25% |
 | Elegant Leggings of the Sorcerer | 10217 | 10g 52s 12c | 2026-12-22 13:14 UTC | 2g 50s 99c | 2g 67s 34c | moving | 12 of 12 | 5 | -12% |
 | Elegant Leggings of the Whale | 10217 | 2g 88s 0c | 2026-12-22 13:14 UTC | 2g 77s 99c | 2g 67s 85c | steady | 10 of 12 | 3 | +7% |
-| Elegant Mantle | 10210 | 1g 74s 0c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 65s 7c | steady | 12 of 12 | 80 | -7% |
+| Elegant Mantle | 10210 | 1g 75s 90c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 65s 7c | steady | 12 of 12 | 80 | -7% |
 | Elegant Mantle of Arcane Protection | 10210 | 3g 33s 0c | 2026-12-21 15:43 UTC | 3g 33s 0c | 3g 11s 0c | volatile | 6 of 12 | 2 | +33% |
 | Elegant Mantle of Arcane Wrath | 10210 | 15g 30s 0c | 2026-12-22 13:14 UTC | 1g 75s 0c | 1g 75s 96c | volatile | 10 of 12 | 2 | -1% |
-| Elegant Mantle of Fiery Wrath | 10210 | 1g 75s 0c | 2026-12-22 13:14 UTC | 2g 50s 0c | 4g 78s 0c | volatile | 12 of 12 | 4 | -64% |
-| Elegant Mantle of Fire Protection | 10210 | 1g 78s 0c | 2026-12-21 15:43 UTC | 1g 59s 0c | 1g 75s 98c | moving | 11 of 12 | 4 | -23% |
+| Elegant Mantle of Fiery Wrath | 10210 | 4g 31s 55c | 2026-12-22 13:14 UTC | 2g 50s 0c | 4g 78s 0c | volatile | 12 of 12 | 4 | -64% |
+| Elegant Mantle of Fire Protection | 10210 | 1g 76s 99c | 2026-12-22 13:14 UTC | 1g 67s 49c | 1g 76s 48c | moving | 12 of 12 | 4 | -11% |
 | Elegant Mantle of Frost Protection | 10210 | 2g 50s 0c | 2026-12-22 13:14 UTC | 1g 67s 98c | 1g 67s 98c | steady | 9 of 12 | 1 | +1% |
-| Elegant Mantle of Frozen Wrath | 10210 | 3g 97s 0c | 2026-12-22 13:14 UTC | 3g 98s 75c | 4g 62s 99c | volatile | 12 of 12 | 6 | -30% |
-| Elegant Mantle of Healing | 10210 | 6g 69s 0c | 2026-12-22 13:14 UTC | 6g 69s 0c | 6g 71s 0c | volatile | 11 of 12 | 3 | -28% |
-| Elegant Mantle of Holy Wrath | 10210 | 1g 58s 0c | 2026-12-19 21:49 UTC | 1g 68s 0c | 1g 94s 68c | moving | 9 of 12 | 2 | -16% |
+| Elegant Mantle of Frozen Wrath | 10210 | 3g 97s 0c | 2026-12-22 13:14 UTC | 3g 98s 72c | 4g 62s 99c | volatile | 12 of 12 | 6 | -30% |
+| Elegant Mantle of Healing | 10210 | 6g 69s 0c | 2026-12-22 13:14 UTC | 5g 99s 0c | 6g 71s 0c | volatile | 11 of 12 | 3 | -36% |
+| Elegant Mantle of Holy Wrath | 10210 | 5g 55s 98c | 2026-12-22 13:14 UTC | 3g 55s 98c | 1g 97s 34c | volatile | 10 of 12 | 2 | +83% |
 | Elegant Mantle of Intellect | 10210 | 3g 8s 0c | 2026-11-24 16:00 UTC | 2g 39s 0c |  | too new | 0 of 12 |  |  |
-| Elegant Mantle of Intellect (2) | 10210 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 61s 50c | 1g 65s 49c | steady | 12 of 12 | 6 | -6% |
-| Elegant Mantle of Magic | 10210 | 4g 25s 98c | 2026-12-22 13:14 UTC | 4g 11s 99c | 4g 12s 99c | moving | 12 of 12 | 6 | -6% |
+| Elegant Mantle of Intellect (2) | 10210 | 1g 76s 98c | 2026-12-22 13:14 UTC | 1g 61s 50c | 1g 65s 49c | steady | 12 of 12 | 6 | -6% |
+| Elegant Mantle of Magic | 10210 | 4g 25s 98c | 2026-12-22 13:14 UTC | 4g 11s 98c | 4g 12s 98c | moving | 12 of 12 | 6 | -6% |
 | Elegant Mantle of Nature Protection | 10210 | 9g 82s 60c | 2026-12-22 13:14 UTC | 1g 63s 49c | 1g 76s 95c | volatile | 12 of 12 | 2 | -16% |
 | Elegant Mantle of Shadow Protection | 10210 | 1g 81s 0c | 2026-12-22 13:14 UTC | 2g 11s 83c | 2g 6s 85c | volatile | 12 of 12 | 2 | +2% |
-| Elegant Mantle of Shadow Wrath | 10210 | 32g 0s 0c | 2026-12-22 13:14 UTC | 31g 0s 0c | 31g 98s 47c | moving | 12 of 12 | 4 | -11% |
+| Elegant Mantle of Shadow Wrath | 10210 | 32g 0s 0c | 2026-12-22 13:14 UTC | 29g 99s 50c | 30g 98s 47c | moving | 12 of 12 | 4 | -14% |
 | Elegant Mantle of Spirit | 10210 | 1g 92s 60c | 2026-11-23 15:16 UTC | 1g 81s 30c |  | too new | 0 of 12 |  |  |
-| Elegant Mantle of Spirit (2) | 10210 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 61s 50c | 1g 65s 50c | steady | 12 of 12 | 4 | -6% |
+| Elegant Mantle of Spirit (2) | 10210 | 1g 76s 98c | 2026-12-22 13:14 UTC | 1g 61s 50c | 1g 65s 50c | steady | 12 of 12 | 4 | -6% |
 | Elegant Mantle of Stamina | 10210 | 1g 79s 77c | 2026-11-24 16:00 UTC | 1g 79s 77c |  | too new | 0 of 12 |  |  |
 | Elegant Mantle of Stamina (2) | 10210 | 1g 77s 0c | 2026-12-22 13:14 UTC | 1g 66s 41c | 1g 66s 98c | steady | 12 of 12 | 6 | -3% |
-| Elegant Mantle of the Channeler | 10210 | 1g 75s 0c | 2026-12-21 15:43 UTC | 1g 59s 0c | 1g 66s 0c | steady | 11 of 12 | 7 | -14% |
-| Elegant Mantle of the Eagle | 10210 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 71s 50c | steady | 12 of 12 | 5 | -10% |
+| Elegant Mantle of the Channeler | 10210 | 1g 76s 98c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 69s 40c | steady | 12 of 12 | 6 | -9% |
+| Elegant Mantle of the Eagle | 10210 | 1g 76s 98c | 2026-12-22 13:14 UTC | 1g 59s 0c | 1g 71s 50c | steady | 12 of 12 | 5 | -10% |
 | Elegant Mantle of the Elder | 10210 | 2g 0s 0c | 2026-12-22 13:14 UTC | 1g 61s 50c | 1g 70s 40c | steady | 12 of 12 | 4 | -7% |
-| Elegant Mantle of the Hierophant | 10210 | 2g 70s 80c | 2026-12-21 15:43 UTC | 1g 60s 30c | 1g 70s 97c | moving | 10 of 12 | 2 | -15% |
-| Elegant Mantle of the Owl | 10210 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 75s 0c | 1g 75s 0c | moving | 11 of 12 | 3 | -2% |
-| Elegant Mantle of the Physician | 10210 | 1g 75s 0c | 2026-12-21 15:43 UTC | 1g 58s 65c | 1g 64s 0c | moving | 10 of 12 | 2 | -21% |
-| Elegant Mantle of the Prophet | 10210 | 3g 62s 37c | 2026-12-21 15:43 UTC | 2g 96s 94c | 3g 62s 37c | volatile | 11 of 12 | 3 | -40% |
-| Elegant Mantle of the Sorcerer | 10210 | 1g 74s 0c | 2026-12-22 13:14 UTC | 1g 74s 50c | 1g 86s 23c | moving | 12 of 12 | 5 | -12% |
-| Elegant Mantle of the Whale | 10210 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 63s 99c | 1g 70s 40c | steady | 12 of 12 | 4 | -6% |
+| Elegant Mantle of the Hierophant | 10210 | 1g 76s 98c | 2026-12-22 13:14 UTC | 1g 62s 65c | 1g 75s 94c | steady | 11 of 12 | 2 | -10% |
+| Elegant Mantle of the Owl | 10210 | 1g 76s 98c | 2026-12-22 13:14 UTC | 1g 75s 0c | 1g 75s 0c | moving | 11 of 12 | 3 | -2% |
+| Elegant Mantle of the Physician | 10210 | 12g 50s 49c | 2026-12-22 13:14 UTC | 1g 59s 65c | 1g 68s 0c | moving | 11 of 12 | 1 | -20% |
+| Elegant Mantle of the Prophet | 10210 | 1g 76s 0c | 2026-12-22 13:14 UTC | 2g 31s 52c | 2g 96s 94c | volatile | 12 of 12 | 4 | -49% |
+| Elegant Mantle of the Sorcerer | 10210 | 1g 75s 90c | 2026-12-22 13:14 UTC | 1g 74s 50c | 1g 86s 23c | moving | 12 of 12 | 5 | -12% |
+| Elegant Mantle of the Whale | 10210 | 1g 76s 98c | 2026-12-22 13:14 UTC | 1g 63s 99c | 1g 70s 40c | steady | 12 of 12 | 5 | -6% |
 | Elegant Robes | 10215 | 2g 83s 45c | 2026-12-22 13:14 UTC | 2g 50s 97c | 2g 59s 99c | steady | 12 of 12 | 32 | -7% |
 | Elegant Robes of Arcane Protection | 10215 | 2g 83s 45c | 2026-12-22 13:14 UTC | 10g 83s 45c | 10g 83s 45c | volatile | 5 of 12 | 1 |  |
 | Elegant Robes of Arcane Wrath | 10215 | 8g 90s 90c | 2026-12-22 13:14 UTC | 9g 40s 90c | 9g 40s 90c | volatile | 6 of 12 | 2 | +11% |
@@ -5009,7 +5009,7 @@
 | Elunarian Handgrips | 14461 | 2g 86s 98c | 2026-12-22 13:14 UTC | 2g 54s 11c | 2g 68s 22c | steady | 12 of 12 | 13 | -8% |
 | Elunarian Sarong | 14462 | 2g 88s 0c | 2026-12-22 13:14 UTC | 2g 78s 0c | 2g 78s 0c | steady | 12 of 12 | 10 | -1% |
 | Elunarian Silk Robes | 14464 | 3g 13s 0c | 2026-12-21 15:43 UTC | 3g 13s 0c | 3g 13s 0c | moving | 8 of 12 | 2 | -30% |
-| Elunarian Spaulders | 14463 | 2g 82s 0c | 2026-12-22 13:14 UTC | 2g 71s 42c | 2g 84s 0c | moving | 11 of 12 | 12 | -13% |
+| Elunarian Spaulders | 14463 | 2g 82s 0c | 2026-12-22 13:14 UTC | 2g 70s 92c | 2g 84s 0c | moving | 11 of 12 | 13 | -13% |
 | Elunarian Vest | 14456 | 3g 0s 0c | 2026-12-22 13:14 UTC | 3g 0s 44c | 3g 6s 39c | moving | 10 of 12 | 4 | -33% |
 | Embersilk Boots | 14236 | 67s 96c | 2026-12-22 13:14 UTC | 32s 25c | 30s 77c | moving | 12 of 12 | 12 | +5% |
 | Embersilk Boots of Arcane Wrath | 14236 | 1g 10s 0c | 2026-12-16 04:15 UTC | 1g 10s 0c |  | moving | 1 of 12 | 1 |  |
@@ -5198,19 +5198,19 @@
 | Embersilk Mantle of Healing | 14232 | 1g 99s 0c | 2026-11-28 10:37 UTC | 3g 89s 0c |  | volatile | 0 of 12 |  |  |
 | Embersilk Mantle of Holy Wrath | 14232 | 1g 76s 0c | 2026-12-14 19:00 UTC | 1g 76s 0c | 1g 76s 0c | moving | 3 of 12 | 1 |  |
 | Embersilk Mantle of Intellect | 14232 | 5g 59s 40c | 2026-11-24 16:00 UTC | 3g 50s 20c |  | too new | 0 of 12 |  |  |
-| Embersilk Mantle of Intellect (2) | 14232 | 60s 99c | 2026-12-15 20:23 UTC | 79s 0c | 79s 0c | volatile | 5 of 12 | 1 | +76% |
+| Embersilk Mantle of Intellect (2) | 14232 | 1g 6s 19c | 2026-12-22 13:14 UTC | 1g 6s 19c | 89s 0c | moving | 6 of 12 | 1 |  |
 | Embersilk Mantle of Magic | 14232 | 2g 99s 0c | 2026-12-22 13:14 UTC | 2g 99s 0c |  | too new | 2 of 12 | 1 |  |
 | Embersilk Mantle of Nature Protection | 14232 | 66s 90c | 2026-12-18 20:18 UTC | 63s 0c | 63s 0c | moving | 3 of 12 | 1 |  |
 | Embersilk Mantle of Shadow Protection | 14232 | 59s 40c | 2026-11-24 16:00 UTC | 45s 0c |  | moving | 0 of 12 |  |  |
 | Embersilk Mantle of Shadow Wrath | 14232 | 4g 91s 80c | 2026-12-05 17:01 UTC | 4g 91s 80c |  | too new | 0 of 12 |  |  |
 | Embersilk Mantle of Spirit | 14232 | 59s 40c | 2026-11-24 16:00 UTC | 1g 0s 20c |  | too new | 0 of 12 |  |  |
 | Embersilk Mantle of Spirit (2) | 14232 | 63s 0c | 2026-12-18 10:37 UTC | 48s 0c | 48s 0c | moving | 6 of 12 | 1 | +0% |
-| Embersilk Mantle of Stamina (2) | 14232 | 54s 90c | 2026-12-21 15:43 UTC | 56s 92c | 56s 92c | moving | 6 of 12 | 1 | +8% |
+| Embersilk Mantle of Stamina (2) | 14232 | 1g 0s 0c | 2026-12-22 13:14 UTC | 56s 99c | 56s 99c | moving | 7 of 12 | 1 | +9% |
 | Embersilk Mantle of the Channeler | 14232 | 2g 56s 99c | 2026-12-22 13:14 UTC | 1g 56s 99c | 99s 88c | volatile | 10 of 12 | 2 | +102% |
 | Embersilk Mantle of the Eagle | 14232 | 1g 11s 99c | 2026-12-19 21:49 UTC | 1g 11s 99c | 1g 11s 99c | volatile | 9 of 12 | 2 | -37% |
-| Embersilk Mantle of the Elder | 14232 | 1g 56s 31c | 2026-12-22 13:14 UTC | 1g 10s 0c | 1g 45s 65c | volatile | 8 of 12 | 1 | -33% |
+| Embersilk Mantle of the Elder | 14232 | 1g 56s 31c | 2026-12-22 13:14 UTC | 1g 0s 67c | 1g 22s 50c | volatile | 8 of 12 | 1 | -39% |
 | Embersilk Mantle of the Hierophant | 14232 | 1g 60s 85c | 2026-12-19 21:49 UTC | 1g 3s 92c | 1g 60s 85c | volatile | 3 of 12 | 1 | -20% |
-| Embersilk Mantle of the Owl | 14232 | 56s 85c | 2026-12-19 21:49 UTC | 51s 92c | 51s 92c | steady | 4 of 12 | 2 | -37% |
+| Embersilk Mantle of the Owl | 14232 | 1g 0s 0c | 2026-12-22 13:14 UTC | 78s 42c | 56s 85c | volatile | 5 of 12 | 1 | +67% |
 | Embersilk Mantle of the Physician | 14232 | 56s 85c | 2026-12-19 21:49 UTC | 78s 42c | 77s 77c | moving | 3 of 12 | 1 | -31% |
 | Embersilk Mantle of the Prophet | 14232 | 1g 50s 0c | 2026-12-19 21:49 UTC | 1g 50s 0c | 1g 50s 0c | volatile | 8 of 12 | 1 | -50% |
 | Embersilk Mantle of the Sorcerer | 14232 | 1g 15s 0c | 2026-12-22 13:14 UTC | 1g 50s 0c | 1g 50s 0c | moving | 9 of 12 | 2 | +1% |
@@ -5307,7 +5307,7 @@
 | Embroidered Pants | 2437 | 2g 49s 99c | 2026-12-19 08:23 UTC | 2g 50s 0c | 2g 50s 0c | volatile | 3 of 12 | 1 |  |
 | Enchanter's Cowl | 4322 | 34s 98c | 2026-12-22 13:14 UTC | 39s 71c | 42s 71c | moving | 10 of 12 | 33 | -8% |
 | Enduring Cape | 14763 | 59s 0c | 2026-12-22 13:14 UTC | 72s 50c | 70s 49c | volatile | 12 of 12 | 9 | +19% |
-| Energy Cloak | 9397 | 2g 39s 0c | 2026-12-22 13:14 UTC | 3g 48s 50c | 2g 93s 50c | volatile | 12 of 12 | 12 | +89% |
+| Energy Cloak | 9397 | 2g 39s 0c | 2026-12-22 13:14 UTC | 3g 48s 50c | 2g 79s 0c | volatile | 12 of 12 | 12 | +89% |
 | Engineering Gloves | 1659 | 39s 98c | 2026-12-22 13:14 UTC | 42s 32c | 45s 16c | moving | 10 of 12 | 2 | -12% |
 | Engraved Cape | 10231 | 1g 25s 46c | 2026-12-22 13:14 UTC | 1g 26s 71c | 1g 22s 27c | steady | 12 of 12 | 65 | +14% |
 | Engraved Cape of Agility | 10231 | 1g 25s 46c | 2026-12-22 13:14 UTC | 4g 96s 45c | 4g 99s 50c | volatile | 12 of 12 | 3 | -1% |
@@ -5558,13 +5558,13 @@
 | Eternal Sarong of the Prophet | 14334 | 20g 49s 98c | 2026-12-21 15:43 UTC | 20g 49s 98c | 20g 49s 98c | steady | 3 of 12 | 1 |  |
 | Eternal Sarong of the Sorcerer | 14334 | 5g 48s 0c | 2026-12-22 13:14 UTC | 5g 48s 0c | 5g 48s 0c | moving | 10 of 12 | 3 | +57% |
 | Eternal Sarong of the Whale | 14334 | 5g 0s 0c | 2026-12-22 13:14 UTC | 2g 97s 92c | 3g 49s 97c | moving | 9 of 12 | 1 | -15% |
-| Eternal Spaulders | 14335 | 4g 0s 0c | 2026-12-22 13:14 UTC | 3g 53s 0c | 3g 57s 50c | moving | 12 of 12 | 8 | -6% |
+| Eternal Spaulders | 14335 | 4g 0s 0c | 2026-12-22 13:14 UTC | 3g 45s 50c | 3g 50s 0c | moving | 12 of 12 | 8 | -8% |
 | Eternal Spaulders of Arcane Protection | 14335 | 6g 27s 0c | 2026-12-04 | 6g 27s 0c |  | too new | 0 of 12 |  |  |
 | Eternal Spaulders of Arcane Wrath | 14335 | 12g 99s 0c | 2026-12-14 19:00 UTC | 8g 24s 50c |  | too new | 2 of 12 | 1 |  |
 | Eternal Spaulders of Fiery Wrath | 14335 | 3g 50s 0c | 2026-12-12 | 3g 50s 0c |  | too new | 1 of 12 | 1 |  |
 | Eternal Spaulders of Fire Protection | 14335 | 10g 0s 0c | 2026-12-18 10:37 UTC | 10g 0s 0c | 10g 0s 0c | moving | 3 of 12 | 1 |  |
 | Eternal Spaulders of Frost Protection | 14335 | 2g 90s 98c | 2026-12-19 21:49 UTC | 2g 90s 98c | 2g 90s 98c | moving | 3 of 12 | 2 |  |
-| Eternal Spaulders of Frozen Wrath | 14335 | 18g 50s 24c | 2026-12-19 08:23 UTC | 19g 41s 0c | 19g 41s 0c | steady | 3 of 12 | 1 |  |
+| Eternal Spaulders of Frozen Wrath | 14335 | 7g 50s 24c | 2026-12-22 13:14 UTC | 18g 95s 62c | 18g 95s 62c | moving | 4 of 12 | 1 |  |
 | Eternal Spaulders of Healing | 14335 | 46g 77s 77c | 2026-12-08 13:05 UTC | 46g 77s 77c |  | too new | 0 of 12 |  |  |
 | Eternal Spaulders of Holy Wrath | 14335 | 4g 0s 0c | 2026-12-19 08:23 UTC | 7g 0s 0c | 10g 0s 0c | volatile | 5 of 12 | 1 |  |
 | Eternal Spaulders of Intellect (2) | 14335 | 3g 65s 0c | 2026-12-18 20:18 UTC | 3g 50s 0c | 3g 57s 50c | steady | 4 of 12 | 2 |  |
@@ -5574,15 +5574,15 @@
 | Eternal Spaulders of Shadow Wrath | 14335 | 149g 99s 0c | 2026-12-22 13:14 UTC | 149g 99s 0c | 110g 49s 49c | moving | 4 of 12 | 1 |  |
 | Eternal Spaulders of Spirit (2) | 14335 | 4g 67s 37c | 2026-12-18 10:37 UTC | 6g 99s 99c | 6g 99s 99c | moving | 5 of 12 | 1 | -13% |
 | Eternal Spaulders of Stamina (2) | 14335 | 2g 85s 97c | 2026-12-19 21:49 UTC | 3g 25s 48c | 3g 65s 0c | volatile | 7 of 12 | 1 | -19% |
-| Eternal Spaulders of the Channeler | 14335 | 2g 85s 98c | 2026-12-19 21:49 UTC | 3g 50s 0c | 3g 50s 0c | volatile | 9 of 12 | 1 | -51% |
-| Eternal Spaulders of the Eagle | 14335 | 3g 41s 0c | 2026-12-15 20:23 UTC | 3g 45s 50c | 3g 45s 50c | volatile | 4 of 12 | 1 | -58% |
-| Eternal Spaulders of the Elder | 14335 | 4g 88s 44c | 2026-12-21 15:43 UTC | 4g 14s 72c | 6g 94s 21c | volatile | 6 of 12 | 2 | -55% |
+| Eternal Spaulders of the Channeler | 14335 | 3g 50s 0c | 2026-12-22 13:14 UTC | 3g 17s 99c | 3g 50s 0c | volatile | 10 of 12 | 1 | -47% |
+| Eternal Spaulders of the Eagle | 14335 | 4g 0s 0c | 2026-12-22 13:14 UTC | 3g 70s 50c | 3g 50s 0c | steady | 5 of 12 | 1 | +6% |
+| Eternal Spaulders of the Elder | 14335 | 4g 0s 0c | 2026-12-22 13:14 UTC | 4g 0s 0c | 4g 88s 44c | volatile | 7 of 12 | 2 | -57% |
 | Eternal Spaulders of the Hierophant | 14335 | 15g 99s 99c | 2026-12-14 19:00 UTC | 9g 99s 99c |  | volatile | 2 of 12 | 1 |  |
 | Eternal Spaulders of the Owl | 14335 | 8g 0s 0c | 2026-12-21 15:43 UTC | 7g 99s 99c | 7g 99s 99c | steady | 4 of 12 | 1 |  |
 | Eternal Spaulders of the Physician | 14335 | 11g 99s 0c | 2026-12-08 13:05 UTC | 11g 99s 0c |  | too new | 0 of 12 |  |  |
 | Eternal Spaulders of the Prophet | 14335 | 3g 50s 24c | 2026-12-16 04:15 UTC | 3g 50s 24c |  | too new | 1 of 12 | 1 |  |
-| Eternal Spaulders of the Sorcerer | 14335 | 5g 53s 0c | 2026-12-21 15:43 UTC | 7g 10s 44c | 7g 10s 44c | moving | 9 of 12 | 2 | -12% |
-| Eternal Spaulders of the Whale | 14335 | 4g 0s 0c | 2026-12-22 13:14 UTC | 4g 0s 0c | 4g 0s 0c | moving | 10 of 12 | 1 | +0% |
+| Eternal Spaulders of the Sorcerer | 14335 | 6g 27s 0c | 2026-12-22 13:14 UTC | 6g 27s 0c | 7g 10s 44c | moving | 10 of 12 | 2 | -16% |
+| Eternal Spaulders of the Whale | 14335 | 4g 0s 0c | 2026-12-22 13:14 UTC | 3g 65s 0c | 3g 82s 50c | moving | 10 of 12 | 1 | -9% |
 | Eternal Wraps | 14336 | 9g 0s 0c | 2026-12-22 13:14 UTC | 10g 50s 0c | 12g 0s 0c | moving | 11 of 12 | 4 | -30% |
 | Eternal Wraps of Arcane Wrath | 14336 | 10g 0s 0c | 2026-12-22 13:14 UTC | 10g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Eternal Wraps of Fiery Wrath | 14336 | 14g 8s 99c | 2026-12-18 10:37 UTC | 14g 9s 99c |  | too new | 2 of 12 | 1 |  |
@@ -5647,7 +5647,7 @@
 | Fingerbone Bracers | 1351 | 2g 37s 0c | 2026-11-28 10:37 UTC | 1g 63s 13c |  | moving | 0 of 12 |  |  |
 | Fingerless Gloves | 6202 | 3g 99s 0c | 2026-12-21 15:43 UTC | 4g 99s 0c | 4g 99s 0c | steady | 4 of 12 | 2 |  |
 | Fire Goggles | 10500 | 1g 35s 98c | 2026-12-22 13:14 UTC | 1g 65s 95c | 1g 95s 25c | moving | 12 of 12 | 66 | -34% |
-| Firebane Cloak | 12979 | 1g 0s 0c | 2026-12-22 13:14 UTC | 99s 50c | 87s 50c | volatile | 12 of 12 | 17 | +42% |
+| Firebane Cloak | 12979 | 1g 0s 0c | 2026-12-22 13:14 UTC | 99s 50c | 87s 50c | volatile | 12 of 12 | 18 | +42% |
 | Firebird Leggings | 286569 | 1g 50s 0c | 2026-12-22 13:14 UTC | 1g 20s 98c | 1g 20s 98c | moving | 12 of 12 | 8 | -3% |
 | Fireflare Handwraps | 282568 | 1g 6s 0c | 2026-12-22 13:14 UTC | 1g 29s 99c | 1g 34s 99c | volatile | 11 of 12 | 4 | -51% |
 | First Mate Hat | 2955 | 25g 99s 88c | 2026-12-22 13:14 UTC | 22g 49s 94c | 23g 11s 5c | moving | 12 of 12 | 10 | -6% |
@@ -5752,34 +5752,34 @@
 | Funeral Pyre Vestment | 12542 | 9g 97s 98c | 2026-12-22 13:14 UTC | 4g 35s 38c | 4g 71s 9c | volatile | 12 of 12 | 11 | -19% |
 | Furbolg Loincloth | 284192 | 7s 0c | 2026-12-16 04:15 UTC | 1g 2s 75c | 1g 2s 75c | volatile | 4 of 12 | 2 |  |
 | Furen's Boots | 13100 | 1g 70s 96c | 2026-12-22 13:14 UTC | 1g 33s 49c | 1g 17s 90c | moving | 12 of 12 | 32 | +19% |
-| Gaea's Amice | 14273 | 1g 5s 97c | 2026-12-22 13:14 UTC | 1g 2s 98c | 99s 99c | steady | 12 of 12 | 28 | +3% |
+| Gaea's Amice | 14273 | 1g 5s 97c | 2026-12-22 13:14 UTC | 1g 1s 96c | 99s 99c | steady | 12 of 12 | 30 | +2% |
 | Gaea's Amice of Arcane Protection | 14273 | 1g 6s 0c | 2026-12-21 15:43 UTC | 1g 11s 13c | 1g 6s 0c | volatile | 9 of 12 | 2 | +11% |
 | Gaea's Amice of Arcane Wrath | 14273 | 1g 0s 0c | 2026-12-15 20:23 UTC | 1g 10s 0c | 1g 10s 0c | volatile | 3 of 12 | 1 | -75% |
 | Gaea's Amice of Fiery Wrath | 14273 | 1g 5s 99c | 2026-12-21 15:43 UTC | 2g 85s 0c | 2g 61s 70c | volatile | 10 of 12 | 1 | +134% |
-| Gaea's Amice of Fire Protection | 14273 | 1g 33s 15c | 2026-12-22 13:14 UTC | 1g 17s 2c | 1g 0s 89c | steady | 4 of 12 | 2 | +17% |
+| Gaea's Amice of Fire Protection | 14273 | 1g 33s 15c | 2026-12-22 13:14 UTC | 1g 2s 93c | 1g 0s 89c | steady | 4 of 12 | 2 | +2% |
 | Gaea's Amice of Frost Protection | 14273 | 3g 0s 0c | 2026-12-19 21:49 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 3 of 12 | 1 |  |
-| Gaea's Amice of Frozen Wrath | 14273 | 4g 99s 98c | 2026-12-22 13:14 UTC | 4g 55s 79c | 4g 76s 69c | moving | 8 of 12 | 1 | -4% |
+| Gaea's Amice of Frozen Wrath | 14273 | 8g 99s 0c | 2026-12-22 13:14 UTC | 4g 55s 79c | 4g 76s 69c | moving | 8 of 12 | 1 | -4% |
 | Gaea's Amice of Healing | 14273 | 2g 33s 10c | 2026-12-19 21:49 UTC | 2g 32s 50c | 2g 31s 91c | moving | 7 of 12 | 1 | +3% |
 | Gaea's Amice of Holy Wrath | 14273 | 7g 64s 88c | 2026-12-22 13:14 UTC | 2g 20s 87c | 1g 11s 14c | volatile | 5 of 12 | 1 | +120% |
 | Gaea's Amice of Intellect | 14273 | 99s 99c | 2026-11-24 16:00 UTC | 7g 99s 99c |  | volatile | 0 of 12 |  |  |
-| Gaea's Amice of Intellect (2) | 14273 | 1g 5s 99c | 2026-12-21 15:43 UTC | 1g 0s 0c | 1g 2s 99c | steady | 10 of 12 | 2 | -4% |
+| Gaea's Amice of Intellect (2) | 14273 | 1g 3s 93c | 2026-12-22 13:14 UTC | 1g 3s 93c | 1g 3s 93c | steady | 11 of 12 | 2 | +0% |
 | Gaea's Amice of Magic | 14273 | 3g 0s 0c | 2026-12-22 13:14 UTC | 3g 0s 0c | 3g 99s 50c | moving | 6 of 12 | 1 | -40% |
 | Gaea's Amice of Nature Protection | 14273 | 99s 99c | 2026-12-18 10:37 UTC | 99s 99c | 99s 99c | steady | 4 of 12 | 1 | +1% |
 | Gaea's Amice of Shadow Protection | 14273 | 1g 11s 13c | 2026-12-19 21:49 UTC | 1g 0s 0c | 1g 0s 0c | steady | 5 of 12 | 1 |  |
 | Gaea's Amice of Shadow Wrath | 14273 | 14g 11s 97c | 2026-12-22 13:14 UTC | 14g 11s 97c |  | too new | 2 of 12 | 1 |  |
 | Gaea's Amice of Spirit | 14273 | 82s 75c | 2026-11-23 15:16 UTC | 82s 75c |  | too new | 0 of 12 |  |  |
-| Gaea's Amice of Spirit (2) | 14273 | 1g 8s 13c | 2026-12-22 13:14 UTC | 1g 8s 13c | 1g 2s 98c | steady | 10 of 12 | 2 | +8% |
+| Gaea's Amice of Spirit (2) | 14273 | 1g 8s 13c | 2026-12-22 13:14 UTC | 1g 5s 98c | 1g 1s 96c | steady | 10 of 12 | 2 | +6% |
 | Gaea's Amice of Stamina | 14273 | 1g 33s 75c | 2026-11-24 16:00 UTC | 1g 8s 25c |  | too new | 0 of 12 |  |  |
 | Gaea's Amice of Stamina (2) | 14273 | 1g 5s 98c | 2026-12-22 13:14 UTC | 1g 6s 0c | 1g 6s 0c | steady | 11 of 12 | 3 | +1% |
 | Gaea's Amice of the Channeler | 14273 | 1g 5s 98c | 2026-12-22 13:14 UTC | 1g 5s 98c | 1g 0s 90c | steady | 9 of 12 | 3 | +5% |
-| Gaea's Amice of the Eagle | 14273 | 1g 6s 0c | 2026-12-21 15:43 UTC | 1g 6s 0c | 1g 6s 0c | volatile | 9 of 12 | 1 | -4% |
-| Gaea's Amice of the Elder | 14273 | 2g 32s 0c | 2026-12-21 15:43 UTC | 1g 17s 14c | 1g 13s 7c | volatile | 10 of 12 | 2 | +3% |
-| Gaea's Amice of the Hierophant | 14273 | 1g 24s 0c | 2026-12-22 13:14 UTC | 1g 24s 0c | 1g 24s 0c | volatile | 10 of 12 | 1 | -45% |
+| Gaea's Amice of the Eagle | 14273 | 1g 3s 93c | 2026-12-22 13:14 UTC | 1g 6s 0c | 1g 4s 96c | volatile | 10 of 12 | 1 | +5% |
+| Gaea's Amice of the Elder | 14273 | 1g 6s 0c | 2026-12-22 13:14 UTC | 1g 17s 14c | 1g 9s 0c | steady | 11 of 12 | 2 | +12% |
+| Gaea's Amice of the Hierophant | 14273 | 1g 24s 0c | 2026-12-22 13:14 UTC | 1g 17s 14c | 1g 24s 0c | volatile | 10 of 12 | 1 | -48% |
 | Gaea's Amice of the Owl | 14273 | 1g 5s 97c | 2026-12-22 13:14 UTC | 1g 5s 97c | 99s 99c | steady | 9 of 12 | 2 | +6% |
 | Gaea's Amice of the Physician | 14273 | 1g 8s 0c | 2026-12-19 21:49 UTC | 1g 0s 90c | 1g 0s 90c | steady | 5 of 12 | 1 | -41% |
 | Gaea's Amice of the Prophet | 14273 | 1g 5s 98c | 2026-12-21 15:43 UTC | 1g 6s 99c | 1g 8s 0c | volatile | 5 of 12 | 2 | -56% |
-| Gaea's Amice of the Sorcerer | 14273 | 1g 6s 0c | 2026-12-21 15:43 UTC | 1g 3s 0c | 1g 0s 90c | volatile | 11 of 12 | 3 | -3% |
-| Gaea's Amice of the Whale | 14273 | 1g 5s 97c | 2026-12-22 13:14 UTC | 1g 14s 6c | 1g 14s 6c | steady | 10 of 12 | 1 | +4% |
+| Gaea's Amice of the Sorcerer | 14273 | 1g 3s 93c | 2026-12-22 13:14 UTC | 1g 4s 96c | 1g 2s 41c | moving | 12 of 12 | 3 | +4% |
+| Gaea's Amice of the Whale | 14273 | 1g 5s 97c | 2026-12-22 13:14 UTC | 1g 14s 6c | 1g 14s 6c | steady | 10 of 12 | 2 | +4% |
 | Gaea's Belt | 14276 | 1g 6s 97c | 2026-12-22 13:14 UTC | 1g 3s 0c | 99s 97c | steady | 12 of 12 | 26 | +5% |
 | Gaea's Belt of Arcane Protection | 14276 | 99s 0c | 2026-12-16 04:15 UTC | 2g 53s 50c | 2g 53s 50c | volatile | 6 of 12 | 1 |  |
 | Gaea's Belt of Arcane Wrath | 14276 | 1g 84s 0c | 2026-12-19 08:23 UTC | 1g 84s 0c | 1g 84s 0c | moving | 5 of 12 | 1 | +13% |
@@ -6252,13 +6252,13 @@
 | Geomancer's Jerkin of the Sorcerer | 14216 | 1g 46s 24c | 2026-12-22 13:14 UTC | 1g 51s 0c | 2g 16s 0c | volatile | 9 of 12 | 2 | -33% |
 | Geomancer's Jerkin of the Whale | 14216 | 73s 31c | 2026-12-22 13:14 UTC | 64s 15c | 67s 94c | moving | 12 of 12 | 2 | -6% |
 | Geomancer's Spaulders | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 30s 75c | 30s 80c | steady | 12 of 12 | 14 | +0% |
-| Geomancer's Spaulders of Arcane Protection | 14223 | 45s 90c | 2026-12-19 21:49 UTC | 72s 95c |  | too new | 2 of 12 | 1 |  |
+| Geomancer's Spaulders of Arcane Protection | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 65s 76c | 65s 76c | volatile | 3 of 12 | 1 |  |
 | Geomancer's Spaulders of Arcane Wrath | 14223 | 3g 11s 40c | 2026-12-21 15:43 UTC | 3g 17s 58c | 3g 23s 70c | moving | 8 of 12 | 1 | -2% |
-| Geomancer's Spaulders of Fiery Wrath | 14223 | 1g 90s 0c | 2026-12-08 13:05 UTC | 1g 70s 0c |  | steady | 1 of 12 | 2 | +22% |
+| Geomancer's Spaulders of Fiery Wrath | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 65s 76c |  | too new | 2 of 12 | 2 |  |
 | Geomancer's Spaulders of Fire Protection | 14223 | 28s 66c | 2026-11-23 15:16 UTC | 31s 48c |  | steady | 0 of 12 |  |  |
 | Geomancer's Spaulders of Frost Protection | 14223 | 51s 87c | 2026-12-04 | 51s 87c |  | too new | 0 of 12 |  |  |
-| Geomancer's Spaulders of Frozen Wrath | 14223 | 6g 99s 0c | 2026-12-22 13:14 UTC | 6g 99s 0c | 4g 53s 70c | volatile | 8 of 12 | 1 | +54% |
-| Geomancer's Spaulders of Healing | 14223 | 2g 0s 0c | 2026-12-21 15:43 UTC | 3g 0s 0c | 3g 39s 50c | moving | 6 of 12 | 1 | -21% |
+| Geomancer's Spaulders of Frozen Wrath | 14223 | 9g 99s 0c | 2026-12-22 13:14 UTC | 6g 99s 0c | 4g 53s 70c | volatile | 8 of 12 | 1 | +54% |
+| Geomancer's Spaulders of Healing | 14223 | 1g 0s 0c | 2026-12-22 13:14 UTC | 2g 50s 0c | 3g 0s 0c | volatile | 7 of 12 | 1 | -34% |
 | Geomancer's Spaulders of Holy Wrath | 14223 | 1g 30s 90c | 2026-12-11 15:28 UTC | 1g 3s 35c |  | moving | 2 of 12 | 1 | +74% |
 | Geomancer's Spaulders of Intellect | 14223 | 45s 69c | 2026-11-24 16:00 UTC | 37s 17c |  | too new | 0 of 12 |  |  |
 | Geomancer's Spaulders of Intellect (2) | 14223 | 30s 80c | 2026-12-21 15:43 UTC | 30s 85c | 30s 90c | steady | 4 of 12 | 1 | -63% |
@@ -6267,15 +6267,15 @@
 | Geomancer's Spaulders of Shadow Protection | 14223 | 2g 30s 90c | 2026-12-22 13:14 UTC | 2g 30s 90c | 2g 30s 90c | steady | 3 of 12 | 1 |  |
 | Geomancer's Spaulders of Shadow Wrath | 14223 | 4g 90s 0c | 2026-12-19 21:49 UTC | 4g 10s 40c | 3g 33s 90c | moving | 3 of 12 | 1 |  |
 | Geomancer's Spaulders of Spirit | 14223 | 58s 69c | 2026-11-24 16:00 UTC | 28s 0c |  | volatile | 0 of 12 |  |  |
-| Geomancer's Spaulders of Spirit (2) | 14223 | 30s 60c | 2026-12-19 21:49 UTC | 30s 80c | 30s 85c | steady | 4 of 12 | 2 | -9% |
+| Geomancer's Spaulders of Spirit (2) | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 48s 18c | 30s 90c | volatile | 5 of 12 | 2 | +56% |
 | Geomancer's Spaulders of Stamina | 14223 | 1g 27s 99c | 2026-11-24 16:00 UTC | 1g 27s 99c |  | too new | 0 of 12 |  |  |
-| Geomancer's Spaulders of Stamina (2) | 14223 | 30s 60c | 2026-12-19 08:23 UTC | 30s 80c | 30s 80c | steady | 9 of 12 | 1 | -8% |
+| Geomancer's Spaulders of Stamina (2) | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 30s 75c | 30s 80c | steady | 10 of 12 | 1 | +0% |
 | Geomancer's Spaulders of the Channeler | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 55s 65c | 50s 60c | moving | 9 of 12 | 1 | +80% |
 | Geomancer's Spaulders of the Eagle | 14223 | 2g 23s 76c | 2026-12-22 13:14 UTC | 67s 76c | 67s 76c | volatile | 11 of 12 | 1 | +48% |
-| Geomancer's Spaulders of the Elder | 14223 | 1g 41s 32c | 2026-12-22 13:14 UTC | 1g 19s 91c | 1g 45s 12c | volatile | 12 of 12 | 3 | -19% |
-| Geomancer's Spaulders of the Hierophant | 14223 | 30s 80c | 2026-12-21 15:43 UTC | 30s 80c | 55s 43c | moving | 6 of 12 | 1 | -61% |
+| Geomancer's Spaulders of the Elder | 14223 | 1g 41s 32c | 2026-12-22 13:14 UTC | 99s 25c | 1g 24s 46c | volatile | 12 of 12 | 3 | -33% |
+| Geomancer's Spaulders of the Hierophant | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 48s 28c | 65s 76c | volatile | 7 of 12 | 1 | -40% |
 | Geomancer's Spaulders of the Owl | 14223 | 67s 76c | 2026-12-18 20:18 UTC | 67s 76c | 67s 76c | volatile | 3 of 12 | 1 | +31% |
-| Geomancer's Spaulders of the Physician | 14223 | 1g 0s 80c | 2026-12-22 13:14 UTC | 1g 0s 80c |  | too new | 1 of 12 | 1 |  |
+| Geomancer's Spaulders of the Physician | 14223 | 1g 0s 80c | 2026-12-22 13:14 UTC | 1g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Geomancer's Spaulders of the Prophet | 14223 | 3g 23s 76c | 2026-12-22 13:14 UTC | 3g 23s 76c | 1g 99s 99c | volatile | 10 of 12 | 1 | +62% |
 | Geomancer's Spaulders of the Sorcerer | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 1g 94s 76c | 1g 30s 90c | volatile | 7 of 12 | 1 | +49% |
 | Geomancer's Spaulders of the Whale | 14223 | 65s 76c | 2026-12-22 13:14 UTC | 48s 28c | 30s 90c | volatile | 9 of 12 | 1 | +56% |
@@ -6385,11 +6385,11 @@
 | Ghostweave Mantle | 254127 | 4g 99s 97c | 2026-12-22 13:14 UTC | 3g 25s 0c | 3g 90s 0c | moving | 12 of 12 | 18 | -24% |
 | Ghostweave Pants | 14144 | 3g 58s 0c | 2026-12-22 13:14 UTC | 5g 9s 0c | 6g 19s 99c | moving | 12 of 12 | 34 | -26% |
 | Ghostweave Vest | 14141 | 5g 40s 0c | 2026-12-22 13:14 UTC | 6g 73s 12c | 7g 42s 45c | moving | 12 of 12 | 52 | -20% |
-| Gilded Handwraps | 254021 | 6g 49s 96c | 2026-12-22 13:14 UTC | 6g 5s 45c | 6g 51s 13c | steady | 12 of 12 | 22 | -15% |
+| Gilded Handwraps | 254021 | 15g 0s 0c | 2026-12-22 13:14 UTC | 6g 5s 45c | 6g 51s 13c | steady | 12 of 12 | 22 | -15% |
 | Girdle of Nobility | 5967 | 50s 0c | 2026-12-19 21:49 UTC | 50s 0c | 60s 0c | moving | 5 of 12 | 1 | -33% |
 | Glimmering Cloak | 4711 | 18s 0c | 2026-12-22 13:14 UTC | 18s 50c | 18s 98c | moving | 12 of 12 | 25 | -10% |
 | Gloves of Meditation | 4318 | 18s 0c | 2026-12-22 13:14 UTC | 19s 38c | 18s 72c | steady | 12 of 12 | 170 | +5% |
-| Gloves of Old | 9395 | 44s 95c | 2026-12-22 13:14 UTC | 52s 47c | 62s 59c | moving | 12 of 12 | 18 | -24% |
+| Gloves of Old | 9395 | 1g 10s 95c | 2026-12-22 13:14 UTC | 52s 47c | 62s 59c | moving | 12 of 12 | 18 | -24% |
 | Gloves of Spell Mastery | 14146 | 396g 0s 0c | 2026-12-22 13:14 UTC | 392g 99s 50c | 400g 49s 47c | steady | 12 of 12 | 6 | -8% |
 | Glowing Magical Bracelets | 13106 | 1g 0s 98c | 2026-12-22 13:14 UTC | 58s 49c | 60s 0c | moving | 12 of 12 | 19 | -9% |
 | Glyphed Cloak | 4732 | 26s 98c | 2026-12-22 13:14 UTC | 27s 34c | 26s 71c | steady | 12 of 12 | 32 | +4% |
@@ -6639,30 +6639,30 @@
 | Gossamer Robe of the Prophet | 7518 | 2g 9s 9c | 2026-12-19 21:49 UTC | 1g 79s 54c | 1g 74s 99c | moving | 4 of 12 | 1 | -10% |
 | Gossamer Robe of the Sorcerer | 7518 | 2g 0s 0c | 2026-12-21 15:43 UTC | 2g 19s 99c | 2g 0s 0c | volatile | 11 of 12 | 3 | +49% |
 | Gossamer Robe of the Whale | 7518 | 1g 8s 97c | 2026-12-22 13:14 UTC | 1g 8s 99c | 1g 10s 79c | moving | 11 of 12 | 1 | -2% |
-| Gossamer Shoulderpads | 7523 | 1g 6s 0c | 2026-12-22 13:14 UTC | 1g 1s 50c | 1g 0s 0c | steady | 12 of 12 | 32 | +2% |
+| Gossamer Shoulderpads | 7523 | 1g 6s 0c | 2026-12-22 13:14 UTC | 1g 1s 50c | 1g 0s 0c | steady | 12 of 12 | 34 | +2% |
 | Gossamer Shoulderpads of Arcane Protection | 7523 | 1g 45s 0c | 2026-12-22 13:14 UTC | 1g 26s 99c | 1g 29s 49c | moving | 6 of 12 | 2 | -2% |
 | Gossamer Shoulderpads of Arcane Wrath | 7523 | 3g 99s 16c | 2026-12-22 13:14 UTC | 3g 99s 16c | 4g 99s 16c | moving | 10 of 12 | 2 | -39% |
 | Gossamer Shoulderpads of Fiery Wrath | 7523 | 2g 24s 99c | 2026-12-19 21:49 UTC | 1g 61s 99c | 2g 24s 99c | volatile | 5 of 12 | 1 | -48% |
-| Gossamer Shoulderpads of Fire Protection | 7523 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 13s 49c | 1g 19s 99c | volatile | 5 of 12 | 1 | -46% |
+| Gossamer Shoulderpads of Fire Protection | 7523 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 12s 99c | 1g 19s 99c | volatile | 5 of 12 | 1 | -46% |
 | Gossamer Shoulderpads of Frost Protection | 7523 | 1g 4s 99c | 2026-12-19 21:49 UTC | 1g 2s 49c | 1g 2s 49c | steady | 4 of 12 | 1 | -2% |
 | Gossamer Shoulderpads of Frozen Wrath | 7523 | 3g 80s 83c | 2026-12-19 08:23 UTC | 3g 80s 83c | 3g 69s 91c | steady | 8 of 12 | 2 | +16% |
 | Gossamer Shoulderpads of Healing | 7523 | 1g 99s 43c | 2026-12-19 21:49 UTC | 1g 99s 1c | 1g 98s 59c | moving | 5 of 12 | 1 | +99% |
 | Gossamer Shoulderpads of Holy Wrath | 7523 | 2g 12s 0c | 2026-12-19 21:49 UTC | 2g 5s 50c | 1g 99s 0c | moving | 5 of 12 | 1 |  |
 | Gossamer Shoulderpads of Intellect | 7523 | 95s 0c | 2026-11-24 16:00 UTC | 80s 98c |  | steady | 0 of 12 |  |  |
 | Gossamer Shoulderpads of Intellect (2) | 7523 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 0s 0c | 99s 99c | steady | 8 of 12 | 2 | +0% |
-| Gossamer Shoulderpads of Magic | 7523 | 2g 99s 99c | 2026-12-22 13:14 UTC | 2g 99s 99c | 2g 99s 99c | steady | 11 of 12 | 2 | +17% |
+| Gossamer Shoulderpads of Magic | 7523 | 2g 99s 99c | 2026-12-22 13:14 UTC | 2g 79s 50c | 2g 59s 0c | steady | 11 of 12 | 2 | +9% |
 | Gossamer Shoulderpads of Nature Protection | 7523 | 1g 10s 97c | 2026-12-09 09:37 UTC | 1g 10s 97c |  | too new | 1 of 12 | 2 |  |
 | Gossamer Shoulderpads of Shadow Protection | 7523 | 1g 3s 0c | 2026-12-19 21:49 UTC | 1g 5s 0c | 1g 4s 0c | steady | 6 of 12 | 1 |  |
-| Gossamer Shoulderpads of Shadow Wrath | 7523 | 6g 66s 0c | 2026-12-19 21:49 UTC | 6g 66s 0c | 6g 66s 0c | steady | 5 of 12 | 2 | +11% |
+| Gossamer Shoulderpads of Shadow Wrath | 7523 | 7g 99s 0c | 2026-12-22 13:14 UTC | 7g 32s 50c | 6g 96s 14c | moving | 6 of 12 | 2 | +7% |
 | Gossamer Shoulderpads of Spirit | 7523 | 84s 0c | 2026-11-23 15:16 UTC | 84s 0c |  | too new | 0 of 12 |  |  |
 | Gossamer Shoulderpads of Spirit (2) | 7523 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 6s 99c | 1g 9s 0c | steady | 11 of 12 | 2 | -2% |
 | Gossamer Shoulderpads of Stamina | 7523 | 88s 95c | 2026-11-24 16:00 UTC | 83s 97c |  | too new | 0 of 12 |  |  |
-| Gossamer Shoulderpads of Stamina (2) | 7523 | 1g 6s 0c | 2026-12-22 13:14 UTC | 1g 3s 0c | 1g 4s 50c | moving | 10 of 12 | 2 | -26% |
+| Gossamer Shoulderpads of Stamina (2) | 7523 | 1g 6s 0c | 2026-12-22 13:14 UTC | 1g 3s 0c | 1g 3s 50c | moving | 10 of 12 | 2 | -26% |
 | Gossamer Shoulderpads of the Channeler | 7523 | 1g 7s 0c | 2026-12-22 13:14 UTC | 1g 3s 0c | 1g 3s 0c | steady | 9 of 12 | 4 | -1% |
-| Gossamer Shoulderpads of the Eagle | 7523 | 1g 44s 99c | 2026-12-22 13:14 UTC | 1g 2s 49c | 1g 0s 0c | moving | 12 of 12 | 4 | +3% |
-| Gossamer Shoulderpads of the Elder | 7523 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 5s 0c | 1g 4s 0c | steady | 12 of 12 | 3 | +5% |
+| Gossamer Shoulderpads of the Eagle | 7523 | 1g 44s 99c | 2026-12-22 13:14 UTC | 1g 2s 0c | 1g 0s 0c | steady | 12 of 12 | 4 | +2% |
+| Gossamer Shoulderpads of the Elder | 7523 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 4s 50c | 1g 3s 50c | steady | 12 of 12 | 3 | +5% |
 | Gossamer Shoulderpads of the Hierophant | 7523 | 1g 22s 22c | 2026-12-21 15:43 UTC | 1g 10s 61c | 1g 22s 22c | volatile | 7 of 12 | 1 | -33% |
-| Gossamer Shoulderpads of the Owl | 7523 | 1g 22s 90c | 2026-12-21 15:43 UTC | 1g 0s 0c | 1g 0s 0c | steady | 10 of 12 | 2 | +0% |
+| Gossamer Shoulderpads of the Owl | 7523 | 1g 4s 0c | 2026-12-22 13:14 UTC | 1g 3s 0c | 1g 0s 0c | steady | 11 of 12 | 3 | +3% |
 | Gossamer Shoulderpads of the Physician | 7523 | 1g 6s 0c | 2026-12-22 13:14 UTC | 1g 0s 0c | 1g 6s 0c | steady | 7 of 12 | 1 | -9% |
 | Gossamer Shoulderpads of the Prophet | 7523 | 2g 44s 99c | 2026-12-22 13:14 UTC | 1g 89s 99c | 99s 99c | volatile | 7 of 12 | 1 | +92% |
 | Gossamer Shoulderpads of the Sorcerer | 7523 | 14g 99s 0c | 2026-12-22 13:14 UTC | 1g 35s 61c | 1g 10s 0c | moving | 11 of 12 | 2 | +24% |
@@ -6741,19 +6741,19 @@
 | Gray Woolen Robe | 2585 | 35s 97c | 2026-12-22 13:14 UTC | 40s 10c | 43s 6c | moving | 11 of 12 | 22 | -12% |
 | Greater Adept's Robe | 6264 | 76s 99c | 2026-12-22 13:14 UTC | 56s 74c | 59s 89c | moving | 12 of 12 | 46 | -16% |
 | Green Lens | 10504 | 1g 10s 90c | 2026-12-22 13:14 UTC | 1g 1s 42c | 1g 15s 79c | moving | 12 of 12 | 96 | -26% |
-| Green Lens of Arcane Wrath | 10504 | 1g 20s 0c | 2026-12-22 13:14 UTC | 1g 64s 48c | 1g 44s 22c | moving | 12 of 12 | 10 | +14% |
+| Green Lens of Arcane Wrath | 10504 | 1g 29s 0c | 2026-12-22 13:14 UTC | 1g 64s 48c | 1g 44s 22c | moving | 12 of 12 | 10 | +14% |
 | Green Lens of Concentration | 10504 | 6g 36s 0c | 2026-12-22 13:14 UTC | 5g 43s 0c | 6g 18s 0c | volatile | 8 of 12 | 2 | -20% |
 | Green Lens of Fiery Wrath | 10504 | 1g 10s 90c | 2026-12-22 13:14 UTC | 1g 2s 89c | 1g 15s 79c | moving | 12 of 12 | 16 | -25% |
-| Green Lens of Frozen Wrath | 10504 | 1g 10s 90c | 2026-12-22 13:14 UTC | 1g 1s 42c | 1g 15s 79c | moving | 12 of 12 | 12 | -26% |
+| Green Lens of Frozen Wrath | 10504 | 1g 10s 90c | 2026-12-22 13:14 UTC | 1g 1s 42c | 1g 15s 79c | moving | 12 of 12 | 16 | -26% |
 | Green Lens of Healing | 10504 | 1g 10s 90c | 2026-12-22 13:14 UTC | 1g 6s 94c | 1g 29s 34c | moving | 12 of 12 | 14 | -29% |
 | Green Lens of Holy Wrath | 10504 | 1g 10s 90c | 2026-12-22 13:14 UTC | 1g 2s 80c | 1g 38s 0c | moving | 11 of 12 | 13 | -38% |
 | Green Lens of Magic | 10504 | 1g 10s 90c | 2026-12-22 13:14 UTC | 1g 11s 0c | 1g 22s 83c | moving | 12 of 12 | 14 | -19% |
 | Green Lens of Nature's Wrath | 10504 | 1g 10s 90c | 2026-12-22 13:14 UTC | 1g 11s 0c | 1g 39s 33c | moving | 12 of 12 | 12 | -35% |
 | Green Lens of Regeneration | 10504 | 5g 63s 11c | 2026-12-18 20:18 UTC | 5g 91s 55c | 5g 31s 55c | moving | 8 of 12 | 2 | -16% |
-| Green Lens of Shadow Wrath | 10504 | 1g 34s 69c | 2026-12-22 13:14 UTC | 1g 36s 34c | 1g 43s 72c | moving | 12 of 12 | 11 | -20% |
+| Green Lens of Shadow Wrath | 10504 | 1g 34s 69c | 2026-12-22 13:14 UTC | 1g 24s 55c | 1g 43s 72c | moving | 12 of 12 | 12 | -27% |
 | Green Linen Bracers | 4308 | 5s 48c | 2026-12-21 15:43 UTC | 5s 48c | 5s 71c | moving | 10 of 12 | 61 | -8% |
 | Green Silk Armor | 7065 | 94s 96c | 2026-12-22 13:14 UTC | 47s 49c | 39s 19c | moving | 11 of 12 | 40 | +41% |
-| Green Silken Shoulders | 7057 | 23s 50c | 2026-12-22 13:14 UTC | 23s 42c | 23s 42c | steady | 12 of 12 | 98 | +0% |
+| Green Silken Shoulders | 7057 | 23s 50c | 2026-12-22 13:14 UTC | 23s 34c | 23s 34c | steady | 12 of 12 | 120 | -1% |
 | Green Tinted Goggles | 4385 | 32s 99c | 2026-12-22 13:14 UTC | 40s 72c | 42s 24c | volatile | 12 of 12 | 68 | -4% |
 | Green Woolen Vest | 2582 | 12s 85c | 2026-12-22 13:14 UTC | 13s 42c | 12s 20c | volatile | 12 of 12 | 66 | +19% |
 | Greenweave Bracers | 9768 | 8s 97c | 2026-12-22 13:14 UTC | 9s 33c | 9s 69c | steady | 12 of 12 | 39 | -5% |
@@ -7143,7 +7143,7 @@
 | Hibernal Cloak | 8109 | 1g 5s 96c | 2026-12-22 13:14 UTC | 1g 6s 98c | 1g 2s 79c | steady | 12 of 12 | 18 | +7% |
 | Hibernal Cowl | 8115 | 1g 4s 93c | 2026-12-22 13:14 UTC | 1g 3s 44c | 1g 3s 44c | moving | 12 of 12 | 32 | -1% |
 | Hibernal Gloves | 8110 | 1g 5s 97c | 2026-12-22 13:14 UTC | 1g 3s 97c | 1g 3s 97c | steady | 12 of 12 | 21 | +0% |
-| Hibernal Mantle | 8111 | 1g 6s 95c | 2026-12-22 13:14 UTC | 1g 3s 53c | 1g 0s 5c | steady | 12 of 12 | 24 | +4% |
+| Hibernal Mantle | 8111 | 1g 6s 95c | 2026-12-22 13:14 UTC | 1g 2s 4c | 1g 0s 5c | steady | 12 of 12 | 28 | +3% |
 | Hibernal Pants | 8112 | 1g 5s 0c | 2026-12-22 13:14 UTC | 1g 2s 99c | 1g 0s 98c | steady | 12 of 12 | 26 | +2% |
 | Hibernal Robe | 8113 | 1g 29s 98c | 2026-12-22 13:14 UTC | 1g 26s 98c | 1g 26s 98c | moving | 12 of 12 | 12 | +2% |
 | Hibernal Sash | 8114 | 1g 9s 50c | 2026-12-22 13:14 UTC | 1g 2s 95c | 1g 0s 0c | steady | 12 of 12 | 22 | +3% |
@@ -7306,32 +7306,32 @@
 | High Councillor's Gloves of the Prophet | 10140 | 3g 49s 99c | 2026-12-22 13:14 UTC | 3g 50s 0c | 3g 49s 99c | moving | 9 of 12 | 3 | +29% |
 | High Councillor's Gloves of the Sorcerer | 10140 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 50s 0c | 2g 62s 48c | steady | 12 of 12 | 5 | -7% |
 | High Councillor's Gloves of the Whale | 10140 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 60s 49c | 2g 68s 48c | steady | 10 of 12 | 3 | -4% |
-| High Councillor's Mantle | 10142 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 52s 44c | 2g 58s 24c | steady | 12 of 12 | 50 | -6% |
+| High Councillor's Mantle | 10142 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 52s 44c | 2g 58s 24c | steady | 12 of 12 | 51 | -6% |
 | High Councillor's Mantle of Arcane Protection | 10142 | 2g 59s 0c | 2026-12-18 20:18 UTC | 3g 0s 55c | 3g 13s 26c | steady | 4 of 12 | 1 | -1% |
 | High Councillor's Mantle of Arcane Wrath | 10142 | 5g 19s 84c | 2026-12-22 13:14 UTC | 5g 19s 84c | 5g 69s 84c | moving | 12 of 12 | 6 | -27% |
 | High Councillor's Mantle of Fiery Wrath | 10142 | 6g 91s 56c | 2026-12-22 13:14 UTC | 7g 10s 81c | 9g 40s 84c | volatile | 11 of 12 | 2 | -69% |
-| High Councillor's Mantle of Fire Protection | 10142 | 10g 0s 0c | 2026-12-21 15:43 UTC | 3g 50s 0c | 3g 64s 93c | volatile | 9 of 12 | 2 | -5% |
+| High Councillor's Mantle of Fire Protection | 10142 | 2g 80s 0c | 2026-12-22 13:14 UTC | 3g 65s 0c | 3g 22s 46c | volatile | 10 of 12 | 2 | +14% |
 | High Councillor's Mantle of Frost Protection | 10142 | 2g 54s 88c | 2026-12-19 21:49 UTC | 2g 50s 39c | 2g 56s 93c | steady | 10 of 12 | 2 | -14% |
 | High Councillor's Mantle of Frozen Wrath | 10142 | 8g 90s 88c | 2026-12-22 13:14 UTC | 9g 53s 0c | 9g 51s 50c | volatile | 12 of 12 | 6 | +6% |
-| High Councillor's Mantle of Healing | 10142 | 10g 28s 81c | 2026-12-22 13:14 UTC | 10g 28s 81c | 16g 28s 96c | volatile | 10 of 12 | 2 | -57% |
-| High Councillor's Mantle of Holy Wrath | 10142 | 2g 55s 88c | 2026-12-19 08:23 UTC | 2g 50s 0c | 2g 77s 0c | moving | 7 of 12 | 1 | -17% |
+| High Councillor's Mantle of Healing | 10142 | 10g 28s 81c | 2026-12-22 13:14 UTC | 10g 28s 80c | 16g 28s 96c | volatile | 10 of 12 | 2 | -57% |
+| High Councillor's Mantle of Holy Wrath | 10142 | 3g 33s 0c | 2026-12-22 13:14 UTC | 2g 49s 50c | 2g 88s 48c | moving | 8 of 12 | 1 | -21% |
 | High Councillor's Mantle of Intellect | 10142 | 2g 73s 0c | 2026-11-23 15:16 UTC | 2g 64s 0c |  | too new | 0 of 12 |  |  |
 | High Councillor's Mantle of Intellect (2) | 10142 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 78s 49c | 2g 78s 46c | volatile | 12 of 12 | 3 | +0% |
-| High Councillor's Mantle of Magic | 10142 | 22g 90s 90c | 2026-12-22 13:14 UTC | 6g 86s 0c | 6g 90s 39c | volatile | 11 of 12 | 3 | -22% |
+| High Councillor's Mantle of Magic | 10142 | 22g 90s 90c | 2026-12-22 13:14 UTC | 6g 86s 0c | 6g 90s 39c | moving | 11 of 12 | 3 | -22% |
 | High Councillor's Mantle of Nature Protection | 10142 | 2g 49s 0c | 2026-12-15 20:23 UTC | 2g 77s 90c | 2g 79s 38c | moving | 6 of 12 | 2 | -31% |
 | High Councillor's Mantle of Shadow Protection | 10142 | 2g 54s 87c | 2026-12-19 08:23 UTC | 2g 54s 99c | 2g 59s 0c | steady | 5 of 12 | 2 | -15% |
-| High Councillor's Mantle of Shadow Wrath | 10142 | 35g 80s 0c | 2026-12-22 13:14 UTC | 35g 67s 0c | 42g 59s 97c | steady | 12 of 12 | 3 | -19% |
+| High Councillor's Mantle of Shadow Wrath | 10142 | 35g 80s 0c | 2026-12-22 13:14 UTC | 35g 54s 0c | 42g 59s 97c | steady | 12 of 12 | 3 | -19% |
 | High Councillor's Mantle of Spirit | 10142 | 2g 77s 67c | 2026-11-23 15:16 UTC | 2g 77s 67c |  | too new | 0 of 12 |  |  |
-| High Councillor's Mantle of Spirit (2) | 10142 | 2g 60s 92c | 2026-12-18 20:18 UTC | 2g 58s 24c | 2g 59s 71c | steady | 8 of 12 | 5 | -16% |
+| High Councillor's Mantle of Spirit (2) | 10142 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 60s 92c | 2g 60s 92c | steady | 9 of 12 | 5 | -3% |
 | High Councillor's Mantle of Stamina | 10142 | 2g 73s 0c | 2026-11-23 15:16 UTC | 2g 76s 99c |  | too new | 0 of 12 |  |  |
-| High Councillor's Mantle of Stamina (2) | 10142 | 2g 50s 39c | 2026-12-18 10:37 UTC | 2g 54s 69c | 2g 58s 99c | steady | 7 of 12 | 4 | -17% |
+| High Councillor's Mantle of Stamina (2) | 10142 | 2g 79s 99c | 2026-12-22 13:14 UTC | 2g 50s 39c | 2g 67s 49c | steady | 8 of 12 | 3 | -9% |
 | High Councillor's Mantle of the Channeler | 10142 | 3g 34s 40c | 2026-12-22 13:14 UTC | 2g 54s 88c | 2g 58s 99c | moving | 11 of 12 | 4 | -8% |
-| High Councillor's Mantle of the Eagle | 10142 | 3g 25s 0c | 2026-12-22 13:14 UTC | 2g 50s 0c | 2g 58s 99c | moving | 11 of 12 | 3 | -7% |
+| High Councillor's Mantle of the Eagle | 10142 | 4g 82s 89c | 2026-12-22 13:14 UTC | 2g 50s 0c | 2g 58s 99c | moving | 11 of 12 | 3 | -7% |
 | High Councillor's Mantle of the Elder | 10142 | 3g 0s 55c | 2026-12-22 13:14 UTC | 2g 50s 0c | 2g 77s 0c | steady | 9 of 12 | 3 | -10% |
-| High Councillor's Mantle of the Hierophant | 10142 | 2g 80s 98c | 2026-12-22 13:14 UTC | 2g 64s 99c | 2g 69s 21c | moving | 8 of 12 | 2 | -2% |
-| High Councillor's Mantle of the Owl | 10142 | 2g 50s 0c | 2026-12-19 08:23 UTC | 2g 50s 0c | 2g 58s 57c | steady | 9 of 12 | 2 | -11% |
+| High Councillor's Mantle of the Hierophant | 10142 | 3g 75s 0c | 2026-12-22 13:14 UTC | 2g 64s 99c | 2g 69s 21c | moving | 8 of 12 | 2 | -2% |
+| High Councillor's Mantle of the Owl | 10142 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 49s 50c | 2g 58s 78c | steady | 10 of 12 | 2 | -7% |
 | High Councillor's Mantle of the Physician | 10142 | 17g 80s 97c | 2026-12-22 13:14 UTC | 10g 13s 74c | 3g 6s 94c | volatile | 8 of 12 | 2 | +230% |
-| High Councillor's Mantle of the Prophet | 10142 | 17g 80s 97c | 2026-12-22 13:14 UTC | 7g 10s 82c | 7g 10s 82c | volatile | 12 of 12 | 3 | -20% |
+| High Councillor's Mantle of the Prophet | 10142 | 17g 80s 97c | 2026-12-22 13:14 UTC | 5g 5s 41c | 5g 17s 91c | volatile | 12 of 12 | 3 | -43% |
 | High Councillor's Mantle of the Sorcerer | 10142 | 4g 73s 5c | 2026-12-22 13:14 UTC | 2g 85s 0c | 2g 85s 0c | moving | 11 of 12 | 4 | +6% |
 | High Councillor's Mantle of the Whale | 10142 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 59s 0c | 2g 59s 0c | steady | 12 of 12 | 2 | -4% |
 | High Councillor's Pants | 10141 | 2g 98s 99c | 2026-12-22 13:14 UTC | 2g 89s 50c | 2g 90s 0c | steady | 12 of 12 | 30 | -2% |
@@ -7454,13 +7454,13 @@
 | Highborne Gloves | 14451 | 1g 25s 99c | 2026-12-22 13:14 UTC | 1g 25s 99c | 1g 20s 89c | steady | 12 of 12 | 26 | +9% |
 | Highborne Padded Armor | 14455 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 72s 49c | 1g 75s 83c | steady | 12 of 12 | 9 | -2% |
 | Highborne Pants | 15119 | 1g 75s 1c | 2026-12-22 13:14 UTC | 1g 70s 58c | 1g 71s 58c | steady | 12 of 12 | 36 | -2% |
-| Highborne Pauldrons | 14452 | 1g 25s 0c | 2026-12-22 13:14 UTC | 1g 24s 50c | 1g 19s 45c | steady | 12 of 12 | 29 | +12% |
+| Highborne Pauldrons | 14452 | 1g 25s 0c | 2026-12-22 13:14 UTC | 1g 24s 48c | 1g 19s 45c | steady | 12 of 12 | 30 | +12% |
 | Highborne Robes | 14453 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 72s 71c | 1g 77s 21c | steady | 12 of 12 | 12 | -11% |
 | Hillman's Cloak | 3719 | 18s 0c | 2026-12-22 13:14 UTC | 17s 92c | 18s 0c | steady | 12 of 12 | 275 | -1% |
 | Hippogryph Down Leggings | 284847 | 1g 50s 0c | 2026-12-22 13:14 UTC | 1g 40s 0c | 1g 27s 50c | moving | 12 of 12 | 4 | +17% |
 | Holy Diadem | 2623 | 99s 0c | 2026-12-22 13:14 UTC | 2g 47s 0c | 2g 77s 50c | volatile | 12 of 12 | 2 | -40% |
 | Holy Shroud | 2721 | 5g 0s 0c | 2026-12-22 13:14 UTC | 4g 87s 0c | 4g 69s 0c | moving | 12 of 12 | 15 | +7% |
-| Hotshot Pilot's Gloves | 9491 | 9g 79s 0c | 2026-12-22 13:14 UTC | 9g 85s 0c | 8g 40s 74c | moving | 12 of 12 | 4 | +25% |
+| Hotshot Pilot's Gloves | 9491 | 9g 79s 0c | 2026-12-22 13:14 UTC | 9g 67s 0c | 8g 40s 74c | moving | 12 of 12 | 4 | +22% |
 | Howling Hide | 284262 | 2g 29s 98c | 2026-12-22 13:14 UTC | 1g 76s 49c | 1g 94s 46c | volatile | 12 of 12 | 6 | -32% |
 | Hulking Cloak | 14745 | 5s 88c | 2026-12-22 13:14 UTC | 5s 64c | 5s 99c | moving | 12 of 12 | 20 | -13% |
 | Humbert's Pants | 4723 | 20s 99c | 2026-12-22 13:14 UTC | 23s 49c | 21s 99c | moving | 12 of 12 | 8 | +8% |
@@ -7510,7 +7510,7 @@
 | Huntsman's Cape of the Tiger | 9890 | 1g 0s 50c | 2026-12-22 13:14 UTC | 1g 0s 50c | 91s 37c | volatile | 11 of 12 | 5 | +22% |
 | Huntsman's Cape of the Whale | 9890 | 29s 19c | 2026-12-19 08:23 UTC | 29s 29c | 29s 34c | steady | 8 of 12 | 2 | +0% |
 | Huntsman's Cape of the Wolf | 9890 | 32s 0c | 2026-12-22 13:14 UTC | 32s 0c | 29s 48c | moving | 11 of 12 | 2 | +9% |
-| Icy Cloak | 4327 | 1g 59s 0c | 2026-12-22 13:14 UTC | 1g 50s 29c | 1g 50s 29c | moving | 12 of 12 | 48 | +5% |
+| Icy Cloak | 4327 | 1g 59s 0c | 2026-12-22 13:14 UTC | 1g 44s 14c | 1g 44s 14c | moving | 12 of 12 | 50 | +1% |
 | Impenetrable Cloak | 15661 | 1g 25s 90c | 2026-12-22 13:14 UTC | 1g 27s 40c | 1g 23s 95c | steady | 12 of 12 | 32 | +10% |
 | Impenetrable Cloak of Agility | 15661 | 2g 96s 69c | 2026-12-22 13:14 UTC | 3g 22s 57c | 2g 96s 69c | moving | 11 of 12 | 3 | +17% |
 | Impenetrable Cloak of Arcane Protection | 15661 | 1g 40s 20c | 2026-12-08 13:05 UTC | 1g 37s 57c |  | moving | 1 of 12 | 1 | +26% |
@@ -7561,7 +7561,7 @@
 | Imperial Red Circlet | 8254 | 1g 25s 0c | 2026-12-22 13:14 UTC | 1g 24s 99c | 1g 23s 34c | steady | 12 of 12 | 28 | +6% |
 | Imperial Red Cloak | 8248 | 1g 7s 32c | 2026-12-22 13:14 UTC | 1g 2s 96c | 1g 2s 98c | steady | 12 of 12 | 20 | -1% |
 | Imperial Red Gloves | 8249 | 1g 25s 98c | 2026-12-22 13:14 UTC | 1g 23s 27c | 1g 20s 28c | moving | 12 of 12 | 30 | +11% |
-| Imperial Red Mantle | 8250 | 1g 59s 0c | 2026-12-22 13:14 UTC | 1g 23s 48c | 1g 20s 49c | moving | 12 of 12 | 28 | +10% |
+| Imperial Red Mantle | 8250 | 1g 59s 0c | 2026-12-22 13:14 UTC | 1g 20s 99c | 1g 20s 49c | steady | 12 of 12 | 28 | +8% |
 | Imperial Red Pants | 8251 | 1g 26s 99c | 2026-12-22 13:14 UTC | 1g 37s 49c | 1g 23s 0c | steady | 12 of 12 | 26 | +14% |
 | Imperial Red Robe | 8252 | 4g 32s 0c | 2026-12-22 13:14 UTC | 1g 79s 39c | 1g 79s 39c | steady | 12 of 12 | 26 | -4% |
 | Imperial Red Sash | 8253 | 1g 25s 0c | 2026-12-22 13:14 UTC | 1g 21s 60c | 1g 20s 49c | steady | 12 of 12 | 28 | +6% |
@@ -7672,7 +7672,7 @@
 | Interlaced Shoulderpads | 3798 | 12s 0c | 2026-12-22 13:14 UTC | 8s 99c | 8s 99c | steady | 12 of 12 | 8 | -1% |
 | Interlaced Vest | 3799 | 14s 65c | 2026-12-22 13:14 UTC | 14s 70c | 14s 75c | steady | 12 of 12 | 8 | -2% |
 | Invoker's Cord | 215366 | 50s 93c | 2026-12-22 13:14 UTC | 82s 88c | 60s 46c | moving | 10 of 12 | 46 | +66% |
-| Invoker's Mantle | 215365 | 40s 0c | 2026-12-18 20:18 UTC | 40s 0c |  | too new | 1 of 12 | 5 |  |
+| Invoker's Mantle | 215365 | 1g 99s 50c | 2026-12-22 13:14 UTC | 1g 19s 75c |  | too new | 2 of 12 | 4 |  |
 | Ironhide Cloak | 15643 | 1g 9s 0c | 2026-12-22 13:14 UTC | 1g 4s 50c | 1g 0s 0c | steady | 12 of 12 | 18 | +4% |
 | Ironhide Cloak of Agility | 15643 | 2g 4s 78c | 2026-12-22 13:14 UTC | 2g 52s 67c | 2g 52s 67c | moving | 11 of 12 | 1 | +2% |
 | Ironhide Cloak of Arcane Protection | 15643 | 1g 0s 0c | 2026-12-16 04:15 UTC | 2g 0s 0c |  | volatile | 2 of 12 | 1 |  |
@@ -7825,7 +7825,7 @@
 | Ivycloth Gloves of the Prophet | 9795 | 84s 0c | 2026-12-22 13:14 UTC | 84s 0c | 84s 0c | volatile | 9 of 12 | 2 | -4% |
 | Ivycloth Gloves of the Sorcerer | 9795 | 99s 0c | 2026-12-22 13:14 UTC | 89s 50c | 92s 50c | volatile | 12 of 12 | 5 | -24% |
 | Ivycloth Gloves of the Whale | 9795 | 18s 97c | 2026-12-22 13:14 UTC | 19s 20c | 19s 63c | steady | 12 of 12 | 3 | -8% |
-| Ivycloth Mantle | 9796 | 43s 80c | 2026-12-22 13:14 UTC | 20s 57c | 19s 21c | moving | 12 of 12 | 50 | +9% |
+| Ivycloth Mantle | 9796 | 47s 0c | 2026-12-22 13:14 UTC | 20s 57c | 19s 21c | moving | 12 of 12 | 50 | +9% |
 | Ivycloth Mantle of Arcane Protection | 9796 | 19s 44c | 2026-12-19 21:49 UTC | 18s 0c | 18s 49c | steady | 6 of 12 | 1 | -5% |
 | Ivycloth Mantle of Arcane Wrath | 9796 | 74s 99c | 2026-12-22 13:14 UTC | 78s 0c | 95s 48c | moving | 10 of 12 | 2 | -24% |
 | Ivycloth Mantle of Fiery Wrath | 9796 | 44s 65c | 2026-12-21 15:43 UTC | 80s 0c | 80s 0c | volatile | 8 of 12 | 2 | -6% |
@@ -7838,7 +7838,7 @@
 | Ivycloth Mantle of Intellect (2) | 9796 | 18s 87c | 2026-12-21 15:43 UTC | 19s 84c | 19s 88c | moving | 11 of 12 | 3 | -12% |
 | Ivycloth Mantle of Magic | 9796 | 3g 24s 99c | 2026-12-21 15:43 UTC | 2g 87s 94c | 2g 50s 89c | volatile | 3 of 12 | 1 |  |
 | Ivycloth Mantle of Nature Protection | 9796 | 18s 11c | 2026-12-21 15:43 UTC | 22s 64c | 22s 64c | volatile | 7 of 12 | 1 | -9% |
-| Ivycloth Mantle of Shadow Protection | 9796 | 29s 0c | 2026-12-15 20:23 UTC | 24s 99c | 20s 99c | volatile | 7 of 12 | 1 | -38% |
+| Ivycloth Mantle of Shadow Protection | 9796 | 47s 0c | 2026-12-22 13:14 UTC | 32s 50c | 24s 99c | volatile | 8 of 12 | 1 | +30% |
 | Ivycloth Mantle of Shadow Wrath | 9796 | 4g 89s 99c | 2026-12-22 13:14 UTC | 4g 19s 99c | 3g 98s 15c | moving | 6 of 12 | 1 | +5% |
 | Ivycloth Mantle of Spirit | 9796 | 15s 57c | 2026-11-24 16:00 UTC | 12s 50c |  | steady | 0 of 12 |  |  |
 | Ivycloth Mantle of Spirit (2) | 9796 | 18s 12c | 2026-12-21 15:43 UTC | 19s 62c | 19s 44c | moving | 11 of 12 | 4 | -11% |
@@ -8064,7 +8064,7 @@
 | Journeyman's Vest | 2957 | 25s 0c | 2026-12-22 13:14 UTC | 7s 51c | 6s 1c | volatile | 12 of 12 | 18 | +38% |
 | Juno's Shadow | 17061 | 3g 70s 0c | 2026-12-22 13:14 UTC | 4g 85s 49c | 3g 60s 0c | volatile | 12 of 12 | 16 | +41% |
 | Keeper's Cloak | 14665 | 1g 6s 96c | 2026-12-22 13:14 UTC | 1g 3s 47c | 1g 4s 10c | steady | 12 of 12 | 15 | -2% |
-| Keller's Girdle | 2911 | 99s 98c | 2026-12-22 13:14 UTC | 99s 81c | 95s 0c | moving | 12 of 12 | 26 | +9% |
+| Keller's Girdle | 2911 | 1g 20s 0c | 2026-12-22 13:14 UTC | 99s 81c | 95s 0c | moving | 12 of 12 | 28 | +9% |
 | Khan's Cloak | 14781 | 52s 80c | 2026-12-22 13:14 UTC | 46s 69c | 46s 98c | steady | 12 of 12 | 16 | -1% |
 | Knight's Cloak | 7460 | 20s 79c | 2026-12-22 13:14 UTC | 20s 79c | 20s 79c | steady | 12 of 12 | 43 | +4% |
 | Knight's Cloak of Agility | 7460 | 44s 0c | 2026-12-22 13:14 UTC | 1g 0s 0c | 82s 99c | volatile | 11 of 12 | 2 | +43% |
@@ -8357,34 +8357,34 @@
 | Lunar Leggings of the Prophet | 14257 | 1g 14s 97c | 2026-12-21 15:43 UTC | 3g 70s 0c | 3g 69s 0c | moving | 4 of 12 | 1 |  |
 | Lunar Leggings of the Sorcerer | 14257 | 3g 56s 95c | 2026-12-22 13:14 UTC | 2g 84s 43c | 2g 25s 70c | volatile | 12 of 12 | 5 | +26% |
 | Lunar Leggings of the Whale | 14257 | 65s 0c | 2026-12-22 13:14 UTC | 66s 50c | 66s 0c | steady | 12 of 12 | 2 | +1% |
-| Lunar Mantle | 14247 | 48s 0c | 2026-12-22 13:14 UTC | 48s 50c | 46s 99c | steady | 12 of 12 | 29 | +3% |
+| Lunar Mantle | 14247 | 60s 99c | 2026-12-22 13:14 UTC | 48s 50c | 46s 99c | steady | 12 of 12 | 30 | +3% |
 | Lunar Mantle of Arcane Protection | 14247 | 98s 99c | 2026-12-19 21:49 UTC | 46s 98c | 46s 99c | steady | 5 of 12 | 1 | -3% |
 | Lunar Mantle of Arcane Wrath | 14247 | 1g 30s 49c | 2026-12-22 13:14 UTC | 1g 30s 50c | 1g 99s 88c | moving | 11 of 12 | 2 | -41% |
 | Lunar Mantle of Fiery Wrath | 14247 | 1g 89s 0c | 2026-12-22 13:14 UTC | 1g 89s 0c | 1g 55s 98c | volatile | 5 of 12 | 1 | +86% |
 | Lunar Mantle of Fire Protection | 14247 | 48s 0c | 2026-12-07 13:15 UTC | 48s 0c |  | moving | 0 of 12 |  |  |
 | Lunar Mantle of Frost Protection | 14247 | 65s 1c | 2026-12-22 13:14 UTC | 65s 1c | 70s 0c | volatile | 3 of 12 | 1 |  |
 | Lunar Mantle of Frozen Wrath | 14247 | 4g 18s 0c | 2026-12-22 13:14 UTC | 4g 18s 20c | 4g 23s 53c | steady | 9 of 12 | 1 | -7% |
-| Lunar Mantle of Healing | 14247 | 1g 46s 33c | 2026-12-21 15:43 UTC | 1g 42s 44c | 1g 40s 42c | steady | 9 of 12 | 1 | +1% |
+| Lunar Mantle of Healing | 14247 | 1g 23s 33c | 2026-12-22 13:14 UTC | 1g 35s 9c | 1g 40s 41c | steady | 10 of 12 | 1 | -4% |
 | Lunar Mantle of Holy Wrath | 14247 | 1g 0s 0c | 2026-11-28 10:37 UTC | 46s 49c |  | steady | 0 of 12 |  |  |
 | Lunar Mantle of Intellect | 14247 | 46s 0c | 2026-11-23 15:16 UTC | 46s 50c |  | too new | 0 of 12 |  |  |
-| Lunar Mantle of Intellect (2) | 14247 | 49s 0c | 2026-12-21 15:43 UTC | 55s 66c | 55s 0c | volatile | 9 of 12 | 1 | +8% |
+| Lunar Mantle of Intellect (2) | 14247 | 60s 99c | 2026-12-22 13:14 UTC | 55s 66c | 55s 33c | volatile | 10 of 12 | 2 | +1% |
 | Lunar Mantle of Magic | 14247 | 1g 70s 98c | 2026-12-19 21:49 UTC | 2g 70s 98c | 2g 46s 99c | moving | 5 of 12 | 1 | +10% |
 | Lunar Mantle of Nature Protection | 14247 | 45s 0c | 2026-12-18 20:18 UTC | 45s 0c | 45s 0c | steady | 5 of 12 | 1 | -19% |
 | Lunar Mantle of Shadow Protection | 14247 | 1g 50s 0c | 2026-12-15 20:23 UTC | 1g 50s 0c |  | volatile | 1 of 12 | 1 |  |
 | Lunar Mantle of Shadow Wrath | 14247 | 44g 47s 98c | 2026-12-18 20:18 UTC | 24g 23s 99c | 7g 55s 0c | volatile | 3 of 12 | 1 |  |
 | Lunar Mantle of Spirit | 14247 | 68s 0c | 2026-11-24 16:00 UTC | 48s 0c |  | moving | 0 of 12 |  |  |
-| Lunar Mantle of Spirit (2) | 14247 | 48s 0c | 2026-12-22 13:14 UTC | 49s 0c | 48s 0c | steady | 11 of 12 | 2 | +4% |
+| Lunar Mantle of Spirit (2) | 14247 | 65s 0c | 2026-12-22 13:14 UTC | 49s 0c | 48s 0c | steady | 11 of 12 | 2 | +4% |
 | Lunar Mantle of Stamina | 14247 | 68s 0c | 2026-11-24 16:00 UTC | 68s 0c |  | volatile | 0 of 12 |  |  |
-| Lunar Mantle of Stamina (2) | 14247 | 49s 22c | 2026-12-19 21:49 UTC | 48s 10c | 49s 22c | steady | 7 of 12 | 2 | +0% |
-| Lunar Mantle of the Channeler | 14247 | 99s 97c | 2026-12-22 13:14 UTC | 79s 52c | 64s 0c | volatile | 11 of 12 | 2 | +54% |
-| Lunar Mantle of the Eagle | 14247 | 74s 45c | 2026-12-21 15:43 UTC | 72s 22c | 62s 98c | volatile | 11 of 12 | 2 | +49% |
-| Lunar Mantle of the Elder | 14247 | 49s 0c | 2026-12-21 15:43 UTC | 52s 33c | 55s 66c | volatile | 11 of 12 | 4 | -35% |
+| Lunar Mantle of Stamina (2) | 14247 | 65s 1c | 2026-12-22 13:14 UTC | 65s 1c | 50s 45c | moving | 8 of 12 | 2 | +38% |
+| Lunar Mantle of the Channeler | 14247 | 99s 97c | 2026-12-22 13:14 UTC | 63s 99c | 63s 99c | volatile | 11 of 12 | 3 | +24% |
+| Lunar Mantle of the Eagle | 14247 | 3g 0s 0c | 2026-12-22 13:14 UTC | 72s 22c | 66s 49c | volatile | 12 of 12 | 2 | +28% |
+| Lunar Mantle of the Elder | 14247 | 60s 99c | 2026-12-22 13:14 UTC | 58s 32c | 58s 32c | volatile | 12 of 12 | 4 | +6% |
 | Lunar Mantle of the Hierophant | 14247 | 2g 0s 0c | 2026-12-22 13:14 UTC | 49s 0c | 51s 70c | moving | 7 of 12 | 2 | -5% |
-| Lunar Mantle of the Owl | 14247 | 80s 0c | 2026-12-22 13:14 UTC | 64s 50c | 49s 0c | moving | 11 of 12 | 2 | +37% |
+| Lunar Mantle of the Owl | 14247 | 80s 0c | 2026-12-22 13:14 UTC | 54s 99c | 49s 0c | moving | 11 of 12 | 2 | +17% |
 | Lunar Mantle of the Physician | 14247 | 1g 47s 99c | 2026-12-22 13:14 UTC | 1g 46s 98c | 1g 23s 4c | volatile | 10 of 12 | 2 | +48% |
 | Lunar Mantle of the Prophet | 14247 | 1g 29s 0c | 2026-12-22 13:14 UTC | 1g 29s 0c | 1g 29s 0c | moving | 9 of 12 | 2 | +0% |
-| Lunar Mantle of the Sorcerer | 14247 | 99s 22c | 2026-12-22 13:14 UTC | 94s 10c | 88s 37c | moving | 12 of 12 | 6 | +18% |
-| Lunar Mantle of the Whale | 14247 | 74s 45c | 2026-12-21 15:43 UTC | 50s 66c | 50s 66c | steady | 9 of 12 | 3 | +8% |
+| Lunar Mantle of the Sorcerer | 14247 | 99s 22c | 2026-12-22 13:14 UTC | 88s 37c | 84s 37c | moving | 12 of 12 | 6 | +11% |
+| Lunar Mantle of the Whale | 14247 | 60s 99c | 2026-12-22 13:14 UTC | 55s 82c | 51s 19c | moving | 10 of 12 | 2 | +13% |
 | Lunar Raiment | 14254 | 1g 7s 79c | 2026-12-22 13:14 UTC | 1g 0s 0c | 1g 0s 0c | steady | 12 of 12 | 16 | +1% |
 | Lunar Raiment of Arcane Protection | 14254 | 98s 14c | 2026-12-15 20:23 UTC | 98s 14c | 98s 14c | volatile | 3 of 12 | 1 |  |
 | Lunar Raiment of Arcane Wrath | 14254 | 2g 0s 0c | 2026-12-15 20:23 UTC | 1g 30s 0c | 1g 30s 0c | moving | 3 of 12 | 1 |  |
@@ -8469,9 +8469,9 @@
 | Lunar Vest of the Sorcerer | 14249 | 1g 7s 0c | 2026-12-22 13:14 UTC | 2g 29s 0c | 1g 61s 0c | volatile | 10 of 12 | 3 | +83% |
 | Lunar Vest of the Whale | 14249 | 1g 7s 0c | 2026-12-22 13:14 UTC | 1g 5s 99c | 1g 5s 99c | steady | 7 of 12 | 2 | +4% |
 | Lupine Cloak | 15015 | 98c | 2026-12-22 13:14 UTC | 1s 9c | 99c | volatile | 12 of 12 | 8 | +10% |
-| Magefist Gloves | 12977 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 27s 58c | 1g 87s 58c | volatile | 12 of 12 | 20 | +32% |
+| Magefist Gloves | 12977 | 2g 80s 0c | 2026-12-22 13:14 UTC | 1g 95s 8c | 1g 87s 58c | volatile | 12 of 12 | 20 | +13% |
 | Mageflame Cloak | 13007 | 2g 6s 99c | 2026-12-22 13:14 UTC | 2g 0s 98c | 1g 94s 98c | steady | 12 of 12 | 48 | +4% |
-| Magician's Mantle | 12998 | 6g 22s 96c | 2026-12-22 13:14 UTC | 7g 11s 47c | 6g 18s 65c | moving | 12 of 12 | 17 | +17% |
+| Magician's Mantle | 12998 | 6g 22s 96c | 2026-12-22 13:14 UTC | 7g 5s 43c | 6g 12s 60c | moving | 12 of 12 | 17 | +16% |
 | Magiskull Cuffs | 13107 | 3g 10s 0c | 2026-12-22 13:14 UTC | 2g 70s 82c | 2g 97s 48c | moving | 12 of 12 | 16 | -18% |
 | Magister's Belt | 16685 | 2g 3s 98c | 2026-12-22 13:14 UTC | 1g 99s 38c | 1g 94s 16c | steady | 12 of 12 | 180 | +7% |
 | Magister's Bindings | 16683 | 3g 90s 88c | 2026-12-22 13:14 UTC | 2g 2s 1c | 1g 95s 44c | moving | 12 of 12 | 104 | +3% |
@@ -8784,11 +8784,11 @@
 | Master's Leggings of the Prophet | 10252 | 30g 0s 89c | 2026-12-22 13:14 UTC | 9g 99s 50c | 10g 37s 50c | volatile | 11 of 12 | 2 | -9% |
 | Master's Leggings of the Sorcerer | 10252 | 3g 40s 98c | 2026-12-18 20:18 UTC | 7g 69s 32c | 11g 84s 15c | volatile | 6 of 12 | 2 | +39% |
 | Master's Leggings of the Whale | 10252 | 3g 15s 0c | 2026-12-21 15:43 UTC | 3g 5s 99c | 3g 44s 0c | moving | 7 of 12 | 2 | -12% |
-| Master's Mantle | 10253 | 2g 99s 0c | 2026-12-22 13:14 UTC | 2g 65s 75c | 2g 75s 63c | moving | 12 of 12 | 30 | -8% |
+| Master's Mantle | 10253 | 2g 99s 0c | 2026-12-22 13:14 UTC | 2g 65s 75c | 2g 75s 25c | moving | 12 of 12 | 30 | -8% |
 | Master's Mantle of Arcane Protection | 10253 | 2g 90s 0c | 2026-12-05 17:01 UTC | 2g 80s 88c |  | steady | 1 of 12 | 1 |  |
-| Master's Mantle of Arcane Wrath | 10253 | 19g 40s 49c | 2026-12-22 13:14 UTC | 19g 20s 24c | 19g 0s 0c | volatile | 11 of 12 | 3 | +7% |
+| Master's Mantle of Arcane Wrath | 10253 | 19g 40s 49c | 2026-12-22 13:14 UTC | 19g 10s 0c | 19g 0s 0c | volatile | 11 of 12 | 3 | +7% |
 | Master's Mantle of Fiery Wrath | 10253 | 79g 99s 0c | 2026-12-22 13:14 UTC | 16g 39s 49c | 22g 89s 94c | volatile | 12 of 12 | 3 | -34% |
-| Master's Mantle of Fire Protection | 10253 | 3g 40s 49c | 2026-12-21 15:43 UTC | 3g 25s 0c | 3g 32s 74c | steady | 4 of 12 | 1 |  |
+| Master's Mantle of Fire Protection | 10253 | 3g 40s 11c | 2026-12-22 13:14 UTC | 3g 40s 11c | 3g 40s 11c | steady | 5 of 12 | 1 | -3% |
 | Master's Mantle of Frost Protection | 10253 | 3g 0s 0c | 2026-12-22 13:14 UTC | 3g 0s 0c | 3g 40s 49c | volatile | 8 of 12 | 1 | -50% |
 | Master's Mantle of Frozen Wrath | 10253 | 19g 59s 43c | 2026-12-21 15:43 UTC | 20g 26s 78c | 19g 59s 43c | steady | 9 of 12 | 2 | +7% |
 | Master's Mantle of Healing | 10253 | 50g 50s 0c | 2026-12-21 15:43 UTC | 80g 93s 88c | 65g 71s 94c | volatile | 8 of 12 | 1 | +64% |
@@ -8796,22 +8796,22 @@
 | Master's Mantle of Intellect | 10253 | 4g 50s 0c | 2026-11-24 16:00 UTC | 4g 50s 0c |  | too new | 0 of 12 |  |  |
 | Master's Mantle of Intellect (2) | 10253 | 2g 99s 0c | 2026-12-22 13:14 UTC | 2g 99s 0c | 3g 19s 74c | moving | 10 of 12 | 2 | -12% |
 | Master's Mantle of Magic | 10253 | 49g 99s 99c | 2026-12-22 13:14 UTC | 35g 74s 48c | 39g 99s 99c | volatile | 11 of 12 | 1 | -11% |
-| Master's Mantle of Nature Protection | 10253 | 5g 0s 0c | 2026-12-22 13:14 UTC | 7g 49s 99c | 3g 68s 94c | volatile | 8 of 12 | 1 | +141% |
+| Master's Mantle of Nature Protection | 10253 | 5g 0s 0c | 2026-12-22 13:14 UTC | 6g 69s 99c | 3g 25s 50c | volatile | 8 of 12 | 1 | +115% |
 | Master's Mantle of Shadow Protection | 10253 | 3g 40s 49c | 2026-12-22 13:14 UTC | 3g 40s 49c | 3g 40s 49c | steady | 4 of 12 | 1 | +0% |
-| Master's Mantle of Shadow Wrath | 10253 | 109g 65s 50c | 2026-12-19 21:49 UTC | 100g 32s 25c | 90g 19s 74c | volatile | 10 of 12 | 3 | -17% |
+| Master's Mantle of Shadow Wrath | 10253 | 60g 65s 50c | 2026-12-22 13:14 UTC | 109g 65s 50c | 89g 40s 49c | moving | 11 of 12 | 3 | +23% |
 | Master's Mantle of Spirit | 10253 | 4g 50s 0c | 2026-11-24 16:00 UTC | 4g 50s 0c |  | too new | 0 of 12 |  |  |
 | Master's Mantle of Spirit (2) | 10253 | 3g 40s 49c | 2026-12-21 15:43 UTC | 2g 87s 50c | 2g 98s 0c | moving | 9 of 12 | 2 | -1% |
 | Master's Mantle of Stamina | 10253 | 4g 50s 0c | 2026-11-24 16:00 UTC | 4g 50s 0c |  | too new | 0 of 12 |  |  |
 | Master's Mantle of Stamina (2) | 10253 | 2g 93s 88c | 2026-12-19 08:23 UTC | 2g 70s 25c | 2g 80s 77c | moving | 9 of 12 | 3 | -11% |
-| Master's Mantle of the Channeler | 10253 | 2g 99s 0c | 2026-12-22 13:14 UTC | 2g 98s 75c | 2g 98s 75c | moving | 12 of 12 | 2 | -6% |
-| Master's Mantle of the Eagle | 10253 | 5g 0s 0c | 2026-12-19 21:49 UTC | 2g 98s 50c | 2g 98s 50c | volatile | 7 of 12 | 1 | -5% |
+| Master's Mantle of the Channeler | 10253 | 3g 25s 0c | 2026-12-22 13:14 UTC | 2g 98s 75c | 2g 98s 75c | moving | 12 of 12 | 2 | -6% |
+| Master's Mantle of the Eagle | 10253 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 80s 0c | 2g 89s 25c | volatile | 8 of 12 | 1 | -6% |
 | Master's Mantle of the Elder | 10253 | 2g 65s 0c | 2026-12-19 21:49 UTC | 3g 50s 0c | 3g 49s 25c | volatile | 8 of 12 | 1 | +0% |
-| Master's Mantle of the Hierophant | 10253 | 5g 40s 49c | 2026-12-21 15:43 UTC | 4g 0s 24c | 3g 39s 49c | volatile | 5 of 12 | 1 | +18% |
+| Master's Mantle of the Hierophant | 10253 | 5g 40s 49c | 2026-12-22 13:14 UTC | 5g 40s 49c | 4g 39s 99c | moving | 6 of 12 | 1 | +59% |
 | Master's Mantle of the Owl | 10253 | 9g 50s 0c | 2026-12-22 13:14 UTC | 9g 50s 0c | 3g 94s 94c | volatile | 8 of 12 | 2 | +179% |
 | Master's Mantle of the Physician | 10253 | 2g 99s 0c | 2026-12-22 13:14 UTC | 5g 29s 22c | 5g 29s 22c | moving | 7 of 12 | 1 | +22% |
 | Master's Mantle of the Prophet | 10253 | 7g 72s 0c | 2026-12-22 13:14 UTC | 12g 4s 99c | 14g 99s 99c | volatile | 11 of 12 | 2 | -22% |
-| Master's Mantle of the Sorcerer | 10253 | 6g 29s 74c | 2026-12-22 13:14 UTC | 6g 64s 87c | 6g 72s 8c | moving | 12 of 12 | 4 | -5% |
-| Master's Mantle of the Whale | 10253 | 2g 65s 0c | 2026-12-19 21:49 UTC | 2g 67s 75c | 2g 70s 50c | steady | 8 of 12 | 2 | -7% |
+| Master's Mantle of the Sorcerer | 10253 | 6g 29s 74c | 2026-12-22 13:14 UTC | 6g 64s 86c | 6g 72s 8c | moving | 12 of 12 | 4 | -5% |
+| Master's Mantle of the Whale | 10253 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 65s 0c | 2g 70s 50c | steady | 9 of 12 | 2 | -8% |
 | Master's Robe | 10254 | 3g 99s 97c | 2026-12-22 13:14 UTC | 3g 99s 98c | 5g 54s 83c | volatile | 12 of 12 | 12 | -45% |
 | Master's Robe of Arcane Protection | 10254 | 3g 0s 0c | 2026-12-19 21:49 UTC | 3g 0s 0c | 3g 0s 0c | moving | 3 of 12 | 1 |  |
 | Master's Robe of Arcane Wrath | 10254 | 24g 99s 95c | 2026-12-22 13:14 UTC | 24g 99s 95c | 19g 99s 97c | moving | 8 of 12 | 1 | +28% |
@@ -9043,26 +9043,26 @@
 | Mighty Cloak of the Tiger | 10148 | 1g 73s 97c | 2026-12-22 13:14 UTC | 1g 95s 70c | 1g 93s 71c | moving | 12 of 12 | 4 | +5% |
 | Mighty Cloak of the Whale | 10148 | 1g 73s 97c | 2026-12-22 13:14 UTC | 1g 60s 0c | 1g 65s 97c | steady | 11 of 12 | 3 | -6% |
 | Mighty Cloak of the Wolf | 10148 | 1g 74s 99c | 2026-12-22 13:14 UTC | 1g 57s 79c | 1g 74s 99c | moving | 11 of 12 | 2 | -20% |
-| Mindthrust Bracers | 1974 | 9g 50s 0c | 2026-12-22 13:14 UTC | 12g 89s 78c | 9g 49s 75c | volatile | 12 of 12 | 10 | +64% |
+| Mindthrust Bracers | 1974 | 9g 50s 0c | 2026-12-22 13:14 UTC | 12g 89s 78c | 9g 37s 25c | volatile | 12 of 12 | 10 | +64% |
 | Miner's Hat of the Deep | 9429 | 39g 20s 0c | 2026-12-22 13:14 UTC | 39g 20s 49c | 39g 20s 49c | moving | 12 of 12 | 8 | +4% |
 | Mistscape Armor | 7113 | 1g 7s 14c | 2026-12-22 13:14 UTC | 1g 5s 84c | 1g 5s 84c | moving | 12 of 12 | 16 | -4% |
 | Mistscape Boots | 4047 | 45s 79c | 2026-12-22 13:14 UTC | 46s 9c | 44s 94c | steady | 12 of 12 | 26 | +5% |
 | Mistscape Bracers | 4045 | 44s 99c | 2026-12-22 13:14 UTC | 47s 49c | 44s 70c | moving | 12 of 12 | 34 | +7% |
 | Mistscape Cloak | 4735 | 57s 0c | 2026-12-22 13:14 UTC | 43s 84c | 43s 84c | steady | 12 of 12 | 34 | +0% |
 | Mistscape Gloves | 6428 | 45s 87c | 2026-12-22 13:14 UTC | 44s 34c | 42s 99c | steady | 12 of 12 | 30 | +6% |
-| Mistscape Mantle | 4734 | 49s 0c | 2026-12-22 13:14 UTC | 44s 36c | 44s 95c | steady | 12 of 12 | 24 | -1% |
+| Mistscape Mantle | 4734 | 79s 99c | 2026-12-22 13:14 UTC | 44s 36c | 44s 95c | steady | 12 of 12 | 27 | -1% |
 | Mistscape Pants | 4046 | 67s 80c | 2026-12-22 13:14 UTC | 68s 0c | 68s 0c | steady | 12 of 12 | 16 | +0% |
 | Mistscape Robe | 6427 | 1g 5s 0c | 2026-12-22 13:14 UTC | 1g 2s 50c | 1g 0s 49c | steady | 12 of 12 | 16 | +2% |
 | Mistscape Sash | 4736 | 45s 0c | 2026-12-22 13:14 UTC | 43s 79c | 42s 96c | steady | 12 of 12 | 38 | +2% |
 | Mistscape Wizard Hat | 6429 | 50s 20c | 2026-12-22 13:14 UTC | 45s 97c | 46s 94c | steady | 12 of 12 | 21 | -3% |
 | Mistwalker Boots | 10629 | 12g 0s 39c | 2026-12-22 13:14 UTC | 4g 99s 98c | 6g 74s 79c | volatile | 12 of 12 | 8 | -41% |
-| Moccasins of the White Hare | 13099 | 77s 76c | 2026-12-22 13:14 UTC | 75s 88c | 82s 97c | moving | 12 of 12 | 20 | -17% |
+| Moccasins of the White Hare | 13099 | 77s 76c | 2026-12-22 13:14 UTC | 75s 5c | 82s 97c | moving | 12 of 12 | 20 | -18% |
 | Mooncloth Boots | 15802 | 250g 75s 0c | 2026-12-22 13:14 UTC | 250g 75s 0c | 275g 75s 0c | moving | 8 of 12 | 2 | -17% |
 | Mooncloth Circlet | 14140 | 405g 18s 0c | 2026-12-22 13:14 UTC | 247g 75s 98c | 276g 49s 45c | moving | 12 of 12 | 5 | -19% |
 | Mooncloth Gloves | 18409 | 380g 0s 0c | 2026-12-22 13:14 UTC | 375g 0s 0c | 355g 27s 77c | moving | 12 of 12 | 2 | +17% |
 | Mooncloth Leggings | 14137 | 200g 0s 0c | 2026-12-22 13:14 UTC | 179g 0s 0c | 179g 0s 0c | moving | 11 of 12 | 4 | +19% |
 | Mooncloth Robe | 18486 | 119g 0s 0c | 2026-12-22 13:14 UTC | 184g 50s 0c | 184g 0s 0c | moving | 12 of 12 | 4 | +0% |
-| Mooncloth Shoulders | 14139 | 220g 30s 0c | 2026-12-22 13:14 UTC | 224g 65s 0c | 232g 18s 50c | moving | 12 of 12 | 4 | -16% |
+| Mooncloth Shoulders | 14139 | 230g 49s 70c | 2026-12-22 13:14 UTC | 224g 65s 0c | 232g 18s 50c | moving | 12 of 12 | 4 | -16% |
 | Mooncloth Vest | 14138 | 180g 99s 98c | 2026-12-22 13:14 UTC | 180g 99s 99c | 180g 99s 98c | moving | 11 of 12 | 5 | +11% |
 | Mossflayer Witchdoctor's Robe | 284162 | 3g 50s 0c | 2026-12-16 04:15 UTC | 3g 92s 49c | 4g 17s 49c | moving | 5 of 12 | 2 | -22% |
 | Myrmidon's Cape | 8127 | 1g 5s 95c | 2026-12-22 13:14 UTC | 1g 0s 49c | 1g 0s 43c | steady | 12 of 12 | 12 | +0% |
@@ -9313,34 +9313,34 @@
 | Mystical Leggings of the Prophet | 10177 | 1g 75s 0c | 2026-12-21 15:43 UTC | 1g 75s 0c | 1g 79s 47c | steady | 8 of 12 | 2 | -10% |
 | Mystical Leggings of the Sorcerer | 10177 | 1g 73s 0c | 2026-12-21 15:43 UTC | 1g 65s 95c | 1g 73s 0c | steady | 11 of 12 | 4 | -4% |
 | Mystical Leggings of the Whale | 10177 | 1g 59s 97c | 2026-12-19 21:49 UTC | 1g 59s 43c | 1g 66s 9c | steady | 10 of 12 | 4 | -13% |
-| Mystical Mantle | 10172 | 1g 25s 22c | 2026-12-22 13:14 UTC | 1g 25s 82c | 1g 21s 0c | steady | 12 of 12 | 43 | +14% |
-| Mystical Mantle of Arcane Protection | 10172 | 1g 50s 99c | 2026-12-22 13:14 UTC | 1g 40s 2c | 1g 40s 1c | moving | 8 of 12 | 1 | +22% |
+| Mystical Mantle | 10172 | 1g 25s 22c | 2026-12-22 13:14 UTC | 1g 25s 70c | 1g 21s 0c | steady | 12 of 12 | 44 | +14% |
+| Mystical Mantle of Arcane Protection | 10172 | 1g 50s 99c | 2026-12-22 13:14 UTC | 1g 40s 0c | 1g 32s 49c | steady | 8 of 12 | 1 | +22% |
 | Mystical Mantle of Arcane Wrath | 10172 | 7g 2s 82c | 2026-12-22 13:14 UTC | 4g 44s 99c | 5g 2s 82c | volatile | 11 of 12 | 2 | -12% |
 | Mystical Mantle of Fiery Wrath | 10172 | 2g 35s 92c | 2026-12-22 13:14 UTC | 2g 31s 38c | 2g 34s 84c | moving | 10 of 12 | 2 | -11% |
 | Mystical Mantle of Fire Protection | 10172 | 1g 29s 0c | 2026-12-22 13:14 UTC | 1g 32s 0c | 1g 35s 0c | moving | 5 of 12 | 2 | -11% |
-| Mystical Mantle of Frost Protection | 10172 | 3g 59s 0c | 2026-12-21 15:43 UTC | 1g 22s 0c | 1g 21s 63c | moving | 9 of 12 | 2 | +0% |
+| Mystical Mantle of Frost Protection | 10172 | 1g 28s 0c | 2026-12-22 13:14 UTC | 1g 28s 0c | 1g 21s 81c | moving | 10 of 12 | 2 | +15% |
 | Mystical Mantle of Frozen Wrath | 10172 | 5g 77s 99c | 2026-12-22 13:14 UTC | 5g 77s 99c | 6g 19s 20c | volatile | 7 of 12 | 2 |  |
-| Mystical Mantle of Healing | 10172 | 2g 50s 0c | 2026-12-22 13:14 UTC | 2g 69s 0c | 2g 99s 0c | moving | 10 of 12 | 2 | -20% |
+| Mystical Mantle of Healing | 10172 | 2g 63s 17c | 2026-12-22 13:14 UTC | 2g 69s 0c | 2g 99s 0c | moving | 10 of 12 | 2 | -20% |
 | Mystical Mantle of Holy Wrath | 10172 | 2g 0s 10c | 2026-12-19 21:49 UTC | 2g 0s 29c | 1g 75s 5c | moving | 8 of 12 | 1 | +48% |
 | Mystical Mantle of Intellect | 10172 | 1g 30s 0c | 2026-11-24 16:00 UTC | 1g 30s 0c |  | moving | 0 of 12 |  |  |
-| Mystical Mantle of Intellect (2) | 10172 | 2g 0s 66c | 2026-12-22 13:14 UTC | 1g 37s 95c | 1g 26s 42c | moving | 11 of 12 | 3 | +20% |
-| Mystical Mantle of Magic | 10172 | 23g 97s 0c | 2026-12-22 13:14 UTC | 19g 97s 94c | 5g 6s 50c | volatile | 8 of 12 | 2 | +614% |
+| Mystical Mantle of Intellect (2) | 10172 | 2g 0s 66c | 2026-12-22 13:14 UTC | 1g 26s 42c | 1g 24s 99c | moving | 11 of 12 | 4 | +10% |
+| Mystical Mantle of Magic | 10172 | 23g 97s 0c | 2026-12-22 13:14 UTC | 17g 99s 44c | 5g 6s 50c | volatile | 8 of 12 | 2 | +543% |
 | Mystical Mantle of Nature Protection | 10172 | 1g 29s 0c | 2026-12-22 13:14 UTC | 1g 25s 50c | 1g 16s 55c | moving | 8 of 12 | 2 | +13% |
 | Mystical Mantle of Shadow Protection | 10172 | 1g 25s 0c | 2026-12-19 21:49 UTC | 1g 23s 49c | 1g 25s 0c | volatile | 7 of 12 | 1 | -5% |
 | Mystical Mantle of Shadow Wrath | 10172 | 23g 26s 0c | 2026-12-21 15:43 UTC | 27g 50s 0c | 19g 62s 46c | moving | 10 of 12 | 2 | +73% |
 | Mystical Mantle of Spirit | 10172 | 1g 30s 0c | 2026-11-24 16:00 UTC | 2g 15s 0c |  | too new | 0 of 12 |  |  |
-| Mystical Mantle of Spirit (2) | 10172 | 1g 22s 0c | 2026-12-19 21:49 UTC | 1g 24s 21c | 1g 22s 0c | moving | 9 of 12 | 4 | -17% |
+| Mystical Mantle of Spirit (2) | 10172 | 1g 24s 99c | 2026-12-22 13:14 UTC | 1g 24s 99c | 1g 23s 49c | steady | 10 of 12 | 4 | +9% |
 | Mystical Mantle of Stamina | 10172 | 1g 30s 0c | 2026-11-24 16:00 UTC | 1g 64s 50c |  | too new | 0 of 12 |  |  |
-| Mystical Mantle of Stamina (2) | 10172 | 18g 52s 87c | 2026-12-22 13:14 UTC | 1g 32s 50c | 1g 21s 0c | volatile | 12 of 12 | 4 | +20% |
-| Mystical Mantle of the Channeler | 10172 | 4g 26s 41c | 2026-12-22 13:14 UTC | 1g 32s 0c | 1g 20s 63c | steady | 11 of 12 | 2 | +19% |
+| Mystical Mantle of Stamina (2) | 10172 | 18g 52s 87c | 2026-12-22 13:14 UTC | 1g 27s 49c | 1g 21s 0c | steady | 12 of 12 | 4 | +15% |
+| Mystical Mantle of the Channeler | 10172 | 4g 26s 41c | 2026-12-22 13:14 UTC | 1g 28s 50c | 1g 20s 63c | steady | 11 of 12 | 3 | +16% |
 | Mystical Mantle of the Eagle | 10172 | 1g 35s 0c | 2026-12-21 15:43 UTC | 1g 35s 0c | 1g 29s 0c | steady | 9 of 12 | 2 | +17% |
-| Mystical Mantle of the Elder | 10172 | 1g 25s 22c | 2026-12-22 13:14 UTC | 1g 29s 0c | 1g 27s 70c | steady | 10 of 12 | 4 | +16% |
-| Mystical Mantle of the Hierophant | 10172 | 1g 40s 0c | 2026-12-21 15:43 UTC | 1g 16s 50c | 1g 25s 0c | volatile | 9 of 12 | 2 | -48% |
+| Mystical Mantle of the Elder | 10172 | 1g 25s 22c | 2026-12-22 13:14 UTC | 1g 29s 0c | 1g 27s 70c | steady | 10 of 12 | 6 | +16% |
+| Mystical Mantle of the Hierophant | 10172 | 1g 28s 0c | 2026-12-22 13:14 UTC | 1g 26s 50c | 1g 26s 50c | volatile | 10 of 12 | 2 | -26% |
 | Mystical Mantle of the Owl | 10172 | 1g 89s 99c | 2026-12-22 13:14 UTC | 1g 89s 49c | 1g 32s 48c | moving | 10 of 12 | 2 | +65% |
-| Mystical Mantle of the Physician | 10172 | 1g 35s 0c | 2026-12-18 20:18 UTC | 2g 25s 89c | 1g 55s 0c | volatile | 7 of 12 | 2 | +67% |
+| Mystical Mantle of the Physician | 10172 | 4g 0s 94c | 2026-12-22 13:14 UTC | 3g 99s 99c | 1g 90s 44c | volatile | 8 of 12 | 2 | +158% |
 | Mystical Mantle of the Prophet | 10172 | 3g 27s 16c | 2026-12-19 21:49 UTC | 2g 31s 8c | 2g 25s 99c | volatile | 9 of 12 | 2 | +2% |
 | Mystical Mantle of the Sorcerer | 10172 | 1g 38s 0c | 2026-12-21 15:43 UTC | 1g 38s 0c | 1g 69s 74c | moving | 8 of 12 | 2 | -24% |
-| Mystical Mantle of the Whale | 10172 | 1g 26s 41c | 2026-12-19 21:49 UTC | 1g 18s 25c | 1g 19s 88c | moving | 9 of 12 | 1 | -5% |
+| Mystical Mantle of the Whale | 10172 | 1g 24s 98c | 2026-12-22 13:14 UTC | 1g 26s 41c | 1g 22s 43c | steady | 10 of 12 | 2 | +15% |
 | Mystical Robe | 10178 | 1g 74s 0c | 2026-12-22 13:14 UTC | 1g 57s 0c | 1g 67s 44c | steady | 12 of 12 | 50 | -9% |
 | Mystical Robe of Arcane Protection | 10178 | 3g 66s 66c | 2026-12-21 15:43 UTC | 1g 63s 0c | 1g 95s 0c | volatile | 7 of 12 | 1 | -91% |
 | Mystical Robe of Arcane Wrath | 10178 | 5g 53s 88c | 2026-12-22 13:14 UTC | 5g 53s 88c | 3g 95s 23c | volatile | 9 of 12 | 2 | +47% |
@@ -9779,7 +9779,7 @@
 | Opulent Leggings of the Prophet | 14283 | 1g 22s 90c | 2026-12-19 08:23 UTC | 1g 56s 78c | 1g 56s 78c | volatile | 4 of 12 | 1 | -48% |
 | Opulent Leggings of the Sorcerer | 14283 | 3g 15s 99c | 2026-12-22 13:14 UTC | 3g 15s 99c | 3g 15s 99c | volatile | 11 of 12 | 2 | -18% |
 | Opulent Leggings of the Whale | 14283 | 1g 70s 0c | 2026-12-21 15:43 UTC | 1g 22s 90c | 1g 21s 90c | steady | 8 of 12 | 2 | -2% |
-| Opulent Mantle | 14278 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 3s 29c | 1g 0s 66c | steady | 12 of 12 | 24 | +3% |
+| Opulent Mantle | 14278 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 3s 27c | 1g 0s 66c | steady | 12 of 12 | 24 | +3% |
 | Opulent Mantle of Arcane Protection | 14278 | 5g 11s 0c | 2026-12-18 20:18 UTC | 3g 54s 50c |  | too new | 2 of 12 | 1 |  |
 | Opulent Mantle of Arcane Wrath | 14278 | 7g 7s 0c | 2026-12-19 21:49 UTC | 7g 7s 0c | 3g 93s 0c | volatile | 6 of 12 | 1 | +141% |
 | Opulent Mantle of Fiery Wrath | 14278 | 1g 10s 0c | 2026-12-21 15:43 UTC | 1g 10s 0c | 4g 7s 0c | volatile | 4 of 12 | 1 |  |
@@ -9791,21 +9791,21 @@
 | Opulent Mantle of Intellect | 14278 | 99s 0c | 2026-11-24 16:00 UTC | 99s 0c |  | too new | 0 of 12 |  |  |
 | Opulent Mantle of Intellect (2) | 14278 | 3g 0s 0c | 2026-12-21 15:43 UTC | 1g 5s 28c | 1g 9s 99c | volatile | 11 of 12 | 2 | -5% |
 | Opulent Mantle of Magic | 14278 | 3g 35s 0c | 2026-12-18 20:18 UTC | 4g 69s 82c | 5g 3s 73c | volatile | 8 of 12 | 1 | -48% |
-| Opulent Mantle of Nature Protection | 14278 | 1g 8s 0c | 2026-12-22 13:14 UTC | 1g 26s 49c | 1g 74s 33c | volatile | 8 of 12 | 1 | -44% |
+| Opulent Mantle of Nature Protection | 14278 | 1g 8s 0c | 2026-12-22 13:14 UTC | 1g 26s 49c | 1g 74s 33c | volatile | 8 of 12 | 2 | -44% |
 | Opulent Mantle of Shadow Protection | 14278 | 1g 97s 4c | 2026-12-07 13:15 UTC | 1g 97s 4c |  | too new | 0 of 12 |  |  |
-| Opulent Mantle of Shadow Wrath | 14278 | 15g 57s 22c | 2026-12-21 15:43 UTC | 14g 26s 16c | 14g 26s 16c | steady | 5 of 12 | 1 |  |
+| Opulent Mantle of Shadow Wrath | 14278 | 17g 26s 16c | 2026-12-22 13:14 UTC | 14g 26s 16c | 14g 26s 16c | moving | 6 of 12 | 1 |  |
 | Opulent Mantle of Spirit | 14278 | 88s 0c | 2026-11-23 15:51 UTC | 88s 0c |  | too new | 0 of 12 |  |  |
-| Opulent Mantle of Spirit (2) | 14278 | 1g 10s 0c | 2026-12-18 20:18 UTC | 1g 5s 33c | 1g 10s 0c | volatile | 6 of 12 | 2 | -33% |
+| Opulent Mantle of Spirit (2) | 14278 | 1g 10s 0c | 2026-12-22 13:14 UTC | 1g 10s 0c | 1g 10s 0c | steady | 7 of 12 | 2 | +0% |
 | Opulent Mantle of Stamina (2) | 14278 | 1g 9s 0c | 2026-12-22 13:14 UTC | 1g 4s 79c | 1g 0s 62c | steady | 8 of 12 | 2 | +4% |
 | Opulent Mantle of the Channeler | 14278 | 1g 9s 99c | 2026-12-21 15:43 UTC | 1g 9s 99c | 1g 8s 49c | steady | 10 of 12 | 2 | +6% |
 | Opulent Mantle of the Eagle | 14278 | 1g 99s 99c | 2026-12-21 15:43 UTC | 1g 99s 99c | 1g 33s 50c | moving | 4 of 12 | 4 |  |
 | Opulent Mantle of the Elder | 14278 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 3s 49c | 1g 5s 99c | steady | 7 of 12 | 2 | -13% |
 | Opulent Mantle of the Hierophant | 14278 | 8g 7s 0c | 2026-12-15 20:23 UTC | 8g 7s 0c | 8g 7s 0c | volatile | 3 of 12 | 1 |  |
 | Opulent Mantle of the Owl | 14278 | 2g 0s 0c | 2026-12-21 15:43 UTC | 1g 0s 67c | 1g 9s 83c | moving | 10 of 12 | 1 | -15% |
-| Opulent Mantle of the Physician | 14278 | 2g 99s 99c | 2026-12-22 13:14 UTC | 3g 38s 99c | 2g 99s 99c | volatile | 9 of 12 | 1 | +36% |
+| Opulent Mantle of the Physician | 14278 | 2g 99s 99c | 2026-12-22 13:14 UTC | 3g 10s 50c | 2g 49s 99c | volatile | 9 of 12 | 1 | +24% |
 | Opulent Mantle of the Prophet | 14278 | 3g 50s 60c | 2026-12-21 15:43 UTC | 3g 50s 60c | 3g 50s 60c | moving | 5 of 12 | 1 | +163% |
 | Opulent Mantle of the Sorcerer | 14278 | 3g 89s 0c | 2026-12-22 13:14 UTC | 2g 94s 49c | 2g 98s 99c | volatile | 11 of 12 | 2 | -2% |
-| Opulent Mantle of the Whale | 14278 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 5s 99c | 1g 5s 99c | steady | 10 of 12 | 2 | +0% |
+| Opulent Mantle of the Whale | 14278 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 5s 99c | 1g 5s 97c | steady | 10 of 12 | 2 | +0% |
 | Opulent Robes | 14284 | 1g 75s 99c | 2026-12-22 13:14 UTC | 1g 58s 45c | 1g 72s 49c | steady | 12 of 12 | 26 | -14% |
 | Opulent Robes of Arcane Protection | 14284 | 1g 99s 0c | 2026-12-11 15:28 UTC | 1g 96s 51c |  | steady | 2 of 12 | 1 | +5% |
 | Opulent Robes of Arcane Wrath | 14284 | 3g 0s 21c | 2026-12-22 13:14 UTC | 3g 4s 42c | 3g 23s 23c | moving | 8 of 12 | 2 | -10% |
@@ -9949,7 +9949,7 @@
 | Padded Bracers | 3592 | 2g 99s 99c | 2026-12-22 13:14 UTC | 1g 84s 99c | 92s 19c | volatile | 10 of 12 | 1 | +111% |
 | Padded Gloves | 2158 | 2g 99s 99c | 2026-12-22 13:14 UTC | 2g 51s 73c | 2g 3s 48c | volatile | 5 of 12 | 1 |  |
 | Padded Pants | 2159 | 2g 99s 99c | 2026-12-22 13:14 UTC | 1g 44s 24c | 98s 41c | volatile | 9 of 12 | 2 | +56% |
-| Pads of the Venom Spider | 13103 | 40s 0c | 2026-12-22 13:14 UTC | 38s 95c | 41s 98c | moving | 12 of 12 | 24 | -20% |
+| Pads of the Venom Spider | 13103 | 65s 99c | 2026-12-22 13:14 UTC | 38s 95c | 41s 98c | moving | 12 of 12 | 24 | -20% |
 | Pagan Bands | 14160 | 5s 10c | 2026-12-22 13:14 UTC | 4s 82c | 4s 74c | steady | 12 of 12 | 64 | +2% |
 | Pagan Bands of Arcane Protection | 14160 | 9s 0c | 2026-12-22 13:14 UTC | 18s 33c | 6s 78c | volatile | 11 of 12 | 3 | +247% |
 | Pagan Bands of Arcane Wrath | 14160 | 41s 8c | 2026-12-22 13:14 UTC | 47s 33c | 65s 0c | moving | 9 of 12 | 2 | -31% |
@@ -10697,9 +10697,9 @@
 | Raincaller Mantle of Frost Protection | 14186 | 26s 0c | 2026-12-22 13:14 UTC | 25s 50c | 25s 50c | moving | 6 of 12 | 1 | -1% |
 | Raincaller Mantle of Frozen Wrath | 14186 | 6g 87s 22c | 2026-12-18 20:18 UTC | 6g 87s 22c | 6g 87s 22c | volatile | 5 of 12 | 1 | +41% |
 | Raincaller Mantle of Healing | 14186 | 1g 7s 20c | 2026-12-18 20:18 UTC | 1g 7s 20c | 1g 7s 20c | volatile | 3 of 12 | 1 |  |
-| Raincaller Mantle of Holy Wrath | 14186 | 1g 49s 95c | 2026-12-19 21:49 UTC | 45s 0c | 45s 0c | volatile | 3 of 12 | 1 | -54% |
+| Raincaller Mantle of Holy Wrath | 14186 | 45s 0c | 2026-12-22 13:14 UTC | 97s 47c | 45s 0c | moving | 4 of 12 | 1 | +205% |
 | Raincaller Mantle of Intellect | 14186 | 50s 14c | 2026-11-24 16:00 UTC | 13s 0c |  | volatile | 0 of 12 |  |  |
-| Raincaller Mantle of Intellect (2) | 14186 | 18s 80c | 2026-12-22 13:14 UTC | 21s 49c | 39s 99c | volatile | 11 of 12 | 2 | -68% |
+| Raincaller Mantle of Intellect (2) | 14186 | 19s 98c | 2026-12-22 13:14 UTC | 21s 49c | 39s 99c | volatile | 11 of 12 | 2 | -68% |
 | Raincaller Mantle of Magic | 14186 | 3g 10s 22c | 2026-12-18 10:37 UTC | 2g 76s 55c |  | too new | 2 of 12 | 1 |  |
 | Raincaller Mantle of Nature Protection | 14186 | 21s 0c | 2026-12-15 20:23 UTC | 33s 49c |  | volatile | 2 of 12 | 2 | +57% |
 | Raincaller Mantle of Shadow Protection | 14186 | 19s 98c | 2026-12-21 15:43 UTC | 18s 99c | 22s 49c | moving | 6 of 12 | 1 | -41% |
@@ -10708,7 +10708,7 @@
 | Raincaller Mantle of Spirit (2) | 14186 | 18s 80c | 2026-12-22 13:14 UTC | 18s 85c | 20s 46c | steady | 10 of 12 | 2 | -10% |
 | Raincaller Mantle of Stamina | 14186 | 35s 0c | 2026-11-24 16:00 UTC | 23s 49c |  | too new | 0 of 12 |  |  |
 | Raincaller Mantle of Stamina (2) | 14186 | 18s 90c | 2026-12-21 15:43 UTC | 21s 0c | 21s 0c | moving | 10 of 12 | 2 | -34% |
-| Raincaller Mantle of the Channeler | 14186 | 18s 89c | 2026-12-21 15:43 UTC | 84s 43c | 39s 99c | volatile | 8 of 12 | 3 | +207% |
+| Raincaller Mantle of the Channeler | 14186 | 45s 99c | 2026-12-22 13:14 UTC | 47s 99c | 45s 99c | volatile | 9 of 12 | 3 | +60% |
 | Raincaller Mantle of the Eagle | 14186 | 90s 0c | 2026-12-19 21:49 UTC | 75s 0c | 82s 22c | volatile | 8 of 12 | 2 | -23% |
 | Raincaller Mantle of the Elder | 14186 | 80s 0c | 2026-12-22 13:14 UTC | 92s 0c | 94s 0c | volatile | 11 of 12 | 4 | -3% |
 | Raincaller Mantle of the Hierophant | 14186 | 98s 0c | 2026-12-22 13:14 UTC | 74s 0c | 98s 0c | volatile | 9 of 12 | 2 | -24% |
@@ -10885,7 +10885,7 @@
 | Red Mageweave Gloves | 10018 | 48s 0c | 2026-12-22 13:14 UTC | 49s 99c | 49s 99c | moving | 12 of 12 | 30 | -8% |
 | Red Mageweave Headband | 10033 | 1g 4s 41c | 2026-12-22 13:14 UTC | 99s 99c | 99s 97c | steady | 12 of 12 | 182 | +1% |
 | Red Mageweave Pants | 10009 | 88s 85c | 2026-12-22 13:14 UTC | 90s 92c | 91s 49c | steady | 12 of 12 | 55 | -2% |
-| Red Mageweave Shoulders | 10029 | 1g 10s 0c | 2026-12-22 13:14 UTC | 1g 11s 79c | 1g 7s 82c | steady | 12 of 12 | 48 | +12% |
+| Red Mageweave Shoulders | 10029 | 1g 10s 0c | 2026-12-22 13:14 UTC | 1g 10s 29c | 1g 6s 32c | steady | 12 of 12 | 48 | +10% |
 | Red Mageweave Vest | 10007 | 59s 66c | 2026-12-22 13:14 UTC | 59s 88c | 59s 94c | steady | 12 of 12 | 30 | -2% |
 | Red Woolen Boots | 4313 | 45s 50c | 2026-12-22 13:14 UTC | 49s 23c | 51s 92c | moving | 12 of 12 | 54 | -19% |
 | Regal Armor | 7332 | 69s 98c | 2026-12-22 13:14 UTC | 66s 97c | 68s 83c | steady | 12 of 12 | 21 | -3% |
@@ -11073,34 +11073,34 @@
 | Regal Leggings of the Prophet | 7469 | 2g 19s 60c | 2026-12-19 21:49 UTC | 2g 19s 60c | 1g 71s 37c | volatile | 6 of 12 | 1 | +42% |
 | Regal Leggings of the Sorcerer | 7469 | 3g 74s 0c | 2026-12-22 13:14 UTC | 3g 57s 50c | 2g 34s 4c | volatile | 12 of 12 | 3 | +73% |
 | Regal Leggings of the Whale | 7469 | 75s 0c | 2026-12-21 15:43 UTC | 62s 78c | 63s 52c | steady | 8 of 12 | 2 | -4% |
-| Regal Mantle | 7473 | 46s 89c | 2026-12-22 13:14 UTC | 44s 5c | 43s 75c | steady | 12 of 12 | 40 | +1% |
-| Regal Mantle of Arcane Protection | 7473 | 42s 80c | 2026-12-15 20:23 UTC | 46s 49c | 46s 49c | steady | 4 of 12 | 1 | -4% |
+| Regal Mantle | 7473 | 46s 89c | 2026-12-22 13:14 UTC | 43s 40c | 43s 42c | steady | 12 of 12 | 40 | -1% |
+| Regal Mantle of Arcane Protection | 7473 | 43s 40c | 2026-12-22 13:14 UTC | 43s 10c | 43s 40c | steady | 5 of 12 | 1 | -14% |
 | Regal Mantle of Arcane Wrath | 7473 | 1g 60s 86c | 2026-12-22 13:14 UTC | 1g 63s 4c | 1g 18s 68c | moving | 7 of 12 | 1 | +63% |
 | Regal Mantle of Fiery Wrath | 7473 | 85s 16c | 2026-12-22 13:14 UTC | 85s 16c | 84s 75c | moving | 11 of 12 | 1 | +42% |
 | Regal Mantle of Fire Protection | 7473 | 44s 70c | 2026-12-21 15:43 UTC | 43s 44c | 44s 70c | steady | 5 of 12 | 1 | -24% |
 | Regal Mantle of Frost Protection | 7473 | 19g 77s 85c | 2026-12-21 15:43 UTC | 60s 18c | 56s 76c | steady | 4 of 12 | 1 | +24% |
-| Regal Mantle of Frozen Wrath | 7473 | 3g 6s 50c | 2026-12-22 13:14 UTC | 2g 99s 25c | 2g 79s 0c | moving | 10 of 12 | 2 | +32% |
+| Regal Mantle of Frozen Wrath | 7473 | 3g 6s 50c | 2026-12-22 13:14 UTC | 2g 98s 75c | 2g 79s 0c | moving | 10 of 12 | 2 | +32% |
 | Regal Mantle of Healing | 7473 | 1g 81s 18c | 2026-12-22 13:14 UTC | 2g 2s 34c | 1g 81s 18c | volatile | 7 of 12 | 1 | +265% |
 | Regal Mantle of Holy Wrath | 7473 | 48s 0c | 2026-12-22 13:14 UTC | 48s 0c | 59s 52c | moving | 4 of 12 | 1 |  |
 | Regal Mantle of Intellect | 7473 | 48s 89c | 2026-11-24 16:00 UTC | 44s 44c |  | too new | 0 of 12 |  |  |
-| Regal Mantle of Intellect (2) | 7473 | 45s 79c | 2026-12-21 15:43 UTC | 43s 41c | 44s 6c | steady | 11 of 12 | 3 | -3% |
+| Regal Mantle of Intellect (2) | 7473 | 50s 0c | 2026-12-22 13:14 UTC | 44s 61c | 44s 52c | steady | 12 of 12 | 3 | +0% |
 | Regal Mantle of Magic | 7473 | 2g 43s 0c | 2026-12-14 19:00 UTC | 3g 41s 99c | 3g 44s 99c | moving | 5 of 12 | 1 | +37% |
-| Regal Mantle of Nature Protection | 7473 | 42s 98c | 2026-12-15 20:23 UTC | 42s 98c | 45s 94c | steady | 4 of 12 | 1 | -12% |
+| Regal Mantle of Nature Protection | 7473 | 56s 0c | 2026-12-22 13:14 UTC | 49s 49c | 48s 90c | moving | 5 of 12 | 1 | +1% |
 | Regal Mantle of Shadow Protection | 7473 | 1g 41s 0c | 2026-12-22 13:14 UTC | 95s 44c | 1g 40s 0c | moving | 9 of 12 | 1 | -32% |
 | Regal Mantle of Shadow Wrath | 7473 | 4g 0s 0c | 2026-12-18 20:18 UTC | 5g 74s 97c | 5g 97s 66c | moving | 4 of 12 | 1 | +10% |
 | Regal Mantle of Spirit | 7473 | 53s 89c | 2026-11-24 16:00 UTC | 42s 18c |  | moving | 0 of 12 |  |  |
 | Regal Mantle of Spirit (2) | 7473 | 46s 89c | 2026-12-22 13:14 UTC | 45s 16c | 46s 89c | steady | 9 of 12 | 2 | -4% |
 | Regal Mantle of Stamina | 7473 | 45s 39c | 2026-11-24 16:00 UTC | 72s 19c |  | too new | 0 of 12 |  |  |
 | Regal Mantle of Stamina (2) | 7473 | 2g 45s 20c | 2026-12-22 13:14 UTC | 45s 11c | 44s 21c | moving | 12 of 12 | 4 | +2% |
-| Regal Mantle of the Channeler | 7473 | 46s 89c | 2026-12-22 13:14 UTC | 44s 6c | 44s 3c | steady | 12 of 12 | 2 | +0% |
-| Regal Mantle of the Eagle | 7473 | 46s 89c | 2026-12-22 13:14 UTC | 44s 56c | 44s 87c | moving | 12 of 12 | 4 | -12% |
-| Regal Mantle of the Elder | 7473 | 46s 87c | 2026-12-21 15:43 UTC | 43s 43c | 44s 99c | steady | 10 of 12 | 4 | -6% |
-| Regal Mantle of the Hierophant | 7473 | 2g 4s 34c | 2026-12-22 13:14 UTC | 1g 80s 0c | 1g 80s 0c | volatile | 7 of 12 | 2 | +291% |
-| Regal Mantle of the Owl | 7473 | 46s 89c | 2026-12-22 13:14 UTC | 44s 6c | 45s 94c | steady | 12 of 12 | 4 | -10% |
-| Regal Mantle of the Physician | 7473 | 1g 39s 89c | 2026-12-22 13:14 UTC | 1g 9s 44c | 99s 89c | volatile | 11 of 12 | 2 | +85% |
-| Regal Mantle of the Prophet | 7473 | 1g 0s 0c | 2026-12-19 08:23 UTC | 43s 44c | 77s 49c | volatile | 8 of 12 | 2 | -58% |
-| Regal Mantle of the Sorcerer | 7473 | 46s 89c | 2026-12-22 13:14 UTC | 90s 76c | 90s 76c | volatile | 12 of 12 | 6 | +15% |
-| Regal Mantle of the Whale | 7473 | 46s 89c | 2026-12-21 15:43 UTC | 46s 89c | 44s 52c | steady | 10 of 12 | 5 | +5% |
+| Regal Mantle of the Channeler | 7473 | 75s 89c | 2026-12-22 13:14 UTC | 44s 6c | 44s 3c | steady | 12 of 12 | 2 | +0% |
+| Regal Mantle of the Eagle | 7473 | 49s 0c | 2026-12-22 13:14 UTC | 44s 56c | 44s 87c | moving | 12 of 12 | 4 | -12% |
+| Regal Mantle of the Elder | 7473 | 48s 98c | 2026-12-22 13:14 UTC | 45s 50c | 44s 99c | steady | 11 of 12 | 4 | +1% |
+| Regal Mantle of the Hierophant | 7473 | 2g 4s 34c | 2026-12-22 13:14 UTC | 1g 65s 0c | 1g 50s 0c | volatile | 7 of 12 | 2 | +259% |
+| Regal Mantle of the Owl | 7473 | 49s 0c | 2026-12-22 13:14 UTC | 44s 6c | 45s 94c | steady | 12 of 12 | 4 | -10% |
+| Regal Mantle of the Physician | 7473 | 1g 39s 89c | 2026-12-22 13:14 UTC | 1g 0s 39c | 99s 89c | volatile | 11 of 12 | 2 | +70% |
+| Regal Mantle of the Prophet | 7473 | 75s 85c | 2026-12-22 13:14 UTC | 1g 0s 0c | 75s 85c | volatile | 9 of 12 | 2 | +83% |
+| Regal Mantle of the Sorcerer | 7473 | 65s 0c | 2026-12-22 13:14 UTC | 90s 76c | 90s 76c | volatile | 12 of 12 | 6 | +15% |
+| Regal Mantle of the Whale | 7473 | 48s 99c | 2026-12-22 13:14 UTC | 48s 50c | 44s 99c | steady | 11 of 12 | 5 | +11% |
 | Regal Robe | 7468 | 74s 0c | 2026-12-22 13:14 UTC | 75s 84c | 75s 84c | moving | 12 of 12 | 24 | -6% |
 | Regal Robe of Arcane Protection | 7468 | 89s 0c | 2026-12-18 20:18 UTC | 89s 0c | 89s 0c | moving | 5 of 12 | 1 | +22% |
 | Regal Robe of Arcane Wrath | 7468 | 2g 0s 0c | 2026-12-21 15:43 UTC | 2g 2s 89c | 2g 2s 89c | volatile | 6 of 12 | 1 | -73% |
@@ -11240,7 +11240,7 @@
 | Resilient Cord | 14406 | 18s 0c | 2026-12-22 13:14 UTC | 21s 42c | 21s 6c | steady | 12 of 12 | 20 | +7% |
 | Resilient Handgrips | 14403 | 17s 94c | 2026-12-22 13:14 UTC | 18s 47c | 17s 68c | steady | 12 of 12 | 12 | +9% |
 | Resilient Leggings | 14404 | 24s 88c | 2026-12-22 13:14 UTC | 24s 94c | 24s 94c | steady | 12 of 12 | 10 | -4% |
-| Resilient Mantle | 14397 | 21s 0c | 2026-12-22 13:14 UTC | 19s 99c | 19s 99c | moving | 12 of 12 | 10 | -4% |
+| Resilient Mantle | 14397 | 41s 20c | 2026-12-22 13:14 UTC | 19s 99c | 19s 99c | moving | 12 of 12 | 12 | -4% |
 | Resilient Robe | 14405 | 25s 0c | 2026-12-22 13:14 UTC | 25s 49c | 25s 10c | steady | 12 of 12 | 7 | +3% |
 | Resilient Tunic | 14398 | 24s 90c | 2026-12-22 13:14 UTC | 27s 50c | 24s 99c | steady | 11 of 12 | 7 | +10% |
 | Resplendent Belt | 14327 | 1g 74s 89c | 2026-12-22 13:14 UTC | 1g 58s 68c | 1g 66s 0c | steady | 12 of 12 | 58 | -7% |
@@ -11397,33 +11397,33 @@
 | Resplendent Cloak of the Tiger | 14321 | 3g 23s 30c | 2026-12-22 13:14 UTC | 3g 27s 24c | 3g 27s 24c | moving | 10 of 12 | 2 | -3% |
 | Resplendent Cloak of the Whale | 14321 | 1g 28s 99c | 2026-12-21 15:43 UTC | 1g 25s 98c | 1g 19s 48c | steady | 10 of 12 | 2 | +11% |
 | Resplendent Cloak of the Wolf | 14321 | 1g 25s 99c | 2026-12-21 15:43 UTC | 1g 25s 99c | 1g 24s 79c | steady | 6 of 12 | 2 | +4% |
-| Resplendent Epaulets | 14325 | 2g 85s 98c | 2026-12-22 13:14 UTC | 2g 68s 42c | 2g 70s 36c | steady | 12 of 12 | 24 | -1% |
-| Resplendent Epaulets of Arcane Protection | 14325 | 2g 50s 87c | 2026-12-19 21:49 UTC | 2g 54s 43c | 2g 58s 0c | volatile | 5 of 12 | 1 | -78% |
+| Resplendent Epaulets | 14325 | 2g 85s 98c | 2026-12-22 13:14 UTC | 2g 65s 43c | 2g 69s 92c | steady | 12 of 12 | 24 | -2% |
+| Resplendent Epaulets of Arcane Protection | 14325 | 2g 88s 98c | 2026-12-22 13:14 UTC | 2g 69s 92c | 2g 73s 49c | volatile | 6 of 12 | 1 | -76% |
 | Resplendent Epaulets of Arcane Wrath | 14325 | 3g 44s 0c | 2026-12-22 13:14 UTC | 3g 44s 0c |  | too new | 1 of 12 | 1 |  |
 | Resplendent Epaulets of Fiery Wrath | 14325 | 9g 31s 1c | 2026-12-22 13:14 UTC | 9g 99s 0c | 12g 49s 50c | volatile | 8 of 12 | 1 | -50% |
 | Resplendent Epaulets of Fire Protection | 14325 | 3g 0s 0c | 2026-12-19 08:23 UTC | 3g 0s 0c | 3g 30s 99c | volatile | 5 of 12 | 1 | -54% |
-| Resplendent Epaulets of Frost Protection | 14325 | 3g 21s 66c | 2026-12-21 15:43 UTC | 2g 90s 26c | 2g 74s 0c | steady | 3 of 12 | 1 |  |
+| Resplendent Epaulets of Frost Protection | 14325 | 2g 80s 89c | 2026-12-22 13:14 UTC | 3g 1s 27c | 2g 77s 44c | steady | 4 of 12 | 1 | +13% |
 | Resplendent Epaulets of Frozen Wrath | 14325 | 9g 79s 52c | 2026-12-22 13:14 UTC | 8g 22s 32c | 9g 84s 48c | volatile | 11 of 12 | 3 | -33% |
 | Resplendent Epaulets of Healing | 14325 | 9g 82s 34c | 2026-12-22 13:14 UTC | 8g 72s 20c | 8g 72s 20c | moving | 5 of 12 | 1 |  |
 | Resplendent Epaulets of Holy Wrath | 14325 | 10g 84s 48c | 2026-12-19 21:49 UTC | 8g 0s 48c | 10g 84s 48c | volatile | 8 of 12 | 1 | -49% |
 | Resplendent Epaulets of Intellect | 14325 | 3g 0s 0c | 2026-11-24 16:00 UTC | 3g 0s 0c |  | too new | 0 of 12 |  |  |
 | Resplendent Epaulets of Intellect (2) | 14325 | 2g 88s 0c | 2026-12-22 13:14 UTC | 2g 99s 0c | 2g 99s 0c | steady | 11 of 12 | 3 | +7% |
-| Resplendent Epaulets of Magic | 14325 | 6g 99s 98c | 2026-12-22 13:14 UTC | 6g 98s 39c | 10g 9s 51c | moving | 12 of 12 | 2 | -31% |
+| Resplendent Epaulets of Magic | 14325 | 12g 57s 84c | 2026-12-22 13:14 UTC | 6g 98s 39c | 10g 9s 51c | moving | 12 of 12 | 2 | -31% |
 | Resplendent Epaulets of Nature Protection | 14325 | 2g 80s 87c | 2026-12-14 19:00 UTC | 2g 80s 87c |  | steady | 1 of 12 | 1 |  |
-| Resplendent Epaulets of Shadow Protection | 14325 | 2g 99s 0c | 2026-12-19 21:49 UTC | 3g 24s 0c | 2g 99s 0c | steady | 5 of 12 | 1 |  |
-| Resplendent Epaulets of Shadow Wrath | 14325 | 59g 1s 13c | 2026-12-21 15:43 UTC | 65g 73s 10c | 59g 1s 13c | volatile | 9 of 12 | 1 | +55% |
+| Resplendent Epaulets of Shadow Protection | 14325 | 2g 85s 90c | 2026-12-22 13:14 UTC | 2g 99s 0c | 2g 99s 0c | steady | 6 of 12 | 1 | -7% |
+| Resplendent Epaulets of Shadow Wrath | 14325 | 40g 61s 25c | 2026-12-22 13:14 UTC | 65g 73s 10c | 50g 70s 6c | volatile | 10 of 12 | 2 | +55% |
 | Resplendent Epaulets of Spirit | 14325 | 3g 0s 0c | 2026-11-24 16:00 UTC | 3g 21s 50c |  | too new | 0 of 12 |  |  |
 | Resplendent Epaulets of Spirit (2) | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 2g 90s 0c | 3g 9s 49c | moving | 6 of 12 | 2 | -21% |
-| Resplendent Epaulets of Stamina (2) | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 2g 92s 98c | 2g 99s 97c | moving | 11 of 12 | 2 | -27% |
-| Resplendent Epaulets of the Channeler | 14325 | 2g 85s 98c | 2026-12-22 13:14 UTC | 2g 87s 49c | 2g 83s 43c | moving | 10 of 12 | 2 | +6% |
-| Resplendent Epaulets of the Eagle | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 2g 82s 99c | 2g 69s 92c | steady | 10 of 12 | 3 | +9% |
-| Resplendent Epaulets of the Elder | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 3g 20s 0c | 2g 92s 43c | moving | 8 of 12 | 3 | +24% |
+| Resplendent Epaulets of Stamina (2) | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 2g 90s 43c | 2g 99s 97c | moving | 11 of 12 | 2 | -27% |
+| Resplendent Epaulets of the Channeler | 14325 | 2g 85s 98c | 2026-12-22 13:14 UTC | 2g 84s 94c | 2g 80s 88c | moving | 10 of 12 | 2 | +5% |
+| Resplendent Epaulets of the Eagle | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 2g 82s 93c | 2g 69s 92c | steady | 10 of 12 | 3 | +9% |
+| Resplendent Epaulets of the Elder | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 3g 20s 0c | 2g 89s 44c | moving | 8 of 12 | 3 | +24% |
 | Resplendent Epaulets of the Hierophant | 14325 | 2g 85s 99c | 2026-12-06 12:49 UTC | 3g 65s 0c |  | moving | 2 of 12 | 2 | -12% |
-| Resplendent Epaulets of the Owl | 14325 | 3g 20s 0c | 2026-12-18 20:18 UTC | 3g 9s 49c | 3g 20s 0c | volatile | 5 of 12 | 1 | -22% |
+| Resplendent Epaulets of the Owl | 14325 | 2g 85s 90c | 2026-12-22 13:14 UTC | 3g 2s 95c | 3g 9s 49c | moving | 6 of 12 | 1 | -13% |
 | Resplendent Epaulets of the Physician | 14325 | 3g 35s 50c | 2026-12-19 08:23 UTC | 3g 35s 50c | 3g 35s 50c | moving | 5 of 12 | 2 | +12% |
-| Resplendent Epaulets of the Prophet | 14325 | 3g 48s 0c | 2026-12-18 20:18 UTC | 3g 14s 44c | 3g 23s 0c | moving | 6 of 12 | 1 | +6% |
+| Resplendent Epaulets of the Prophet | 14325 | 2g 80s 0c | 2026-12-22 13:14 UTC | 3g 14s 0c | 2g 98s 0c | moving | 7 of 12 | 1 | +5% |
 | Resplendent Epaulets of the Sorcerer | 14325 | 5g 4s 60c | 2026-12-22 13:14 UTC | 3g 34s 99c | 3g 68s 49c | moving | 12 of 12 | 2 | -14% |
-| Resplendent Epaulets of the Whale | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 2g 85s 99c | 2g 87s 49c | volatile | 10 of 12 | 2 | -39% |
+| Resplendent Epaulets of the Whale | 14325 | 2g 85s 99c | 2026-12-22 13:14 UTC | 2g 85s 90c | 2g 87s 45c | volatile | 10 of 12 | 2 | -39% |
 | Resplendent Gauntlets | 14323 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 58s 0c | 1g 69s 98c | steady | 12 of 12 | 36 | -10% |
 | Resplendent Gauntlets of Arcane Protection | 14323 | 97g 95s 97c | 2026-12-21 15:43 UTC | 50g 8s 47c | 50g 8s 47c | volatile | 4 of 12 | 1 | +2166% |
 | Resplendent Gauntlets of Arcane Wrath | 14323 | 6g 63s 87c | 2026-12-21 15:43 UTC | 6g 63s 87c | 6g 63s 87c | volatile | 7 of 12 | 1 | -36% |
@@ -11848,37 +11848,37 @@
 | Robust Cloak of the Whale | 15124 | 94s 0c | 2026-12-22 13:14 UTC | 23s 47c | 18s 47c | volatile | 8 of 12 | 1 | +59% |
 | Robust Cloak of the Wolf | 15124 | 69s 93c | 2026-12-21 15:43 UTC | 20s 80c | 10s 89c | volatile | 8 of 12 | 2 | +91% |
 | Rose Colored Goggles | 10503 | 1g 10s 0c | 2026-12-22 13:14 UTC | 1g 4s 50c | 1g 0s 0c | steady | 12 of 12 | 93 | +4% |
-| Rotmender's Garb | 286978 | 1g 0s 0c | 2026-12-22 13:14 UTC | 94s 0c | 86s 50c | volatile | 12 of 12 | 40 | +13% |
-| Rotmender's Gloves | 286979 | 60s 89c | 2026-12-22 13:14 UTC | 54s 50c | 59s 49c | volatile | 12 of 12 | 42 | -22% |
-| Rotmender's Sash | 286980 | 70s 0c | 2026-12-22 13:14 UTC | 65s 45c | 64s 95c | moving | 12 of 12 | 32 | +1% |
-| Royal Amice | 9912 | 51s 48c | 2026-12-22 13:14 UTC | 52s 24c | 50s 97c | steady | 12 of 12 | 34 | +3% |
-| Royal Amice of Arcane Protection | 9912 | 2g 99s 0c | 2026-12-22 13:14 UTC | 2g 99s 0c | 1g 30s 34c | volatile | 8 of 12 | 1 | +393% |
+| Rotmender's Garb | 286978 | 1g 0s 0c | 2026-12-22 13:14 UTC | 93s 99c | 86s 50c | volatile | 12 of 12 | 40 | +13% |
+| Rotmender's Gloves | 286979 | 99s 99c | 2026-12-22 13:14 UTC | 54s 50c | 59s 49c | volatile | 12 of 12 | 42 | -22% |
+| Rotmender's Sash | 286980 | 1g 89s 0c | 2026-12-22 13:14 UTC | 65s 45c | 64s 95c | moving | 12 of 12 | 34 | +1% |
+| Royal Amice | 9912 | 90s 98c | 2026-12-22 13:14 UTC | 52s 24c | 50s 97c | steady | 12 of 12 | 34 | +3% |
+| Royal Amice of Arcane Protection | 9912 | 2g 99s 0c | 2026-12-22 13:14 UTC | 94s 0c | 77s 34c | volatile | 8 of 12 | 1 | +55% |
 | Royal Amice of Arcane Wrath | 9912 | 1g 35s 27c | 2026-12-22 13:14 UTC | 1g 35s 27c | 1g 45s 20c | moving | 4 of 12 | 2 |  |
 | Royal Amice of Fiery Wrath | 9912 | 1g 16s 22c | 2026-12-22 13:14 UTC | 1g 52s 45c | 1g 79s 63c | volatile | 12 of 12 | 2 | -15% |
 | Royal Amice of Fire Protection | 9912 | 1g 65s 0c | 2026-12-19 21:49 UTC | 1g 65s 0c |  | too new | 2 of 12 | 2 |  |
-| Royal Amice of Frost Protection | 9912 | 53s 0c | 2026-12-21 15:43 UTC | 51s 65c | 53s 0c | steady | 3 of 12 | 1 | -14% |
+| Royal Amice of Frost Protection | 9912 | 95s 0c | 2026-12-22 13:14 UTC | 53s 0c | 61s 34c | moving | 4 of 12 | 1 |  |
 | Royal Amice of Frozen Wrath | 9912 | 4g 22s 0c | 2026-12-14 19:00 UTC | 4g 22s 14c | 4g 22s 14c | moving | 4 of 12 | 1 | -1% |
 | Royal Amice of Healing | 9912 | 1g 52s 0c | 2026-12-22 13:14 UTC | 1g 19s 0c | 1g 33s 74c | volatile | 8 of 12 | 2 | -13% |
-| Royal Amice of Holy Wrath | 9912 | 95s 1c | 2026-12-22 13:14 UTC | 95s 1c |  | too new | 2 of 12 | 1 |  |
+| Royal Amice of Holy Wrath | 9912 | 95s 1c | 2026-12-22 13:14 UTC | 93s 98c |  | too new | 2 of 12 | 2 |  |
 | Royal Amice of Intellect | 9912 | 1g 0s 98c | 2026-11-24 16:00 UTC | 67s 99c |  | moving | 0 of 12 |  |  |
 | Royal Amice of Intellect (2) | 9912 | 1g 0s 0c | 2026-12-22 13:14 UTC | 74s 1c | 96s 96c | volatile | 12 of 12 | 3 | -25% |
 | Royal Amice of Magic | 9912 | 5g 5s 0c | 2026-12-22 13:14 UTC | 5g 22s 50c | 5g 32s 53c | moving | 8 of 12 | 2 | -23% |
-| Royal Amice of Nature Protection | 9912 | 51s 48c | 2026-12-22 13:14 UTC | 97s 0c | 97s 0c | volatile | 10 of 12 | 1 | +0% |
+| Royal Amice of Nature Protection | 9912 | 1g 0s 0c | 2026-12-22 13:14 UTC | 97s 0c | 97s 0c | volatile | 10 of 12 | 1 | +0% |
 | Royal Amice of Shadow Protection | 9912 | 50s 37c | 2026-12-15 20:23 UTC | 50s 67c | 50s 67c | moving | 4 of 12 | 1 | -8% |
 | Royal Amice of Shadow Wrath | 9912 | 5g 59s 0c | 2026-12-21 15:43 UTC | 6g 29s 50c | 6g 42s 50c | steady | 4 of 12 | 1 | -6% |
 | Royal Amice of Spirit | 9912 | 54s 99c | 2026-11-24 16:00 UTC | 62s 0c |  | steady | 0 of 12 |  |  |
-| Royal Amice of Spirit (2) | 9912 | 51s 48c | 2026-12-22 13:14 UTC | 51s 48c | 50s 97c | steady | 11 of 12 | 1 | +2% |
+| Royal Amice of Spirit (2) | 9912 | 94s 0c | 2026-12-22 13:14 UTC | 51s 48c | 50s 97c | steady | 11 of 12 | 2 | +2% |
 | Royal Amice of Stamina | 9912 | 54s 99c | 2026-11-24 16:00 UTC | 62s 0c |  | steady | 0 of 12 |  |  |
-| Royal Amice of Stamina (2) | 9912 | 99s 34c | 2026-12-22 13:14 UTC | 1g 25s 0c | 1g 0s 0c | volatile | 9 of 12 | 2 | +145% |
+| Royal Amice of Stamina (2) | 9912 | 99s 34c | 2026-12-22 13:14 UTC | 1g 25s 0c | 1g 0s 0c | volatile | 9 of 12 | 4 | +145% |
 | Royal Amice of the Channeler | 9912 | 1g 99s 99c | 2026-12-22 13:14 UTC | 89s 89c | 71s 45c | volatile | 10 of 12 | 2 | +78% |
 | Royal Amice of the Eagle | 9912 | 99s 48c | 2026-12-22 13:14 UTC | 1g 0s 30c | 88s 49c | volatile | 11 of 12 | 2 | +80% |
-| Royal Amice of the Elder | 9912 | 1g 48s 47c | 2026-12-22 13:14 UTC | 1g 17s 0c | 1g 0s 97c | volatile | 11 of 12 | 4 | +16% |
+| Royal Amice of the Elder | 9912 | 1g 48s 47c | 2026-12-22 13:14 UTC | 93s 98c | 1g 0s 0c | moving | 11 of 12 | 5 | -6% |
 | Royal Amice of the Hierophant | 9912 | 95s 0c | 2026-12-22 13:14 UTC | 1g 26s 48c | 99s 74c | volatile | 11 of 12 | 1 | +27% |
-| Royal Amice of the Owl | 9912 | 99s 36c | 2026-12-22 13:14 UTC | 99s 36c | 87s 36c | moving | 12 of 12 | 3 | +49% |
-| Royal Amice of the Physician | 9912 | 1g 50s 85c | 2026-12-21 15:43 UTC | 1g 40s 10c | 1g 24s 86c | volatile | 10 of 12 | 2 | +29% |
-| Royal Amice of the Prophet | 9912 | 1g 44s 0c | 2026-12-14 19:00 UTC | 2g 0s 0c | 2g 0s 0c | volatile | 3 of 12 | 1 | +62% |
-| Royal Amice of the Sorcerer | 9912 | 2g 9s 46c | 2026-12-22 13:14 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 11 of 12 | 3 | +4% |
-| Royal Amice of the Whale | 9912 | 51s 48c | 2026-12-22 13:14 UTC | 2g 1s 0c | 50s 97c | steady | 9 of 12 | 2 | +296% |
+| Royal Amice of the Owl | 9912 | 99s 36c | 2026-12-22 13:14 UTC | 96s 68c | 84s 68c | moving | 12 of 12 | 3 | +45% |
+| Royal Amice of the Physician | 9912 | 1g 50s 85c | 2026-12-22 13:14 UTC | 1g 50s 85c | 1g 29s 36c | volatile | 11 of 12 | 2 | +38% |
+| Royal Amice of the Prophet | 9912 | 2g 50s 0c | 2026-12-22 13:14 UTC | 2g 50s 0c | 2g 25s 0c | moving | 4 of 12 | 2 |  |
+| Royal Amice of the Sorcerer | 9912 | 2g 9s 46c | 2026-12-22 13:14 UTC | 1g 0s 0c | 1g 0s 0c | moving | 11 of 12 | 3 | +4% |
+| Royal Amice of the Whale | 9912 | 90s 98c | 2026-12-22 13:14 UTC | 2g 1s 0c | 50s 97c | steady | 9 of 12 | 2 | +296% |
 | Royal Bands | 9909 | 49s 0c | 2026-12-22 13:14 UTC | 44s 0c | 44s 0c | steady | 12 of 12 | 30 | +2% |
 | Royal Bands of Arcane Protection | 9909 | 44s 0c | 2026-12-21 15:43 UTC | 44s 0c | 44s 19c | steady | 5 of 12 | 1 |  |
 | Royal Bands of Arcane Wrath | 9909 | 1g 79s 99c | 2026-12-19 21:49 UTC | 1g 10s 99c | 1g 1s 27c | volatile | 5 of 12 | 1 | +10% |
@@ -12356,34 +12356,34 @@
 | Sage's Gloves of the Prophet | 6615 | 40s 44c | 2026-12-22 13:14 UTC | 1g 20s 43c | 1g 15s 21c | volatile | 10 of 12 | 2 | +9% |
 | Sage's Gloves of the Sorcerer | 6615 | 39s 0c | 2026-12-22 13:14 UTC | 64s 4c | 58s 40c | volatile | 11 of 12 | 4 | +28% |
 | Sage's Gloves of the Whale | 6615 | 20s 45c | 2026-12-21 15:43 UTC | 20s 67c | 20s 45c | moving | 11 of 12 | 3 | -6% |
-| Sage's Mantle | 6617 | 20s 96c | 2026-12-22 13:14 UTC | 19s 50c | 19s 31c | moving | 12 of 12 | 46 | +1% |
+| Sage's Mantle | 6617 | 20s 96c | 2026-12-22 13:14 UTC | 19s 50c | 19s 31c | moving | 12 of 12 | 48 | +1% |
 | Sage's Mantle of Arcane Protection | 6617 | 20s 0c | 2026-12-21 15:43 UTC | 20s 48c | 20s 0c | steady | 5 of 12 | 2 | +5% |
 | Sage's Mantle of Arcane Wrath | 6617 | 75s 0c | 2026-12-22 13:14 UTC | 78s 99c | 80s 69c | volatile | 7 of 12 | 1 | -20% |
-| Sage's Mantle of Fiery Wrath | 6617 | 44s 99c | 2026-12-22 13:14 UTC | 44s 99c | 44s 99c | volatile | 3 of 12 | 2 |  |
-| Sage's Mantle of Fire Protection | 6617 | 1g 64s 52c | 2026-12-19 08:23 UTC | 1g 64s 52c | 29s 94c | volatile | 6 of 12 | 1 | +534% |
+| Sage's Mantle of Fiery Wrath | 6617 | 90s 99c | 2026-12-22 13:14 UTC | 44s 99c | 44s 99c | volatile | 3 of 12 | 2 |  |
+| Sage's Mantle of Fire Protection | 6617 | 20s 0c | 2026-12-22 13:14 UTC | 1g 64s 52c | 27s 99c | volatile | 7 of 12 | 1 | +488% |
 | Sage's Mantle of Frost Protection | 6617 | 19s 0c | 2026-12-21 15:43 UTC | 21s 19c | 21s 19c | moving | 8 of 12 | 2 | -24% |
-| Sage's Mantle of Frozen Wrath | 6617 | 2g 95s 0c | 2026-12-22 13:14 UTC | 2g 95s 0c | 4g 99s 0c | volatile | 7 of 12 | 1 | -55% |
-| Sage's Mantle of Healing | 6617 | 98s 0c | 2026-12-21 15:43 UTC | 1g 30s 0c | 1g 30s 0c | volatile | 7 of 12 | 2 | +29% |
+| Sage's Mantle of Frozen Wrath | 6617 | 4g 98s 0c | 2026-12-22 13:14 UTC | 2g 95s 0c | 4g 99s 0c | volatile | 7 of 12 | 1 | -55% |
+| Sage's Mantle of Healing | 6617 | 98s 96c | 2026-12-22 13:14 UTC | 1g 30s 0c | 1g 15s 49c | volatile | 8 of 12 | 2 | +29% |
 | Sage's Mantle of Holy Wrath | 6617 | 22s 0c | 2026-12-19 21:49 UTC | 22s 0c | 21s 45c | volatile | 4 of 12 | 1 | -64% |
 | Sage's Mantle of Intellect | 6617 | 20s 0c | 2026-11-24 16:00 UTC | 20s 0c |  | volatile | 0 of 12 |  |  |
-| Sage's Mantle of Intellect (2) | 6617 | 50s 14c | 2026-12-22 13:14 UTC | 28s 99c | 25s 60c | moving | 11 of 12 | 3 | +27% |
-| Sage's Mantle of Magic | 6617 | 2g 98s 99c | 2026-12-22 13:14 UTC | 2g 98s 99c | 2g 83s 20c | moving | 5 of 12 | 2 | +111% |
-| Sage's Mantle of Nature Protection | 6617 | 22s 97c | 2026-12-19 21:49 UTC | 23s 39c | 23s 39c | volatile | 7 of 12 | 1 | -64% |
+| Sage's Mantle of Intellect (2) | 6617 | 50s 14c | 2026-12-22 13:14 UTC | 21s 0c | 21s 0c | moving | 11 of 12 | 3 | -8% |
+| Sage's Mantle of Magic | 6617 | 2g 98s 99c | 2026-12-22 13:14 UTC | 2g 83s 20c | 2g 74s 99c | moving | 5 of 12 | 2 | +100% |
+| Sage's Mantle of Nature Protection | 6617 | 23s 39c | 2026-12-22 13:14 UTC | 23s 39c | 23s 39c | volatile | 8 of 12 | 1 | -47% |
 | Sage's Mantle of Shadow Protection | 6617 | 22s 97c | 2026-12-19 21:49 UTC | 27s 43c | 31s 90c | moving | 5 of 12 | 1 | -12% |
 | Sage's Mantle of Shadow Wrath | 6617 | 3g 14s 0c | 2026-12-18 20:18 UTC | 3g 22s 44c | 3g 30s 88c | moving | 3 of 12 | 1 | -45% |
 | Sage's Mantle of Spirit | 6617 | 23s 60c | 2026-11-24 16:00 UTC | 14s 0c |  | moving | 0 of 12 |  |  |
-| Sage's Mantle of Spirit (2) | 6617 | 20s 96c | 2026-12-22 13:14 UTC | 20s 96c | 20s 95c | moving | 11 of 12 | 2 | +4% |
+| Sage's Mantle of Spirit (2) | 6617 | 20s 96c | 2026-12-22 13:14 UTC | 20s 95c | 20s 90c | moving | 11 of 12 | 2 | +4% |
 | Sage's Mantle of Stamina | 6617 | 19s 90c | 2026-11-24 16:00 UTC | 19s 90c |  | volatile | 0 of 12 |  |  |
-| Sage's Mantle of Stamina (2) | 6617 | 45s 0c | 2026-12-22 13:14 UTC | 22s 0c | 21s 0c | moving | 10 of 12 | 4 | +13% |
+| Sage's Mantle of Stamina (2) | 6617 | 45s 0c | 2026-12-22 13:14 UTC | 20s 0c | 20s 0c | moving | 10 of 12 | 4 | +3% |
 | Sage's Mantle of the Channeler | 6617 | 98s 0c | 2026-12-22 13:14 UTC | 24s 49c | 26s 79c | volatile | 12 of 12 | 4 | -9% |
-| Sage's Mantle of the Eagle | 6617 | 77s 0c | 2026-12-22 13:14 UTC | 58s 49c | 43s 49c | volatile | 12 of 12 | 4 | +57% |
+| Sage's Mantle of the Eagle | 6617 | 77s 0c | 2026-12-22 13:14 UTC | 58s 48c | 43s 49c | volatile | 12 of 12 | 5 | +57% |
 | Sage's Mantle of the Elder | 6617 | 54s 96c | 2026-12-22 13:14 UTC | 58s 30c | 58s 30c | volatile | 10 of 12 | 4 | +33% |
 | Sage's Mantle of the Hierophant | 6617 | 1g 98s 0c | 2026-12-22 13:14 UTC | 69s 0c | 27s 98c | volatile | 12 of 12 | 3 | +206% |
 | Sage's Mantle of the Owl | 6617 | 25s 0c | 2026-12-22 13:14 UTC | 22s 0c | 25s 0c | moving | 11 of 12 | 3 | -15% |
-| Sage's Mantle of the Physician | 6617 | 2g 20s 96c | 2026-12-22 13:14 UTC | 1g 48s 0c | 1g 23s 99c | volatile | 12 of 12 | 2 | +74% |
-| Sage's Mantle of the Prophet | 6617 | 71s 0c | 2026-12-21 15:43 UTC | 1g 26s 44c | 1g 17s 0c | volatile | 10 of 12 | 2 | +117% |
-| Sage's Mantle of the Sorcerer | 6617 | 87s 0c | 2026-12-22 13:14 UTC | 1g 46s 98c | 1g 14s 48c | volatile | 12 of 12 | 4 | +73% |
-| Sage's Mantle of the Whale | 6617 | 20s 96c | 2026-12-22 13:14 UTC | 20s 96c | 20s 23c | moving | 10 of 12 | 4 | +7% |
+| Sage's Mantle of the Physician | 6617 | 2g 20s 96c | 2026-12-22 13:14 UTC | 1g 44s 48c | 1g 20s 47c | volatile | 12 of 12 | 2 | +70% |
+| Sage's Mantle of the Prophet | 6617 | 71s 0c | 2026-12-22 13:14 UTC | 1g 26s 44c | 1g 14s 0c | volatile | 11 of 12 | 2 | +41% |
+| Sage's Mantle of the Sorcerer | 6617 | 90s 0c | 2026-12-22 13:14 UTC | 1g 46s 98c | 1g 14s 48c | volatile | 12 of 12 | 4 | +73% |
+| Sage's Mantle of the Whale | 6617 | 20s 96c | 2026-12-22 13:14 UTC | 20s 48c | 19s 75c | moving | 10 of 12 | 4 | +5% |
 | Sage's Pants | 6616 | 25s 36c | 2026-12-22 13:14 UTC | 22s 99c | 22s 99c | steady | 12 of 12 | 26 | +0% |
 | Sage's Pants of Arcane Protection | 6616 | 29s 0c | 2026-12-21 15:43 UTC | 22s 0c | 25s 50c | moving | 6 of 12 | 1 | -24% |
 | Sage's Pants of Arcane Wrath | 6616 | 1g 18s 38c | 2026-12-22 13:14 UTC | 1g 9s 60c | 1g 19s 44c | moving | 8 of 12 | 1 | -18% |
@@ -12661,7 +12661,7 @@
 | Shadoweave Mask | 10025 | 1g 97s 0c | 2026-12-22 13:14 UTC | 1g 97s 49c | 2g 2s 37c | steady | 12 of 12 | 45 | -6% |
 | Shadoweave Pants | 10002 | 2g 40s 0c | 2026-12-22 13:14 UTC | 1g 39s 99c | 1g 39s 98c | moving | 12 of 12 | 18 | +7% |
 | Shadoweave Robe | 10004 | 2g 25s 0c | 2026-12-22 13:14 UTC | 1g 32s 49c | 1g 38s 17c | moving | 12 of 12 | 38 | -8% |
-| Shadoweave Shoulders | 10028 | 2g 50s 0c | 2026-12-22 13:14 UTC | 1g 95s 48c | 1g 94s 47c | moving | 12 of 12 | 42 | +1% |
+| Shadoweave Shoulders | 10028 | 2g 50s 0c | 2026-12-22 13:14 UTC | 1g 95s 48c | 1g 94s 47c | moving | 12 of 12 | 44 | +1% |
 | Shal'ma's Shawl | 286746 | 99s 45c | 2026-12-22 13:14 UTC | 99s 72c | 99s 90c | moving | 11 of 12 | 4 | +0% |
 | Shaper's Robe | 287037 | 35g 24s 23c | 2026-12-22 13:14 UTC | 16g 99s 98c | 34g 62s 10c | volatile | 12 of 12 | 8 | -65% |
 | Shifting Cloak | 18511 | 214g 90s 0c | 2026-12-22 13:14 UTC | 211g 99s 0c | 236g 38s 87c | moving | 12 of 12 | 4 | -24% |
@@ -12870,7 +12870,7 @@
 | Shimmering Trousers of the Whale | 6568 | 45s 0c | 2026-12-22 13:14 UTC | 9s 90c | 10s 0c | moving | 12 of 12 | 4 | -6% |
 | Silk Headband | 7050 | 17s 97c | 2026-12-22 13:14 UTC | 17s 98c | 17s 95c | moving | 12 of 12 | 92 | +10% |
 | Silk Wizard Hat | 3345 | 1g 5s 0c | 2026-12-21 15:43 UTC | 1g 34s 50c | 1g 30s 0c | moving | 11 of 12 | 3 | +4% |
-| Silk-threaded Trousers | 1929 | 2g 0s 4c | 2026-12-22 13:14 UTC | 2g 35s 4c | 1g 72s 99c | volatile | 12 of 12 | 16 | +55% |
+| Silk-threaded Trousers | 1929 | 10g 0s 99c | 2026-12-22 13:14 UTC | 2g 35s 4c | 1g 72s 99c | volatile | 12 of 12 | 16 | +55% |
 | Silksand Boots | 14418 | 30s 95c | 2026-12-22 13:14 UTC | 30s 98c | 33s 0c | steady | 12 of 12 | 8 | -11% |
 | Silksand Bracers | 14419 | 27s 0c | 2026-12-22 13:14 UTC | 23s 50c | 20s 7c | moving | 12 of 12 | 7 | +17% |
 | Silksand Cape | 14420 | 40s 0c | 2026-12-22 13:14 UTC | 32s 80c | 32s 98c | moving | 12 of 12 | 8 | -20% |
@@ -12878,13 +12878,13 @@
 | Silksand Girdle | 14426 | 30s 84c | 2026-12-22 13:14 UTC | 26s 58c | 22s 90c | moving | 12 of 12 | 8 | +16% |
 | Silksand Gloves | 14422 | 30s 0c | 2026-12-22 13:14 UTC | 27s 75c | 28s 95c | steady | 12 of 12 | 8 | -4% |
 | Silksand Legwraps | 14424 | 53s 76c | 2026-12-22 13:14 UTC | 54s 0c | 54s 49c | steady | 12 of 12 | 12 | -9% |
-| Silksand Shoulder Pads | 14423 | 36s 0c | 2026-12-22 13:14 UTC | 36s 50c | 35s 0c | steady | 12 of 12 | 6 | +4% |
+| Silksand Shoulder Pads | 14423 | 45s 99c | 2026-12-22 13:14 UTC | 36s 50c | 35s 0c | steady | 12 of 12 | 6 | +4% |
 | Silksand Tunic | 14417 | 2g 50s 88c | 2026-12-22 13:14 UTC | 58s 93c | 58s 99c | steady | 12 of 12 | 8 | -2% |
 | Silksand Wraps | 14425 | 62s 83c | 2026-12-22 13:14 UTC | 62s 83c | 62s 95c | steady | 12 of 12 | 12 | +0% |
 | Silkspun Gloves | 282636 | 1g 99s 99c | 2026-12-09 09:37 UTC | 1g 99s 99c |  | moving | 2 of 12 | 1 |  |
 | Silver Dress Robes | 2618 | 4g 98s 98c | 2026-12-21 15:43 UTC | 2g 79s 0c | 2g 80s 0c | volatile | 9 of 12 | 1 | +0% |
 | Silver-lined Bracers | 3224 | 1g 98s 50c | 2026-12-22 13:14 UTC | 6g 49s 0c | 6g 49s 0c | volatile | 4 of 12 | 1 |  |
-| Silver-thread Amice | 6395 | 20s 15c | 2026-12-22 13:14 UTC | 19s 57c | 18s 99c | moving | 12 of 12 | 38 | +6% |
+| Silver-thread Amice | 6395 | 20s 15c | 2026-12-22 13:14 UTC | 19s 42c | 18s 99c | moving | 12 of 12 | 38 | +5% |
 | Silver-thread Armor | 7110 | 27s 47c | 2026-12-22 13:14 UTC | 31s 90c | 28s 23c | volatile | 12 of 12 | 14 | +37% |
 | Silver-thread Boots | 6394 | 17s 90c | 2026-12-22 13:14 UTC | 18s 49c | 18s 95c | moving | 12 of 12 | 30 | -7% |
 | Silver-thread Cloak | 4713 | 18s 0c | 2026-12-22 13:14 UTC | 19s 39c | 19s 39c | volatile | 12 of 12 | 28 | +1% |
@@ -13151,33 +13151,33 @@
 | Sorcerer Hat of the Sorcerer | 9878 | 2g 65s 96c | 2026-12-22 13:14 UTC | 2g 27s 48c | 1g 89s 0c | volatile | 11 of 12 | 3 | +20% |
 | Sorcerer Hat of the Whale | 9878 | 64s 98c | 2026-12-22 13:14 UTC | 47s 0c | 45s 0c | moving | 11 of 12 | 4 | +5% |
 | Sorcerer Mantle | 9881 | 49s 66c | 2026-12-22 13:14 UTC | 43s 74c | 43s 8c | steady | 12 of 12 | 51 | +3% |
-| Sorcerer Mantle of Arcane Protection | 9881 | 49s 99c | 2026-12-22 13:14 UTC | 46s 48c | 53s 0c | steady | 9 of 12 | 1 | -13% |
-| Sorcerer Mantle of Arcane Wrath | 9881 | 1g 65s 0c | 2026-12-22 13:14 UTC | 1g 27s 0c | 99s 99c | volatile | 9 of 12 | 1 | +27% |
-| Sorcerer Mantle of Fiery Wrath | 9881 | 1g 19s 0c | 2026-12-19 21:49 UTC | 1g 96s 0c | 1g 57s 50c | volatile | 8 of 12 | 1 | +309% |
+| Sorcerer Mantle of Arcane Protection | 9881 | 49s 99c | 2026-12-22 13:14 UTC | 45s 99c | 53s 0c | steady | 9 of 12 | 1 | -14% |
+| Sorcerer Mantle of Arcane Wrath | 9881 | 1g 65s 0c | 2026-12-22 13:14 UTC | 1g 19s 86c | 99s 99c | volatile | 9 of 12 | 2 | +20% |
+| Sorcerer Mantle of Fiery Wrath | 9881 | 1g 19s 0c | 2026-12-22 13:14 UTC | 1g 19s 0c | 1g 19s 0c | volatile | 9 of 12 | 1 | -40% |
 | Sorcerer Mantle of Fire Protection | 9881 | 50s 0c | 2026-12-22 13:14 UTC | 3g 47s 48c | 55s 0c | volatile | 9 of 12 | 1 | +639% |
 | Sorcerer Mantle of Frost Protection | 9881 | 44s 89c | 2026-12-21 15:43 UTC | 75s 44c | 52s 50c | moving | 6 of 12 | 1 | +51% |
 | Sorcerer Mantle of Frozen Wrath | 9881 | 1g 65s 0c | 2026-12-22 13:14 UTC | 2g 0s 2c | 2g 45s 50c | moving | 12 of 12 | 2 | -26% |
-| Sorcerer Mantle of Healing | 9881 | 49s 99c | 2026-12-22 13:14 UTC | 2g 41s 97c | 55s 0c | volatile | 11 of 12 | 1 | +348% |
+| Sorcerer Mantle of Healing | 9881 | 2g 9s 99c | 2026-12-22 13:14 UTC | 2g 41s 97c | 55s 0c | volatile | 11 of 12 | 1 | +348% |
 | Sorcerer Mantle of Holy Wrath | 9881 | 1g 26s 72c | 2026-12-22 13:14 UTC | 1g 13s 36c | 1g 0s 0c | volatile | 9 of 12 | 1 | +27% |
 | Sorcerer Mantle of Intellect | 9881 | 43s 0c | 2026-11-24 16:00 UTC | 43s 0c |  | steady | 0 of 12 |  |  |
 | Sorcerer Mantle of Intellect (2) | 9881 | 49s 66c | 2026-12-22 13:14 UTC | 43s 93c | 44s 40c | steady | 12 of 12 | 4 | -3% |
-| Sorcerer Mantle of Magic | 9881 | 3g 74s 99c | 2026-12-22 13:14 UTC | 3g 87s 49c | 2g 75s 52c | volatile | 12 of 12 | 1 | +120% |
+| Sorcerer Mantle of Magic | 9881 | 3g 74s 99c | 2026-12-22 13:14 UTC | 3g 11s 52c | 2g 23s 5c | volatile | 12 of 12 | 2 | +77% |
 | Sorcerer Mantle of Nature Protection | 9881 | 49s 99c | 2026-12-19 21:49 UTC | 55s 81c | 54s 90c | moving | 6 of 12 | 1 | +3% |
 | Sorcerer Mantle of Shadow Protection | 9881 | 44s 89c | 2026-12-21 15:43 UTC | 43s 93c | 45s 0c | moving | 7 of 12 | 1 | -6% |
 | Sorcerer Mantle of Shadow Wrath | 9881 | 5g 74s 99c | 2026-12-22 13:14 UTC | 5g 38s 15c | 5g 1s 32c | moving | 9 of 12 | 1 | +7% |
 | Sorcerer Mantle of Spirit | 9881 | 44s 99c | 2026-11-24 16:00 UTC | 44s 99c |  | too new | 0 of 12 |  |  |
-| Sorcerer Mantle of Spirit (2) | 9881 | 64s 99c | 2026-12-22 13:14 UTC | 44s 41c | 46s 96c | moving | 11 of 12 | 2 | -9% |
+| Sorcerer Mantle of Spirit (2) | 9881 | 64s 99c | 2026-12-22 13:14 UTC | 44s 41c | 46s 96c | steady | 11 of 12 | 3 | -9% |
 | Sorcerer Mantle of Stamina | 9881 | 45s 0c | 2026-11-24 16:00 UTC | 88s 0c |  | moving | 0 of 12 |  |  |
 | Sorcerer Mantle of Stamina (2) | 9881 | 88s 88c | 2026-12-22 13:14 UTC | 43s 93c | 44s 40c | moving | 12 of 12 | 5 | -6% |
-| Sorcerer Mantle of the Channeler | 9881 | 46s 87c | 2026-12-21 15:43 UTC | 42s 49c | 42s 98c | steady | 11 of 12 | 6 | -8% |
-| Sorcerer Mantle of the Eagle | 9881 | 79s 99c | 2026-12-22 13:14 UTC | 80s 44c | 54s 50c | moving | 12 of 12 | 6 | +71% |
-| Sorcerer Mantle of the Elder | 9881 | 49s 66c | 2026-12-22 13:14 UTC | 43s 74c | 44s 92c | steady | 11 of 12 | 5 | -3% |
-| Sorcerer Mantle of the Hierophant | 9881 | 50g 0s 0c | 2026-12-18 20:18 UTC | 63s 62c | 53s 95c | volatile | 8 of 12 | 2 | +35% |
-| Sorcerer Mantle of the Owl | 9881 | 49s 66c | 2026-12-22 13:14 UTC | 43s 98c | 44s 99c | steady | 12 of 12 | 3 | -3% |
+| Sorcerer Mantle of the Channeler | 9881 | 49s 0c | 2026-12-22 13:14 UTC | 44s 92c | 43s 99c | steady | 12 of 12 | 5 | +3% |
+| Sorcerer Mantle of the Eagle | 9881 | 79s 99c | 2026-12-22 13:14 UTC | 68s 22c | 52s 0c | volatile | 12 of 12 | 6 | +45% |
+| Sorcerer Mantle of the Elder | 9881 | 1g 18s 89c | 2026-12-22 13:14 UTC | 43s 74c | 44s 92c | steady | 11 of 12 | 5 | -3% |
+| Sorcerer Mantle of the Hierophant | 9881 | 70s 98c | 2026-12-22 13:14 UTC | 1g 55s 0c | 55s 0c | moving | 9 of 12 | 2 | +210% |
+| Sorcerer Mantle of the Owl | 9881 | 50s 0c | 2026-12-22 13:14 UTC | 43s 98c | 44s 99c | steady | 12 of 12 | 3 | -3% |
 | Sorcerer Mantle of the Physician | 9881 | 52s 79c | 2026-12-22 13:14 UTC | 51s 39c | 53s 89c | volatile | 6 of 12 | 2 | -28% |
 | Sorcerer Mantle of the Prophet | 9881 | 85s 48c | 2026-12-22 13:14 UTC | 65s 85c | 58s 0c | moving | 9 of 12 | 2 | +17% |
-| Sorcerer Mantle of the Sorcerer | 9881 | 49s 99c | 2026-12-22 13:14 UTC | 56s 39c | 49s 99c | moving | 12 of 12 | 5 | +30% |
-| Sorcerer Mantle of the Whale | 9881 | 49s 99c | 2026-12-22 13:14 UTC | 46s 48c | 45s 75c | moving | 12 of 12 | 2 | +2% |
+| Sorcerer Mantle of the Sorcerer | 9881 | 1g 26s 10c | 2026-12-22 13:14 UTC | 56s 39c | 49s 99c | moving | 12 of 12 | 5 | +30% |
+| Sorcerer Mantle of the Whale | 9881 | 49s 99c | 2026-12-22 13:14 UTC | 45s 99c | 45s 75c | moving | 12 of 12 | 2 | +1% |
 | Sorcerer Pants | 9883 | 50s 19c | 2026-12-22 13:14 UTC | 50s 20c | 50s 27c | steady | 12 of 12 | 38 | +0% |
 | Sorcerer Pants of Arcane Protection | 9883 | 97s 0c | 2026-12-22 13:14 UTC | 69s 90c | 51s 0c | volatile | 10 of 12 | 1 | +37% |
 | Sorcerer Pants of Arcane Wrath | 9883 | 1g 50s 0c | 2026-12-22 13:14 UTC | 2g 49s 50c | 2g 99s 0c | volatile | 9 of 12 | 2 | -38% |
@@ -13350,7 +13350,7 @@
 | Spider Belt | 4328 | 45s 0c | 2026-12-22 13:14 UTC | 53s 0c | 37s 69c | volatile | 12 of 12 | 36 | +55% |
 | Spider Silk Slippers | 4321 | 59s 70c | 2026-12-22 13:14 UTC | 50s 99c | 52s 96c | moving | 12 of 12 | 80 | -4% |
 | Spider Web Robe | 3328 | 6s 0c | 2026-12-22 13:14 UTC | 5s 88c | 2s 70c | volatile | 12 of 12 | 15 | +183% |
-| Spidersilk Boots | 4320 | 94s 85c | 2026-12-22 13:14 UTC | 92s 87c | 95s 37c | steady | 12 of 12 | 97 | -6% |
+| Spidersilk Boots | 4320 | 94s 85c | 2026-12-22 13:14 UTC | 92s 87c | 95s 36c | steady | 12 of 12 | 102 | -6% |
 | Spiked Chain Cloak | 15519 | 8s 50c | 2026-12-22 13:14 UTC | 8s 94c | 9s 99c | steady | 12 of 12 | 26 | -11% |
 | Spiked Chain Cloak of Agility | 15519 | 1g 8s 0c | 2026-12-22 13:14 UTC | 1g 1s 76c | 72s 76c | volatile | 10 of 12 | 4 | +117% |
 | Spiked Chain Cloak of Arcane Protection | 15519 | 12s 0c | 2026-12-19 21:49 UTC | 12s 0c | 11s 98c | steady | 6 of 12 | 1 | +0% |
@@ -13451,7 +13451,7 @@
 | Stormcloth Gloves | 10011 | 1g 49s 93c | 2026-12-22 13:14 UTC | 1g 24s 96c | 1g 33s 0c | moving | 11 of 12 | 6 | -6% |
 | Stormcloth Headband | 10032 | 1g 69s 0c | 2026-12-22 13:14 UTC | 1g 69s 0c | 1g 40s 0c | moving | 11 of 12 | 22 | +29% |
 | Stormcloth Pants | 10010 | 4g 29s 99c | 2026-12-22 13:14 UTC | 2g 19s 83c | 2g 85s 99c | volatile | 11 of 12 | 8 | -48% |
-| Stormcloth Shoulders | 10038 | 1g 70s 0c | 2026-12-22 13:14 UTC | 2g 0s 0c | 1g 99s 96c | steady | 10 of 12 | 10 | +1% |
+| Stormcloth Shoulders | 10038 | 4g 99s 99c | 2026-12-22 13:14 UTC | 2g 0s 0c | 1g 99s 96c | steady | 10 of 12 | 10 | +1% |
 | Stretched Footpads | 287007 | 3g 10s 0c | 2026-12-22 13:14 UTC | 3g 21s 66c | 1g 55s 48c | volatile | 12 of 12 | 16 | +180% |
 | Superior Cloak | 9805 | 10s 27c | 2026-12-22 13:14 UTC | 8s 36c | 8s 24c | moving | 12 of 12 | 55 | +1% |
 | Superior Cloak of Agility | 9805 | 89s 69c | 2026-12-19 21:49 UTC | 66s 0c | 66s 0c | volatile | 10 of 12 | 4 | -12% |
@@ -13584,7 +13584,7 @@
 | Tattered Cloth Gloves | 711 | 83s 99c | 2026-12-22 13:14 UTC | 33s 43c | 34s 74c | steady | 12 of 12 | 40 | -4% |
 | Tattered Cloth Pants | 194 | 35s 0c | 2026-12-22 13:14 UTC | 35s 0c | 37s 86c | steady | 12 of 12 | 38 | -8% |
 | Tattered Cloth Vest | 193 | 69s 99c | 2026-12-22 13:14 UTC | 70s 49c | 60s 41c | volatile | 12 of 12 | 28 | +182% |
-| Tattered Kirin Tor Cloak | 286994 | 34g 10s 9c | 2026-12-22 13:14 UTC | 39g 5s 4c | 20g 0s 0c | volatile | 12 of 12 | 3 | +98% |
+| Tattered Kirin Tor Cloak | 286994 | 34g 10s 9c | 2026-12-22 13:14 UTC | 39g 2s 9c | 20g 0s 0c | volatile | 12 of 12 | 3 | +98% |
 | Thendal Apprentice's Boots | 271659 | 4g 57s 0c | 2026-12-22 13:14 UTC | 7g 1s 0c | 7g 1s 0c | moving | 3 of 12 | 1 |  |
 | Thendal Apprentice's Pants | 271658 | 6g 0s 0c | 2026-11-28 10:37 UTC | 6g 0s 0c |  | volatile | 0 of 12 |  |  |
 | Thendal Novice's Boots | 271661 | 5g 55s 55c | 2026-12-22 13:14 UTC | 7g 99s 49c | 7g 99s 49c | volatile | 12 of 12 | 11 | +24% |
@@ -13832,13 +13832,13 @@
 | Thistlefur Jerkin of the Prophet | 14202 | 80s 74c | 2026-12-22 13:14 UTC | 80s 74c | 79s 97c | steady | 3 of 12 | 1 |  |
 | Thistlefur Jerkin of the Sorcerer | 14202 | 99s 0c | 2026-12-21 15:43 UTC | 1g 29s 40c | 1g 34s 39c | moving | 6 of 12 | 1 | -10% |
 | Thistlefur Jerkin of the Whale | 14202 | 60s 0c | 2026-12-19 21:49 UTC | 54s 50c | 48s 99c | moving | 6 of 12 | 2 | +11% |
-| Thistlefur Mantle | 14201 | 44s 0c | 2026-12-22 13:14 UTC | 22s 0c | 23s 99c | volatile | 12 of 12 | 17 | -18% |
+| Thistlefur Mantle | 14201 | 44s 0c | 2026-12-22 13:14 UTC | 22s 0c | 23s 99c | moving | 12 of 12 | 17 | -18% |
 | Thistlefur Mantle of Arcane Protection | 14201 | 28s 48c | 2026-12-06 12:49 UTC | 21s 98c |  | steady | 0 of 12 |  |  |
-| Thistlefur Mantle of Arcane Wrath | 14201 | 1g 3s 0c | 2026-12-15 20:23 UTC | 1g 51s 50c |  | volatile | 2 of 12 | 2 | -50% |
+| Thistlefur Mantle of Arcane Wrath | 14201 | 99s 99c | 2026-12-22 13:14 UTC | 99s 99c | 1g 3s 0c | volatile | 3 of 12 | 1 |  |
 | Thistlefur Mantle of Fiery Wrath | 14201 | 21s 99c | 2026-12-19 21:49 UTC | 50s 45c | 31s 0c | volatile | 5 of 12 | 1 |  |
-| Thistlefur Mantle of Fire Protection | 14201 | 68s 99c | 2026-12-22 13:14 UTC | 68s 99c | 68s 99c | moving | 5 of 12 | 1 |  |
+| Thistlefur Mantle of Fire Protection | 14201 | 68s 99c | 2026-12-22 13:14 UTC | 40s 0c | 60s 75c | volatile | 5 of 12 | 1 |  |
 | Thistlefur Mantle of Frost Protection | 14201 | 21s 99c | 2026-12-21 15:43 UTC | 21s 99c |  | volatile | 2 of 12 | 1 |  |
-| Thistlefur Mantle of Frozen Wrath | 14201 | 2g 31s 28c | 2026-12-19 21:49 UTC | 2g 60s 14c | 2g 31s 28c | steady | 3 of 12 | 1 |  |
+| Thistlefur Mantle of Frozen Wrath | 14201 | 2g 31s 28c | 2026-12-22 13:14 UTC | 2g 31s 28c | 2g 31s 28c | steady | 4 of 12 | 1 |  |
 | Thistlefur Mantle of Healing | 14201 | 4g 23s 0c | 2026-12-18 20:18 UTC | 1g 96s 4c | 1g 96s 4c | steady | 4 of 12 | 1 |  |
 | Thistlefur Mantle of Holy Wrath | 14201 | 25s 0c | 2026-12-18 20:18 UTC | 26s 50c |  | volatile | 2 of 12 | 1 |  |
 | Thistlefur Mantle of Intellect | 14201 | 89s 75c | 2026-11-24 16:00 UTC | 84s 87c |  | too new | 0 of 12 |  |  |
@@ -13846,18 +13846,18 @@
 | Thistlefur Mantle of Magic | 14201 | 3g 55s 75c | 2026-12-21 15:43 UTC | 3g 20s 65c | 3g 20s 43c | steady | 5 of 12 | 1 |  |
 | Thistlefur Mantle of Nature Protection | 14201 | 22s 0c | 2026-12-18 20:18 UTC | 39s 15c | 39s 15c | volatile | 4 of 12 | 1 | +54% |
 | Thistlefur Mantle of Shadow Protection | 14201 | 23s 0c | 2026-12-18 20:18 UTC | 27s 0c | 25s 0c | steady | 4 of 12 | 1 | +22% |
-| Thistlefur Mantle of Shadow Wrath | 14201 | 4g 67s 85c | 2026-12-19 08:23 UTC | 4g 67s 85c | 4g 67s 85c | moving | 3 of 12 | 1 | +28% |
+| Thistlefur Mantle of Shadow Wrath | 14201 | 4g 67s 85c | 2026-12-22 13:14 UTC | 4g 67s 85c | 4g 67s 85c | steady | 4 of 12 | 1 |  |
 | Thistlefur Mantle of Spirit | 14201 | 60s 75c | 2026-11-24 16:00 UTC | 20s 75c |  | volatile | 0 of 12 |  |  |
 | Thistlefur Mantle of Spirit (2) | 14201 | 44s 0c | 2026-12-22 13:14 UTC | 22s 0c | 34s 15c | volatile | 10 of 12 | 1 | -66% |
 | Thistlefur Mantle of Stamina | 14201 | 69s 75c | 2026-11-24 16:00 UTC | 39s 75c |  | volatile | 0 of 12 |  |  |
 | Thistlefur Mantle of Stamina (2) | 14201 | 22s 0c | 2026-12-19 08:23 UTC | 26s 99c | 32s 71c | moving | 8 of 12 | 2 | +6% |
-| Thistlefur Mantle of the Channeler | 14201 | 98s 0c | 2026-12-19 21:49 UTC | 1g 9s 22c | 1g 9s 22c | volatile | 6 of 12 | 2 | +4% |
+| Thistlefur Mantle of the Channeler | 14201 | 3g 0s 0c | 2026-12-22 13:14 UTC | 1g 9s 22c | 1g 20s 44c | volatile | 7 of 12 | 2 | -9% |
 | Thistlefur Mantle of the Eagle | 14201 | 1g 0s 0c | 2026-12-19 21:49 UTC | 99s 90c | 89s 90c | moving | 8 of 12 | 2 | +33% |
-| Thistlefur Mantle of the Elder | 14201 | 1g 16s 99c | 2026-12-22 13:14 UTC | 1g 55s 0c | 1g 20s 44c | moving | 9 of 12 | 2 | +29% |
-| Thistlefur Mantle of the Hierophant | 14201 | 2g 47s 20c | 2026-12-21 15:43 UTC | 1g 61s 11c | 1g 0s 0c | volatile | 11 of 12 | 2 | +71% |
-| Thistlefur Mantle of the Owl | 14201 | 65s 97c | 2026-12-21 15:43 UTC | 50s 36c | 65s 97c | moving | 9 of 12 | 1 | -28% |
-| Thistlefur Mantle of the Physician | 14201 | 1g 61s 37c | 2026-12-19 21:49 UTC | 91s 68c | 89s 72c | volatile | 6 of 12 | 1 | -7% |
-| Thistlefur Mantle of the Prophet | 14201 | 68s 99c | 2026-12-15 20:23 UTC | 68s 99c |  | moving | 2 of 12 | 1 | -30% |
+| Thistlefur Mantle of the Elder | 14201 | 2g 1s 4c | 2026-12-22 13:14 UTC | 1g 55s 0c | 1g 20s 44c | moving | 9 of 12 | 2 | +29% |
+| Thistlefur Mantle of the Hierophant | 14201 | 35s 0c | 2026-12-22 13:14 UTC | 1g 61s 11c | 99s 54c | volatile | 12 of 12 | 2 | +118% |
+| Thistlefur Mantle of the Owl | 14201 | 49s 20c | 2026-12-22 13:14 UTC | 50s 36c | 58s 16c | volatile | 10 of 12 | 1 | -28% |
+| Thistlefur Mantle of the Physician | 14201 | 40s 0c | 2026-12-22 13:14 UTC | 40s 0c | 80s 44c | volatile | 7 of 12 | 1 | -55% |
+| Thistlefur Mantle of the Prophet | 14201 | 1g 10s 0c | 2026-12-22 13:14 UTC | 1g 10s 0c | 69s 0c | moving | 3 of 12 | 1 |  |
 | Thistlefur Mantle of the Sorcerer | 14201 | 90s 0c | 2026-12-22 13:14 UTC | 1g 15s 0c | 1g 20s 58c | volatile | 7 of 12 | 1 | -5% |
 | Thistlefur Mantle of the Whale | 14201 | 23s 0c | 2026-12-19 21:49 UTC | 36s 50c | 50s 0c | volatile | 9 of 12 | 2 | -40% |
 | Thistlefur Pants | 14203 | 94s 99c | 2026-12-22 13:14 UTC | 28s 99c | 36s 99c | moving | 12 of 12 | 14 | -24% |
@@ -13942,12 +13942,12 @@
 | Thistlefur Sandals of the Prophet | 14196 | 2g 29s 12c | 2026-12-19 21:49 UTC | 2g 29s 12c | 1g 20s 40c | volatile | 5 of 12 | 1 |  |
 | Thistlefur Sandals of the Sorcerer | 14196 | 1g 0s 0c | 2026-12-22 13:14 UTC | 1g 50s 0c | 1g 0s 0c | volatile | 9 of 12 | 2 | +50% |
 | Thistlefur Sandals of the Whale | 14196 | 26s 95c | 2026-12-22 13:14 UTC | 26s 0c | 25s 98c | moving | 10 of 12 | 1 | +0% |
-| Thoughtcast Boots | 10578 | 24g 98s 0c | 2026-12-22 13:14 UTC | 9g 50s 0c | 9g 50s 0c | volatile | 12 of 12 | 4 | +6% |
+| Thoughtcast Boots | 10578 | 24g 98s 0c | 2026-12-22 13:14 UTC | 9g 0s 0c | 9g 0s 0c | volatile | 12 of 12 | 4 | +1% |
 | Thug Boots | 121 | 1g 0s 0c | 2026-12-22 13:14 UTC | 1g 31s 58c | 1g 0s 1c | volatile | 12 of 12 | 6 | +32% |
 | Thug Boots | 6138 | 1g 89s 0c | 2026-12-22 13:14 UTC | 2g 44s 50c | 1g 89s 0c | volatile | 9 of 12 | 3 | +145% |
 | Thug Pants | 120 | 4g 95s 0c | 2026-12-22 13:14 UTC | 1g 0s 0c | 99s 0c | moving | 10 of 12 | 3 | +18% |
 | Thug Pants | 6137 | 90s 0c | 2026-12-22 13:14 UTC | 2g 46s 8c | 1g 18s 0c | volatile | 10 of 12 | 2 | +109% |
-| Tigerstrike Mantle | 13108 | 7g 49s 0c | 2026-12-22 13:14 UTC | 7g 99s 24c | 6g 81s 76c | moving | 12 of 12 | 22 | +22% |
+| Tigerstrike Mantle | 13108 | 7g 49s 0c | 2026-12-22 13:14 UTC | 7g 86s 24c | 6g 81s 76c | moving | 12 of 12 | 22 | +20% |
 | Tormented Cuffs | 287028 | 5g 96s 0c | 2026-12-22 13:14 UTC | 6g 30s 40c | 9g 20s 99c | volatile | 12 of 12 | 14 | -35% |
 | Tough Cloak | 1806 | 5s 0c | 2026-12-22 13:14 UTC | 5s 50c | 4s 98c | moving | 12 of 12 | 6 | +12% |
 | Tracker's Cloak | 9919 | 58s 0c | 2026-12-22 13:14 UTC | 52s 0c | 52s 5c | steady | 12 of 12 | 40 | -1% |
@@ -14000,7 +14000,7 @@
 | Traveler's Cloak | 8297 | 1g 25s 20c | 2026-12-22 13:14 UTC | 1g 20s 24c | 1g 17s 50c | steady | 12 of 12 | 30 | +6% |
 | Treads of Conviction | 273923 | 500g 0s 0c | 2026-12-22 13:14 UTC | 500g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Treads of Rotting Flesh | 284161 | 3g 98s 89c | 2026-12-22 13:14 UTC | 3g 98s 88c | 3g 98s 93c | steady | 8 of 12 | 2 | +0% |
-| Tree Bark Jacket | 1486 | 5g 76s 79c | 2026-12-22 13:14 UTC | 4g 64s 15c | 5g 53s 4c | volatile | 12 of 12 | 10 | -34% |
+| Tree Bark Jacket | 1486 | 5g 76s 79c | 2026-12-22 13:14 UTC | 4g 61s 0c | 5g 26s 15c | volatile | 12 of 12 | 10 | -34% |
 | Tribal Cloak | 4674 | 5s 0c | 2026-12-22 13:14 UTC | 80c | 80c | moving | 12 of 12 | 5 | -5% |
 | Trickster's Cloak | 15364 | 30s 98c | 2026-12-22 13:14 UTC | 34s 99c | 31s 24c | moving | 12 of 12 | 18 | +12% |
 | Trickster's Cloak of Agility | 15364 | 85s 0c | 2026-12-21 15:43 UTC | 1g 10s 0c | 1g 20s 0c | volatile | 11 of 12 | 2 | -11% |
@@ -14305,33 +14305,33 @@
 | Twilight Gloves of the Prophet | 7433 | 45s 0c | 2026-12-21 15:43 UTC | 92s 50c | 84s 99c | moving | 9 of 12 | 1 | +9% |
 | Twilight Gloves of the Sorcerer | 7433 | 69s 0c | 2026-12-22 13:14 UTC | 73s 49c | 75s 49c | moving | 12 of 12 | 6 | -15% |
 | Twilight Gloves of the Whale | 7433 | 24s 60c | 2026-12-22 13:14 UTC | 17s 97c | 18s 0c | steady | 11 of 12 | 3 | +0% |
-| Twilight Mantle | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 27s 48c | 27s 44c | steady | 12 of 12 | 57 | +0% |
+| Twilight Mantle | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 27s 48c | 27s 44c | steady | 12 of 12 | 58 | +0% |
 | Twilight Mantle of Arcane Protection | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 68s 50c | 30s 13c | volatile | 10 of 12 | 1 | +127% |
-| Twilight Mantle of Arcane Wrath | 7435 | 75s 82c | 2026-12-22 13:14 UTC | 86s 91c | 90s 99c | moving | 11 of 12 | 1 | -4% |
-| Twilight Mantle of Fiery Wrath | 7435 | 52s 82c | 2026-12-21 15:43 UTC | 52s 82c | 80s 2c | volatile | 10 of 12 | 2 | -50% |
-| Twilight Mantle of Fire Protection | 7435 | 50s 30c | 2026-12-21 15:43 UTC | 50s 30c | 44s 20c | moving | 6 of 12 | 1 | +77% |
-| Twilight Mantle of Frost Protection | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 79s 99c | 30s 30c | volatile | 7 of 12 | 1 | +167% |
+| Twilight Mantle of Arcane Wrath | 7435 | 75s 82c | 2026-12-22 13:14 UTC | 76s 47c | 90s 99c | moving | 11 of 12 | 1 | -16% |
+| Twilight Mantle of Fiery Wrath | 7435 | 99s 0c | 2026-12-22 13:14 UTC | 64s 72c | 95s 32c | volatile | 11 of 12 | 3 | -33% |
+| Twilight Mantle of Fire Protection | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 50s 30c | 40s 40c | moving | 7 of 12 | 1 | +45% |
+| Twilight Mantle of Frost Protection | 7435 | 1g 27s 40c | 2026-12-22 13:14 UTC | 79s 99c | 30s 30c | volatile | 7 of 12 | 1 | +167% |
 | Twilight Mantle of Frozen Wrath | 7435 | 2g 50s 0c | 2026-12-22 13:14 UTC | 2g 65s 0c | 2g 25s 0c | moving | 12 of 12 | 3 | +32% |
 | Twilight Mantle of Healing | 7435 | 3g 29s 88c | 2026-12-22 13:14 UTC | 2g 17s 43c | 1g 4s 99c | volatile | 9 of 12 | 2 | +129% |
-| Twilight Mantle of Holy Wrath | 7435 | 1g 0s 0c | 2026-12-22 13:14 UTC | 89s 22c | 71s 72c | moving | 6 of 12 | 1 | +38% |
+| Twilight Mantle of Holy Wrath | 7435 | 1g 0s 0c | 2026-12-22 13:14 UTC | 52s 91c | 64s 84c | volatile | 6 of 12 | 1 | -18% |
 | Twilight Mantle of Intellect | 7435 | 27s 48c | 2026-11-24 16:00 UTC | 27s 48c |  | steady | 0 of 12 |  |  |
-| Twilight Mantle of Intellect (2) | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 27s 49c | 27s 50c | moving | 11 of 12 | 3 | -3% |
-| Twilight Mantle of Magic | 7435 | 2g 98s 99c | 2026-12-22 13:14 UTC | 2g 98s 99c | 2g 98s 99c | moving | 11 of 12 | 1 | +11% |
-| Twilight Mantle of Nature Protection | 7435 | 27s 49c | 2026-12-21 15:43 UTC | 27s 49c | 27s 49c | moving | 7 of 12 | 1 | -16% |
+| Twilight Mantle of Intellect (2) | 7435 | 35s 40c | 2026-12-22 13:14 UTC | 27s 49c | 27s 50c | moving | 11 of 12 | 3 | -3% |
+| Twilight Mantle of Magic | 7435 | 3g 74s 99c | 2026-12-22 13:14 UTC | 2g 98s 99c | 2g 98s 99c | moving | 11 of 12 | 1 | +11% |
+| Twilight Mantle of Nature Protection | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 27s 49c | 27s 44c | moving | 8 of 12 | 1 | +0% |
 | Twilight Mantle of Shadow Protection | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 27s 49c | 27s 49c | steady | 9 of 12 | 1 | +0% |
 | Twilight Mantle of Shadow Wrath | 7435 | 4g 0s 0c | 2026-12-22 13:14 UTC | 4g 99s 55c | 4g 21s 82c | moving | 10 of 12 | 3 | +26% |
 | Twilight Mantle of Spirit | 7435 | 65s 49c | 2026-11-24 16:00 UTC | 34s 0c |  | volatile | 0 of 12 |  |  |
 | Twilight Mantle of Spirit (2) | 7435 | 27s 47c | 2026-12-22 13:14 UTC | 27s 49c | 27s 49c | steady | 11 of 12 | 3 | +1% |
 | Twilight Mantle of Stamina | 7435 | 27s 48c | 2026-11-24 16:00 UTC | 27s 48c |  | moving | 0 of 12 |  |  |
 | Twilight Mantle of Stamina (2) | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 27s 49c | 27s 50c | steady | 11 of 12 | 3 | +0% |
-| Twilight Mantle of the Channeler | 7435 | 77s 40c | 2026-12-22 13:14 UTC | 41s 30c | 30s 0c | volatile | 12 of 12 | 4 | +38% |
+| Twilight Mantle of the Channeler | 7435 | 77s 40c | 2026-12-22 13:14 UTC | 27s 54c | 28s 62c | volatile | 12 of 12 | 4 | -8% |
 | Twilight Mantle of the Eagle | 7435 | 85s 40c | 2026-12-22 13:14 UTC | 38s 47c | 27s 55c | volatile | 11 of 12 | 5 | +40% |
-| Twilight Mantle of the Elder | 7435 | 47s 93c | 2026-12-22 13:14 UTC | 27s 74c | 28s 99c | volatile | 12 of 12 | 4 | -59% |
+| Twilight Mantle of the Elder | 7435 | 47s 93c | 2026-12-22 13:14 UTC | 27s 49c | 27s 74c | volatile | 12 of 12 | 4 | -59% |
 | Twilight Mantle of the Hierophant | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 27s 49c | 27s 98c | volatile | 11 of 12 | 3 | -63% |
-| Twilight Mantle of the Owl | 7435 | 89s 49c | 2026-12-22 13:14 UTC | 27s 50c | 27s 50c | steady | 11 of 12 | 3 | +0% |
+| Twilight Mantle of the Owl | 7435 | 89s 49c | 2026-12-22 13:14 UTC | 27s 49c | 27s 49c | steady | 11 of 12 | 3 | +0% |
 | Twilight Mantle of the Physician | 7435 | 42s 2c | 2026-12-22 13:14 UTC | 55s 26c | 64s 29c | volatile | 12 of 12 | 4 | -28% |
-| Twilight Mantle of the Prophet | 7435 | 99s 89c | 2026-12-22 13:14 UTC | 55s 84c | 57s 51c | volatile | 12 of 12 | 4 | -7% |
-| Twilight Mantle of the Sorcerer | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 38s 83c | 49s 4c | moving | 12 of 12 | 6 | -21% |
+| Twilight Mantle of the Prophet | 7435 | 99s 89c | 2026-12-22 13:14 UTC | 50s 92c | 52s 82c | volatile | 12 of 12 | 4 | -15% |
+| Twilight Mantle of the Sorcerer | 7435 | 59s 30c | 2026-12-22 13:14 UTC | 38s 83c | 49s 4c | moving | 12 of 12 | 6 | -21% |
 | Twilight Mantle of the Whale | 7435 | 27s 40c | 2026-12-22 13:14 UTC | 27s 49c | 27s 49c | steady | 12 of 12 | 4 | +0% |
 | Twilight Pants | 7431 | 38s 98c | 2026-12-22 13:14 UTC | 38s 94c | 38s 92c | steady | 12 of 12 | 45 | +0% |
 | Twilight Pants of Arcane Protection | 7431 | 42s 97c | 2026-12-18 20:18 UTC | 42s 60c | 40s 76c | steady | 6 of 12 | 1 | +9% |
@@ -14403,7 +14403,7 @@
 | Venomshroud Boots | 14438 | 1g 20s 0c | 2026-12-22 13:14 UTC | 1g 2s 93c | 1g 2s 94c | steady | 12 of 12 | 22 | -1% |
 | Venomshroud Cape | 14440 | 1g 6s 0c | 2026-12-22 13:14 UTC | 1g 6s 50c | 1g 3s 99c | steady | 12 of 12 | 24 | +6% |
 | Venomshroud Leggings | 14444 | 1g 35s 89c | 2026-12-22 13:14 UTC | 1g 32s 99c | 1g 24s 55c | moving | 12 of 12 | 18 | +15% |
-| Venomshroud Mantle | 14443 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 0s 50c | 1g 0s 50c | steady | 12 of 12 | 14 | -4% |
+| Venomshroud Mantle | 14443 | 1g 6s 99c | 2026-12-22 13:14 UTC | 1g 0s 50c | 1g 0s 50c | steady | 12 of 12 | 16 | -4% |
 | Venomshroud Mask | 14441 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 5s 99c | 1g 6s 49c | steady | 12 of 12 | 16 | -4% |
 | Venomshroud Mitts | 14442 | 1g 8s 96c | 2026-12-22 13:14 UTC | 1g 5s 39c | 1g 3s 99c | steady | 12 of 12 | 18 | +5% |
 | Venomshroud Silk Robes | 14445 | 1g 29s 0c | 2026-12-22 13:14 UTC | 1g 36s 50c | 1g 29s 99c | steady | 12 of 12 | 8 | +7% |
@@ -14415,7 +14415,7 @@
 | Violet Robes | 5767 | 1g 4s 0c | 2026-12-22 13:14 UTC | 3g 48s 90c | 5g 99s 49c | volatile | 12 of 12 | 4 | -42% |
 | Violet Sorcerer's Leggings | 286988 | 18g 99s 49c | 2026-12-22 13:14 UTC | 18g 87s 24c | 18g 87s 24c | steady | 12 of 12 | 6 | -2% |
 | Violet Sorcerer's Sandals | 286987 | 20g 97s 0c | 2026-12-22 13:14 UTC | 10g 94s 97c | 8g 89s 0c | volatile | 12 of 12 | 12 | +27% |
-| Violet Sorcerer's Wraps | 286989 | 10g 0s 0c | 2026-12-22 13:14 UTC | 8g 99s 49c | 8g 24s 93c | moving | 12 of 12 | 12 | +11% |
+| Violet Sorcerer's Wraps | 286989 | 10g 0s 0c | 2026-12-22 13:14 UTC | 8g 52s 42c | 8g 24s 93c | moving | 12 of 12 | 12 | +5% |
 | Vital Boots | 14214 | 32s 96c | 2026-12-22 13:14 UTC | 26s 98c | 20s 92c | moving | 12 of 12 | 20 | +30% |
 | Vital Boots of Arcane Protection | 14214 | 32s 99c | 2026-12-19 21:49 UTC | 33s 74c | 32s 99c | moving | 7 of 12 | 1 | +62% |
 | Vital Boots of Arcane Wrath | 14214 | 2g 41s 8c | 2026-12-14 19:00 UTC | 1g 73s 53c | 2g 41s 8c | moving | 3 of 12 | 2 | -28% |
@@ -14659,7 +14659,7 @@
 | Vital Shoulders of Fiery Wrath | 14212 | 1g 9s 45c | 2026-12-22 13:14 UTC | 1g 9s 45c | 99s 0c | volatile | 7 of 12 | 1 | +18% |
 | Vital Shoulders of Fire Protection | 14212 | 29s 49c | 2026-12-22 13:14 UTC | 30s 19c | 86s 99c | moving | 5 of 12 | 1 | -65% |
 | Vital Shoulders of Frost Protection | 14212 | 29s 47c | 2026-12-22 13:14 UTC | 29s 47c | 29s 47c | steady | 4 of 12 | 1 |  |
-| Vital Shoulders of Frozen Wrath | 14212 | 2g 23s 23c | 2026-12-14 19:00 UTC | 1g 99s 0c |  | moving | 2 of 12 | 2 |  |
+| Vital Shoulders of Frozen Wrath | 14212 | 4g 55s 91c | 2026-12-22 13:14 UTC | 4g 55s 91c | 2g 23s 23c | volatile | 3 of 12 | 1 |  |
 | Vital Shoulders of Healing | 14212 | 79s 89c | 2026-12-19 08:23 UTC | 1g 85s 42c | 1g 86s 15c | volatile | 5 of 12 | 1 | -1% |
 | Vital Shoulders of Holy Wrath | 14212 | 75s 0c | 2026-12-22 13:14 UTC | 75s 0c | 75s 0c | volatile | 9 of 12 | 1 | +0% |
 | Vital Shoulders of Intellect | 14212 | 22s 0c | 2026-11-24 16:00 UTC | 24s 0c |  | volatile | 0 of 12 |  |  |
@@ -14667,20 +14667,20 @@
 | Vital Shoulders of Magic | 14212 | 1g 7s 0c | 2026-12-19 21:49 UTC | 2g 30s 0c | 2g 52s 55c | moving | 5 of 12 | 1 | -11% |
 | Vital Shoulders of Nature Protection | 14212 | 24s 99c | 2026-12-06 12:49 UTC | 24s 11c |  | steady | 2 of 12 | 1 | -4% |
 | Vital Shoulders of Shadow Protection | 14212 | 28s 0c | 2026-12-22 13:14 UTC | 36s 99c |  | too new | 2 of 12 | 1 |  |
-| Vital Shoulders of Shadow Wrath | 14212 | 5g 27s 48c | 2026-12-21 15:43 UTC | 4g 77s 48c |  | too new | 2 of 12 | 1 |  |
+| Vital Shoulders of Shadow Wrath | 14212 | 4g 46s 58c | 2026-12-22 13:14 UTC | 4g 46s 58c | 4g 46s 58c | steady | 3 of 12 | 1 |  |
 | Vital Shoulders of Spirit | 14212 | 24s 0c | 2026-11-23 15:16 UTC | 24s 0c |  | too new | 0 of 12 |  |  |
 | Vital Shoulders of Spirit (2) | 14212 | 28s 40c | 2026-12-22 13:14 UTC | 30s 42c | 29s 73c | volatile | 12 of 12 | 2 | +24% |
 | Vital Shoulders of Stamina | 14212 | 22s 0c | 2026-11-24 16:00 UTC | 24s 0c |  | steady | 0 of 12 |  |  |
-| Vital Shoulders of Stamina (2) | 14212 | 29s 49c | 2026-12-21 15:43 UTC | 30s 0c | 29s 49c | moving | 9 of 12 | 1 | +20% |
+| Vital Shoulders of Stamina (2) | 14212 | 28s 0c | 2026-12-22 13:14 UTC | 29s 74c | 28s 74c | moving | 10 of 12 | 2 | +23% |
 | Vital Shoulders of the Channeler | 14212 | 69s 45c | 2026-12-22 13:14 UTC | 77s 50c | 89s 99c | moving | 12 of 12 | 3 | -23% |
 | Vital Shoulders of the Eagle | 14212 | 72s 0c | 2026-12-19 21:49 UTC | 85s 49c | 89s 98c | moving | 9 of 12 | 1 | -1% |
 | Vital Shoulders of the Elder | 14212 | 67s 0c | 2026-12-19 21:49 UTC | 75s 0c | 83s 81c | volatile | 8 of 12 | 4 | -24% |
-| Vital Shoulders of the Hierophant | 14212 | 79s 99c | 2026-12-15 20:23 UTC | 79s 99c | 79s 99c | volatile | 5 of 12 | 2 | -60% |
-| Vital Shoulders of the Owl | 14212 | 30s 90c | 2026-12-18 20:18 UTC | 45s 94c | 60s 98c | volatile | 7 of 12 | 2 | +96% |
+| Vital Shoulders of the Hierophant | 14212 | 80s 0c | 2026-12-22 13:14 UTC | 79s 99c | 79s 99c | moving | 6 of 12 | 2 | +27% |
+| Vital Shoulders of the Owl | 14212 | 60s 98c | 2026-12-22 13:14 UTC | 30s 90c | 60s 98c | volatile | 8 of 12 | 2 | -49% |
 | Vital Shoulders of the Physician | 14212 | 2g 63s 28c | 2026-12-22 13:14 UTC | 1g 9s 8c | 2g 63s 28c | volatile | 7 of 12 | 1 | -65% |
-| Vital Shoulders of the Prophet | 14212 | 80s 0c | 2026-12-19 21:49 UTC | 1g 48s 0c | 1g 48s 50c | moving | 6 of 12 | 1 | +0% |
-| Vital Shoulders of the Sorcerer | 14212 | 2g 62s 0c | 2026-12-22 13:14 UTC | 1g 60s 90c | 1g 60s 90c | volatile | 10 of 12 | 2 | +0% |
-| Vital Shoulders of the Whale | 14212 | 58s 99c | 2026-12-22 13:14 UTC | 44s 99c | 52s 69c | volatile | 8 of 12 | 2 | -26% |
+| Vital Shoulders of the Prophet | 14212 | 72s 0c | 2026-12-22 13:14 UTC | 80s 0c | 1g 48s 0c | moving | 7 of 12 | 1 | -46% |
+| Vital Shoulders of the Sorcerer | 14212 | 9g 84s 5c | 2026-12-22 13:14 UTC | 1g 60s 90c | 1g 60s 90c | volatile | 10 of 12 | 2 | +0% |
+| Vital Shoulders of the Whale | 14212 | 58s 99c | 2026-12-22 13:14 UTC | 30s 23c | 38s 69c | volatile | 8 of 12 | 2 | -50% |
 | Vital Tunic | 14215 | 50s 0c | 2026-12-22 13:14 UTC | 50s 0c | 50s 0c | moving | 12 of 12 | 8 | +8% |
 | Vital Tunic of Arcane Protection | 14215 | 75s 10c | 2026-12-09 09:37 UTC | 50s 0c |  | moving | 1 of 12 | 1 |  |
 | Vital Tunic of Arcane Wrath | 14215 | 99s 0c | 2026-11-23 15:16 UTC | 1g 49s 50c |  | too new | 0 of 12 |  |  |
@@ -15385,7 +15385,7 @@
 | Willow Vest of the Owl | 6536 | 10s 0c | 2026-12-22 13:14 UTC | 47s 87c | 45s 76c | volatile | 12 of 12 | 4 | +60% |
 | Willow Vest of the Sorcerer | 6536 | 1g 10s 0c | 2026-12-22 13:14 UTC | 1g 7s 50c | 87s 98c | volatile | 12 of 12 | 6 | +58% |
 | Willow Vest of the Whale | 6536 | 11s 4c | 2026-12-22 13:14 UTC | 10s 70c | 7s 50c | volatile | 10 of 12 | 2 | +78% |
-| Windchaser Amice | 14432 | 46s 90c | 2026-12-22 13:14 UTC | 46s 95c | 48s 49c | steady | 12 of 12 | 16 | -11% |
+| Windchaser Amice | 14432 | 58s 90c | 2026-12-22 13:14 UTC | 46s 95c | 48s 49c | steady | 12 of 12 | 19 | -11% |
 | Windchaser Cinch | 14435 | 47s 99c | 2026-12-22 13:14 UTC | 43s 49c | 44s 12c | steady | 12 of 12 | 21 | -2% |
 | Windchaser Cloak | 14430 | 45s 87c | 2026-12-22 13:14 UTC | 45s 89c | 46s 84c | steady | 12 of 12 | 16 | -4% |
 | Windchaser Coronet | 14436 | 1g 5s 99c | 2026-12-22 13:14 UTC | 1g 2s 90c | 1g 1s 49c | steady | 12 of 12 | 28 | +1% |

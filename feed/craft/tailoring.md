@@ -61,6 +61,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Colorful Kilt | 70 | 10048 | 1 | 57s 4c | 41s 55c | 15s 49c | Auctionator |
 | Red Woolen Boots | 75 | 4313 | 1 | 49s 48c | 34s 66c | 14s 82c | Auctionator |
 | Ghostweave Cord | 215 | 254073 | 1 | 2g 84s 89c | 2g 70s 46c | 14s 43c | Auctionator |
+| Stormcloth Shoulders | 200 | 10038 | 1 | 2g 0s 0c | 1g 86s 22c | 13s 78c | Auctionator |
 | Loom | 300 | 279959 | 1 | 1g 76s 42c | 1g 62s 79c | 13s 63c | Auctionator |
 | Tuxedo Jacket | 140 | 10036 | 1 | 1g 74s 71c | 1g 62s 10c | 12s 61c | Auctionator |
 | Phoenix Pants | 100 | 4317 | 1 | 70s 35c | 57s 79c | 12s 56c | Auctionator |

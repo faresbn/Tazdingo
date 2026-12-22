@@ -19,7 +19,7 @@
 | Pattern: Blue Linen Vest | 6270 | 22s 79c | 2026-12-22 13:14 UTC | 22s 89c | 21s 2c | volatile | 12 of 12 | 20 | +24% |
 | Pattern: Blue Overalls | 6274 | 10s 60c | 2026-12-22 13:14 UTC | 11s 94c | 11s 99c | volatile | 12 of 12 | 16 | -23% |
 | Pattern: Boots of the Enchanter | 4352 | 6s 0c | 2026-12-22 13:14 UTC | 5s 49c | 5s 77c | volatile | 12 of 12 | 20 | -17% |
-| Pattern: Bottomless Bag | 14510 | 45g 0s 0c | 2026-12-22 13:14 UTC | 45g 99s 75c | 45g 49s 87c | moving | 12 of 12 | 12 | +22% |
+| Pattern: Bottomless Bag | 14510 | 45g 0s 0c | 2026-12-22 13:14 UTC | 45g 99s 75c | 43g 99s 87c | moving | 12 of 12 | 12 | +22% |
 | Pattern: Bottomless Reagent Bag | 254140 | 1g 70s 99c | 2026-12-22 13:14 UTC | 79s 46c | 79s 46c | steady | 12 of 12 | 76 | +0% |
 | Pattern: Brightcloth Cloak | 14484 | 1g 59s 98c | 2026-12-22 13:14 UTC | 1g 65s 47c | 1g 54s 98c | moving | 12 of 12 | 20 | +20% |
 | Pattern: Brightcloth Gloves | 14479 | 39s 49c | 2026-12-22 13:14 UTC | 39s 24c | 39s 0c | steady | 12 of 12 | 24 | +5% |
@@ -53,31 +53,31 @@
 | Pattern: Felcloth Robe | 14506 | 99s 88c | 2026-12-22 13:14 UTC | 99s 93c | 99s 89c | steady | 12 of 12 | 118 | +0% |
 | Pattern: Felcloth Shoulders | 14508 | 1g 49s 92c | 2026-12-22 13:14 UTC | 1g 49s 89c | 1g 49s 88c | steady | 12 of 12 | 108 | +0% |
 | Pattern: Fiery Cord | 254042 | 14s 99c | 2026-12-22 13:14 UTC | 17s 52c | 15s 34c | moving | 12 of 12 | 19 | +14% |
-| Pattern: Fiery Gloves | 254100 | 39s 94c | 2026-12-22 13:14 UTC | 39s 92c | 39s 91c | steady | 12 of 12 | 49 | +0% |
-| Pattern: Filigreed Flame Circlet | 253980 | 9s 99c | 2026-12-22 13:14 UTC | 8s 19c | 6s 24c | volatile | 12 of 12 | 25 | +35% |
-| Pattern: Filigreed Flame Gown | 253906 | 3s 44c | 2026-12-22 13:14 UTC | 4s 44c | 4s 98c | volatile | 12 of 12 | 35 | -25% |
-| Pattern: Filigreed Flame Leggings | 253942 | 3s 99c | 2026-12-22 13:14 UTC | 3s 57c | 4s 53c | volatile | 12 of 12 | 26 | -34% |
-| Pattern: Filigreed Pearly Circlet | 253984 | 33s 0c | 2026-12-22 13:14 UTC | 9s 0c | 6s 92c | volatile | 12 of 12 | 24 | +30% |
-| Pattern: Filigreed Pearly Gown | 253910 | 1g 3s 99c | 2026-12-22 13:14 UTC | 4s 49c | 5s 15c | volatile | 12 of 12 | 26 | -38% |
+| Pattern: Fiery Gloves | 254100 | 39s 94c | 2026-12-22 13:14 UTC | 39s 92c | 39s 91c | steady | 12 of 12 | 51 | +0% |
+| Pattern: Filigreed Flame Circlet | 253980 | 9s 99c | 2026-12-22 13:14 UTC | 7s 69c | 6s 24c | volatile | 12 of 12 | 27 | +27% |
+| Pattern: Filigreed Flame Gown | 253906 | 40s 0c | 2026-12-22 13:14 UTC | 4s 44c | 4s 98c | volatile | 12 of 12 | 35 | -25% |
+| Pattern: Filigreed Flame Leggings | 253942 | 4s 3c | 2026-12-22 13:14 UTC | 3s 57c | 4s 53c | volatile | 12 of 12 | 26 | -34% |
+| Pattern: Filigreed Pearly Circlet | 253984 | 33s 0c | 2026-12-22 13:14 UTC | 9s 0c | 6s 92c | volatile | 12 of 12 | 25 | +30% |
+| Pattern: Filigreed Pearly Gown | 253910 | 1g 3s 99c | 2026-12-22 13:14 UTC | 4s 49c | 5s 15c | volatile | 12 of 12 | 31 | -38% |
 | Pattern: Filigreed Pearly Leggings | 253946 | 11s 0c | 2026-12-22 13:14 UTC | 6s 44c | 5s 49c | volatile | 12 of 12 | 29 | +17% |
 | Pattern: Filigreed Pristine Circlet | 253976 | 11s 0c | 2026-12-22 13:14 UTC | 11s 74c | 10s 93c | moving | 12 of 12 | 21 | +13% |
-| Pattern: Filigreed Pristine Gown | 253902 | 6s 99c | 2026-12-22 13:14 UTC | 8s 99c | 6s 49c | volatile | 12 of 12 | 32 | +50% |
+| Pattern: Filigreed Pristine Gown | 253902 | 16s 0c | 2026-12-22 13:14 UTC | 8s 99c | 6s 49c | volatile | 12 of 12 | 32 | +50% |
 | Pattern: Filigreed Pristine Leggings | 253938 | 27s 0c | 2026-12-22 13:14 UTC | 9s 88c | 7s 70c | volatile | 12 of 12 | 44 | +45% |
-| Pattern: Filigreed Shadow Circlet | 253982 | 28s 98c | 2026-12-21 15:43 UTC | 29s 49c | 28s 98c | volatile | 11 of 12 | 22 | -9% |
+| Pattern: Filigreed Shadow Circlet | 253982 | 40s 35c | 2026-12-22 13:14 UTC | 29s 49c | 29s 49c | volatile | 12 of 12 | 20 | -2% |
 | Pattern: Filigreed Shadow Gown | 253908 | 42s 0c | 2026-12-22 13:14 UTC | 28s 90c | 22s 93c | volatile | 12 of 12 | 30 | +38% |
-| Pattern: Filigreed Shadow Leggings | 253944 | 19s 9c | 2026-12-22 13:14 UTC | 16s 74c | 15s 19c | moving | 12 of 12 | 30 | +10% |
-| Pattern: Filigreed Shining Circlet | 253986 | 5s 85c | 2026-12-22 13:14 UTC | 5s 92c | 5s 92c | volatile | 12 of 12 | 29 | -2% |
-| Pattern: Filigreed Shining Gown | 253912 | 3s 93c | 2026-12-22 13:14 UTC | 4s 46c | 4s 94c | volatile | 12 of 12 | 42 | -31% |
+| Pattern: Filigreed Shadow Leggings | 253944 | 19s 9c | 2026-12-22 13:14 UTC | 15s 49c | 15s 19c | moving | 12 of 12 | 32 | +2% |
+| Pattern: Filigreed Shining Circlet | 253986 | 5s 86c | 2026-12-22 13:14 UTC | 5s 92c | 5s 92c | volatile | 12 of 12 | 29 | -2% |
+| Pattern: Filigreed Shining Gown | 253912 | 3s 94c | 2026-12-22 13:14 UTC | 4s 46c | 4s 94c | volatile | 12 of 12 | 42 | -31% |
 | Pattern: Filigreed Shining Leggings | 253948 | 3s 70c | 2026-12-22 13:14 UTC | 3s 82c | 6s 84c | volatile | 12 of 12 | 50 | -67% |
-| Pattern: Filigreed Silky Circlet | 253978 | 6s 0c | 2026-12-22 13:14 UTC | 8s 98c | 8s 98c | volatile | 12 of 12 | 38 | -4% |
-| Pattern: Filigreed Silky Gown | 253904 | 14s 0c | 2026-12-22 13:14 UTC | 7s 44c | 8s 47c | volatile | 12 of 12 | 16 | -12% |
-| Pattern: Filigreed Silky Leggings | 253940 | 6s 0c | 2026-12-22 13:14 UTC | 6s 0c | 6s 60c | volatile | 12 of 12 | 26 | -19% |
+| Pattern: Filigreed Silky Circlet | 253978 | 6s 79c | 2026-12-22 13:14 UTC | 8s 98c | 8s 98c | volatile | 12 of 12 | 38 | -4% |
+| Pattern: Filigreed Silky Gown | 253904 | 14s 0c | 2026-12-22 13:14 UTC | 7s 44c | 8s 47c | volatile | 12 of 12 | 18 | -12% |
+| Pattern: Filigreed Silky Leggings | 253940 | 57s 99c | 2026-12-22 13:14 UTC | 6s 0c | 6s 60c | volatile | 12 of 12 | 26 | -19% |
 | Pattern: Frostweave Gloves | 14474 | 29s 99c | 2026-12-22 13:14 UTC | 32s 49c | 30s 99c | moving | 12 of 12 | 42 | +5% |
 | Pattern: Frostweave Pants | 14489 | 49s 90c | 2026-12-22 13:14 UTC | 51s 49c | 50s 25c | moving | 12 of 12 | 44 | +2% |
 | Pattern: Frostweave Robe | 14467 | 30s 0c | 2026-12-22 13:14 UTC | 30s 0c | 30s 64c | steady | 12 of 12 | 30 | -3% |
 | Pattern: Frostweave Tunic | 14466 | 89s 0c | 2026-12-22 13:14 UTC | 31s 85c | 31s 85c | steady | 12 of 12 | 22 | -3% |
 | Pattern: Frothing Cord | 254040 | 14s 99c | 2026-12-22 13:14 UTC | 17s 69c | 16s 29c | moving | 12 of 12 | 41 | +11% |
-| Pattern: Frothing Gloves | 254098 | 40s 0c | 2026-12-22 13:14 UTC | 39s 90c | 39s 90c | steady | 12 of 12 | 36 | +0% |
+| Pattern: Frothing Gloves | 254098 | 40s 0c | 2026-12-22 13:14 UTC | 39s 90c | 39s 90c | steady | 12 of 12 | 38 | +0% |
 | Pattern: Ghostweave Belt | 14473 | 3g 50s 0c | 2026-12-22 13:14 UTC | 2g 7s 50c | 2g 22s 95c | moving | 12 of 12 | 8 | -14% |
 | Pattern: Ghostweave Boots | 254130 | 2g 0s 0c | 2026-12-22 13:14 UTC | 1g 48s 99c | 1g 6s 99c | volatile | 12 of 12 | 20 | +40% |
 | Pattern: Ghostweave Cord | 254074 | 1g 46s 0c | 2026-12-22 13:14 UTC | 63s 9c | 66s 25c | moving | 12 of 12 | 12 | -5% |
@@ -86,10 +86,10 @@
 | Pattern: Ghostweave Mantle | 254128 | 5g 0s 0c | 2026-12-22 13:14 UTC | 5g 99s 98c | 5g 99s 98c | moving | 12 of 12 | 6 | +3% |
 | Pattern: Ghostweave Pants | 14495 | 5g 54s 39c | 2026-12-22 13:14 UTC | 5g 75s 19c | 6g 15s 49c | moving | 12 of 12 | 9 | -9% |
 | Pattern: Ghostweave Vest | 14480 | 11g 50s 0c | 2026-12-22 13:14 UTC | 2g 75s 47c | 2g 24s 99c | volatile | 12 of 12 | 16 | +22% |
-| Pattern: Gilded Cord | 254038 | 19s 50c | 2026-12-22 13:14 UTC | 17s 64c | 15s 80c | moving | 12 of 12 | 25 | +12% |
+| Pattern: Gilded Cord | 254038 | 19s 50c | 2026-12-22 13:14 UTC | 16s 64c | 15s 80c | moving | 12 of 12 | 30 | +6% |
 | Pattern: Gilded Gloves | 254096 | 39s 94c | 2026-12-22 13:14 UTC | 39s 94c | 39s 97c | steady | 12 of 12 | 46 | +0% |
 | Pattern: Gilded Handwraps | 254022 | 19g 99s 99c | 2026-12-22 13:14 UTC | 5g 85s 50c | 8g 49s 50c | volatile | 12 of 12 | 6 | -38% |
-| Pattern: Gloves of Spell Mastery | 14511 | 37g 0s 0c | 2026-12-22 13:14 UTC | 35g 99s 99c | 35g 99s 99c | moving | 12 of 12 | 17 | +1% |
+| Pattern: Gloves of Spell Mastery | 14511 | 45g 99s 0c | 2026-12-22 13:14 UTC | 35g 99s 99c | 35g 99s 99c | moving | 12 of 12 | 17 | +1% |
 | Pattern: Golden Cord | 254046 | 80s 0c | 2026-12-22 13:14 UTC | 15s 14c | 15s 70c | steady | 12 of 12 | 22 | -6% |
 | Pattern: Golden Gloves | 254104 | 40s 0c | 2026-12-22 13:14 UTC | 39s 97c | 39s 98c | steady | 12 of 12 | 48 | +0% |
 | Pattern: Gray Woolen Robe | 2601 | 2s 23c | 2026-12-22 13:14 UTC | 2s 27c | 2s 11c | volatile | 12 of 12 | 21 | +14% |
@@ -108,14 +108,14 @@
 | Pattern: Mooncloth Circlet | 14509 | 20g 90s 4c | 2026-12-22 13:14 UTC | 13g 26s 22c | 12g 28s 94c | volatile | 12 of 12 | 15 | +19% |
 | Pattern: Mooncloth Leggings | 14497 | 2g 95s 98c | 2026-12-22 13:14 UTC | 3g 84s 98c | 3g 39s 99c | volatile | 12 of 12 | 22 | +35% |
 | Pattern: Mooncloth Robe | 18487 | 1g 50s 94c | 2026-12-22 13:14 UTC | 1g 93s 99c | 1g 95s 0c | moving | 12 of 12 | 26 | -11% |
-| Pattern: Mooncloth Shoulders | 14507 | 8g 96s 98c | 2026-12-22 13:14 UTC | 7g 72s 99c | 7g 14s 0c | moving | 12 of 12 | 16 | +12% |
+| Pattern: Mooncloth Shoulders | 14507 | 8g 96s 98c | 2026-12-22 13:14 UTC | 7g 29s 48c | 7g 14s 0c | moving | 12 of 12 | 17 | +6% |
 | Pattern: Mooncloth Vest | 14501 | 2g 99s 99c | 2026-12-22 13:14 UTC | 2g 69s 99c | 2g 56s 96c | moving | 12 of 12 | 14 | +13% |
 | Pattern: Orange Martial Shirt | 10311 | 43s 92c | 2026-12-22 13:14 UTC | 49s 40c | 51s 97c | moving | 12 of 12 | 35 | -12% |
 | Pattern: Phoenix Gloves | 4348 | 5s 44c | 2026-12-22 13:14 UTC | 2s 49c | 1s 99c | volatile | 12 of 12 | 22 | +25% |
 | Pattern: Phoenix Pants | 4349 | 2s 0c | 2026-12-22 13:14 UTC | 2s 49c | 2s 77c | volatile | 12 of 12 | 30 | -25% |
 | Pattern: Pink Mageweave Shirt | 10317 | 2g 49s 49c | 2026-12-22 13:14 UTC | 87s 45c | 69s 98c | volatile | 12 of 12 | 12 | +83% |
-| Pattern: Radiant Cord | 254048 | 17s 99c | 2026-12-22 13:14 UTC | 15s 38c | 15s 51c | moving | 12 of 12 | 30 | -20% |
-| Pattern: Radiant Gloves | 254106 | 40s 0c | 2026-12-22 13:14 UTC | 39s 99c | 39s 98c | steady | 12 of 12 | 48 | +0% |
+| Pattern: Radiant Cord | 254048 | 3g 44s 99c | 2026-12-22 13:14 UTC | 15s 38c | 15s 51c | moving | 12 of 12 | 37 | -20% |
+| Pattern: Radiant Gloves | 254106 | 40s 0c | 2026-12-22 13:14 UTC | 39s 98c | 39s 98c | steady | 12 of 12 | 51 | +0% |
 | Pattern: Red Linen Bag | 5771 | 14s 98c | 2026-12-22 13:14 UTC | 12s 37c | 8s 98c | volatile | 12 of 12 | 60 | +43% |
 | Pattern: Red Linen Robe | 2598 | 53c | 2026-12-22 13:14 UTC | 68c | 68c | volatile | 12 of 12 | 31 | -9% |
 | Pattern: Red Linen Vest | 6271 | 2s 7c | 2026-12-22 13:14 UTC | 2s 8c | 2s 3c | moving | 12 of 12 | 25 | +5% |
@@ -127,9 +127,9 @@
 | Pattern: Red Woolen Bag | 5772 | 1s 43c | 2026-12-22 13:14 UTC | 1s 57c | 1s 43c | moving | 12 of 12 | 26 | +14% |
 | Pattern: Red Woolen Boots | 4345 | 2s 25c | 2026-12-22 13:14 UTC | 3s 98c | 1s 94c | volatile | 12 of 12 | 36 | +167% |
 | Pattern: Reinforced Woolen Shoulders | 4347 | 4s 5c | 2026-12-22 13:14 UTC | 4s 69c | 4s 76c | volatile | 12 of 12 | 36 | -1% |
-| Pattern: Rich Purple Silk Shirt | 4354 | 3g 77s 93c | 2026-12-22 13:14 UTC | 2g 84s 33c | 2g 84s 33c | volatile | 12 of 12 | 10 | +6% |
-| Pattern: Robe of the Archmage | 14513 | 79g 90s 65c | 2026-12-22 13:14 UTC | 43g 58s 61c | 35g 99s 99c | volatile | 12 of 12 | 26 | +56% |
-| Pattern: Robe of the Void | 14514 | 14g 33s 19c | 2026-12-22 13:14 UTC | 1g 71s 44c | 1g 70s 40c | moving | 12 of 12 | 92 | +1% |
+| Pattern: Rich Purple Silk Shirt | 4354 | 5g 77s 92c | 2026-12-22 13:14 UTC | 2g 84s 33c | 2g 84s 33c | volatile | 12 of 12 | 10 | +6% |
+| Pattern: Robe of the Archmage | 14513 | 79g 90s 65c | 2026-12-22 13:14 UTC | 43g 58s 61c | 35g 99s 99c | volatile | 12 of 12 | 28 | +56% |
+| Pattern: Robe of the Void | 14514 | 14g 33s 19c | 2026-12-22 13:14 UTC | 1g 71s 44c | 1g 70s 40c | moving | 12 of 12 | 96 | +1% |
 | Pattern: Robes of Arcana | 5773 | 5g 1s 97c | 2026-12-22 13:14 UTC | 7g 72s 19c | 8g 9s 7c | moving | 12 of 12 | 8 | -9% |
 | Pattern: Runecloth Bag | 14468 | 35s 98c | 2026-12-22 13:14 UTC | 34s 49c | 34s 0c | moving | 12 of 12 | 50 | +3% |
 | Pattern: Runecloth Headband | 14498 | 1g 5s 0c | 2026-12-22 13:14 UTC | 1g 2s 44c | 1g 0s 23c | moving | 12 of 12 | 44 | +3% |
@@ -138,7 +138,7 @@
 | Pattern: Runecloth Tunic | 14470 | 45s 55c | 2026-12-22 13:14 UTC | 35s 99c | 36s 99c | moving | 12 of 12 | 26 | -17% |
 | Pattern: Runed Stygian Belt | 20548 | 28g 94s 99c | 2026-12-22 13:14 UTC | 28g 98s 99c | 31g 72s 50c | moving | 12 of 12 | 8 | -14% |
 | Pattern: Runed Stygian Boots | 20547 | 45g 45s 45c | 2026-12-22 13:14 UTC | 31g 19s 99c | 35g 49s 99c | moving | 12 of 12 | 7 | -17% |
-| Pattern: Runed Stygian Leggings | 20546 | 44g 45s 45c | 2026-12-22 13:14 UTC | 26g 73s 47c | 23g 23s 90c | moving | 12 of 12 | 9 | +51% |
+| Pattern: Runed Stygian Leggings | 20546 | 44g 45s 45c | 2026-12-22 13:14 UTC | 25g 98s 50c | 23g 23s 90c | moving | 12 of 12 | 9 | +46% |
 | Pattern: Shadow Hood | 4351 | 1g 40s 0c | 2026-12-22 13:14 UTC | 2g 24s 74c | 1g 44s 75c | volatile | 12 of 12 | 16 | +120% |
 | Pattern: Shadoweave Mask | 10463 | 9g 99s 99c | 2026-12-22 13:14 UTC | 5g 87s 39c | 8g 37s 88c | volatile | 12 of 12 | 9 | -37% |
 | Pattern: Soul Pouch | 21358 | 1g 52s 98c | 2026-12-22 13:14 UTC | 1g 76s 48c | 1g 56s 49c | moving | 12 of 12 | 23 | +16% |
@@ -152,7 +152,7 @@
 | Pattern: Stylish Blue Shirt | 6390 | 2s 35c | 2026-12-22 13:14 UTC | 1s 99c | 1s 99c | moving | 12 of 12 | 38 | -18% |
 | Pattern: Stylish Green Shirt | 6391 | 1s 99c | 2026-12-22 13:14 UTC | 2s 59c | 2s 59c | moving | 12 of 12 | 23 | +4% |
 | Pattern: Truefaith Gloves | 7091 | 30s 0c | 2026-12-22 13:14 UTC | 6s 95c | 6s 82c | volatile | 12 of 12 | 18 | +10% |
-| Pattern: Truefaith Vestments | 14512 | 1g 94s 67c | 2026-12-22 13:14 UTC | 1g 76s 77c | 1g 88s 39c | steady | 12 of 12 | 65 | -6% |
+| Pattern: Truefaith Vestments | 14512 | 2g 98s 0c | 2026-12-22 13:14 UTC | 1g 76s 77c | 1g 88s 39c | steady | 12 of 12 | 69 | -6% |
 | Pattern: Tuxedo Jacket | 10326 | 69s 87c | 2026-12-22 13:14 UTC | 68s 19c | 74s 90c | volatile | 12 of 12 | 24 | -38% |
 | Pattern: Tuxedo Pants | 10323 | 1g 11s 94c | 2026-12-22 13:14 UTC | 62s 67c | 63s 28c | volatile | 12 of 12 | 16 | -1% |
 | Pattern: Tuxedo Shirt | 10321 | 1g 9s 96c | 2026-12-22 13:14 UTC | 71s 37c | 71s 38c | moving | 12 of 12 | 12 | -1% |

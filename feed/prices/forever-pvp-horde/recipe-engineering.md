@@ -67,9 +67,9 @@
 | Schematic: Shadow Goggles | 4410 | 7s 95c | 2026-12-22 13:14 UTC | 4s 32c | 3s 47c | volatile | 12 of 12 | 38 | +33% |
 | Schematic: Shafety Sheep | 264210 | 1g 89s 99c | 2026-12-22 13:14 UTC | 1g 22s 50c | 99s 50c | volatile | 12 of 12 | 6 | +33% |
 | Schematic: Small Seaforium Charge | 4409 | 2s 25c | 2026-12-22 13:14 UTC | 2s 18c | 2s 22c | moving | 12 of 12 | 38 | -7% |
-| Schematic: Sniper Scope | 10608 | 7g 89s 99c | 2026-12-22 13:14 UTC | 9g 43s 47c | 9g 99s 84c | moving | 12 of 12 | 12 | -22% |
+| Schematic: Sniper Scope | 10608 | 8g 89s 98c | 2026-12-22 13:14 UTC | 9g 43s 47c | 9g 99s 84c | moving | 12 of 12 | 12 | -22% |
 | Schematic: Snowmaster 9000 | 17720 | 14s 0c | 2026-12-22 13:14 UTC | 17s 22c | 20s 44c | volatile | 7 of 12 | 52 |  |
-| Schematic: Spellpower Goggles Xtreme | 10605 | 2g 90s 98c | 2026-12-22 13:14 UTC | 22s 99c | 20s 74c | volatile | 12 of 12 | 32 | +19% |
+| Schematic: Spellpower Goggles Xtreme | 10605 | 2g 90s 98c | 2026-12-22 13:14 UTC | 22s 99c | 20s 74c | volatile | 12 of 12 | 40 | +19% |
 | Schematic: Spellpower Goggles Xtreme Plus | 16045 | 41s 97c | 2026-12-22 13:14 UTC | 42s 31c | 41s 97c | steady | 12 of 12 | 11 | +4% |
 | Schematic: Thorium Grenade | 16041 | 1g 83s 56c | 2026-12-22 13:14 UTC | 1g 66s 45c | 1g 44s 58c | moving | 12 of 12 | 31 | +28% |
 | Schematic: Thorium Rifle | 16043 | 39s 0c | 2026-12-22 13:14 UTC | 29s 98c | 29s 98c | steady | 12 of 12 | 24 | +0% |

@@ -9,7 +9,7 @@
 | Big Bag of Enchantment | 22249 | 19g 25s 0c | 2026-12-22 13:14 UTC | 16g 16s 50c | 16g 25s 0c | moving | 12 of 12 | 35 | -2% |
 | Black Silk Pack | 5765 | 58s 98c | 2026-12-22 13:14 UTC | 60s 93c | 60s 0c | steady | 12 of 12 | 150 | +2% |
 | Blue Leather Bag | 856 | 8s 73c | 2026-12-22 13:14 UTC | 8s 72c | 8s 71c | steady | 12 of 12 | 50 | +0% |
-| Bottomless Bag | 14156 | 519g 55s 55c | 2026-12-22 13:14 UTC | 530g 0s 0c | 589g 49s 99c | moving | 8 of 12 | 3 | -51% |
+| Bottomless Bag | 14156 | 519g 55s 55c | 2026-12-22 13:14 UTC | 530g 0s 0c | 589g 49s 99c | moving | 8 of 12 | 4 | -51% |
 | Bottomless Reagent Bag | 254139 | 200g 0s 0c | 2026-12-22 13:14 UTC | 195g 99s 95c | 195g 99s 95c | moving | 12 of 12 | 9 | +0% |
 | Brown Leather Satchel | 4498 | 6s 29c | 2026-12-22 13:14 UTC | 6s 59c | 6s 67c | moving | 12 of 12 | 28 | -13% |
 | Cenarion Herb Bag | 22251 | 5g 70s 92c | 2026-12-22 13:14 UTC | 6g 49s 50c | 7g 56s 96c | moving | 12 of 12 | 146 | -19% |

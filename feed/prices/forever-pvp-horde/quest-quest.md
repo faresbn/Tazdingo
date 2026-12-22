@@ -6,12 +6,12 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Ace of Beasts | 19227 | 13g 22s 98c | 2026-12-22 13:14 UTC | 4g 84s 0c | 5g 33s 33c | volatile | 12 of 12 | 80 | -16% |
-| Ace of Elementals | 19268 | 12g 99s 99c | 2026-12-22 13:14 UTC | 12g 29s 55c | 12g 79s 99c | volatile | 12 of 12 | 47 | -50% |
-| Ace of Portals | 19276 | 1g 40s 78c | 2026-12-22 13:14 UTC | 1g 40s 38c | 1g 40s 38c | steady | 12 of 12 | 59 | -4% |
+| Ace of Beasts | 19227 | 13g 22s 98c | 2026-12-22 13:14 UTC | 4g 84s 0c | 5g 33s 33c | volatile | 12 of 12 | 82 | -16% |
+| Ace of Elementals | 19268 | 12g 99s 99c | 2026-12-22 13:14 UTC | 11g 99s 55c | 12g 29s 99c | volatile | 12 of 12 | 47 | -51% |
+| Ace of Portals | 19276 | 1g 40s 78c | 2026-12-22 13:14 UTC | 1g 39s 49c | 1g 39s 49c | steady | 12 of 12 | 59 | -5% |
 | Ace of Warlords | 19258 | 44g 99s 56c | 2026-12-22 13:14 UTC | 52g 50s 0c | 55g 0s 0c | volatile | 12 of 12 | 37 | -32% |
 | Basilisk Brain | 8394 | 81s 0c | 2026-12-22 13:14 UTC | 78s 22c | 82s 38c | steady | 12 of 12 | 749 | -10% |
-| Beasts Deck | 19228 | 95g 0s 1c | 2026-12-22 13:14 UTC | 75g 23s 50c | 84g 40s 49c | moving | 12 of 12 | 23 | -27% |
+| Beasts Deck | 19228 | 95g 0s 1c | 2026-12-22 13:14 UTC | 75g 23s 50c | 79g 99s 99c | moving | 12 of 12 | 23 | -27% |
 | Belamoore's Research Journal | 3711 | 1c | 2026-12-22 13:14 UTC | 1c | 1c | volatile | 12 of 12 | 76 | +0% |
 | Black Diamond | 11754 | 25c | 2026-12-22 13:14 UTC | 16c | 23c | volatile | 12 of 12 | 12354 | -45% |
 | Blasted Boar Lung | 8392 | 41s 0c | 2026-12-22 13:14 UTC | 49s 98c | 52s 73c | volatile | 12 of 12 | 1290 | -11% |
@@ -44,9 +44,9 @@
 | Draco-Incarcinatrix 900 | 12284 | 24c | 2026-12-22 13:14 UTC | 97c | 99c | volatile | 12 of 12 | 30 | -82% |
 | Dran's Ripple Delivery | 8685 | 6s 50c | 2026-12-22 13:14 UTC | 13s 12c | 16s 18c | volatile | 12 of 12 | 10 | -28% |
 | Eggscilloscope Prototype | 12286 | 2s 8c | 2026-12-22 13:14 UTC | 2s 3c | 2s 4c | volatile | 12 of 12 | 9 | -37% |
-| Eight of Beasts | 19236 | 6g 50s 0c | 2026-12-22 13:14 UTC | 6g 45s 0c | 6g 52s 99c | volatile | 12 of 12 | 48 | -15% |
+| Eight of Beasts | 19236 | 6g 50s 0c | 2026-12-22 13:14 UTC | 6g 44s 50c | 6g 52s 49c | volatile | 12 of 12 | 48 | -15% |
 | Eight of Elementals | 19275 | 33g 0s 0c | 2026-12-22 13:14 UTC | 21g 50s 80c | 21g 50s 80c | volatile | 11 of 12 | 37 | -4% |
-| Eight of Portals | 19284 | 1g 85s 80c | 2026-12-22 13:14 UTC | 1g 50s 94c | 1g 73s 39c | volatile | 12 of 12 | 54 | -40% |
+| Eight of Portals | 19284 | 1g 95s 99c | 2026-12-22 13:14 UTC | 1g 50s 94c | 1g 73s 39c | volatile | 12 of 12 | 54 | -40% |
 | Eight of Warlords | 19265 | 14g 0s 0c | 2026-12-22 13:14 UTC | 11g 73s 74c | 11g 29s 70c | moving | 12 of 12 | 54 | +38% |
 | Elementals Deck | 19267 | 240g 40s 95c | 2026-12-22 13:14 UTC | 182g 77s 77c | 197g 27s 74c | moving | 12 of 12 | 22 | -15% |
 | Enchanted Sea Kelp | 4639 | 10s 7c | 2026-12-22 13:14 UTC | 39s 49c | 24s 52c | volatile | 12 of 12 | 22 | +410% |
@@ -60,14 +60,14 @@
 | Fel Elemental Rod | 21939 | 42g 0s 0c | 2026-12-22 13:14 UTC | 46g 9s 83c | 45g 49s 47c | steady | 12 of 12 | 24 | +4% |
 | Fel-Tainted Flesh | 249695 | 16s 0c | 2026-12-22 13:14 UTC | 16s 5c | 33s 12c | volatile | 12 of 12 | 971 | -58% |
 | Felnok's Package | 12445 | 98c | 2026-12-22 13:14 UTC | 99c | 3s 41c | volatile | 12 of 12 | 17 | -94% |
-| Five of Beasts | 19233 | 7g 50s 99c | 2026-12-22 13:14 UTC | 4g 99s 99c | 7g 6s 99c | volatile | 12 of 12 | 50 | -44% |
-| Five of Elementals | 19272 | 33g 90s 86c | 2026-12-22 13:14 UTC | 26g 19s 99c | 22g 0s 49c | volatile | 12 of 12 | 32 | +36% |
-| Five of Portals | 19281 | 1g 79s 97c | 2026-12-22 13:14 UTC | 1g 80s 24c | 2g 5s 3c | volatile | 12 of 12 | 52 | -62% |
+| Five of Beasts | 19233 | 7g 50s 99c | 2026-12-22 13:14 UTC | 4g 99s 99c | 6g 81s 75c | volatile | 12 of 12 | 54 | -44% |
+| Five of Elementals | 19272 | 33g 90s 86c | 2026-12-22 13:14 UTC | 26g 19s 99c | 22g 0s 49c | volatile | 12 of 12 | 34 | +36% |
+| Five of Portals | 19281 | 1g 79s 98c | 2026-12-22 13:14 UTC | 1g 80s 24c | 2g 5s 3c | volatile | 12 of 12 | 52 | -62% |
 | Five of Warlords | 19262 | 17g 69s 99c | 2026-12-22 13:14 UTC | 10g 24s 99c | 8g 49s 99c | volatile | 12 of 12 | 56 | +32% |
-| Flawless Draenethyst Sphere | 8244 | 24g 84s 82c | 2026-12-22 13:14 UTC | 27g 40s 47c | 22g 92s 39c | moving | 12 of 12 | 8 | +37% |
-| Four of Beasts | 19232 | 8g 90s 89c | 2026-12-22 13:14 UTC | 8g 49s 99c | 9g 52s 77c | moving | 12 of 12 | 42 | -24% |
-| Four of Elementals | 19271 | 26g 49s 50c | 2026-12-22 13:14 UTC | 29g 19s 24c | 22g 73s 55c | moving | 12 of 12 | 32 | +60% |
-| Four of Portals | 19280 | 2g 99s 0c | 2026-12-22 13:14 UTC | 1g 83s 2c | 2g 37s 0c | volatile | 12 of 12 | 44 | -32% |
+| Flawless Draenethyst Sphere | 8244 | 24g 84s 82c | 2026-12-22 13:14 UTC | 27g 40s 47c | 22g 91s 97c | moving | 12 of 12 | 8 | +37% |
+| Four of Beasts | 19232 | 19g 80s 0c | 2026-12-22 13:14 UTC | 8g 49s 99c | 9g 52s 77c | moving | 12 of 12 | 42 | -24% |
+| Four of Elementals | 19271 | 26g 49s 50c | 2026-12-22 13:14 UTC | 28g 19s 19c | 21g 74s 70c | volatile | 12 of 12 | 32 | +55% |
+| Four of Portals | 19280 | 2g 99s 0c | 2026-12-22 13:14 UTC | 1g 83s 2c | 2g 22s 50c | volatile | 12 of 12 | 46 | -32% |
 | Four of Warlords | 19261 | 23g 99s 97c | 2026-12-22 13:14 UTC | 10g 79s 49c | 10g 79s 49c | volatile | 12 of 12 | 52 | +9% |
 | Frost Shock and You | 18363 | 68s 52c | 2026-12-22 13:14 UTC | 64s 76c | 1g 25s 94c | volatile | 12 of 12 | 85 | -83% |
 | Frostmaul E'ko | 12436 | 2g 88s 78c | 2026-12-22 13:14 UTC | 2g 93s 88c | 2g 83s 98c | moving | 12 of 12 | 994 | +6% |
@@ -112,8 +112,8 @@
 | Nostro's Compendium of Dragon Slaying | 18401 | 229g 50s 0c | 2026-12-22 13:14 UTC | 263g 99s 99c | 263g 99s 99c | steady | 12 of 12 | 19 | +1% |
 | Okra | 732 | 1s 78c | 2026-12-22 13:14 UTC | 8c | 13c | volatile | 12 of 12 | 175 | -68% |
 | Packet of Tharlendris Seeds | 11022 | 14s 95c | 2026-12-22 13:14 UTC | 6s 85c | 6s 85c | moving | 12 of 12 | 1620 | +1% |
-| Portals Deck | 19277 | 24g 96s 99c | 2026-12-22 13:14 UTC | 25g 47s 49c | 30g 32s 0c | volatile | 12 of 12 | 10 | -42% |
-| Pristine Black Diamond | 18335 | 19g 28s 88c | 2026-12-22 13:14 UTC | 11g 72s 52c | 10g 25s 48c | moving | 12 of 12 | 280 | +23% |
+| Portals Deck | 19277 | 24g 96s 99c | 2026-12-22 13:14 UTC | 25g 37s 88c | 30g 32s 0c | volatile | 12 of 12 | 10 | -42% |
+| Pristine Black Diamond | 18335 | 19g 28s 88c | 2026-12-22 13:14 UTC | 11g 68s 98c | 10g 25s 48c | moving | 12 of 12 | 292 | +23% |
 | Pristine Hide of the Beast | 12731 | 10g 99s 99c | 2026-12-22 13:14 UTC | 14g 32s 65c | 14g 57s 27c | volatile | 12 of 12 | 41 | -12% |
 | Raw Plated Armorfish | 13890 | 70c | 2026-12-22 13:14 UTC | 70c | 70c | steady | 12 of 12 | 2304 | +1% |
 | Red Power Crystal | 11186 | 9s 60c | 2026-12-22 13:14 UTC | 9s 92c | 10s 11c | moving | 12 of 12 | 8761 | -4% |
@@ -124,10 +124,10 @@
 | Scroll: Create Signet of Beckoning | 20531 | 243g 12s 0c | 2026-12-22 13:14 UTC | 243g 12s 0c |  | too new | 1 of 12 | 1 |  |
 | Scroll: Create Signet of Beckoning | 20532 | 99g 99s 99c | 2026-12-11 15:28 UTC | 188g 49s 99c | 99g 99s 99c | volatile | 3 of 12 | 1 | -25% |
 | Security DELTA Data Access Card | 9327 | 6s 66c | 2026-12-22 13:14 UTC | 6s 49c | 6s 37c | steady | 12 of 12 | 40 | +4% |
-| Seven of Beasts | 19235 | 8g 49s 99c | 2026-12-22 13:14 UTC | 6g 18s 94c | 9g 24s 99c | volatile | 12 of 12 | 58 | -45% |
+| Seven of Beasts | 19235 | 8g 49s 99c | 2026-12-22 13:14 UTC | 5g 97s 75c | 8g 61s 44c | volatile | 12 of 12 | 58 | -46% |
 | Seven of Elementals | 19274 | 30g 30s 0c | 2026-12-22 13:14 UTC | 21g 47s 98c | 20g 84s 50c | volatile | 12 of 12 | 32 | +21% |
-| Seven of Portals | 19283 | 2g 29s 0c | 2026-12-22 13:14 UTC | 2g 0s 49c | 2g 17s 49c | volatile | 12 of 12 | 66 | -44% |
-| Seven of Warlords | 19264 | 16g 0s 0c | 2026-12-22 13:14 UTC | 10g 33s 50c | 10g 33s 50c | volatile | 12 of 12 | 50 | +9% |
+| Seven of Portals | 19283 | 2g 29s 0c | 2026-12-22 13:14 UTC | 1g 96s 99c | 2g 3s 45c | volatile | 12 of 12 | 66 | -45% |
+| Seven of Warlords | 19264 | 16g 0s 0c | 2026-12-22 13:14 UTC | 10g 33s 50c | 10g 33s 50c | volatile | 12 of 12 | 52 | +9% |
 | Shardtooth E'ko | 12432 | 99s 22c | 2026-12-22 13:14 UTC | 84s 41c | 49s 50c | volatile | 12 of 12 | 948 | +213% |
 | Shellfish | 13545 | 2s 9c | 2026-12-22 13:14 UTC | 2s 14c | 1s 77c | volatile | 12 of 12 | 6258 | +140% |
 | Shredder Operating Manual - Page 1 | 16645 | 10s 9c | 2026-12-22 13:14 UTC | 8s 69c | 7s 14c | volatile | 12 of 12 | 138 | +78% |
@@ -145,9 +145,9 @@
 | Signet of Beckoning: Fire | 20432 | 199g 1s 0c | 2026-12-21 15:43 UTC | 150g 1s 0c | 174g 51s 0c | moving | 10 of 12 | 1 | -9% |
 | Signet of Beckoning: Stone | 20435 | 99g 1s 0c | 2026-12-08 13:05 UTC | 99g 1s 0c |  | too new | 0 of 12 |  |  |
 | Signet of Beckoning: Thunder | 20433 | 75g 0s 0c | 2026-12-15 20:23 UTC | 87g 49s 99c | 87g 49s 99c | volatile | 4 of 12 | 1 | +250% |
-| Six of Beasts | 19234 | 9g 0s 0c | 2026-12-22 13:14 UTC | 5g 25s 44c | 8g 29s 93c | moving | 12 of 12 | 44 | -43% |
+| Six of Beasts | 19234 | 9g 0s 0c | 2026-12-22 13:14 UTC | 5g 25s 44c | 7g 85s 49c | moving | 12 of 12 | 47 | -43% |
 | Six of Elementals | 19273 | 30g 49s 0c | 2026-12-22 13:14 UTC | 25g 33s 44c | 22g 28s 99c | moving | 12 of 12 | 53 | +20% |
-| Six of Portals | 19282 | 1g 49s 0c | 2026-12-22 13:14 UTC | 1g 89s 23c | 1g 89s 99c | moving | 12 of 12 | 56 | -14% |
+| Six of Portals | 19282 | 1g 78s 99c | 2026-12-22 13:14 UTC | 1g 89s 23c | 1g 89s 99c | moving | 12 of 12 | 56 | -14% |
 | Six of Warlords | 19263 | 14g 49s 44c | 2026-12-22 13:14 UTC | 9g 43s 99c | 8g 85s 40c | volatile | 12 of 12 | 62 | +40% |
 | Skonk's List | 283389 | 1c | 2026-12-22 13:14 UTC | 1c | 1c | steady | 12 of 12 | 42 | +0% |
 | Small Furry Paw | 5134 | 98c | 2026-12-22 13:14 UTC | 92c | 93c | moving | 12 of 12 | 1227 | -21% |
@@ -160,10 +160,10 @@
 | The Light and How to Swing It | 18359 | 55s 96c | 2026-12-22 13:14 UTC | 16s 40c | 24s 10c | volatile | 12 of 12 | 68 | -68% |
 | The Pariah's Instructions | 17781 | 1c | 2026-12-22 13:14 UTC | 2c | 1c | volatile | 12 of 12 | 52 | +100% |
 | The Shaft of Tsol | 7741 | 2s 90c | 2026-12-22 13:14 UTC | 3s 38c | 3s 38c | volatile | 12 of 12 | 44 | -14% |
-| Three of Beasts | 19231 | 15g 84s 98c | 2026-12-22 13:14 UTC | 6g 43s 99c | 9g 2s 0c | volatile | 12 of 12 | 40 | -40% |
-| Three of Elementals | 19270 | 34g 10s 0c | 2026-12-22 13:14 UTC | 18g 96s 50c | 19g 56s 48c | volatile | 12 of 12 | 24 | -21% |
+| Three of Beasts | 19231 | 15g 84s 98c | 2026-12-22 13:14 UTC | 6g 43s 99c | 9g 2s 0c | volatile | 12 of 12 | 43 | -40% |
+| Three of Elementals | 19270 | 34g 10s 0c | 2026-12-22 13:14 UTC | 18g 96s 50c | 19g 56s 48c | volatile | 12 of 12 | 26 | -21% |
 | Three of Portals | 19279 | 2g 0s 0c | 2026-12-22 13:14 UTC | 2g 0s 45c | 3g 37s 59c | volatile | 12 of 12 | 68 | -63% |
-| Three of Warlords | 19260 | 20g 9s 0c | 2026-12-22 13:14 UTC | 12g 57s 5c | 9g 37s 0c | volatile | 12 of 12 | 52 | +86% |
+| Three of Warlords | 19260 | 20g 9s 0c | 2026-12-22 13:14 UTC | 12g 57s 5c | 9g 37s 0c | volatile | 12 of 12 | 55 | +86% |
 | Top Half of Advanced Armorsmithing: Volume I | 18780 | 4s 97c | 2026-12-22 13:14 UTC | 10s 46c | 15s 48c | volatile | 12 of 12 | 42 | -78% |
 | Top Half of Advanced Armorsmithing: Volume II | 18782 | 98c | 2026-12-22 13:14 UTC | 2s 2c | 1s 3c | volatile | 12 of 12 | 98 | +237% |
 | Top Half of Advanced Armorsmithing: Volume III | 18784 | 8s 97c | 2026-12-22 13:14 UTC | 11s 47c | 11s 47c | volatile | 12 of 12 | 33 | -3% |
@@ -172,8 +172,8 @@
 | Twilight Lexicon - Chapter 2 | 20395 | 25s 0c | 2026-12-22 13:14 UTC | 44s 52c | 25s 0c | volatile | 12 of 12 | 22 | +105% |
 | Twilight Lexicon - Chapter 3 | 20396 | 20c | 2026-12-22 13:14 UTC | 11c | 11c | volatile | 12 of 12 | 80 | -27% |
 | Two of Beasts | 19230 | 11g 44s 94c | 2026-12-22 13:14 UTC | 8g 0s 23c | 8g 74s 74c | moving | 12 of 12 | 52 | -16% |
-| Two of Elementals | 19269 | 24g 0s 0c | 2026-12-22 13:14 UTC | 21g 49s 99c | 24g 99s 74c | volatile | 12 of 12 | 36 | -29% |
-| Two of Portals | 19278 | 1g 50s 97c | 2026-12-22 13:14 UTC | 1g 91s 48c | 2g 29s 98c | volatile | 12 of 12 | 60 | -44% |
+| Two of Elementals | 19269 | 25g 98s 0c | 2026-12-22 13:14 UTC | 21g 49s 99c | 24g 99s 74c | volatile | 12 of 12 | 36 | -29% |
+| Two of Portals | 19278 | 1g 75s 0c | 2026-12-22 13:14 UTC | 1g 91s 48c | 2g 29s 98c | volatile | 12 of 12 | 60 | -44% |
 | Two of Warlords | 19259 | 15g 50s 57c | 2026-12-22 13:14 UTC | 13g 22s 97c | 12g 19s 50c | volatile | 12 of 12 | 46 | +18% |
 | Un'Goro Soil | 11018 | 2s 78c | 2026-12-22 13:14 UTC | 3s 6c | 3s 18c | moving | 12 of 12 | 3918 | -10% |
 | Unadorned Seal of Ascension | 12219 | 1c | 2026-12-22 13:14 UTC | 1c | 1c | steady | 12 of 12 | 81 | +0% |

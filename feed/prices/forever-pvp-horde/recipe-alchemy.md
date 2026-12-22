@@ -24,7 +24,7 @@
 | Recipe: Elixir of Minor Agility | 2553 | 23s 98c | 2026-12-22 13:14 UTC | 24s 48c | 19s 0c | moving | 11 of 12 | 38 | +36% |
 | Recipe: Elixir of Minor Spirit | 250380 | 20s 54c | 2026-12-22 13:14 UTC | 20s 27c | 17s 94c | moving | 12 of 12 | 28 | +49% |
 | Recipe: Elixir of Ogre's Strength | 6211 | 95s 98c | 2026-12-22 13:14 UTC | 65s 90c | 41s 39c | volatile | 12 of 12 | 46 | +98% |
-| Recipe: Elixir of Shadow Power | 9301 | 99s 89c | 2026-12-22 13:14 UTC | 1g 17s 92c | 1g 20s 45c | steady | 12 of 12 | 47 | -4% |
+| Recipe: Elixir of Shadow Power | 9301 | 1g 15s 97c | 2026-12-22 13:14 UTC | 1g 17s 92c | 1g 20s 45c | steady | 12 of 12 | 47 | -4% |
 | Recipe: Elixir of Spirit | 250382 | 44s 94c | 2026-12-22 13:14 UTC | 34s 0c | 33s 0c | moving | 12 of 12 | 22 | +23% |
 | Recipe: Elixir of Strength | 250385 | 75g 0s 0c | 2026-12-22 13:14 UTC | 42g 74s 0c | 50g 0s 0c | moving | 11 of 12 | 6 | -15% |
 | Recipe: Elixir of Superior Defense | 13478 | 1g 40s 34c | 2026-12-22 13:14 UTC | 1g 68s 97c | 1g 49s 43c | moving | 12 of 12 | 50 | +17% |
@@ -39,7 +39,7 @@
 | Recipe: Gift of Arthas | 9296 | 31s 0c | 2026-12-22 13:14 UTC | 63s 38c | 65s 43c | volatile | 12 of 12 | 50 | -3% |
 | Recipe: Goblin Rocket Fuel | 10644 | 24s 0c | 2026-12-22 13:14 UTC | 24s 49c | 30s 0c | moving | 12 of 12 | 110 | -27% |
 | Recipe: Great Rage Potion | 5643 | 77s 90c | 2026-12-22 13:14 UTC | 51s 76c | 58s 14c | moving | 12 of 12 | 74 | -20% |
-| Recipe: Greater Arcane Elixir | 13493 | 189g 96s 96c | 2026-12-22 13:14 UTC | 186g 48s 48c | 189g 98s 48c | moving | 12 of 12 | 13 | -5% |
+| Recipe: Greater Arcane Elixir | 13493 | 189g 96s 96c | 2026-12-22 13:14 UTC | 184g 44s 98c | 187g 94s 98c | moving | 12 of 12 | 14 | -6% |
 | Recipe: Greater Arcane Protection Potion | 13497 | 25g 54s 99c | 2026-12-22 13:14 UTC | 9g 10s 85c | 11g 9s 80c | volatile | 12 of 12 | 31 | -30% |
 | Recipe: Greater Fire Protection Potion | 13494 | 23g 99s 99c | 2026-12-22 13:14 UTC | 14g 87s 25c | 18g 19s 8c | moving | 12 of 12 | 38 | -30% |
 | Recipe: Greater Frost Protection Potion | 13495 | 2g 17s 97c | 2026-12-22 13:14 UTC | 1g 72s 48c | 2g 8s 98c | volatile | 12 of 12 | 58 | -35% |
@@ -53,7 +53,7 @@
 | Recipe: Lesser Stoneshield Potion | 4624 | 40s 95c | 2026-12-22 13:14 UTC | 55s 76c | 55s 76c | volatile | 12 of 12 | 36 | +9% |
 | Recipe: Limited Invulnerability Potion | 3395 | 18s 0c | 2026-12-22 13:14 UTC | 17s 99c | 21s 0c | volatile | 12 of 12 | 163 | -52% |
 | Recipe: Magic Resistance Potion | 9293 | 60s 93c | 2026-12-22 13:14 UTC | 42s 96c | 42s 96c | volatile | 12 of 12 | 81 | +1% |
-| Recipe: Major Rejuvenation Potion | 18257 | 89g 99s 0c | 2026-12-22 13:14 UTC | 137g 98s 49c | 145g 96s 99c | volatile | 11 of 12 | 8 | -9% |
+| Recipe: Major Rejuvenation Potion | 18257 | 140g 50s 90c | 2026-12-22 13:14 UTC | 137g 98s 49c | 145g 96s 99c | volatile | 11 of 12 | 8 | -9% |
 | Recipe: Mighty Rage Potion | 13476 | 2g 49s 0c | 2026-12-22 13:14 UTC | 2g 31s 97c | 2g 73s 97c | volatile | 12 of 12 | 50 | -38% |
 | Recipe: Minor Cleric's Elixir | 250366 | 70s 0c | 2026-12-22 13:14 UTC | 90s 0c | 89s 0c | moving | 12 of 12 | 14 | +10% |
 | Recipe: Minor Frenzy Potion | 250982 | 98s 49c | 2026-12-22 13:14 UTC | 99s 49c | 99s 99c | volatile | 12 of 12 | 14 | -1% |

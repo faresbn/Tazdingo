@@ -9,7 +9,7 @@
 | Black Dragonscale | 15416 | 44s 99c | 2026-12-22 13:14 UTC | 36s 41c | 28s 90c | moving | 12 of 12 | 2580 | +54% |
 | Black Whelp Scale | 7286 | 3s 37c | 2026-12-22 13:14 UTC | 3s 87c | 3s 94c | moving | 12 of 12 | 2234 | -14% |
 | Blue Dragonscale | 15415 | 5s 11c | 2026-12-22 13:14 UTC | 5s 72c | 6s 2c | volatile | 12 of 12 | 1286 | -14% |
-| Brilliant Chromatic Scale | 12607 | 81s 0c | 2026-12-22 13:14 UTC | 81s 25c | 82s 98c | steady | 12 of 12 | 215 | -3% |
+| Brilliant Chromatic Scale | 12607 | 85s 84c | 2026-12-22 13:14 UTC | 81s 25c | 82s 98c | steady | 12 of 12 | 215 | -3% |
 | Chimera Leather | 15423 | 6s 25c | 2026-12-22 13:14 UTC | 6s 23c | 6s 23c | steady | 12 of 12 | 2148 | -1% |
 | Cured Heavy Hide | 4236 | 16s 30c | 2026-12-22 13:14 UTC | 17s 72c | 20s 0c | moving | 12 of 12 | 1570 | -24% |
 | Cured Light Hide | 4231 | 3s 29c | 2026-12-22 13:14 UTC | 1s 96c | 1s 95c | volatile | 12 of 12 | 2262 | +6% |
@@ -49,7 +49,7 @@
 | Rugged Leather | 8170 | 13s 34c | 2026-12-22 13:14 UTC | 11s 71c | 13s 16c | moving | 12 of 12 | 12372 | -17% |
 | Ruined Leather Scraps | 2934 | 27c | 2026-12-22 13:14 UTC | 25c | 27c | moving | 12 of 12 | 105547 | -29% |
 | Salt | 4289 | 88c | 2026-12-22 13:14 UTC | 71c | 63c | moving | 12 of 12 | 3828 | +25% |
-| Scale of Onyxia | 15410 | 4g 74s 96c | 2026-12-22 13:14 UTC | 4g 85s 98c | 6g 22s 98c | moving | 11 of 12 | 126 | -30% |
+| Scale of Onyxia | 15410 | 4g 74s 96c | 2026-12-22 13:14 UTC | 4g 73s 50c | 6g 22s 98c | moving | 11 of 12 | 138 | -31% |
 | Scorpid Scale | 8154 | 11s 50c | 2026-12-22 13:14 UTC | 10s 56c | 10s 36c | moving | 12 of 12 | 1388 | +2% |
 | Shadowcat Hide | 7428 | 5s 39c | 2026-12-22 13:14 UTC | 2s 50c | 2s 50c | volatile | 12 of 12 | 789 | +0% |
 | Silithid Chitin | 20498 | 10s 0c | 2026-12-22 13:14 UTC | 10s 11c | 10s 0c | steady | 12 of 12 | 1300 | +1% |

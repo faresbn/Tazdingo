@@ -2222,7 +2222,7 @@
 | Raider's Shield of the Wolf | 9790 | 15s 50c | 2026-12-18 20:18 UTC | 14s 18c | 15s 24c | moving | 6 of 12 | 1 | -5% |
 | Ravager's Shield | 14777 | 97s 14c | 2026-12-22 13:14 UTC | 97s 81c | 97s 98c | steady | 12 of 12 | 7 | -1% |
 | Rectangular Shield | 2217 | 5s 80c | 2026-12-22 13:14 UTC | 5s 67c | 5s 67c | moving | 12 of 12 | 12 | +3% |
-| Redbeard Crest | 12997 | 3g 25s 95c | 2026-12-22 13:14 UTC | 2g 72s 0c | 2g 77s 64c | moving | 12 of 12 | 20 | -2% |
+| Redbeard Crest | 12997 | 8g 99s 99c | 2026-12-22 13:14 UTC | 2g 72s 0c | 2g 77s 64c | moving | 12 of 12 | 20 | -2% |
 | Reflective Heater | 3816 | 21s 0c | 2026-12-22 13:14 UTC | 21s 70c | 21s 70c | steady | 12 of 12 | 10 | +3% |
 | Reinforced Buckler | 3817 | 16s 0c | 2026-12-22 13:14 UTC | 15s 95c | 15s 95c | steady | 11 of 12 | 11 | +1% |
 | Reinforced Targe | 17192 | 14s 0c | 2026-12-18 10:37 UTC | 56s 48c | 98s 96c | volatile | 3 of 12 | 1 | -43% |
@@ -2562,7 +2562,7 @@
 | Shadowforge Shield | 282555 | 2g 18s 22c | 2026-12-07 13:15 UTC | 2g 39s 86c |  | moving | 0 of 12 |  |  |
 | Shield of Thorsen | 13079 | 1g 69s 99c | 2026-12-22 13:14 UTC | 2g 21s 50c | 1g 52s 99c | volatile | 12 of 12 | 13 | +91% |
 | Simple Buckler | 2216 | 5s 35c | 2026-12-22 13:14 UTC | 5s 17c | 5s 17c | moving | 12 of 12 | 10 | -5% |
-| Skullance Shield | 13081 | 1g 20s 95c | 2026-12-22 13:14 UTC | 1g 88s 0c | 1g 27s 42c | volatile | 12 of 12 | 30 | +79% |
+| Skullance Shield | 13081 | 1g 20s 95c | 2026-12-22 13:14 UTC | 1g 88s 0c | 1g 26s 94c | volatile | 12 of 12 | 32 | +79% |
 | Skullflame Shield | 1168 | 495g 84s 59c | 2026-12-22 13:14 UTC | 495g 86s 79c | 490g 50s 0c | steady | 11 of 12 | 17 | +2% |
 | Slayer's Shield | 15892 | 38s 0c | 2026-12-22 13:14 UTC | 38s 0c | 45s 75c | volatile | 12 of 12 | 14 | -39% |
 | Small Round Shield | 2219 | 5s 80c | 2026-12-22 13:14 UTC | 6s 99c | 6s 44c | moving | 12 of 12 | 6 | +9% |
@@ -2796,7 +2796,7 @@
 | Templar Shield of the Tiger | 10364 | 2g 60s 0c | 2026-12-14 19:00 UTC | 2g 54s 99c |  | steady | 1 of 12 | 1 | +2% |
 | Templar Shield of the Whale | 10364 | 2g 49s 85c | 2026-12-22 13:14 UTC | 2g 49s 90c | 2g 50s 0c | steady | 5 of 12 | 1 | -4% |
 | Templar Shield of the Wolf | 10364 | 2g 49s 97c | 2026-12-21 15:43 UTC | 2g 49s 98c | 2g 50s 0c | steady | 5 of 12 | 1 | +0% |
-| The Green Tower | 1204 | 23g 49s 50c | 2026-12-22 13:14 UTC | 23g 50s 0c | 22g 48s 0c | moving | 12 of 12 | 16 | +12% |
+| The Green Tower | 1204 | 36g 40s 49c | 2026-12-22 13:14 UTC | 23g 50s 0c | 22g 48s 0c | moving | 12 of 12 | 16 | +12% |
 | Thick Scale Shield | 15552 | 53s 0c | 2026-12-22 13:14 UTC | 54s 0c | 54s 99c | steady | 12 of 12 | 13 | -2% |
 | Thick Scale Shield of Agility | 15552 | 54s 99c | 2026-12-14 19:00 UTC | 55s 49c |  | steady | 2 of 12 | 2 |  |
 | Thick Scale Shield of Arcane Protection | 15552 | 52s 49c | 2026-11-24 16:00 UTC | 52s 49c |  | too new | 0 of 12 |  |  |

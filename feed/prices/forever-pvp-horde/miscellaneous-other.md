@@ -6,7 +6,7 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Broken Blade of Heroes | 9719 | 5g 12s 49c | 2026-12-22 13:14 UTC | 5g 6s 24c | 3g 49s 99c | volatile | 12 of 12 | 10 | +177% |
+| Broken Blade of Heroes | 9719 | 5g 25s 50c | 2026-12-22 13:14 UTC | 5g 6s 24c | 3g 49s 99c | volatile | 12 of 12 | 11 | +177% |
 | Centaur Banner Deployment Device | 269900 | 4g 99s 98c | 2026-12-22 13:14 UTC | 4g 96s 10c | 4g 97s 32c | moving | 10 of 12 | 8 | +0% |
 | Dimensional Ripper - Everlook | 18984 | 11g 0s 97c | 2026-12-22 13:14 UTC | 11g 78s 91c | 11g 23s 13c | moving | 12 of 12 | 29 | +15% |
 | Dimensional Transporter - Mt. Hyjal | 260823 | 93g 75s 98c | 2026-12-22 13:14 UTC | 80g 0s 9c | 81g 75s 46c | steady | 12 of 12 | 6 | -11% |
