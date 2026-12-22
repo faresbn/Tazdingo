@@ -4,13 +4,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Hyper Deluxe Sniper Rifle Mk XVII | 300 | 279273 | 1 | 572g 99s 95c | 356g 42s 1c | 216g 57s 94c | Auctionator |
 | Pet Bombling | 205 | 11825 | 1 | 19g 63s 79c | 4g 43s 90c | 15g 19s 89c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 45g 43s 44c | 34g 2s 3c | 11g 41s 41c | Auctionator |
 | Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 16g 36s 66c | 11g 36s 91c | 4g 99s 75c | Auctionator |
 | EZ-Thro Mana Bomb | 300 | 260818 | 1 | 35g 60s 70c | 31g 7s 20c | 4g 53s 50c | Auctionator |
-| Gyrofreeze Ice Reflector | 260 | 18634 | 1 | 29g 67s 73c | 25g 59s 10c | 4g 8s 63c | Auctionator |
 | EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 21g 69s 74c | 18g 18s 20c | 3g 51s 54c | Auctionator |
-| Deepdive Helmet | 230 | 10506 | 1 | 4g 50s 88c | 1g 30s 22c | 3g 20s 66c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 28g 73s 97c | 25g 76s 89c | 2g 97s 8c | Auctionator |
 | Tranquil Mechanical Yeti | 0 | 21277 | 1 | 21g 99s 34c | 19g 19s 27c | 2g 80s 7c | Auctionator |
 | Alarm-O-Bot | 265 | 18645 | 1 | 8g 39s 49c | 5g 78s 2c | 2g 61s 47c | Auctionator |
@@ -23,8 +22,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Gnomish Cloaking Device | 200 | 4397 | 1 | 6g 39s 78c | 4g 73s 87c | 1g 65s 91c | Auctionator |
 | Gnomish Net-o-Matic Projector | 210 | 10720 | 1 | 2g 39s 55c | 1g 18s 63c | 1g 20s 92c | Auctionator |
 | Field Repair Bot 74A | 300 | 18232 | 1 | 9g 4s 49c | 7g 89s 97c | 1g 14s 52c | Auctionator |
-| Compact Critter Carrier | 225 | 260807 | 1 | 6g 99s 97c | 5g 88s 0c | 1g 11s 97c | Auctionator |
 | Gnomish Mind Control Cap | 235 | 10726 | 1 | 4g 12s 80c | 3g 8s 64c | 1g 4s 16c | Auctionator |
+| Gnomish Harm Prevention Belt | 215 | 10721 | 1 | 2g 68s 25c | 1g 68s 66c | 99s 59c | Auctionator |
 | Truesilver Transformer | 260 | 18631 | 1 | 4g 23s 87c | 3g 34s 32c | 89s 55c | Auctionator |
 | Swiftfeather Arrow | 300 | 274387 | 200 | 4g 38s 0c | 3g 73s 13c | 64s 87c | Auctionator |
 | Gnomish Shrink Ray | 205 | 10716 | 1 | 1g 68s 94c | 1g 8s 24c | 60s 70c | Auctionator |
@@ -77,6 +76,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Crafted Heavy Shot | 75 | 8068 | 200 | 4s 0c | 3s 31c | 69c | Auctionator |
 | Handful of Copper Bolts | 30 | 4359 | 1 | 3s 38c | 2s 83c | 55c | Auctionator |
 | Rough Dynamite | 1 | 4358 | 2 | 60c | 35c | 25c | Auctionator |
-| Voice Amplification Modulator | 290 | 16009 | 1 | 97g 99s 99c | 58g 63s 81c | 39g 36s 18c | Auctionator snapshot |
+| Voice Amplification Modulator | 290 | 16009 | 1 | 65g 99s 99c | 58g 63s 81c | 7g 36s 18c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

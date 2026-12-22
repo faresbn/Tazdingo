@@ -6,14 +6,11 @@ Estimated listing margins compare the product’s asking value with its reagent 
 |---|---|---|---|---|---|---|---|
 | Golden Mantle of the Dawn | 295 | 19058 | 1 | 80g 57s 98c | 53g 87s 62c | 26g 70s 36c | Auctionator |
 | Azure Gustwoven Spaulders | 175 | 277051 | 1 | 22g 94s 0c | 1g 29s 24c | 21g 64s 76c | Auctionator |
-| Black Dragonscale Leggings | 290 | 15052 | 1 | 48g 99s 0c | 38g 5s 85c | 10g 93s 15c | Auctionator |
-| Storm Gauntlets | 270 | 12632 | 1 | 54g 13s 0c | 44g 31s 48c | 9g 81s 52c | Auctionator |
 | Hide of the Wild | 300 | 18510 | 1 | 147g 37s 40c | 137g 81s 69c | 9g 55s 71c | Auctionator |
+| Chromatic Cloak | 300 | 18509 | 1 | 88g 98s 98c | 79g 67s 5c | 9g 31s 93c | Auctionator |
 | Living Leggings | 260 | 15060 | 1 | 49g 56s 50c | 42g 39s 85c | 7g 16s 65c | Auctionator |
 | Living Shoulders | 245 | 15061 | 1 | 29g 0s 0c | 22g 64s 0c | 6g 36s 0c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 44s 7c | 13g 27s 30c | 6g 16s 77c | Auctionator |
-| Blue Dragonscale Leggings | 300 | 20295 | 1 | 33g 39s 92c | 27g 49s 14c | 5g 90s 78c | Auctionator |
-| Hivethrasher's Claws | 285 | 275613 | 1 | 14g 20s 17c | 8g 84s 16c | 5g 36s 1c | Auctionator |
 | Volcanic Breastplate | 260 | 15053 | 1 | 6g 44s 99c | 3g 44s 69c | 3g 0s 30c | Auctionator |
 | Cured Rugged Hide | 225 | 15407 | 2 | 18g 17s 70c | 16g 20s 76c | 1g 96s 94c | Auctionator |
 | Devilsaur Leggings | 290 | 15062 | 1 | 28g 2s 64c | 26g 12s 63c | 1g 90s 1c | Auctionator |
@@ -24,6 +21,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Black Whelp Tunic | 75 | 20575 | 1 | 1g 12s 99c | 51s 24c | 61s 75c | Auctionator |
 | Azure Gustwoven Trousers | 60 | 277026 | 1 | 64s 82c | 5s 17c | 59s 65c | Auctionator |
 | Azure Gustwoven Harness | 60 | 277022 | 1 | 64s 28c | 7s 13c | 57s 15c | Auctionator |
+| Cloudy Windraveled Cover | 175 | 277044 | 1 | 2g 22s 48c | 1g 65s 61c | 56s 87c | Auctionator |
 | Cloudy Gustwoven Spaulders | 175 | 277043 | 1 | 1g 85s 44c | 1g 29s 24c | 56s 20c | Auctionator |
 | Cloudy Gustwoven Trousers | 60 | 277002 | 1 | 59s 67c | 5s 17c | 54s 50c | Auctionator |
 | Cloudy Windraveled Jerkin | 60 | 277004 | 1 | 59s 96c | 7s 13c | 52s 83c | Auctionator |
