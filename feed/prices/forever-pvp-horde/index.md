@@ -12,7 +12,7 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/armor-cloth.md`: Armor: Cloth, 15485 items.
 - `feed/prices/forever-pvp-horde/armor-cosmetic.md`: Armor: Cosmetic, 3 items.
 - `feed/prices/forever-pvp-horde/armor-idol.md`: Armor: Idol, 3 items.
-- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12496 items.
+- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12500 items.
 - `feed/prices/forever-pvp-horde/armor-libram.md`: Armor: Libram, 3 items.
 - `feed/prices/forever-pvp-horde/armor-mail.md`: Armor: Mail, 11378 items.
 - `feed/prices/forever-pvp-horde/armor-miscellaneous.md`: Armor: Miscellaneous, 4556 items.
@@ -37,7 +37,7 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/miscellaneous-other.md`: Miscellaneous: Other, 10 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-pet.md`: Miscellaneous: Pet, 47 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-reagent.md`: Miscellaneous: Reagent, 31 items.
-- `feed/prices/forever-pvp-horde/other.md`: Other, 16 items.
+- `feed/prices/forever-pvp-horde/other.md`: Other, 12 items.
 - `feed/prices/forever-pvp-horde/projectile.md`: Projectile, 23 items.
 - `feed/prices/forever-pvp-horde/quest-quest.md`: Quest: Quest, 181 items.
 - `feed/prices/forever-pvp-horde/quiver.md`: Quiver, 11 items.

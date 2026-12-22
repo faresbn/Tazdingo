@@ -8143,6 +8143,10 @@
 | Rawhide Shoulderpads | 1801 | 10s 87c | 2026-12-21 15:43 UTC | 5s 50c | 5s 45c | moving | 12 of 12 | 7 | +1% |
 | Rawhide Tunic | 1802 | 5s 50c | 2026-12-21 15:43 UTC | 4s 50c | 3s 90c | moving | 11 of 12 | 5 | +31% |
 | Red Whelp Gloves | 7284 | 1g 58s 0c | 2026-12-21 15:43 UTC | 2g 49s 43c | 2g 49s 42c | volatile | 12 of 12 | 84 | +4% |
+| Reinforced Leather Belt | 2471 | 4g 0s 0c | 2026-12-21 15:43 UTC | 4g 0s 0c |  | too new | 1 of 12 | 1 |  |
+| Reinforced Leather Boots | 2473 | 5g 0s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c |  | too new | 1 of 12 | 1 |  |
+| Reinforced Leather Gloves | 2475 | 5g 0s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c |  | too new | 1 of 12 | 1 |  |
+| Reinforced Leather Pants | 2472 | 5g 0s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Reinforced Leather Vest | 2470 | 5g 0s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Righteous Armor | 10070 | 1g 54s 80c | 2026-12-21 15:43 UTC | 1g 54s 94c | 1g 54s 98c | steady | 12 of 12 | 42 | +0% |
 | Righteous Armor of Agility | 10070 | 3g 80s 0c | 2026-12-18 20:18 UTC | 3g 65s 74c | 3g 51s 49c | moving | 9 of 12 | 3 | +6% |

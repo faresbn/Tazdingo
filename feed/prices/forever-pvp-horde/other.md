@@ -18,9 +18,5 @@
 | Item 268608 | 268608 | 229g 0s 0c | 2026-12-21 15:43 UTC | 229g 0s 0c |  | too new | 1 of 12 | 4 |  |
 | Item 268609 | 268609 | 200g 0s 0c | 2026-12-21 15:43 UTC | 550g 0s 0c |  | too new | 2 of 12 | 2 |  |
 | Item 268610 | 268610 | 250g 1s 0c | 2026-12-21 15:43 UTC | 250g 1s 0c |  | too new | 1 of 12 | 6 |  |
-| Reinforced Leather Belt | 2471 | 4g 0s 0c | 2026-12-21 15:43 UTC | 4g 0s 0c |  | too new | 1 of 12 | 1 |  |
-| Reinforced Leather Boots | 2473 | 5g 0s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c |  | too new | 1 of 12 | 1 |  |
-| Reinforced Leather Gloves | 2475 | 5g 0s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c |  | too new | 1 of 12 | 1 |  |
-| Reinforced Leather Pants | 2472 | 5g 0s 0c | 2026-12-21 15:43 UTC | 5g 0s 0c |  | too new | 1 of 12 | 1 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
