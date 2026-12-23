@@ -23,7 +23,7 @@ It sends macOS notifications when a job finishes or fails. Fares's Mac writes to
 
 **This PC does less, on purpose:**
 - **Scans go through the inbox,** which takes an addon's file with a **personal inbox key** and does the import on GitHub's side (`.github/workflows/inbox.yml` runs the same `ingest.py`). So this PC never writes to `main`, and never collides with the Mac's commits. Part 1 is a small PowerShell script; **no AI runs on each update**.
-- **Characters and combat logs go to the co-player's own branch** with `scripts/combat_logs.py --branch logs-<username> --characters`, the same script the Mac uses. That needs their GitHub account, invited to the repository by Fares. The branch is rebuilt as one commit and force-pushed each time, so GitHub keeps no history of old logs. Per character below level 60 it keeps the last 14 days or the last 10 logs, whichever is more; level-60 characters are skipped entirely (their logs go to Warcraft Logs by hand); game logs over a week old are deleted from the game's folder only once the pushed branch has them.
+- **Characters and combat logs go to the co-player's own branch** with `scripts/combat_logs.py --branch logs-<username> --characters`, the same script the Mac uses. That needs their GitHub account, invited to the repository by Fares. The branch is rebuilt as one commit and force-pushed each time, so GitHub keeps no history of old logs. Each dungeon or raid run is a folder: a report, a file per boss fight or stretch of trash, and the exact log compressed (`original.txt.gz`; unzip it to upload to Warcraft Logs). Per character it keeps the last 14 days or the last 10 logs, whichever is more; game logs over a week old are deleted from the game's folder only once the pushed branch has them.
 - **ForeverDB's public data is refreshed by the Mac alone.** Don't run `foreverdb_data.py`, `item_names.py` or `foreverdb_api.py` here.
 
 ## Ground rules for Codex
@@ -225,7 +225,7 @@ $sv   = "$game\WTF\Account\<ACCOUNT>\SavedVariables"                    # as in 
 py -3 "$repo\scripts\combat_logs.py" "$game\Logs" "$sv\ForeverDB.lua" --out "$env:LOCALAPPDATA\Tazdingo\logs-branch" --branch logs-<username> --characters --no-push
 ```
 
-`--no-push` files everything into `%LOCALAPPDATA%\Tazdingo\logs-branch` without touching GitHub or deleting anything. It prints what it filed, what's still being written (a log changed in the last 30 minutes waits), and anything skipped at level 60. Look at `README.md` and `characters.md` there with the co-player: characters appear under labels like "Troll Mage", never names.
+`--no-push` files everything into `%LOCALAPPDATA%\Tazdingo\logs-branch` without touching GitHub or deleting anything. It prints what it filed and what's still being written (a log changed in the last 30 minutes waits). Look at `README.md` and `characters.md` there with the co-player: characters appear under labels like "Troll Mage", never names.
 
 Then the same command without `--no-push`. The first time, **Git Credential Manager** opens a browser window to sign in to GitHub: sign in as the co-player's account. It creates the branch, force-pushes it, and prints `"published": "<commit>"`. Check it at https://github.com/faresbn/Tazdingo/tree/logs-<username>.
 

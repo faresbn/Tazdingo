@@ -57,13 +57,22 @@ Fares asked for avoidable failures to be found and for bloat to be eliminated an
 
 - **A build change refetches the lists, not every item** (was: everything again, about two hours): item details (vendor prices, categories) are copied from the previous build's cache and only new items are fetched. Fares: "I don't think you need to download the whole new build". `foreverdb_api.py fetch --full` still fetches everything, for a big patch.
 
+## Combat logs, compact and at every level (23 December)
+
+Approved by Fares on 23 December ("the logs need to be streamlined to remove bloat but still contain all the different pieces that make them comprehensive"). Supersedes the lines marked below in the 11 November list.
+- **Each instance run is a folder, not one raw file** (`scripts/combat_fights.py`): `report.md` (damage, healing and tanking for everyone, boss and trash apart), `players.md` (stats, gear, talents, buffs), numbered fight files with every event of every pull and boss fight in short form, and `original.txt.gz`. It's for studying trash as well as bosses, any role, and anyone in the group, with ChatGPT reading one fight at a time; a raw log was 20 to 30 MB and only its boss fights could be found. A run takes about a fifth of the space, or a tenth once GitHub packs it.
+- **Nothing is dropped, and that's checked.** Every line belongs to one section, and each run's totals are added back up from the fight files and compared with the log; a run that doesn't match says so in its report. The compressed original is exact, so it still uploads to Warcraft Logs once unzipped.
+- **Level 60 is filed like any other level** (was: none of it). The logs skipped since 19 December are filed by the first run.
+- **Per-second figures use only the fights a player was in,** so someone who joined halfway compares fairly.
+- **Level-60 game logs are deleted from the Mac after a week too,** once the branch has the compressed original.
+
 ## Combat logs (11 November)
 
 Decided by Fares on 11 November.
 - **Combat logs are filed in the public repository, on its own `logs` branch** (was: `logs/` in `main`, for an evening), by the 8-hourly job (`scripts/combat_logs.py`). The branch is rebuilt as a single commit and force-pushed each run, so GitHub keeps no history of old logs; Fares approved that force-push ("Logs branch"). It's the only branch ever force-pushed. The 76 MB filed into `main` on 11 November stays in `main`'s history (rewriting `main` wasn't asked for).
-- **Retention:** for each character below level 60, the last 14 days or the last 10 logs, whichever keeps more ("sometimes a character hasn't been played for days so we need 10 logs instead").
-- **Level 60: none of it.** A level-60 character's logs aren't filed or deleted ("I'll just upload to Warcraft Logs at level 60").
-- **Instance runs are kept exactly as the game wrote them,** every player and name included, so they upload to Warcraft Logs: "there's no big deal with the logs being on my repo even if it's public. The logs would be public on Warcraft Logs anyway." No second, relabelled copy ("I don't want duplicates of them").
+- **Retention:** for each character (below level 60 only, until 23 December), the last 14 days or the last 10 logs, whichever keeps more ("sometimes a character hasn't been played for days so we need 10 logs instead").
+- **Level 60: none of it** (superseded 23 December). A level-60 character's logs aren't filed or deleted ("I'll just upload to Warcraft Logs at level 60").
+- **Instance runs are kept exactly as the game wrote them** (compressed, beside a readable form, since 23 December)**,** every player and name included, so they upload to Warcraft Logs: "there's no big deal with the logs being on my repo even if it's public. The logs would be public on Warcraft Logs anyway." No second, relabelled copy ("I don't want duplicates of them").
 - **Open world keeps only our own characters,** as concise but thorough summaries; other players appear only as "another player".
 - **ChatGPT gets the complete instance logs,** through `logs/README.md`: a guide to using the folder efficiently and an index of everything in it, with each encounter's line numbers.
 - **Game logs over a week old are deleted** from `_forever_/Logs` once filed.

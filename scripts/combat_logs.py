@@ -1,25 +1,25 @@
-"""File the game's combat logs on the repository's logs branch: instance runs complete, open world as summaries of our own characters.
+"""File the game's combat logs on the repository's logs branch: instance runs in full but compact, open world as summaries of our own characters.
 
 WoW writes one WoWCombatLog-<date>_<time>.txt per logging session in _forever_/Logs. For each one
 that has stopped changing:
 
 - **Instance runs** (dungeons, raids, battlegrounds: any zone whose instance ID isn't a continent)
-  are cut out from the line entering the instance to the line leaving it, and kept exactly as the
-  game wrote them, every player included, behind the log's COMBAT_LOG_VERSION header, so the file
-  uploads to Warcraft Logs as it is. A short trip out and back (a corpse run) stays in the run.
+  are cut out from the line entering the instance to the line leaving it, behind the log's
+  COMBAT_LOG_VERSION header, and written by combat_fights.py as a folder: a report, every event of
+  every pull and boss fight for every player in short form, and the exact original compressed, which
+  uploads to Warcraft Logs once unzipped. A short trip out and back (a corpse run) stays in the run.
 - **Open world** is summarised for our own characters and their pets only: every fight, damage
   done and taken by ability, healing, resources, casts, failed casts, kills and deaths. Other
   players appear only as "another player"; nothing else about them is kept.
 
 They live on the `logs` branch, not main (decided 11 November): a clone of only that branch, outside
 iCloud, is filled and then pushed as a single commit with --force, so GitHub keeps no history of old
-logs. <character>/<date>/ holds a day's files and an index.md (each run's encounters with their line
-numbers); README.md tells a reader how to use the branch and lists everything on it; sources.json
-records which game logs were filed. Per character below level 60 it keeps the last 14 days or the
-last 10 logs, whichever is more. Level-60 characters are skipped entirely: nothing of theirs is
-filed, and a game log with their play in it is never deleted. Other game logs are deleted from the
-game's folder after a week, only once the pushed branch has everything they wrote. Characters are
-named by the same labels as data/characters.json (scripts/characters.py), read from ForeverDB.lua.
+logs. <character>/<date>/ holds a day's runs and an index.md (each run's encounters and their files);
+README.md tells a reader how to use the branch and lists everything on it; sources.json records which
+game logs were filed. Per character it keeps the last 14 days or the last 10 logs, whichever is more,
+level 60 included (since 23 December). Game logs are deleted from the game's folder after a week,
+only once the pushed branch has everything they wrote. Characters are named by the same labels as
+data/characters.json (scripts/characters.py), read from ForeverDB.lua.
 
 Run on the player's Mac (the 8-hourly watcher runs it). Usage:
     python3 scripts/combat_logs.py <_forever_/Logs folder> <ForeverDB.lua> --out <logs branch clone> [--no-push]
@@ -37,7 +37,8 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from characters import labels as character_labels, levels as character_levels, load as load_foreverdb
+from characters import labels as character_labels, load as load_foreverdb
+from combat_fights import FORMAT, write_run
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTINENTS = {0, 1}           # Eastern Kingdoms and Kalimdor: open world. Every other instance ID is an instance.
@@ -46,10 +47,8 @@ KEEP_DAYS = 7                 # filed game logs older than this are deleted from
 MIN_LINES = 100               # a shorter "run" is a login or logout inside an instance, with no fighting
 MERGE_GAP = timedelta(minutes=10)   # a trip out of an instance shorter than this stays in the run
 FIGHT_GAP = timedelta(seconds=6)    # no damage to or from us for this long ends an open-world fight
-GITHUB_LIMIT = 95_000_000     # GitHub refuses files over 100 MB; bigger runs stay on the Mac (combat-logs-large/)
 BRANCH = "logs"               # the branch the logs live on, rebuilt as one commit each time
 RETAIN_DAYS, RETAIN_COUNT = 14, 10   # per character: the last 14 days or the last 10 logs, whichever keeps more
-LEVEL_CAP = 60                # characters at this level are skipped entirely (their logs go to Warcraft Logs)
 MINE = 0x1                    # unit flag: ours (the logging character, its pet and guardians)
 GROUP = 0x7                   # mine, party or raid
 PLAYER = 0x400
@@ -162,24 +161,6 @@ def players(lines: list[bytes]) -> tuple[set[str], dict[str, str]]:
                 if value & MINE:
                     own.add(guid.decode())
     return own, group
-
-
-def encounters(lines: list[bytes], offset: int = 1) -> list[dict]:
-    """ENCOUNTER_START/END pairs; line numbers are 1-based in the written file (offset 2 when a header line goes first)."""
-    out, open_ = [], {}
-    for i, line in enumerate(lines):
-        if b"  ENCOUNTER_START," in line:
-            f = fields(line)
-            open_[f[1]] = {"name": f[2], "start_line": i + offset, "start": stamp(line)}
-        elif b"  ENCOUNTER_END," in line:
-            f = fields(line)
-            begun = open_.pop(f[1], None)
-            if begun:
-                out.append({"name": begun["name"], "start_line": begun["start_line"], "end_line": i + offset,
-                            "time": begun["start"].strftime("%H:%M") if begun["start"] else "",
-                            "seconds": round(number(f[6]) / 1000) if len(f) > 6 else None,
-                            "result": "kill" if len(f) > 5 and f[5] == "1" else "wipe"})
-    return out
 
 
 # --- Open-world summary ---------------------------------------------------------------------------
@@ -405,15 +386,40 @@ def open_world(lines: list[bytes], skip: list[tuple[int, int]], names: dict[str,
 
 # --- Filing ---------------------------------------------------------------------------------------
 
-def file_log(path: Path, out: Path, label_of: dict[str, str], level_of: dict[str, int] | None = None) -> tuple[list[dict], list[str]]:
-    """File one game log into out (the logs branch's folder). Returns (what was written, characters skipped at the
-    level cap). A level-60 character's runs and open world are never written."""
-    level_of = level_of or {}
+def paths(entry: dict) -> list[str]:
+    """Every file an entry wrote (an instance run has several)."""
+    return entry.get("files") or [entry["file"]]
+
+
+def remove(entry: dict, out: Path) -> None:
+    for name in paths(entry):
+        (out / name).unlink(missing_ok=True)
+    folder = (out / entry["file"]).parent
+    if entry.get("files") and folder.is_dir() and not any(folder.iterdir()):
+        folder.rmdir()
+
+
+def write_instance(text: list[bytes], folder: Path, out: Path, character: str, place: str, own: set[str],
+                   group: dict[str, str], source: str) -> dict:
+    """One instance run as a folder of files, and its entry for sources.json. text starts with the log's header."""
+    first, last = next(filter(None, map(stamp, text[1:])), None) or stamp(text[0]), stamp(text[-1])
+    run = write_run(text, folder, place, own)
+    base = folder.parent.relative_to(out)
+    return {"kind": "instance", "character": character, "date": f"{first:%Y-%m-%d}", "place": place,
+            "start": f"{first:%H:%M}", "end": f"{last or first:%H:%M}", "bytes": sum(map(len, text)), "lines": len(text),
+            "stored": run["stored"], "encounters": run["encounters"], "pulls": run["pulls"],
+            **({} if run["checked"] else {"unchecked": True}),
+            "players": sorted(n for g, n in group.items() if g not in own), "source": source,
+            "file": (base / folder.name / "report.md").as_posix(), "files": [(base / f).as_posix() for f in run["files"]]}
+
+
+def file_log(path: Path, out: Path, label_of: dict[str, str]) -> list[dict]:
+    """File one game log into out (the logs branch's folder). Returns what was written."""
     lines = path.read_bytes().splitlines(keepends=True)
-    written, skipped = [], set()
+    written = []
     taken: set[Path] = set()
 
-    def place(folder: Path, name: str, ext: str) -> Path:
+    def place(folder: Path, name: str, ext: str = "") -> Path:
         target = folder / f"{name}{ext}"
         n = 2
         while target in taken or target.exists():
@@ -422,42 +428,23 @@ def file_log(path: Path, out: Path, label_of: dict[str, str], level_of: dict[str
         taken.add(target)
         return target
 
-    def who(own: set[str], group: dict[str, str]) -> tuple[str, int]:
+    def who(own: set[str], group: dict[str, str]) -> str:
         guid = sorted(own)[0] if own else None
-        label = label_of.get(guid) or (group.get(guid, "").split("-")[0] if guid else "") or "Unknown character"
-        return label, level_of.get(guid, 0)
+        return label_of.get(guid) or (group.get(guid, "").split("-")[0] if guid else "") or "Unknown character"
 
     spans = runs(lines)
     for span in spans:
         body = lines[span["start"]:span["end"]]
         own, group = players(body)
-        character, level = who(own, group)
-        if level >= LEVEL_CAP:
-            skipped.add(character)
-            continue
+        character = who(own, group)
         first = stamp(body[0]) or stamp(lines[0])
         header = header_before(lines, span["start"])
         text = ([header] if header and not body[0].count(b"  COMBAT_LOG_VERSION,") else []) + body
-        target = place(out / slug(character) / f"{first:%Y-%m-%d}", f"{first:%H%M}-{slug(span['name'])}", ".txt")
-        size = sum(len(x) for x in text)
-        entry = {"kind": "instance", "character": character, "date": f"{first:%Y-%m-%d}", "place": span["name"],
-                 "start": f"{first:%H:%M}", "end": f"{(stamp(body[-1]) or first):%H:%M}", "bytes": size, "lines": len(text),
-                 "encounters": encounters(body, offset=len(text) - len(body) + 1),
-                 "players": sorted(n for g, n in group.items() if g not in own),
-                 "source": path.name, "file": target.relative_to(out).as_posix()}
-        if size > GITHUB_LIMIT:   # GitHub refuses it: kept beside the branch's folder on the Mac
-            target = out.parent / "combat-logs-large" / entry["file"]
-            entry["note"] = "over GitHub's 100 MB limit, so kept on the player's Mac only"
-            entry["local_only"] = True
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(b"".join(text))
-        written.append(entry)
+        folder = place(out / slug(character) / f"{first:%Y-%m-%d}", f"{first:%H%M}-{slug(span['name'])}")
+        written.append(write_instance(text, folder, out, character, span["name"], own, group, path.name))
     names = players(lines)[1]
     for guid, book in open_world(lines, [(s["start"], s["end"]) for s in spans], names).items():
         book.label = label_of.get(guid) or names.get(guid, "").split("-")[0] or "Unknown character"
-        if level_of.get(guid, 0) >= LEVEL_CAP:
-            skipped.add(book.label)
-            continue
         target = place(out / slug(book.label) / f"{book.first:%Y-%m-%d}", f"{book.first:%H%M}-open-world", ".md")
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(book.summary(), encoding="utf-8")
@@ -465,12 +452,29 @@ def file_log(path: Path, out: Path, label_of: dict[str, str], level_of: dict[str
                         "place": ", ".join(book.zones) or "open world", "start": f"{book.first:%H:%M}", "end": f"{book.last:%H:%M}",
                         "fights": len(book.fights), "deaths": len(book.deaths), "file": target.relative_to(out).as_posix(),
                         "source": path.name})
-    return written, sorted(skipped)
+    return written
 
 
-def retain(record: dict, out: Path, level_by_label: dict[str, int], today: datetime) -> list[str]:
-    """Per character below the level cap, keep the last RETAIN_DAYS days or the last RETAIN_COUNT logs, whichever
-    keeps more; remove the rest from the branch (marked "expired" in sources.json). Level-60 characters are left alone."""
+def convert(record: dict, out: Path) -> list[str]:
+    """Rewrite runs filed before 23 December (one .txt, exactly as the game wrote it) in the compact form."""
+    converted = []
+    for source in record["sources"].values():
+        for n, entry in enumerate(source.get("written", [])):
+            old = out / entry["file"]
+            if entry["kind"] != "instance" or entry.get("files") or entry.get("expired") or entry.get("local_only") or not old.is_file():
+                continue
+            text = old.read_bytes().splitlines(keepends=True)
+            own, group = players(text)
+            new = write_instance(text, old.with_suffix(""), out, entry["character"], entry["place"], own, group, entry["source"])
+            source["written"][n] = {**new, **{k: entry[k] for k in ("date", "start", "end")}}
+            old.unlink()
+            converted.append(entry["file"])
+    return converted
+
+
+def retain(record: dict, out: Path, today: datetime) -> list[str]:
+    """Per character, keep the last RETAIN_DAYS days or the last RETAIN_COUNT logs, whichever keeps more; remove the
+    rest from the branch (marked "expired" in sources.json)."""
     by_character = defaultdict(list)
     for source in record["sources"].values():
         for e in source.get("written", []):
@@ -478,13 +482,11 @@ def retain(record: dict, out: Path, level_by_label: dict[str, int], today: datet
                 by_character[e["character"]].append(e)
     cutoff = (today - timedelta(days=RETAIN_DAYS)).strftime("%Y-%m-%d")
     removed = []
-    for character, items in by_character.items():
-        if level_by_label.get(character, 0) >= LEVEL_CAP:
-            continue
+    for items in by_character.values():
         items.sort(key=lambda e: (e["date"], e["start"], e["file"]), reverse=True)
         for e in items[RETAIN_COUNT:]:
             if e["date"] < cutoff:
-                (out / e["file"]).unlink(missing_ok=True)
+                remove(e, out)
                 e["expired"] = today.strftime("%Y-%m-%d")
                 removed.append(e["file"])
     return removed
@@ -503,47 +505,41 @@ This is the repository's `{branch}` branch. Every path below is relative to it:
 https://raw.githubusercontent.com/faresbn/Tazdingo/{branch}/<path> (browse: https://github.com/faresbn/Tazdingo/tree/{branch}).
 {characters}
 
-**What's kept:** for each character below level 60, the last 14 days or the last 10 logs, whichever is more; older
-ones are removed, and the branch keeps no history. Level-60 characters aren't filed here at all (their logs go to
-Warcraft Logs).
+**What's kept:** for each character, the last 14 days or the last 10 logs, whichever is more; older ones are removed,
+and the branch keeps no history.
 
-## Two kinds of file
+## Two kinds of record
 
-- **Instance runs** (`<time>-<instance>.txt`): the complete combat log of one dungeon, raid or battleground visit,
-  exactly as the game wrote it, every player in the group included. Large (megabytes). They're kept unchanged so they
-  can be uploaded to Warcraft Logs, and so any number can be checked.
+- **Instance runs** (a folder, `<time>-<instance>/`): one dungeon, raid or battleground visit, every player included.
+  - `report.md`: damage, healing and tanking for everyone with boss and trash apart, every boss fight and trash pull with
+    its DPS, each player's abilities and debuff uptime, healing spells, and deaths. **Start here.**
+  - `players.md`: each player's stats, item level, talents, gear and buffs at the boss fights.
+  - `01-trash.txt`, `02-boss-<name>-<kill or wipe>.txt`, ...: every event in order. Long ones are in parts of about 100 KB.
+  - `original.txt.gz`: the log exactly as the game wrote it. Unzipped, it uploads to Warcraft Logs.
 - **Open world** (`<time>-open-world.md`): a summary of one logging session outside instances, for our own character
   and pet only: totals, damage done and taken by ability, healing, resources, casts and failed casts, kills, deaths
   with the hits that caused them, and every fight. Other players appear only as "another player".
 
 ## How to use this folder efficiently
 
-1. Find the day below, then open that day's `index.md`: it lists each instance run with its encounters (boss, time,
-   kill or wipe, fight length and the **line numbers** where each encounter starts and ends) and the group's players.
-2. For open-world questions, the `-open-world.md` summary usually answers it; open nothing else.
-3. Open an instance `.txt` only for a question the index can't answer. Read only the encounter's line range if you
-   can. If the file is too large to read whole, say so and ask the player to attach it to the conversation so it can
-   be analysed with code. Never estimate numbers you haven't read.
+1. Find the day below and open its `index.md`: it lists each run with its bosses and links to its report.
+2. Open the run's `report.md`. It answers most questions: who did what, on bosses or on trash, and where each fight is.
+3. For why something happened (a rotation, a death, a tank's cooldowns, a healer's mana), open the one fight file the
+   report names. If it's in parts, open them in order; each can be read alone.
+4. To count or time something across many fights, ask the player to attach the files so they can be analysed with code.
+   Never estimate numbers you haven't read.
 
-## Reading an instance log
+**Comparing players:** per-second figures use only the fights a player was in. Compare within one kind of fight (boss with
+boss, trash with trash), and look at item level (`players.md`) first. The game doesn't record anyone's class: tell it from
+their abilities.
 
-Each line is `M/D/YYYY HH:MM:SS.ffff  EVENT,field,field,...` (two spaces after the time; quoted names may contain
-commas, so parse as CSV). Fields are numbered from 0 at the event name:
+**Comparing with players elsewhere** (Warcraft Logs and similar): match the boss, difficulty, fight length and item level,
+and say where the other figures come from and when. Our damage excludes overkill and what shields absorbed, so small
+differences between sites are normal. Trash isn't comparable between groups.
 
-- 1–4: source ID, name, flags, raid flags; 5–8: target ID, name, flags, raid flags. Flags: `0x1` ours (the logging
-  character and its pets), `0x2` party, `0x4` raid, `0x400` a player, `0x800` an NPC.
-- Spell events (`SPELL_*`, `RANGE_*`, `DAMAGE_SHIELD`): 9 spell ID, 10 spell name, 11 school; then 12–30 the unit's
-  state (12 unit ID, 13 owner ID for pets, 14 current health, 15 maximum health, 26 map, 30 level).
-- Damage (`SPELL_DAMAGE`, `SPELL_PERIODIC_DAMAGE`, `RANGE_DAMAGE`): 31 amount, 33 overkill (-1 none), 37 absorbed,
-  38 critical (1). Melee (`SWING_DAMAGE`): 28 amount, 30 overkill, 35 critical. Count `SWING_DAMAGE` only:
-  `SWING_DAMAGE_LANDED` is the same hit again.
-- Healing (`SPELL_HEAL`, `SPELL_PERIODIC_HEAL`): 31 amount, 33 overhealing, 35 critical.
-- `ENCOUNTER_START`: boss ID, name, difficulty, group size, instance ID. `ENCOUNTER_END`: boss ID, name, difficulty,
-  group size, success (1 kill, 0 wipe), fight length in milliseconds.
-- `COMBATANT_INFO` (at each encounter start): a player's stats, talents and gear.
-- A player's damage per second for an encounter: their damage events (and their pets', by owner ID) between its
-  `ENCOUNTER_START` and `ENCOUNTER_END` lines, divided by the fight length.
-"""
+## Reading a fight file
+
+{format}"""
 
 
 def write_indexes(out: Path, record: dict, branch: str = BRANCH) -> None:
@@ -561,13 +557,17 @@ def write_indexes(out: Path, record: dict, branch: str = BRANCH) -> None:
         lines = [f"# {character}: {date}", "", "Back to [the guide and the full list](../../README.md).", ""]
         for e in sorted(items, key=lambda e: e["start"]):
             name = Path(e["file"]).name
-            if e["kind"] == "instance":
+            if e.get("local_only"):   # before 23 December, a run too big for GitHub stayed on the player's computer
+                lines += [f"## {e['start']}–{e['end']} {e['place']}", "", "Kept on the player's computer only.", ""]
+            elif e["kind"] == "instance":
+                folder_name = Path(e["file"]).parent.name
                 lines += [f"## {e['start']}–{e['end']} {e['place']}", "",
-                          f"`{e['file']}`: {e['bytes'] / 1e6:.1f} MB, {e['lines']:,} lines."
-                          + (f" {e['note']}." if e.get("note") else ""), ""]
+                          f"**[Report]({folder_name}/report.md)**, [players]({folder_name}/players.md). {e['pulls']} trash pulls; "
+                          f"{len(paths(e))} files, {e['stored'] / 1e6:.1f} MB (from {e['bytes'] / 1e6:.1f} MB)."
+                          + (" The fight files don't add up to the log: trust original.txt.gz." if e.get("unchecked") else ""), ""]
                 if e["encounters"]:
-                    lines += ["| Encounter | Time | Result | Seconds | Lines |", "|---|---|---|---|---|"]
-                    lines += [f"| {x['name']} | {x['time']} | {x['result']} | {x['seconds']} | {x['start_line']}–{x['end_line']} |"
+                    lines += ["| Encounter | Time | Result | Seconds | File |", "|---|---|---|---|---|"]
+                    lines += [f"| {x['name']} | {x['time']} | {x['result']} | {x['seconds']} | `{folder_name}/{x['file']}` |"
                               for x in e["encounters"]]
                     lines.append("")
                 if e["players"]:
@@ -587,11 +587,11 @@ def write_indexes(out: Path, record: dict, branch: str = BRANCH) -> None:
     for e in sorted(entries, key=lambda e: (e["date"], e["start"]), reverse=True):
         what = (f"{e['place']} ({len(e['encounters'])} encounters)" if e["kind"] == "instance"
                 else f"open world: {e['place']} ({e['fights']} fights)")
-        size = f"{e['bytes'] / 1e6:.1f} MB" if e["kind"] == "instance" else "summary"
+        size = f"{e.get('stored', e['bytes']) / 1e6:.1f} MB" if e["kind"] == "instance" else "summary"
         catalog.append(f"| {e['date']} {e['start']} | {e['character']} | {what} | {size} | `{slug(e['character'])}/{e['date']}/index.md` |")
     note = ("\n**`characters.md`** has this player's characters (level, gear, talents, professions, reputations), as the game "
             "last saved them: read it first for questions about a character.\n" if (out / "characters.md").is_file() else "")
-    (out / "README.md").write_text(GUIDE.replace("{branch}", branch).replace("{characters}", note) + "\n".join(catalog) + "\n",
+    (out / "README.md").write_text(GUIDE.replace("{format}", FORMAT).replace("{branch}", branch).replace("{characters}", note) + "\n".join(catalog) + "\n",
                                    encoding="utf-8")
 
 
@@ -643,11 +643,8 @@ def publish(out: Path, branch: str = BRANCH) -> str:
 
 # --- The run --------------------------------------------------------------------------------------
 
-def foreverdb_levels(foreverdb: Path | None) -> tuple[dict[str, str], dict[str, int]]:
-    if not (foreverdb and foreverdb.is_file()):
-        return {}, {}
-    db = load_foreverdb(foreverdb.read_bytes())
-    return character_labels(db), character_levels(db)
+def foreverdb_labels(foreverdb: Path | None) -> dict[str, str]:
+    return character_labels(load_foreverdb(foreverdb.read_bytes())) if foreverdb and foreverdb.is_file() else {}
 
 
 def refresh(game_logs: Path, foreverdb: Path | None, out: Path, now: float | None = None, settled: int = SETTLED,
@@ -658,12 +655,14 @@ def refresh(game_logs: Path, foreverdb: Path | None, out: Path, now: float | Non
     out.mkdir(parents=True, exist_ok=True)
     state_path = out / "sources.json"
     record = json.loads(state_path.read_text()) if state_path.is_file() else {"sources": {}}
-    label_of, level_of = foreverdb_levels(foreverdb)
-    level_by_label = {label_of[g]: level for g, level in level_of.items() if g in label_of}
-    report = {"filed": [], "unchanged": 0, "waiting": [], "skipped at level 60": [], "removed by retention": []}
+    label_of = foreverdb_labels(foreverdb)
+    report = {"filed": [], "unchanged": 0, "waiting": [], "converted": convert(record, out), "unchecked": [],
+              "removed by retention": []}
     for path in sorted(game_logs.glob("WoWCombatLog-*.txt")):
         info = path.stat()
         seen = record["sources"].get(path.name)
+        if seen and seen.get("skipped"):   # skipped at level 60, before 23 December: file it now
+            seen = {"bytes": -1, "modified": 0, "written": seen.get("written", [])}
         if seen and seen["bytes"] == info.st_size and seen["modified"] == int(info.st_mtime):
             report["unchanged"] += 1
         elif now - info.st_mtime < settled:
@@ -671,13 +670,13 @@ def refresh(game_logs: Path, foreverdb: Path | None, out: Path, now: float | Non
         else:
             for old in (seen or {}).get("written", []):   # a log that grew: replace what it wrote before
                 if not old.get("expired"):
-                    (out / old["file"]).unlink(missing_ok=True)
-            written, skipped = file_log(path, out, label_of, level_of)
-            record["sources"][path.name] = {"bytes": info.st_size, "modified": int(info.st_mtime), "written": written,
-                                            **({"skipped": skipped} if skipped else {})}
+                    remove(old, out)
+            written = file_log(path, out, label_of)
+            record["sources"][path.name] = {"bytes": info.st_size, "modified": int(info.st_mtime), "written": written}
             report["filed"].append(path.name)
-            report["skipped at level 60"] += skipped
-    report["removed by retention"] = retain(record, out, level_by_label, datetime.fromtimestamp(now))
+    report["removed by retention"] = retain(record, out, datetime.fromtimestamp(now))
+    report["unchecked"] = [e["file"] for s in record["sources"].values() for e in s.get("written", [])
+                           if e.get("unchecked") and not e.get("expired")]
     state_path.write_text(json.dumps(record, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
     if with_characters and foreverdb and foreverdb.is_file():   # a second player's characters live on their own branch
         from characters import extract
@@ -687,10 +686,10 @@ def refresh(game_logs: Path, foreverdb: Path | None, out: Path, now: float | Non
     return report
 
 
-def prune(game_logs: Path, out: Path, foreverdb: Path | None = None, now: float | None = None, branch: str = BRANCH) -> list[str]:
+def prune(game_logs: Path, out: Path, now: float | None = None, branch: str = BRANCH) -> list[str]:
     """Delete game logs older than a week from the game's folder, only when they're safely on GitHub: the pushed logs
-    branch (origin/logs is HEAD) records the log at its current size and time, and has every file it wrote (or
-    retention already removed it). A log with a level-60 character's play in it is never deleted."""
+    branch (origin/logs is HEAD) records the log at its current size and time, and has every file it wrote, the
+    compressed original included (or retention already removed it)."""
     now = now or time.time()
     head = git(out, "rev-parse", "-q", "--verify", "HEAD", check=False).stdout.strip()
     pushed = git(out, "rev-parse", "-q", "--verify", f"refs/remotes/origin/{branch}", check=False).stdout.strip()
@@ -698,18 +697,15 @@ def prune(game_logs: Path, out: Path, foreverdb: Path | None = None, now: float 
         return []
     sources = json.loads(git(out, "show", "HEAD:sources.json").stdout)["sources"]
     tracked = set(git(out, "ls-files").stdout.split())
-    label_of, level_of = foreverdb_levels(foreverdb)
-    capped = {label_of[g] for g, level in level_of.items() if level >= LEVEL_CAP and g in label_of}
     deleted = []
     for path in sorted(game_logs.glob("WoWCombatLog-*.txt")):
         info, seen = path.stat(), sources.get(path.name)
         if not (seen and now - info.st_mtime > KEEP_DAYS * 86400 and seen["bytes"] == info.st_size
                 and seen["modified"] == int(info.st_mtime)):
             continue
-        written = seen.get("written", [])
-        if seen.get("skipped") or any(w["character"] in capped for w in written):
+        if seen.get("skipped"):   # an old record of a log that was never filed
             continue
-        if all(w["file"] in tracked or w.get("expired") or w.get("local_only") for w in written):
+        if all(w.get("expired") or w.get("local_only") or tracked.issuperset(paths(w)) for w in seen.get("written", [])):
             path.unlink()
             deleted.append(path.name)
     return deleted
@@ -721,7 +717,7 @@ def run(game_logs: Path, foreverdb: Path | None, out: Path, repo: Path = ROOT, s
     checkout(out, repo, branch)
     report = refresh(game_logs, foreverdb, out, settled=settled, branch=branch, with_characters=with_characters)
     report["published"] = publish(out, branch)
-    report["deleted from the game folder"] = prune(game_logs, out, foreverdb, branch=branch)
+    report["deleted from the game folder"] = prune(game_logs, out, branch=branch)
     return report
 
 

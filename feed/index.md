@@ -14,7 +14,7 @@ Every path below is in the public repository: https://raw.githubusercontent.com/
 - [Farm drops by level](https://faresbn.github.io/Tazdingo/prices/farm/): mob loot for levelling characters, with no gathering skill required.
 - `feed/guides.md`: every class, spec, profession, world and More page, with its path and version.
 - `feed/characters.md`: the account's own characters (level, gear, talents, professions, reputations), as last saved in the game.
-- Combat logs, on the repository's `logs` branch: https://raw.githubusercontent.com/faresbn/Tazdingo/logs/README.md is the guide and the list. Instance runs complete (every player, as the game wrote them) and open-world summaries of our own characters; read the guide first, the instance files are large.
+- Combat logs, on the repository's `logs` branch: https://raw.githubusercontent.com/faresbn/Tazdingo/logs/README.md is the guide and the list. Each dungeon and raid run has a report (damage, healing and tanking for every player, boss and trash apart) and a file per boss fight or stretch of trash with every event; open world is a summary of our own characters. Read the guide first.
 - Auctionator's original files for Tuesdays and Fridays, on the `originals` branch: https://raw.githubusercontent.com/faresbn/Tazdingo/originals/README.md (large; their prices are in the files above).
 
 ## How the data stays current
@@ -22,7 +22,7 @@ Every path below is in the public repository: https://raw.githubusercontent.com/
 - **Auction House prices:** each time the game saves Auctionator's file (a `/reload` or logout after a scan), the scan is imported and published within minutes. A save with no new scan adds nothing. Times quoted are when the scan was made, not when it was imported.
 - **ForeverDB data** (recipes, trainers, abilities, vendor and other players' prices, item names): refreshed three times a day. When the game build changes, the full refresh takes a couple of hours.
 - **Blizzard's posts:** collected every two hours.
-- **Combat logs:** with the ForeverDB refresh, each finished combat log is filed on the `logs` branch: the last 14 days or 10 logs per character below level 60, whichever is more; none for level-60 characters.
+- **Combat logs:** with the ForeverDB refresh, each finished combat log is filed on the `logs` branch: the last 14 days or 10 logs per character, whichever is more.
 - **Characters:** with the ForeverDB refresh, the account's own characters are read from ForeverDB's addon file (`feed/characters.md`), under labels, not names. Each is as of that character's last logout or reload.
 
 ## How to answer

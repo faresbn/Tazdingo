@@ -265,8 +265,9 @@ def write(feed: Path, root: Path, markets: list[dict], ctx: dict, money) -> list
         *([f"- {link('feed/characters.md')}: the account's own characters (level, gear, talents, professions, reputations), "
            f"as last saved in the game."] if chars else []),
         "- Combat logs, on the repository's `logs` branch: https://raw.githubusercontent.com/faresbn/Tazdingo/logs/README.md "
-        "is the guide and the list. Instance runs complete (every player, as the game wrote them) and open-world summaries "
-        "of our own characters; read the guide first, the instance files are large.",
+        "is the guide and the list. Each dungeon and raid run has a report (damage, healing and tanking for every player, boss and "
+        "trash apart) and a file per boss fight or stretch of trash with every event; open world is a summary of our own "
+        "characters. Read the guide first.",
         *[f"- A co-player's characters and combat logs, on the `{p['branch']}` branch: "
           f"https://raw.githubusercontent.com/faresbn/Tazdingo/{p['branch']}/README.md (the guide and list) and its `characters.md`."
           for p in co_players(root)],
@@ -281,7 +282,7 @@ def write(feed: Path, root: Path, markets: list[dict], ctx: dict, money) -> list
         "times a day. When the game build changes, the full refresh takes a couple of hours.",
         "- **Blizzard's posts:** collected every two hours.",
         "- **Combat logs:** with the ForeverDB refresh, each finished combat log is filed on the `logs` branch: the last "
-        "14 days or 10 logs per character below level 60, whichever is more; none for level-60 characters.",
+        "14 days or 10 logs per character, whichever is more.",
         "- **Characters:** with the ForeverDB refresh, the account's own characters are read from ForeverDB's addon file "
         "(`feed/characters.md`), under labels, not names. Each is as of that character's last logout or reload.", "",
         "## How to answer", "",

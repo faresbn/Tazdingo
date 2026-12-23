@@ -1,3 +1,4 @@
+import gzip
 import json
 import os
 import subprocess
@@ -15,6 +16,7 @@ import combat_logs
 
 ME, PET, MATE, STRANGER = "Player-1-0000000A", "Pet-0-1-1-1-1-0000000P", "Player-1-0000000B", "Player-1-000000FF"
 MOB, BOSS = "Creature-0-1-1-1-100-00000001", "Creature-0-1-1-1-200-00000002"
+RUN = "orc-warlock/2026-11-11/1801-shadowfang-keep"
 ADV = "{unit},0000000000000000,100,100,0,0,0,0,0,0,0,0,0,0,0.0,0.0,1424,0.0,25"   # the 19 advanced-logging fields
 
 
@@ -64,12 +66,11 @@ class CombatLogs(unittest.TestCase):
         self.log = self.game / "WoWCombatLog-111126_180000.txt"
         self.log.write_text(sample(), encoding="utf-8")
         self.age(self.log, hours=1)
-        self.levels = ({ME: "Orc Warlock"}, {ME: 29})
-        self.saved = combat_logs.foreverdb_levels
-        combat_logs.foreverdb_levels = lambda path: self.levels
+        self.saved = combat_logs.foreverdb_labels
+        combat_logs.foreverdb_labels = lambda path: {ME: "Orc Warlock"}
 
     def tearDown(self):
-        combat_logs.foreverdb_levels = self.saved
+        combat_logs.foreverdb_labels = self.saved
         self.tmp.cleanup()
 
     def age(self, path, hours=0, days=0):
@@ -86,19 +87,21 @@ class CombatLogs(unittest.TestCase):
 
     def test_instance_run_is_kept_exactly_with_its_header(self):
         combat_logs.refresh(self.game, None, self.out)
-        run = self.out / "orc-warlock/2026-11-11/1801-shadowfang-keep.txt"
-        header, body = run.read_bytes().split(b"\n", 1)
+        run = self.out / RUN
+        header, body = gzip.decompress((run / "original.txt.gz").read_bytes()).split(b"\n", 1)
         source = self.log.read_bytes()
         self.assertTrue(source.startswith(header + b"\n"))
         self.assertIn(body, source)
         self.assertTrue(body.startswith(b"11/11/2026 18:01:00.0000  ZONE_CHANGE,33"))
         self.assertNotIn(b'ZONE_CHANGE,0,"Silverpine Forest"', body)
-        lines = run.read_text().splitlines()
-        boss = self.entries()["written"][0]["encounters"][0]
+        entry = self.entries()["written"][0]
+        boss = entry["encounters"][0]
         self.assertEqual((boss["name"], boss["result"], boss["seconds"]), ("Rethilgore", "kill", 21))
-        self.assertIn("ENCOUNTER_START", lines[boss["start_line"] - 1])
-        self.assertIn("ENCOUNTER_END", lines[boss["end_line"] - 1])
-        self.assertEqual(self.entries()["written"][0]["players"], ["Matename-Realm"])
+        self.assertIn("ENCOUNTER_END", (run / boss["file"]).read_text())
+        self.assertEqual(entry["players"], ["Matename-Realm"])
+        self.assertEqual((entry["date"], entry["start"], entry["file"]), ("2026-11-11", "18:01", f"{RUN}/report.md"))
+        self.assertEqual({f"{RUN}/{p.name}" for p in run.iterdir()}, set(entry["files"]))
+        self.assertNotIn("unchecked", entry)
 
     def test_open_world_is_ours_only(self):
         combat_logs.refresh(self.game, None, self.out)
@@ -115,7 +118,10 @@ class CombatLogs(unittest.TestCase):
         self.assertIn("raw.githubusercontent.com/faresbn/Tazdingo/logs/", guide)
         self.assertIn("`orc-warlock/2026-11-11/index.md`", guide)
         day = (self.out / "orc-warlock/2026-11-11/index.md").read_text()
-        self.assertIn("| Rethilgore | 18:01 | kill | 21 |", day)
+        self.assertIn("| Rethilgore | 18:01 | kill | 21 | `1801-shadowfang-keep/02-boss-rethilgore-kill.txt` |", day)
+        self.assertIn("(1801-shadowfang-keep/report.md)", day)
+        self.assertIn("`MELEE`", guide, "the guide explains the fight files")
+        self.assertNotIn("{", guide)
         self.assertIn("1800-open-world.md", day)
 
     def test_a_settling_log_waits_and_an_unchanged_one_is_left(self):
@@ -132,7 +138,7 @@ class CombatLogs(unittest.TestCase):
         self.log.write_text(text)
         self.age(self.log, hours=1)
         combat_logs.refresh(self.game, None, self.out)
-        self.assertIn("orc-warlock/2026-11-11/1801-razorfen-kraul.txt", self.files())
+        self.assertIn("orc-warlock/2026-11-11/1801-razorfen-kraul/report.md", self.files())
         self.assertNotIn("barrens", " ".join(self.files()))
 
     def test_now_files_a_log_still_being_written(self):
@@ -140,14 +146,43 @@ class CombatLogs(unittest.TestCase):
         fresh.write_text(sample().replace("11/11/2026", "11/13/2026"))
         self.assertIn(fresh.name, combat_logs.refresh(self.game, None, self.out, settled=0)["filed"])
 
-    # --- level 60
+    def test_a_log_that_grew_replaces_what_it_wrote(self):
+        combat_logs.refresh(self.game, None, self.out)
+        before = self.files()
+        self.log.write_text(sample() + hit("03:00.0000", MOB, "Hillsbrad Footman", "0xa48", ME, "Myname-Realm", "0x511", 40))
+        self.age(self.log, hours=1)
+        combat_logs.refresh(self.game, None, self.out)
+        self.assertEqual(self.files(), before, "the same files, not second copies")
 
-    def test_a_level_60_character_is_skipped_entirely(self):
-        self.levels = ({ME: "Orc Warlock"}, {ME: 60})
-        report = combat_logs.refresh(self.game, None, self.out)
-        self.assertEqual(report["skipped at level 60"], ["Orc Warlock"])
-        self.assertFalse(any(f.endswith((".txt", "-open-world.md")) for f in self.files()))
-        self.assertEqual(self.entries()["skipped"], ["Orc Warlock"])
+    # --- what was filed before 23 December
+
+    def test_a_log_skipped_at_level_60_is_filed_now(self):
+        info = self.log.stat()
+        self.out.mkdir()
+        (self.out / "sources.json").write_text(json.dumps({"sources": {self.log.name: {
+            "bytes": info.st_size, "modified": int(info.st_mtime), "written": [], "skipped": ["Orc Warlock"]}}}))
+        self.assertEqual(combat_logs.refresh(self.game, None, self.out)["filed"], [self.log.name])
+        self.assertIn(f"{RUN}/report.md", self.files())
+        self.assertNotIn("skipped", self.entries())
+        self.assertEqual(combat_logs.refresh(self.game, None, self.out)["unchanged"], 1)
+
+    def test_an_old_run_is_converted_once(self):
+        combat_logs.refresh(self.game, None, self.out)
+        fresh = {f: (self.out / f).read_bytes() for f in self.files()}
+        state = json.loads((self.out / "sources.json").read_text())
+        written = state["sources"][self.log.name]["written"]
+        old = f"{RUN}.txt"
+        (self.out / old).write_bytes(gzip.decompress((self.out / RUN / "original.txt.gz").read_bytes()))
+        for p in (self.out / RUN).iterdir():
+            p.unlink()
+        (self.out / RUN).rmdir()
+        written[0] = {k: written[0][k] for k in ("kind", "character", "date", "place", "start", "end", "bytes", "lines", "players", "source")}
+        written[0].update(file=old, encounters=[{"name": "Rethilgore", "start_line": 3, "end_line": 125}])
+        (self.out / "sources.json").write_text(json.dumps(state))
+        self.log.unlink()   # the game's copy may be long gone
+        self.assertEqual(combat_logs.refresh(self.game, None, self.out)["converted"], [old])
+        self.assertEqual({f: (self.out / f).read_bytes() for f in self.files()}, fresh, "as if it had been filed today")
+        self.assertEqual(combat_logs.refresh(self.game, None, self.out)["converted"], [])
 
     # --- retention
 
@@ -163,11 +198,17 @@ class CombatLogs(unittest.TestCase):
         recent = [entry(f"2026-12-{d:02d}") for d in range(18, 32)]                    # 14 logs within 14 days: all kept
         old = [entry(f"2026-11-{d:02d}") for d in range(1, 6)]                         # older, beyond the last 10: removed
         idle = [entry(f"2026-10-{d:02d}", "Troll Rogue") for d in range(1, 13)]        # 12 old ones: the last 10 kept
-        capped = [entry(f"2026-09-{d:02d}", "Tauren Druid") for d in range(1, 13)]     # level 60: left alone
-        record = {"sources": {"a": {"written": recent + old + idle + capped}}}
-        removed = combat_logs.retain(record, self.out, {"Tauren Druid": 60, "Orc Warlock": 29}, today)
+        run = {**entry("2026-10-31"), "files": ["orc-warlock/2026-10-31/0100-run/report.md", "orc-warlock/2026-10-31/0100-run/original.txt.gz"]}
+        run["file"] = run["files"][0]
+        (self.out / "orc-warlock/2026-10-31/0100-run").mkdir()
+        for f in run["files"]:
+            (self.out / f).write_text("x")
+        old.append(run)
+        record = {"sources": {"a": {"written": recent + old + idle}}}
+        removed = combat_logs.retain(record, self.out, today)
+        self.assertFalse((self.out / "orc-warlock/2026-10-31/0100-run").exists(), "every file of a run goes")
         self.assertEqual(sorted(removed), sorted(e["file"] for e in old + idle[:2]))
-        self.assertTrue(all((self.out / e["file"]).exists() for e in recent + idle[2:] + capped))
+        self.assertTrue(all((self.out / e["file"]).exists() for e in recent + idle[2:]))
         self.assertFalse(any((self.out / e["file"]).exists() for e in old + idle[:2]))
         self.assertTrue(all(e.get("expired") for e in old + idle[:2]))
 
@@ -188,7 +229,7 @@ class CombatLogs(unittest.TestCase):
         report = combat_logs.run(self.game, None, self.out, repo)
         self.assertNotEqual(report["published"], "unchanged")
         self.assertEqual(git(remote, "rev-list", "--count", "logs"), "1")
-        self.assertIn("orc-warlock/2026-11-11/1801-shadowfang-keep.txt", git(remote, "ls-tree", "-r", "--name-only", "logs"))
+        self.assertIn(f"{RUN}/report.md", git(remote, "ls-tree", "-r", "--name-only", "logs"))
         self.assertEqual(combat_logs.run(self.game, None, self.out, repo)["published"], "unchanged")
         second = self.game / "WoWCombatLog-111226_180000.txt"
         second.write_text(sample().replace("11/11/2026", "11/12/2026"))
@@ -208,13 +249,13 @@ class CombatLogs(unittest.TestCase):
             combat_logs.run(self.game, fdb, self.out, repo, branch="logs-someone", with_characters=True)
         files = git(remote, "ls-tree", "-r", "--name-only", "logs-someone")
         self.assertIn("characters.md", files)
-        self.assertIn("orc-warlock/2026-11-11/1801-shadowfang-keep.txt", files)
+        self.assertIn(f"{RUN}/report.md", files)
         guide = git(remote, "show", "logs-someone:README.md")
         self.assertIn("raw.githubusercontent.com/faresbn/Tazdingo/logs-someone/", guide)
         self.assertIn("`characters.md`", guide)
         self.assertNotIn("logs", git(remote, "branch", "--list", "logs"), "the owner's branch is untouched")
 
-    def test_old_game_logs_go_only_once_pushed_and_never_at_60(self):
+    def test_old_game_logs_go_only_once_pushed(self):
         remote, repo = self.setup_remote()
         combat_logs.checkout(self.out, repo)
         combat_logs.refresh(self.game, None, self.out)
@@ -222,14 +263,17 @@ class CombatLogs(unittest.TestCase):
         self.assertEqual(combat_logs.prune(self.game, self.out), [], "nothing is pushed yet")
         combat_logs.run(self.game, None, self.out, repo)   # re-files (its time changed), pushes, then prunes
         self.assertFalse(self.log.exists())
-        capped = self.game / "WoWCombatLog-111026_180000.txt"
-        capped.write_text(sample())
-        self.age(capped, hours=1)
-        self.levels = ({ME: "Orc Warlock"}, {ME: 60})
+        self.assertIn(f"{RUN}/original.txt.gz", git(remote, "ls-tree", "-r", "--name-only", "logs"))
+
+    def test_a_game_log_stays_if_any_of_its_files_is_missing(self):
+        remote, repo = self.setup_remote()
         combat_logs.run(self.game, None, self.out, repo)
-        self.age(capped, days=8)
-        combat_logs.run(self.game, None, self.out, repo)
-        self.assertTrue(capped.exists(), "a level-60 character's log is never deleted")
+        (self.out / RUN / "original.txt.gz").unlink()
+        combat_logs.publish(self.out)
+        info = self.log.stat()
+        with unittest.mock.patch("combat_logs.KEEP_DAYS", 0):
+            self.assertEqual(combat_logs.prune(self.game, self.out, now=info.st_mtime + 60), [])
+        self.assertTrue(self.log.exists())
 
 
 if __name__ == "__main__":
