@@ -56,7 +56,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Dazzling Mithril Rapier | 215 | 7944 | 1 | 2g 57s 93c | 2g 32s 81c | 25s 12c | Auctionator |
 | Deadly Bronze Poniard | 100 | 3490 | 1 | 86s 56c | 61s 73c | 24s 83c | Auctionator |
 | Ornate Mithril Shoulders | 200 | 7928 | 1 | 2g 62s 85c | 2g 38s 24c | 24s 61c | Auctionator |
-| Searing Golden Blade | 165 | 12260 | 1 | 2g 42s 0c | 2g 17s 64c | 24s 36c | Auctionator |
 | Radiant Circlet | 270 | 12417 | 1 | 5g 62s 24c | 5g 37s 96c | 24s 28c | Auctionator |
 | Copper Chain Vest | 30 | 3471 | 1 | 45s 40c | 23s 64c | 21s 76c | Auctionator |
 | Steel Weapon Chain | 165 | 6041 | 1 | 1g 39s 86c | 1g 21s 48c | 18s 38c | Auctionator |

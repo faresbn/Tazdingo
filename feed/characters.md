@@ -4,7 +4,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 60 | 59.6 | Affliction 40, Demonology 11 | Enchanting 299/300, Tailoring 296/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-23 09:22:33 UTC |
+| Orc Warlock | 60 | 61.1 | Affliction 40, Demonology 11 | Enchanting 299/300, Tailoring 296/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-23 14:18:32 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-22 18:43:40 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-23 07:26:13 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
@@ -17,31 +17,31 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 851 | 33 | 131 | 45 | 447 | 2026-12-23 09:22:00 UTC |
+| Orc Warlock | 883 | 33 | 132 | 45 | 450 | 2026-12-23 14:04:02 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 149 | 2026-12-22 18:43:14 UTC |
 | Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-23 07:25:56 UTC |
 
-Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1322 appearances.
+Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1349 appearances.
 
 ## Orc Warlock
 
-Horde, level 60, item level 59.6; recorded 2026-12-23 09:22:33 UTC on logout, build 71619.
+Horde, level 60, item level 61.1; recorded 2026-12-23 14:18:32 UTC on logout, build 71619.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
 | Head | Felcloth Hood | 14111 | 58 |
 | Neck | Courier's Clasp | 279833 | 55 |
-| Shoulder | Dreadmist Mantle | 16701 | 60 |
+| Shoulder | Thuzadin Mantle | 22412 | 63 |
 | Shirt | Sweat-Stained Shirt | 270334 | 1 |
 | Chest | Robe of the Void | 14153 | 62 |
-| Waist | Clutch of Andros | 13956 | 61 |
+| Waist | Dreadmist Belt | 16702 | 58 |
 | Legs | Trousers of the Ebon Giant | 280066 | 61 |
 | Feet | Omnicast Boots | 11822 | 59 |
 | Wrist | Sublime Wristguards | 18497 | 60 |
 | Hands | Felcloth Gloves | 18407 | 62 |
-| Finger | Bloodmaster's Ring | 275043 | 45 |
+| Finger | Eye of Orgrimmar | 12545 | 60 |
 | Finger | Don Mauricio's Band of Domination | 22433 | 63 |
-| Trinket | Zarla's Snack Pouch | 276744 | 55 |
+| Trinket | Eye of the Beast | 13968 | 63 |
 | Trinket | Royal Seal of Eldre'Thalas | 18467 | 62 |
 | Back | Arcanoweave Cloak | 272411 | 65 |
 | Main hand | Nanaya's Control Spire | 280023 | 63 |
@@ -58,40 +58,42 @@ Talents: Affliction 40, Demonology 11, Destruction 0. Loadout code: `CIdBa0K/6fj
 | Fishing | Profession | 1 | 75 |
 | Riding | Profession | 75 | 75 |
 | Daggers | Weapon Skills | 23 | 300 |
-| Defense | Weapon Skills | 296 | 300 |
+| Defense | Weapon Skills | 297 | 300 |
 | Staves | Weapon Skills | 4 | 300 |
 | Swords | Weapon Skills | 1 | 300 |
 | Unarmed | Weapon Skills | 13 | 300 |
-| Wands | Weapon Skills | 287 | 300 |
+| Wands | Weapon Skills | 288 | 300 |
 | Cloth | Armor Proficiencies | 1 | 1 |
 | Language: Orcish | Languages | 300 | 300 |
 
 | Reputation | Standing | Progress |
 |---|---|---|
-| Darkspear Trolls | Honored | 4448/12000 |
-| Orgrimmar | Honored | 9136/12000 |
-| Thunder Bluff | Honored | 2913/12000 |
-| Undercity | Honored | 3390/12000 |
+| Darkspear Trolls | Honored | 4671/12000 |
+| Orgrimmar | Honored | 9359/12000 |
+| Thunder Bluff | Honored | 3144/12000 |
+| Undercity | Honored | 3612/12000 |
+| Darkspear Raiders | Neutral | 0/3000 |
 | Booty Bay | Friendly | 2044/6000 |
 | Everlook | Friendly | 1566/6000 |
 | Gadgetzan | Friendly | 2526/6000 |
 | Powderfuse | Friendly | 2481/6000 |
 | Ratchet | Friendly | 1955/6000 |
-| Argent Dawn | Friendly | 4849/6000 |
+| Argent Dawn | Honored | 778/12000 |
 | Barkskin Burrow | Hostile | 2870/3000 |
 | Bloodsail Buccaneers | Hated | 29875/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
 | Cenarion Circle | Neutral | 300/3000 |
 | Durotar Supply and Logistics | Honored | 1000/12000 |
-| Earthen Ring | Neutral | 2430/3000 |
+| Earthen Ring | Friendly | 4105/6000 |
 | Gelkis Clan Centaur | Neutral | 2040/3000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
 | Shen'dralar | Neutral | 440/3000 |
 | The Watchers | Neutral | 2505/3000 |
 | Thorium Brotherhood | Neutral | 500/3000 |
 | Timbermaw Hold | Friendly | 2508/6000 |
+| Windshapers | Neutral | 0/3000 |
 
-Stats: Health 4299, Mana or energy 5276, Strength 0, Agility 0, Stamina 0, Intellect 0, Spirit 0, Armour 0. PvP: Honourable kills 0, Dishonourable kills -103, Honour points 220, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 4704, Mana or energy 5535, Strength 64, Agility 63, Stamina 218, Intellect 248, Spirit 172, Armour 1858. PvP: Honourable kills 59, Dishonourable kills 0, Honour points 220, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Windshaper Skyborne Shaman
 

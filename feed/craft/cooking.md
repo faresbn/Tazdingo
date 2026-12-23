@@ -19,7 +19,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Raptor Rouladen | 225 | 250076 | 1 | 9s 86c | 8s 14c | 1s 72c | Auctionator |
 | Lean Wolf Steak | 125 | 12209 | 1 | 3s 2c | 1s 59c | 1s 43c | Auctionator |
 | Barbecued Buzzard Wing | 175 | 4457 | 1 | 5s 21c | 3s 78c | 1s 43c | Auctionator |
-| Gooey Spider Cake | 110 | 3666 | 1 | 1s 99c | 1s 0c | 99c | Auctionator |
 | Tasty Raptor Bites | 25 | 250079 | 1 | 2s 67c | 1s 79c | 88c | Auctionator |
 | Pincer Bites | 35 | 263512 | 1 | 2s 7c | 1s 26c | 81c | Auctionator |
 | Smoked Sagefish | 80 | 21072 | 1 | 2s 58c | 1s 81c | 77c | Auctionator |
