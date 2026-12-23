@@ -1,19 +1,19 @@
 # PvP Horde: Consumable: Flasks
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-22 13:14 UTC. Uploads in the 30-day window: 21.
+- **Latest scan:** 2026-12-23 10:27 UTC. Uploads in the 30-day window: 22.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Flask of Chromatic Resistance | 13513 | 10g 50s 95c | 2026-12-22 13:14 UTC | 11g 16s 98c | 14g 97s 97c | moving | 11 of 11 | 127 | -44% |
-| Flask of Distilled Wisdom | 13511 | 18g 22s 54c | 2026-12-22 13:14 UTC | 19g 16s 58c | 32g 90s 12c | moving | 11 of 11 | 342 | -51% |
-| Flask of Natural Accuracy | 274273 | 29g 98s 80c | 2026-12-22 13:14 UTC | 29g 48s 29c | 30g 99s 50c | moving | 11 of 11 | 86 | -16% |
-| Flask of Natural Aggression | 274274 | 41g 74s 86c | 2026-12-22 13:14 UTC | 40g 86s 54c | 41g 74s 86c | moving | 11 of 11 | 225 | -7% |
-| Flask of Natural Precision | 274275 | 31g 20s 80c | 2026-12-22 13:14 UTC | 30g 77s 3c | 30g 33s 27c | moving | 11 of 11 | 169 | +14% |
-| Flask of Natural Swiftness | 274276 | 39g 99s 96c | 2026-12-22 13:14 UTC | 34g 48s 93c | 35g 98s 88c | moving | 11 of 11 | 86 | -14% |
-| Flask of Petrification | 13506 | 6g 0s 0c | 2026-12-22 13:14 UTC | 8g 52s 94c | 9g 50s 78c | volatile | 11 of 11 | 67 | -50% |
-| Flask of Supreme Power | 13512 | 17g 67s 78c | 2026-12-22 13:14 UTC | 17g 86s 93c | 27g 97s 67c | volatile | 11 of 11 | 624 | -54% |
-| Flask of the Titans | 13510 | 17g 58s 81c | 2026-12-22 13:14 UTC | 17g 64s 75c | 25g 97s 87c | moving | 11 of 11 | 403 | -54% |
+| Flask of Chromatic Resistance | 13513 | 10g 49s 0c | 2026-12-23 10:27 UTC | 10g 75s 88c | 13g 98s 48c | moving | 12 of 12 | 121 | -46% |
+| Flask of Distilled Wisdom | 13511 | 18g 11s 11c | 2026-12-23 10:27 UTC | 18g 32s 53c | 27g 36s 81c | volatile | 12 of 12 | 366 | -53% |
+| Flask of Natural Accuracy | 274273 | 31g 99s 89c | 2026-12-23 10:27 UTC | 29g 48s 29c | 30g 99s 72c | moving | 12 of 12 | 90 | -17% |
+| Flask of Natural Aggression | 274274 | 43g 88s 92c | 2026-12-23 10:27 UTC | 40g 86s 54c | 42g 26s 43c | moving | 12 of 12 | 226 | -10% |
+| Flask of Natural Precision | 274275 | 30g 48s 0c | 2026-12-23 10:27 UTC | 30g 40s 63c | 30g 40s 63c | moving | 12 of 12 | 170 | -7% |
+| Flask of Natural Swiftness | 274276 | 34g 98s 96c | 2026-12-23 10:27 UTC | 33g 98s 97c | 35g 48s 92c | moving | 12 of 12 | 80 | -15% |
+| Flask of Petrification | 13506 | 6g 99s 92c | 2026-12-23 10:27 UTC | 8g 2s 93c | 9g 26s 86c | volatile | 12 of 12 | 64 | -55% |
+| Flask of Supreme Power | 13512 | 17g 59s 25c | 2026-12-23 10:27 UTC | 17g 86s 93c | 24g 28s 52c | volatile | 12 of 12 | 658 | -54% |
+| Flask of the Titans | 13510 | 17g 39s 44c | 2026-12-23 10:27 UTC | 17g 49s 12c | 23g 42s 54c | volatile | 12 of 12 | 425 | -53% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

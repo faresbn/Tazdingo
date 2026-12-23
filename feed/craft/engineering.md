@@ -8,12 +8,15 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Voice Amplification Modulator | 290 | 16009 | 1 | 97g 99s 99c | 57g 74s 2c | 40g 25s 97c | Auctionator |
 | Pet Bombling | 205 | 11825 | 1 | 18g 49s 22c | 4g 51s 71c | 13g 97s 51c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 45g 43s 44c | 34g 87s 73c | 10g 55s 71c | Auctionator |
+| Master Engineer's Goggles | 290 | 16008 | 1 | 11g 53s 28c | 4g 69s 77c | 6g 83s 51c | Auctionator |
 | Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 17g 84s 66c | 12g 42s 35c | 5g 42s 31c | Auctionator |
 | EZ-Thro Mana Bomb | 300 | 260818 | 1 | 35g 60s 70c | 30g 99s 74c | 4g 60s 96c | Auctionator |
 | Tranquil Mechanical Yeti | 0 | 21277 | 1 | 21g 75s 26c | 18g 75s 86c | 2g 99s 40c | Auctionator |
+| Deepdive Helmet | 230 | 10506 | 1 | 4g 42s 75c | 1g 45s 90c | 2g 96s 85c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 28g 28s 51c | 25g 64s 60c | 2g 63s 91c | Auctionator |
 | Alarm-O-Bot | 265 | 18645 | 1 | 8g 19s 49c | 5g 74s 64c | 2g 44s 85c | Auctionator |
 | Steam Tonk Controller | 275 | 22728 | 1 | 3g 33s 33c | 1g 0s 63c | 2g 32s 70c | Auctionator |
+| Gyrofreeze Ice Reflector | 260 | 18634 | 1 | 30g 4s 61c | 27g 93s 42c | 2g 11s 19c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 15g 24s 78c | 13g 16s 81c | 2g 7s 97c | Auctionator |
 | Lifelike Mechanical Toad | 265 | 15996 | 1 | 8g 78s 22c | 6g 72s 27c | 2g 5s 95c | Auctionator |
 | Dimensional Ripper - Everlook | 0 | 18984 | 1 | 11g 78s 91c | 9g 90s 18c | 1g 88s 73c | Auctionator |
@@ -31,7 +34,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Goblin Rocket Boots | 130 | 7189 | 1 | 3g 6s 35c | 2g 56s 66c | 49s 69c | Auctionator |
 | Anarchist's Workbench | 300 | 279989 | 1 | 1g 64s 48c | 1g 30s 51c | 33s 97c | Auctionator |
 | Powerful Seaforium Charge | 275 | 18594 | 1 | 1g 98s 23c | 1g 64s 96c | 33s 27c | Auctionator |
-| Gnomish Rocket Boots | 225 | 10724 | 1 | 3g 94s 80c | 3g 62s 79c | 32s 1c | Auctionator |
 | SAF-T Bell | 175 | 260799 | 1 | 49s 99c | 19s 9c | 30s 90c | Auctionator |
 | Fire Goggles | 205 | 10500 | 1 | 1g 65s 95c | 1g 35s 8c | 30s 87c | Auctionator |
 | Minor Recombobulator | 140 | 4381 | 1 | 62s 49c | 32s 13c | 30s 36c | Auctionator |
@@ -49,7 +51,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Accurate Scope | 180 | 4407 | 1 | 39s 88c | 25s 52c | 14s 36c | Auctionator |
 | Deadly Blunderbuss | 105 | 4369 | 1 | 44s 41c | 30s 72c | 13s 69c | Auctionator |
 | SAF-T Bomb | 215 | 260805 | 1 | 75s 0c | 62s 1c | 12s 99c | Auctionator |
-| Lovingly Crafted Boomstick | 120 | 4372 | 1 | 81s 49c | 69s 81c | 11s 68c | Auctionator |
 | SAF-T Casing | 215 | 260804 | 1 | 35s 60c | 25s 2c | 10s 58c | Auctionator |
 | Green Tinted Goggles | 150 | 4385 | 1 | 40s 72c | 30s 88c | 9s 84c | Auctionator |
 | Flash Bomb | 185 | 4852 | 1 | 44s 11c | 35s 5c | 9s 6c | Auctionator |

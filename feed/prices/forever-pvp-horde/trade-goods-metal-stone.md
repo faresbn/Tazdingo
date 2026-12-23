@@ -1,52 +1,52 @@
 # PvP Horde: Trade Goods: Metal & Stone
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-22 13:14 UTC. Uploads in the 30-day window: 21.
+- **Latest scan:** 2026-12-23 10:27 UTC. Uploads in the 30-day window: 22.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Arcanite Bar | 12360 | 25g 8s 99c | 2026-12-22 13:14 UTC | 25g 4s 49c | 26g 0s 99c | steady | 11 of 11 | 455 | -11% |
-| Azerothium Bar | 249726 | 32s 38c | 2026-12-22 13:14 UTC | 33s 8c | 32s 98c | steady | 11 of 11 | 1566 | +1% |
-| Bauxite | 249425 | 4s 43c | 2026-12-22 13:14 UTC | 4s 66c | 4s 45c | moving | 11 of 11 | 2383 | +3% |
-| Bronze Bar | 2841 | 4s 37c | 2026-12-22 13:14 UTC | 3s 30c | 3s 49c | steady | 11 of 11 | 13003 | -7% |
-| Coal | 3857 | 4s 40c | 2026-12-22 13:14 UTC | 4s 45c | 4s 40c | steady | 11 of 11 | 1072 | +2% |
-| Coarse Grinding Stone | 3478 | 3s 68c | 2026-12-22 13:14 UTC | 3s 46c | 3s 35c | moving | 11 of 11 | 2393 | +3% |
-| Coarse Stone | 2836 | 1s 30c | 2026-12-22 13:14 UTC | 1s 22c | 1s 12c | moving | 11 of 11 | 4920 | +12% |
-| Copper Bar | 2840 | 3s 78c | 2026-12-22 13:14 UTC | 2s 92c | 3s 22c | moving | 11 of 11 | 6715 | -12% |
-| Copper Ore | 2770 | 3s 49c | 2026-12-22 13:14 UTC | 2s 67c | 2s 90c | steady | 11 of 11 | 8513 | -8% |
-| Dark Iron Bar | 11371 | 4g 0s 0c | 2026-12-22 13:14 UTC | 3g 99s 48c | 3g 95s 50c | moving | 11 of 11 | 638 | +43% |
-| Dark Iron Ore | 11370 | 45s 35c | 2026-12-22 13:14 UTC | 44s 24c | 39s 99c | moving | 11 of 11 | 3586 | +60% |
-| Dense Grinding Stone | 12644 | 27s 96c | 2026-12-22 13:14 UTC | 26s 38c | 28s 0c | moving | 11 of 11 | 2945 | -38% |
-| Dense Stone | 12365 | 6s 86c | 2026-12-22 13:14 UTC | 6s 67c | 6s 86c | moving | 11 of 11 | 7284 | -9% |
-| Elemental Flux | 18567 | 13g 49s 89c | 2026-12-22 13:14 UTC | 13g 99s 94c | 13g 49s 89c | moving | 11 of 11 | 26 | +16% |
-| Enchanted Thorium Bar | 12655 | 1g 7s 47c | 2026-12-22 13:14 UTC | 1g 8s 72c | 1g 2s 50c | moving | 11 of 11 | 1923 | +19% |
-| Gold Bar | 3577 | 13s 89c | 2026-12-22 13:14 UTC | 13s 88c | 13s 89c | moving | 11 of 11 | 2411 | -9% |
-| Gold Ore | 2776 | 13s 10c | 2026-12-22 13:14 UTC | 13s 29c | 13s 49c | moving | 11 of 11 | 2127 | -10% |
-| Guardian Stone | 12809 | 3g 72s 47c | 2026-12-22 13:14 UTC | 3g 33s 98c | 3g 72s 47c | volatile | 11 of 11 | 640 | -32% |
-| Heavy Grinding Stone | 3486 | 10s 86c | 2026-12-22 13:14 UTC | 9s 42c | 9s 36c | steady | 11 of 11 | 1864 | +4% |
-| Heavy Stone | 2838 | 3s 58c | 2026-12-22 13:14 UTC | 3s 9c | 2s 99c | moving | 11 of 11 | 6651 | +10% |
-| Heavy Thorium Bar | 251291 | 44s 49c | 2026-12-22 13:14 UTC | 35s 4c | 30s 89c | moving | 11 of 11 | 4193 | +21% |
-| Heavy Thorium Ore | 248815 | 39s 0c | 2026-12-22 13:14 UTC | 28s 60c | 23s 78c | moving | 11 of 11 | 2649 | +31% |
-| Iron Bar | 3575 | 4s 35c | 2026-12-22 13:14 UTC | 4s 34c | 4s 33c | steady | 11 of 11 | 8175 | -2% |
-| Iron Ore | 2772 | 3s 82c | 2026-12-22 13:14 UTC | 3s 75c | 3s 65c | steady | 11 of 11 | 5928 | +6% |
-| Legionite Bar | 251290 | 33g 29s 30c | 2026-12-22 13:14 UTC | 30g 67s 25c | 30g 87s 86c | steady | 11 of 11 | 145 | -3% |
-| Mithril Bar | 3860 | 13s 91c | 2026-12-22 13:14 UTC | 12s 28c | 11s 0c | moving | 11 of 11 | 11298 | +11% |
-| Mithril Ore | 3858 | 12s 69c | 2026-12-22 13:14 UTC | 11s 3c | 9s 58c | moving | 11 of 11 | 8407 | +14% |
-| Pitchblende | 249426 | 11s 49c | 2026-12-22 13:14 UTC | 12s 9c | 12s 0c | steady | 11 of 11 | 2130 | -3% |
-| Pyrite | 249391 | 36s 99c | 2026-12-22 13:14 UTC | 26s 94c | 23s 34c | moving | 11 of 11 | 2091 | +43% |
-| Rough Grinding Stone | 3470 | 7c | 2026-12-22 13:14 UTC | 6c | 6c | moving | 11 of 11 | 5469 | +0% |
-| Rough Stone | 2835 | 19c | 2026-12-22 13:14 UTC | 11c | 10c | volatile | 11 of 11 | 13127 | +57% |
-| Silver Bar | 2842 | 7s 75c | 2026-12-22 13:14 UTC | 6s 80c | 6s 40c | moving | 11 of 11 | 3019 | +25% |
-| Silver Ore | 2775 | 9s 50c | 2026-12-22 13:14 UTC | 8s 68c | 8s 20c | moving | 11 of 11 | 4163 | +13% |
-| Solid Grinding Stone | 7966 | 10s 0c | 2026-12-22 13:14 UTC | 9s 71c | 8s 11c | moving | 11 of 11 | 2842 | +21% |
-| Solid Stone | 7912 | 2s 20c | 2026-12-22 13:14 UTC | 1s 93c | 1s 55c | moving | 11 of 11 | 13312 | +30% |
-| Steel Bar | 3859 | 9s 80c | 2026-12-22 13:14 UTC | 9s 83c | 9s 87c | steady | 11 of 11 | 5539 | -1% |
-| Thorium Bar | 12359 | 17s 90c | 2026-12-22 13:14 UTC | 15s 70c | 15s 69c | steady | 11 of 11 | 14001 | +0% |
-| Thorium Ore | 10620 | 16s 83c | 2026-12-22 13:14 UTC | 14s 42c | 14s 0c | moving | 11 of 11 | 9382 | +3% |
-| Tin Bar | 3576 | 3s 46c | 2026-12-22 13:14 UTC | 2s 71c | 2s 88c | moving | 11 of 11 | 4807 | -6% |
-| Tin Ore | 2771 | 3s 47c | 2026-12-22 13:14 UTC | 2s 55c | 2s 69c | steady | 11 of 11 | 5188 | -5% |
-| Truesilver Bar | 6037 | 19s 98c | 2026-12-22 13:14 UTC | 18s 88c | 19s 65c | steady | 11 of 11 | 2811 | -5% |
-| Truesilver Ore | 7911 | 18s 24c | 2026-12-22 13:14 UTC | 17s 28c | 18s 17c | steady | 11 of 11 | 2018 | -10% |
+| Arcanite Bar | 12360 | 24g 11s 0c | 2026-12-23 10:27 UTC | 24g 55s 49c | 25g 69s 89c | steady | 12 of 12 | 471 | -10% |
+| Azerothium Bar | 249726 | 44s 36c | 2026-12-23 10:27 UTC | 35s 8c | 33s 8c | steady | 12 of 12 | 1526 | +10% |
+| Bauxite | 249425 | 3s 5c | 2026-12-23 10:27 UTC | 3s 86c | 4s 44c | moving | 12 of 12 | 2313 | -15% |
+| Bronze Bar | 2841 | 3s 89c | 2026-12-23 10:27 UTC | 3s 53c | 3s 55c | steady | 12 of 12 | 12644 | -1% |
+| Coal | 3857 | 4s 29c | 2026-12-23 10:27 UTC | 4s 42c | 4s 39c | steady | 12 of 12 | 1104 | +1% |
+| Coarse Grinding Stone | 3478 | 4s 45c | 2026-12-23 10:27 UTC | 3s 46c | 3s 35c | moving | 12 of 12 | 2104 | +3% |
+| Coarse Stone | 2836 | 1s 26c | 2026-12-23 10:27 UTC | 1s 25c | 1s 16c | moving | 12 of 12 | 4856 | +15% |
+| Copper Bar | 2840 | 3s 49c | 2026-12-23 10:27 UTC | 3s 23c | 3s 25c | moving | 12 of 12 | 6644 | -1% |
+| Copper Ore | 2770 | 3s 24c | 2026-12-23 10:27 UTC | 2s 96c | 2s 91c | moving | 12 of 12 | 7861 | +2% |
+| Dark Iron Bar | 11371 | 4g 7s 0c | 2026-12-23 10:27 UTC | 4g 3s 50c | 3g 97s 23c | moving | 12 of 12 | 648 | +30% |
+| Dark Iron Ore | 11370 | 58s 96c | 2026-12-23 10:27 UTC | 45s 17c | 41s 73c | moving | 12 of 12 | 3566 | +60% |
+| Dense Grinding Stone | 12644 | 27s 0c | 2026-12-23 10:27 UTC | 26s 0c | 27s 98c | moving | 12 of 12 | 2767 | -36% |
+| Dense Stone | 12365 | 7s 69c | 2026-12-23 10:27 UTC | 6s 67c | 7s 3c | moving | 12 of 12 | 7779 | -14% |
+| Elemental Flux | 18567 | 14g 96s 88c | 2026-12-23 10:27 UTC | 13g 99s 94c | 13g 99s 94c | moving | 12 of 12 | 22 | -1% |
+| Enchanted Thorium Bar | 12655 | 1g 13s 58c | 2026-12-23 10:27 UTC | 1g 11s 47c | 1g 4s 14c | moving | 12 of 12 | 1964 | +20% |
+| Gold Bar | 3577 | 22s 91c | 2026-12-23 10:27 UTC | 13s 88c | 13s 99c | moving | 12 of 12 | 2365 | -4% |
+| Gold Ore | 2776 | 17s 89c | 2026-12-23 10:27 UTC | 15s 49c | 13s 74c | moving | 12 of 12 | 2100 | +13% |
+| Guardian Stone | 12809 | 3g 11s 50c | 2026-12-23 10:27 UTC | 3g 15s 73c | 3g 71s 58c | volatile | 12 of 12 | 636 | -36% |
+| Heavy Grinding Stone | 3486 | 10s 0c | 2026-12-23 10:27 UTC | 9s 72c | 9s 41c | steady | 12 of 12 | 1732 | +5% |
+| Heavy Stone | 2838 | 3s 54c | 2026-12-23 10:27 UTC | 3s 9c | 2s 99c | moving | 12 of 12 | 6469 | +4% |
+| Heavy Thorium Bar | 251291 | 49s 98c | 2026-12-23 10:27 UTC | 39s 24c | 31s 56c | moving | 12 of 12 | 4068 | +43% |
+| Heavy Thorium Ore | 248815 | 44s 0c | 2026-12-23 10:27 UTC | 32s 93c | 24s 39c | moving | 12 of 12 | 2574 | +50% |
+| Iron Bar | 3575 | 4s 85c | 2026-12-23 10:27 UTC | 4s 34c | 4s 34c | steady | 12 of 12 | 6688 | -1% |
+| Iron Ore | 2772 | 4s 18c | 2026-12-23 10:27 UTC | 3s 80c | 3s 68c | steady | 12 of 12 | 6164 | +11% |
+| Legionite Bar | 251290 | 31g 95s 0c | 2026-12-23 10:27 UTC | 31g 41s 43c | 31g 11s 92c | steady | 12 of 12 | 148 | +2% |
+| Mithril Bar | 3860 | 11s 14c | 2026-12-23 10:27 UTC | 12s 52c | 11s 2c | moving | 12 of 12 | 9853 | +14% |
+| Mithril Ore | 3858 | 10s 16c | 2026-12-23 10:27 UTC | 11s 32c | 9s 74c | moving | 12 of 12 | 8151 | +19% |
+| Pitchblende | 249426 | 18s 36c | 2026-12-23 10:27 UTC | 12s 59c | 12s 9c | steady | 12 of 12 | 2078 | +5% |
+| Pyrite | 249391 | 37s 7c | 2026-12-23 10:27 UTC | 27s 60c | 24s 42c | moving | 12 of 12 | 2230 | +38% |
+| Rough Grinding Stone | 3470 | 9c | 2026-12-23 10:27 UTC | 8c | 6c | moving | 12 of 12 | 5052 | +33% |
+| Rough Stone | 2835 | 14c | 2026-12-23 10:27 UTC | 13c | 10c | volatile | 12 of 12 | 12760 | +86% |
+| Silver Bar | 2842 | 6s 0c | 2026-12-23 10:27 UTC | 6s 80c | 6s 20c | moving | 12 of 12 | 2932 | +30% |
+| Silver Ore | 2775 | 10s 8c | 2026-12-23 10:27 UTC | 9s 33c | 8s 32c | moving | 12 of 12 | 3805 | +27% |
+| Solid Grinding Stone | 7966 | 15s 91c | 2026-12-23 10:27 UTC | 9s 98c | 8s 15c | moving | 12 of 12 | 2520 | +24% |
+| Solid Stone | 7912 | 2s 55c | 2026-12-23 10:27 UTC | 1s 96c | 1s 56c | moving | 12 of 12 | 13082 | +30% |
+| Steel Bar | 3859 | 10s 2c | 2026-12-23 10:27 UTC | 9s 83c | 9s 88c | steady | 12 of 12 | 5484 | -1% |
+| Thorium Bar | 12359 | 16s 83c | 2026-12-23 10:27 UTC | 16s 40c | 15s 83c | steady | 12 of 12 | 12951 | +5% |
+| Thorium Ore | 10620 | 15s 39c | 2026-12-23 10:27 UTC | 15s 37c | 14s 24c | moving | 12 of 12 | 8424 | +10% |
+| Tin Bar | 3576 | 3s 44c | 2026-12-23 10:27 UTC | 2s 75c | 2s 91c | moving | 12 of 12 | 4692 | -6% |
+| Tin Ore | 2771 | 3s 29c | 2026-12-23 10:27 UTC | 2s 55c | 2s 69c | steady | 12 of 12 | 5113 | -6% |
+| Truesilver Bar | 6037 | 19s 65c | 2026-12-23 10:27 UTC | 19s 30c | 19s 65c | steady | 12 of 12 | 2274 | -2% |
+| Truesilver Ore | 7911 | 18s 0c | 2026-12-23 10:27 UTC | 17s 68c | 18s 8c | steady | 12 of 12 | 1980 | -5% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

@@ -4,7 +4,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Libram of Infusion | 300 | 279248 | 1 | 180g 49s 50c | 121g 1s 9c | 59g 48s 41c | Auctionator |
+| Idol of the Ursine Twins | 300 | 279251 | 1 | 177g 50s 0c | 121g 1s 9c | 56g 48s 91c | Auctionator |
 | Steadfast Libram | 300 | 279247 | 1 | 169g 49s 99c | 121g 1s 9c | 48g 48s 90c | Auctionator |
 | Torch of Light | 300 | 279246 | 1 | 245g 99s 93c | 202g 82s 46c | 43g 17s 47c | Auctionator |
 | Idol of Swiftness | 300 | 279250 | 1 | 160g 99s 91c | 121g 1s 9c | 39g 98s 82c | Auctionator |

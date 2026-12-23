@@ -6,17 +6,19 @@ Estimated listing margins compare the product’s asking value with its reagent 
 |---|---|---|---|---|---|---|---|
 | Golden Mantle of the Dawn | 295 | 19058 | 1 | 74g 32s 89c | 51g 27s 2c | 23g 5s 87c | Auctionator |
 | Azure Gustwoven Spaulders | 175 | 277051 | 1 | 22g 93s 50c | 1g 28s 94c | 21g 64s 56c | Auctionator |
-| Chromatic Cloak | 300 | 18509 | 1 | 88g 98s 98c | 74g 31s 5c | 14g 67s 93c | Auctionator |
 | Hide of the Wild | 300 | 18510 | 1 | 147g 37s 40c | 133g 7s 89c | 14g 29s 51c | Auctionator |
-| Living Leggings | 260 | 15060 | 1 | 47g 57s 0c | 41g 9s 55c | 6g 47s 45c | Auctionator |
+| Black Dragonscale Leggings | 290 | 15052 | 1 | 48g 99s 0c | 39g 43s 15c | 9g 55s 85c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 62s 3c | 13g 21s 0c | 6g 41s 3c | Auctionator |
 | Living Shoulders | 245 | 15061 | 1 | 29g 0s 0c | 22g 64s 0c | 6g 36s 0c | Auctionator |
+| Black Dragonscale Shoulders | 270 | 15051 | 1 | 39g 40s 0c | 33g 87s 0c | 5g 53s 0c | Auctionator |
+| Hivethrasher's Claws | 285 | 275613 | 1 | 14g 12s 65c | 9g 0s 72c | 5g 11s 93c | Auctionator |
 | Chimeric Gloves | 240 | 15074 | 1 | 5g 54s 0c | 2g 7s 38c | 3g 46s 62c | Auctionator |
 | Volcanic Breastplate | 260 | 15053 | 1 | 5g 73s 68c | 3g 52s 18c | 2g 21s 50c | Auctionator |
 | Cured Rugged Hide | 225 | 15407 | 2 | 15g 57s 10c | 13g 58s 53c | 1g 98s 57c | Auctionator |
 | Warbear Woolies | 260 | 15065 | 1 | 12g 24s 83c | 10g 81s 88c | 1g 42s 95c | Auctionator |
 | Warbear Harness | 250 | 15064 | 1 | 12g 24s 96c | 10g 83s 4c | 1g 41s 92c | Auctionator |
 | Devilsaur Leggings | 290 | 15062 | 1 | 25g 58s 93c | 24g 49s 29c | 1g 9s 64c | Auctionator |
+| Cloudy Gustwoven Hood | 175 | 277042 | 1 | 2g 49s 98c | 1g 65s 16c | 84s 82c | Auctionator |
 | Cloudy Windraveled Cover | 175 | 277044 | 1 | 2g 41s 46c | 1g 65s 16c | 76s 30c | Auctionator |
 | Barbaric Bracers | 130 | 18948 | 1 | 1g 69s 95c | 1g 1s 28c | 68s 67c | Auctionator |
 | Cloudy Gustwoven Spaulders | 175 | 277043 | 1 | 1g 85s 44c | 1g 28s 94c | 56s 50c | Auctionator |
