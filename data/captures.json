@@ -897,7 +897,7 @@
       "source_sha256": "57c96ee5472c2430fd35f0bbf7aaa17e522cbd8b7baf0716a0de35a0a389fe18",
       "content_sha256": "c97c91d02860f7cef83636c32ce1982b280b4f0657b4010e56f16a05b4456438",
       "record_sha256": "d52a31780e76dcbf6f6b2633a1801c8f6318a56c71670063df31187dfb7a5309",
-      "status": "kept",
+      "status": "folded",
       "received_on": "2026-11-23",
       "full_scan_items": null,
       "scope_source": "Auctionator export"
@@ -913,7 +913,7 @@
       "source_sha256": "e7af93671e33e61acb255557637c37bf8171bdd88d9d4d34637b1b2650f8d49b",
       "content_sha256": "d57cce58df21a2ff1deed71d0e04aed8a3f7943596f0d3d918e1bc3d4353911c",
       "record_sha256": "779fddd8afa37a38ad4e06a3e89183efbf66b0cee35354ac3874760e8f495f07",
-      "status": "kept",
+      "status": "folded",
       "received_on": "2026-11-23",
       "full_scan_items": null,
       "scope_source": "Auctionator export"
@@ -929,7 +929,7 @@
       "source_sha256": "c20861008ef9c51965d11a3aa81e3747c4fc6314e10438b025558d8a80f8267e",
       "content_sha256": "fb0b4082925e01850ce26bee97c8bbf3faced9e6f0a4f2f83085b820850074c7",
       "record_sha256": "3ca6a46968c45f8232647a01e1a3e50fd1ca438e7228bb22edad57d74116382f",
-      "status": "kept",
+      "status": "folded",
       "received_on": "2026-11-24",
       "full_scan_items": null,
       "scope_source": "Auctionator export"
@@ -1619,6 +1619,22 @@
       "record_sha256": "c10a15282d195da1a66cba1714c89ecdcc6e7999dbfadc9833431493fe4ef2e4",
       "status": "kept",
       "received_on": "2026-12-23",
+      "full_scan_items": null,
+      "scope_source": "Auctionator export"
+    },
+    {
+      "path": "data/market/forever-pvp-horde/scans/2026-12-23T19-07-31Z.json",
+      "market_slug": "forever-pvp-horde",
+      "environment": "forever",
+      "market": "PvP Horde",
+      "scan_timestamp": 1798052851,
+      "scan_time": "2026-12-23T19:07:31Z",
+      "day": 2548,
+      "source_sha256": "2b61d578449b663ca08bdb2f5263ea0fefd57ed15b9fab715de05b876ff97e04",
+      "content_sha256": "8739717701101a6bb2bb393d1f7b448d1a38cf9a7653b41802a381d1b3cedab7",
+      "record_sha256": "9563030741595f9c1aba1f3f9c14254eec2b62f988e90241d7c481952fb1c0c9",
+      "status": "kept",
+      "received_on": "2026-12-24",
       "full_scan_items": null,
       "scope_source": "Auctionator export"
     }

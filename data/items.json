@@ -5,7 +5,7 @@
   "data_version": "2026-12-21.399f7420",
   "client_build": "1.60.1.71542",
   "sha256": "4112676180e1a263815d6211eb66a4ec0d7cd6ba8999470698a0404b26769914",
-  "fetched_on": "2026-12-23"
+  "fetched_on": "2026-12-24"
  },
  "names": {
   "25": "Worn Shortsword",
@@ -8521,6 +8521,7 @@
   "286745": "Furlfeather Ring",
   "286746": "Shal'ma's Shawl",
   "286748": "Bristlebark Bow",
+  "286749": "Wrathroot",
   "286750": "Wisesight Wand",
   "286751": "Ghostfang's Steps",
   "286752": "Igleggings",
@@ -8610,6 +8611,7 @@
   10585,
   10723,
   12779,
+  14867,
   22762,
   22763,
   22764,

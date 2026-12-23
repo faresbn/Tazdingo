@@ -7,6 +7,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Hyper Deluxe Sniper Rifle Mk XVII | 300 | 279273 | 1 | 570g 49s 40c | 357g 64s 69c | 212g 84s 71c | Auctionator |
 | Voice Amplification Modulator | 290 | 16009 | 1 | 97g 99s 99c | 57g 74s 2c | 40g 25s 97c | Auctionator |
 | Pet Bombling | 205 | 11825 | 1 | 18g 49s 22c | 4g 51s 71c | 13g 97s 51c | Auctionator |
+| Ultra-Flash Shadow Reflector | 300 | 18639 | 1 | 98g 35s 20c | 87g 2s 12c | 11g 33s 8c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 45g 43s 44c | 34g 87s 73c | 10g 55s 71c | Auctionator |
 | Master Engineer's Goggles | 290 | 16008 | 1 | 11g 53s 28c | 4g 69s 77c | 6g 83s 51c | Auctionator |
 | Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 17g 84s 66c | 12g 42s 35c | 5g 42s 31c | Auctionator |
@@ -27,6 +28,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Truesilver Transformer | 260 | 18631 | 1 | 4g 65s 25c | 3g 44s 50c | 1g 20s 75c | Auctionator |
 | Field Repair Bot 74A | 300 | 18232 | 1 | 9g 4s 49c | 7g 91s 36c | 1g 13s 13c | Auctionator |
 | Gnomish Mind Control Cap | 235 | 10726 | 1 | 4g 25s 48c | 3g 28s 43c | 97s 5c | Auctionator |
+| Compact Critter Carrier | 225 | 260807 | 1 | 6g 65s 76c | 5g 88s 5c | 77s 71c | Auctionator |
 | Arcane Bomb | 300 | 16040 | 3 | 29g 55s 0c | 28g 80s 20c | 74s 80c | Auctionator |
 | Gnomish Shrink Ray | 205 | 10716 | 1 | 1g 83s 4c | 1g 15s 48c | 67s 56c | Auctionator |
 | Unsanctified Grenade | 260 | 284869 | 3 | 6g 1s 62c | 5g 37s 68c | 63s 94c | Auctionator |
@@ -34,6 +36,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Goblin Rocket Boots | 130 | 7189 | 1 | 3g 6s 35c | 2g 56s 66c | 49s 69c | Auctionator |
 | Anarchist's Workbench | 300 | 279989 | 1 | 1g 64s 48c | 1g 30s 51c | 33s 97c | Auctionator |
 | Powerful Seaforium Charge | 275 | 18594 | 1 | 1g 98s 23c | 1g 64s 96c | 33s 27c | Auctionator |
+| Gnomish Rocket Boots | 225 | 10724 | 1 | 3g 94s 80c | 3g 62s 79c | 32s 1c | Auctionator |
 | SAF-T Bell | 175 | 260799 | 1 | 49s 99c | 19s 9c | 30s 90c | Auctionator |
 | Fire Goggles | 205 | 10500 | 1 | 1g 65s 95c | 1g 35s 8c | 30s 87c | Auctionator |
 | Minor Recombobulator | 140 | 4381 | 1 | 62s 49c | 32s 13c | 30s 36c | Auctionator |

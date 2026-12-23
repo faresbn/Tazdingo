@@ -1,262 +1,262 @@
 # PvP Horde: Weapon: Mace
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-23 10:27 UTC. Uploads in the 30-day window: 22.
+- **Latest scan:** 2026-12-23 19:07 UTC. Uploads in the 30-day window: 21.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Ancient Verdict | 278991 | 122g 99s 0c | 2026-12-23 10:27 UTC | 131g 49s 50c | 292g 99s 0c | volatile | 12 of 12 | 6 | -75% |
-| Ardent Custodian | 868 | 10g 0s 0c | 2026-12-23 10:27 UTC | 11g 37s 50c | 10g 15s 49c | moving | 12 of 12 | 16 | +14% |
-| Backbreaker | 15264 | 5g 8s 99c | 2026-12-23 10:27 UTC | 4g 95s 2c | 4g 98s 99c | steady | 12 of 12 | 75 | -1% |
-| Backbreaker of Agility | 15264 | 5g 10s 0c | 2026-12-23 10:27 UTC | 5g 14s 50c | 5g 19s 0c | moving | 11 of 12 | 4 | -7% |
+| Ancient Verdict | 278991 | 139g 10s 9c | 2026-12-23 19:07 UTC | 131g 49s 50c | 292g 99s 0c | volatile | 12 of 12 | 6 | -75% |
+| Ardent Custodian | 868 | 9g 78s 4c | 2026-12-23 19:07 UTC | 11g 37s 50c | 10g 15s 49c | moving | 12 of 12 | 18 | +14% |
+| Backbreaker | 15264 | 4g 99s 99c | 2026-12-23 19:07 UTC | 4g 95s 1c | 4g 98s 99c | steady | 12 of 12 | 84 | -1% |
+| Backbreaker of Agility | 15264 | 5g 1s 57c | 2026-12-23 19:07 UTC | 5g 10s 28c | 5g 19s 0c | moving | 11 of 12 | 4 | -8% |
 | Backbreaker of Arcane Protection | 15264 | 5g 20s 0c | 2026-12-23 10:27 UTC | 5g 20s 0c | 5g 20s 0c | steady | 5 of 12 | 2 | -1% |
 | Backbreaker of Defense | 15264 | 8g 30s 0c | 2026-12-23 10:27 UTC | 6g 74s 50c | 5g 20s 0c | moving | 11 of 12 | 2 | +30% |
 | Backbreaker of Fire Protection | 15264 | 5g 20s 0c | 2026-12-22 13:14 UTC | 4g 85s 0c | 4g 99s 0c | steady | 9 of 12 | 2 | -16% |
-| Backbreaker of Frost Protection | 15264 | 5g 20s 99c | 2026-12-22 13:14 UTC | 8g 0s 0c | 7g 99s 99c | moving | 10 of 12 | 2 | +0% |
+| Backbreaker of Frost Protection | 15264 | 5g 8s 99c | 2026-12-23 19:07 UTC | 5g 19s 0c | 7g 99s 99c | moving | 11 of 12 | 2 | -35% |
 | Backbreaker of Healing | 15264 | 5g 13s 98c | 2026-12-21 15:43 UTC | 4g 99s 0c | 5g 0s 0c | moving | 9 of 12 | 2 | -15% |
-| Backbreaker of Holy Wrath | 15264 | 5g 8s 99c | 2026-12-23 10:27 UTC | 5g 8s 99c | 5g 26s 88c | steady | 10 of 12 | 1 | -8% |
-| Backbreaker of Intellect (2) | 15264 | 5g 19s 0c | 2026-12-23 10:27 UTC | 5g 19s 0c | 5g 19s 0c | steady | 11 of 12 | 2 | -2% |
-| Backbreaker of Magic | 15264 | 5g 20s 99c | 2026-12-22 13:14 UTC | 5g 0s 0c | 5g 18s 0c | steady | 9 of 12 | 2 | -9% |
-| Backbreaker of Nature Protection | 15264 | 5g 20s 0c | 2026-12-23 10:27 UTC | 5g 20s 0c | 5g 19s 49c | steady | 10 of 12 | 2 | +0% |
-| Backbreaker of Power | 15264 | 5g 19s 0c | 2026-12-22 13:14 UTC | 4g 94s 99c | 5g 9s 99c | moving | 10 of 12 | 2 | -15% |
-| Backbreaker of Shadow Protection | 15264 | 5g 50s 95c | 2026-12-23 10:27 UTC | 5g 26s 29c | 5g 50s 95c | steady | 9 of 12 | 2 | -5% |
+| Backbreaker of Holy Wrath | 15264 | 5g 1s 58c | 2026-12-23 19:07 UTC | 5g 1s 58c | 5g 26s 88c | steady | 10 of 12 | 2 | -10% |
+| Backbreaker of Intellect (2) | 15264 | 5g 5s 99c | 2026-12-23 19:07 UTC | 5g 5s 99c | 5g 19s 0c | steady | 11 of 12 | 3 | -4% |
+| Backbreaker of Magic | 15264 | 5g 1s 58c | 2026-12-23 19:07 UTC | 5g 0s 0c | 5g 9s 79c | steady | 10 of 12 | 2 | -7% |
+| Backbreaker of Nature Protection | 15264 | 5g 5s 97c | 2026-12-23 19:07 UTC | 5g 12s 98c | 5g 17s 49c | steady | 10 of 12 | 2 | -1% |
+| Backbreaker of Power | 15264 | 5g 1s 59c | 2026-12-23 19:07 UTC | 5g 1s 59c | 5g 1s 59c | moving | 11 of 12 | 2 | -5% |
+| Backbreaker of Shadow Protection | 15264 | 5g 1s 58c | 2026-12-23 19:07 UTC | 5g 1s 60c | 5g 1s 63c | steady | 9 of 12 | 2 | -10% |
 | Backbreaker of Spirit | 15264 | 5g 15s 75c | 2026-11-24 16:00 UTC | 5g 15s 75c |  | moving | 0 of 12 |  |  |
-| Backbreaker of Spirit (2) | 15264 | 5g 10s 0c | 2026-12-23 10:27 UTC | 4g 94s 99c | 5g 0s 0c | steady | 11 of 12 | 3 | -10% |
-| Backbreaker of Stamina (2) | 15264 | 5g 10s 0c | 2026-12-23 10:27 UTC | 5g 10s 0c | 5g 5s 0c | steady | 10 of 12 | 2 | +2% |
-| Backbreaker of Strength | 15264 | 9g 95s 99c | 2026-12-23 10:27 UTC | 5g 19s 0c | 5g 18s 99c | steady | 9 of 12 | 4 | +2% |
-| Backbreaker of the Bear | 15264 | 5g 8s 99c | 2026-12-23 10:27 UTC | 5g 1s 99c | 5g 15s 79c | moving | 10 of 12 | 2 | -7% |
-| Backbreaker of the Beast | 15264 | 5g 19s 0c | 2026-12-23 10:27 UTC | 4g 95s 2c | 4g 99s 50c | steady | 12 of 12 | 4 | -1% |
-| Backbreaker of the Boar | 15264 | 5g 38s 99c | 2026-12-23 10:27 UTC | 5g 19s 49c | 5g 15s 97c | steady | 11 of 12 | 2 | +1% |
+| Backbreaker of Spirit (2) | 15264 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 94s 99c | 5g 0s 0c | steady | 11 of 12 | 3 | -10% |
+| Backbreaker of Stamina (2) | 15264 | 5g 1s 59c | 2026-12-23 19:07 UTC | 5g 1s 59c | 5g 0s 79c | steady | 10 of 12 | 2 | +0% |
+| Backbreaker of Strength | 15264 | 5g 1s 58c | 2026-12-23 19:07 UTC | 5g 1s 58c | 5g 1s 58c | steady | 9 of 12 | 4 | -2% |
+| Backbreaker of the Bear | 15264 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 97s 50c | 5g 11s 30c | moving | 10 of 12 | 2 | -7% |
+| Backbreaker of the Beast | 15264 | 4g 99s 99c | 2026-12-23 19:07 UTC | 4g 95s 1c | 4g 99s 49c | steady | 12 of 12 | 6 | -1% |
+| Backbreaker of the Boar | 15264 | 5g 1s 59c | 2026-12-23 19:07 UTC | 5g 0s 79c | 5g 1s 59c | steady | 11 of 12 | 3 | -3% |
 | Backbreaker of the Champion | 15264 | 5g 10s 0c | 2026-12-23 10:27 UTC | 7g 75s 49c | 6g 9s 49c | moving | 10 of 12 | 2 | +35% |
-| Backbreaker of the Channeler | 15264 | 8g 99s 99c | 2026-12-22 13:14 UTC | 5g 55s 55c | 6g 14s 94c | moving | 9 of 12 | 2 | -21% |
+| Backbreaker of the Channeler | 15264 | 5g 1s 59c | 2026-12-23 19:07 UTC | 5g 19s 0c | 6g 2s 49c | moving | 10 of 12 | 2 | -26% |
 | Backbreaker of the Eagle | 15264 | 5g 55s 0c | 2026-12-23 10:27 UTC | 5g 0s 0c | 5g 0s 0c | steady | 11 of 12 | 2 | -4% |
-| Backbreaker of the Elder | 15264 | 6g 16s 90c | 2026-12-22 13:14 UTC | 5g 34s 50c | 5g 70s 0c | steady | 9 of 12 | 2 | -7% |
+| Backbreaker of the Elder | 15264 | 6g 66s 66c | 2026-12-23 19:07 UTC | 5g 93s 45c | 5g 72s 0c | steady | 10 of 12 | 2 | +6% |
 | Backbreaker of the Falcon | 15264 | 48g 30s 0c | 2026-12-23 10:27 UTC | 12g 74s 50c | 5g 9s 0c | volatile | 12 of 12 | 4 | +155% |
-| Backbreaker of the Gorilla | 15264 | 5g 30s 0c | 2026-12-23 10:27 UTC | 5g 0s 0c | 4g 99s 99c | steady | 11 of 12 | 3 | +0% |
-| Backbreaker of the Hierophant | 15264 | 5g 40s 0c | 2026-12-22 13:14 UTC | 4g 91s 45c | 5g 0s 0c | moving | 11 of 12 | 3 | -18% |
-| Backbreaker of the Knight | 15264 | 5g 40s 0c | 2026-12-22 13:14 UTC | 4g 94s 99c | 4g 99s 0c | steady | 10 of 12 | 3 | -6% |
-| Backbreaker of the Monkey | 15264 | 6g 15s 0c | 2026-12-23 10:27 UTC | 6g 15s 0c | 5g 30s 0c | moving | 11 of 12 | 2 | +19% |
-| Backbreaker of the Owl | 15264 | 5g 37s 20c | 2026-12-23 10:27 UTC | 5g 31s 59c | 5g 25s 99c | steady | 11 of 12 | 3 | +2% |
-| Backbreaker of the Physician | 15264 | 5g 18s 0c | 2026-12-23 10:27 UTC | 5g 18s 0c | 5g 16s 99c | steady | 10 of 12 | 2 | +4% |
-| Backbreaker of the Prophet | 15264 | 5g 20s 99c | 2026-12-22 13:14 UTC | 5g 8s 63c | 5g 13s 81c | steady | 10 of 12 | 4 | -7% |
+| Backbreaker of the Gorilla | 15264 | 5g 0s 57c | 2026-12-23 19:07 UTC | 5g 0s 0c | 4g 99s 99c | steady | 11 of 12 | 3 | +0% |
+| Backbreaker of the Hierophant | 15264 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 98s 95c | 5g 0s 0c | moving | 12 of 12 | 3 | -13% |
+| Backbreaker of the Knight | 15264 | 5g 5s 98c | 2026-12-23 19:07 UTC | 5g 5s 98c | 4g 99s 0c | steady | 11 of 12 | 3 | +1% |
+| Backbreaker of the Monkey | 15264 | 5g 1s 58c | 2026-12-23 19:07 UTC | 5g 19s 0c | 5g 19s 0c | moving | 11 of 12 | 3 | +1% |
+| Backbreaker of the Owl | 15264 | 5g 37s 20c | 2026-12-23 19:07 UTC | 5g 31s 59c | 5g 25s 99c | steady | 11 of 12 | 3 | +2% |
+| Backbreaker of the Physician | 15264 | 5g 5s 96c | 2026-12-23 19:07 UTC | 5g 15s 99c | 5g 10s 97c | steady | 10 of 12 | 4 | +3% |
+| Backbreaker of the Prophet | 15264 | 5g 0s 0c | 2026-12-23 19:07 UTC | 5g 8s 63c | 5g 8s 63c | steady | 11 of 12 | 3 | -2% |
 | Backbreaker of the Sorcerer | 15264 | 5g 38s 0c | 2026-12-23 10:27 UTC | 5g 22s 99c | 5g 15s 99c | steady | 10 of 12 | 3 | +3% |
-| Backbreaker of the Tiger | 15264 | 5g 40s 0c | 2026-12-23 10:27 UTC | 5g 19s 0c | 5g 0s 98c | steady | 11 of 12 | 3 | +4% |
-| Backbreaker of the Whale | 15264 | 4g 95s 0c | 2026-12-19 21:49 UTC | 4g 97s 50c | 5g 18s 99c | steady | 9 of 12 | 4 | -14% |
-| Backbreaker of the Wolf | 15264 | 5g 8s 63c | 2026-12-21 15:43 UTC | 5g 0s 97c | 5g 0s 97c | moving | 9 of 12 | 3 | -14% |
-| Ballast Maul | 1990 | 1g 0s 64c | 2026-12-23 10:27 UTC | 1g 0s 67c | 1g 0s 67c | steady | 12 of 12 | 64 | +0% |
-| Ballast Maul of Agility | 1990 | 1g 0s 64c | 2026-12-23 10:27 UTC | 1g 15s 74c | 1g 40s 0c | moving | 11 of 12 | 4 | -30% |
-| Ballast Maul of Arcane Protection | 1990 | 1g 0s 68c | 2026-12-21 15:43 UTC | 1g 0s 68c | 1g 0s 68c | steady | 6 of 12 | 2 | +0% |
-| Ballast Maul of Defense | 1990 | 1g 5s 67c | 2026-12-23 10:27 UTC | 1g 3s 83c | 1g 1s 39c | steady | 8 of 12 | 2 | +3% |
+| Backbreaker of the Tiger | 15264 | 5g 1s 58c | 2026-12-23 19:07 UTC | 5g 1s 58c | 5g 0s 98c | steady | 11 of 12 | 3 | +0% |
+| Backbreaker of the Whale | 15264 | 5g 5s 98c | 2026-12-23 19:07 UTC | 4g 87s 50c | 5g 12s 48c | steady | 10 of 12 | 4 | -13% |
+| Backbreaker of the Wolf | 15264 | 5g 0s 0c | 2026-12-23 19:07 UTC | 5g 4s 31c | 5g 0s 48c | steady | 10 of 12 | 3 | +1% |
+| Ballast Maul | 1990 | 1g 0s 0c | 2026-12-23 19:07 UTC | 1g 0s 67c | 1g 0s 67c | steady | 12 of 12 | 64 | +0% |
+| Ballast Maul of Agility | 1990 | 2g 0s 0c | 2026-12-23 19:07 UTC | 1g 15s 74c | 1g 40s 0c | moving | 11 of 12 | 4 | -30% |
+| Ballast Maul of Arcane Protection | 1990 | 1g 0s 64c | 2026-12-23 19:07 UTC | 1g 0s 68c | 1g 0s 68c | steady | 7 of 12 | 1 | +0% |
+| Ballast Maul of Defense | 1990 | 1g 0s 64c | 2026-12-23 19:07 UTC | 1g 1s 39c | 1g 0s 74c | steady | 8 of 12 | 2 | +1% |
 | Ballast Maul of Fire Protection | 1990 | 1g 0s 65c | 2026-12-23 10:27 UTC | 1g 0s 79c | 1g 0s 88c | steady | 11 of 12 | 1 | +0% |
 | Ballast Maul of Frost Protection | 1990 | 1g 0s 69c | 2026-12-19 21:49 UTC | 1g 0s 89c | 1g 0s 90c | volatile | 5 of 12 | 2 | -23% |
-| Ballast Maul of Healing | 1990 | 1g 25s 99c | 2026-12-23 10:27 UTC | 1g 77s 98c | 1g 77s 98c | volatile | 12 of 12 | 4 | +14% |
-| Ballast Maul of Holy Wrath | 1990 | 3g 50s 65c | 2026-12-21 15:43 UTC | 1g 7s 80c | 1g 7s 80c | volatile | 8 of 12 | 2 | -14% |
+| Ballast Maul of Healing | 1990 | 1g 25s 99c | 2026-12-23 19:07 UTC | 1g 77s 98c | 1g 77s 98c | volatile | 12 of 12 | 4 | +14% |
+| Ballast Maul of Holy Wrath | 1990 | 1g 0s 63c | 2026-12-23 19:07 UTC | 1g 7s 80c | 1g 7s 80c | steady | 9 of 12 | 2 | +7% |
 | Ballast Maul of Intellect | 1990 | 1g 40s 0c | 2026-11-24 16:00 UTC | 1g 40s 0c |  | moving | 0 of 12 |  |  |
-| Ballast Maul of Intellect (2) | 1990 | 1g 0s 68c | 2026-12-21 15:43 UTC | 1g 25s 66c | 1g 65s 29c | volatile | 10 of 12 | 2 | -18% |
-| Ballast Maul of Magic | 1990 | 2g 0s 68c | 2026-12-22 13:14 UTC | 1g 0s 83c | 1g 0s 88c | moving | 11 of 12 | 2 | -49% |
+| Ballast Maul of Intellect (2) | 1990 | 2g 20s 67c | 2026-12-23 19:07 UTC | 1g 0s 73c | 1g 80s 0c | moving | 11 of 12 | 2 | -50% |
+| Ballast Maul of Magic | 1990 | 4g 0s 0c | 2026-12-23 19:07 UTC | 1g 50s 73c | 1g 49s 94c | moving | 12 of 12 | 2 | +1% |
 | Ballast Maul of Nature Protection | 1990 | 1g 27s 55c | 2026-12-23 10:27 UTC | 1g 0s 80c | 1g 0s 84c | moving | 10 of 12 | 1 | +0% |
 | Ballast Maul of Power | 1990 | 1g 0s 65c | 2026-12-23 10:27 UTC | 1g 0s 68c | 1g 0s 88c | steady | 9 of 12 | 1 | -10% |
-| Ballast Maul of Shadow Protection | 1990 | 1g 0s 65c | 2026-12-21 15:43 UTC | 1g 99s 99c | 1g 10s 45c | volatile | 9 of 12 | 1 | +81% |
+| Ballast Maul of Shadow Protection | 1990 | 1g 0s 64c | 2026-12-23 19:07 UTC | 1g 0s 77c | 1g 5s 67c | volatile | 10 of 12 | 1 | -35% |
 | Ballast Maul of Spirit | 1990 | 1g 0s 99c | 2026-11-24 16:00 UTC | 1g 0s 84c |  | too new | 0 of 12 |  |  |
-| Ballast Maul of Spirit (2) | 1990 | 1g 0s 67c | 2026-12-21 15:43 UTC | 1g 0s 90c | 1g 0s 79c | volatile | 6 of 12 | 2 | -22% |
-| Ballast Maul of Stamina | 1990 | 1g 0s 74c | 2026-11-23 15:16 UTC | 1g 0s 72c |  | too new | 0 of 12 |  |  |
+| Ballast Maul of Spirit (2) | 1990 | 1g 10s 0c | 2026-12-23 19:07 UTC | 1g 0s 79c | 1g 0s 90c | volatile | 7 of 12 | 1 | -47% |
+| Ballast Maul of Stamina | 1990 | 1g 0s 74c | 2026-11-23 | 1g 0s 72c |  | too new | 0 of 12 |  |  |
 | Ballast Maul of Stamina (2) | 1990 | 1g 70s 68c | 2026-12-21 15:43 UTC | 1g 0s 88c | 1g 0s 79c | steady | 9 of 12 | 2 | +0% |
-| Ballast Maul of Strength | 1990 | 1g 51s 15c | 2026-12-23 10:27 UTC | 1g 26s 8c | 1g 51s 15c | moving | 11 of 12 | 3 | -21% |
-| Ballast Maul of the Bear | 1990 | 2g 60s 46c | 2026-12-23 10:27 UTC | 1g 50s 0c | 1g 50s 0c | volatile | 11 of 12 | 2 | +7% |
-| Ballast Maul of the Beast | 1990 | 1g 7s 68c | 2026-12-22 13:14 UTC | 1g 4s 28c | 1g 7s 68c | volatile | 11 of 12 | 5 | -3% |
-| Ballast Maul of the Boar | 1990 | 1g 7s 68c | 2026-12-22 13:14 UTC | 1g 0s 90c | 1g 0s 68c | steady | 10 of 12 | 3 | +0% |
-| Ballast Maul of the Champion | 1990 | 1g 60s 58c | 2026-12-22 13:14 UTC | 1g 60s 58c | 1g 74s 29c | moving | 8 of 12 | 2 | +10% |
-| Ballast Maul of the Channeler | 1990 | 1g 0s 67c | 2026-12-22 13:14 UTC | 1g 15s 50c | 1g 0s 99c | moving | 11 of 12 | 2 | +14% |
-| Ballast Maul of the Eagle | 1990 | 1g 0s 64c | 2026-12-23 10:27 UTC | 1g 0s 80c | 1g 0s 80c | moving | 11 of 12 | 2 | +0% |
-| Ballast Maul of the Elder | 1990 | 1g 0s 64c | 2026-12-23 10:27 UTC | 1g 0s 68c | 1g 0s 78c | moving | 10 of 12 | 2 | +0% |
-| Ballast Maul of the Falcon | 1990 | 2g 0s 0c | 2026-12-23 10:27 UTC | 2g 0s 0c | 1g 99s 69c | moving | 11 of 12 | 3 | +33% |
-| Ballast Maul of the Gorilla | 1990 | 1g 20s 0c | 2026-12-22 13:14 UTC | 1g 10s 39c | 1g 0s 79c | volatile | 7 of 12 | 1 | +9% |
-| Ballast Maul of the Hierophant | 1990 | 1g 0s 64c | 2026-12-23 10:27 UTC | 1g 0s 68c | 1g 0s 68c | steady | 8 of 12 | 2 | +0% |
-| Ballast Maul of the Knight | 1990 | 1g 47s 80c | 2026-12-23 10:27 UTC | 1g 44s 19c | 1g 22s 29c | volatile | 12 of 12 | 2 | +41% |
-| Ballast Maul of the Monkey | 1990 | 1g 50s 64c | 2026-12-23 10:27 UTC | 2g 0s 0c | 1g 17s 0c | volatile | 11 of 12 | 2 | +87% |
+| Ballast Maul of Strength | 1990 | 1g 40s 15c | 2026-12-23 19:07 UTC | 1g 20s 58c | 1g 40s 15c | moving | 11 of 12 | 3 | -25% |
+| Ballast Maul of the Bear | 1990 | 2g 60s 36c | 2026-12-23 19:07 UTC | 1g 50s 0c | 1g 50s 0c | volatile | 11 of 12 | 2 | +7% |
+| Ballast Maul of the Beast | 1990 | 1g 98s 63c | 2026-12-23 19:07 UTC | 1g 53s 15c | 1g 11s 34c | volatile | 12 of 12 | 5 | +42% |
+| Ballast Maul of the Boar | 1990 | 3g 7s 68c | 2026-12-23 19:07 UTC | 1g 0s 90c | 1g 0s 69c | steady | 11 of 12 | 3 | +0% |
+| Ballast Maul of the Champion | 1990 | 1g 49s 0c | 2026-12-23 19:07 UTC | 1g 60s 58c | 1g 60s 58c | moving | 9 of 12 | 2 | +10% |
+| Ballast Maul of the Channeler | 1990 | 1g 50s 67c | 2026-12-23 19:07 UTC | 1g 15s 50c | 1g 1s 49c | moving | 12 of 12 | 2 | +14% |
+| Ballast Maul of the Eagle | 1990 | 1g 30s 63c | 2026-12-23 19:07 UTC | 1g 0s 80c | 1g 0s 80c | moving | 11 of 12 | 2 | +0% |
+| Ballast Maul of the Elder | 1990 | 1g 99s 99c | 2026-12-23 19:07 UTC | 1g 0s 68c | 1g 0s 78c | moving | 10 of 12 | 2 | +0% |
+| Ballast Maul of the Falcon | 1990 | 12g 9s 24c | 2026-12-23 19:07 UTC | 2g 0s 0c | 1g 99s 69c | moving | 11 of 12 | 3 | +33% |
+| Ballast Maul of the Gorilla | 1990 | 1g 0s 63c | 2026-12-23 19:07 UTC | 1g 0s 73c | 1g 0s 73c | steady | 8 of 12 | 1 | -1% |
+| Ballast Maul of the Hierophant | 1990 | 1g 99s 98c | 2026-12-23 19:07 UTC | 1g 0s 68c | 1g 0s 68c | steady | 8 of 12 | 2 | +0% |
+| Ballast Maul of the Knight | 1990 | 1g 0s 65c | 2026-12-23 19:07 UTC | 1g 20s 69c | 1g 2s 43c | volatile | 12 of 12 | 2 | +18% |
+| Ballast Maul of the Monkey | 1990 | 1g 50s 62c | 2026-12-23 19:07 UTC | 2g 0s 0c | 1g 17s 0c | volatile | 11 of 12 | 3 | +87% |
 | Ballast Maul of the Owl | 1990 | 1g 92s 99c | 2026-12-22 13:14 UTC | 1g 0s 88c | 1g 0s 88c | volatile | 10 of 12 | 3 | +0% |
 | Ballast Maul of the Physician | 1990 | 1g 0s 64c | 2026-12-23 10:27 UTC | 1g 0s 69c | 1g 0s 88c | steady | 11 of 12 | 2 | +0% |
-| Ballast Maul of the Prophet | 1990 | 1g 0s 64c | 2026-12-23 10:27 UTC | 1g 0s 73c | 1g 0s 69c | steady | 11 of 12 | 3 | +0% |
-| Ballast Maul of the Sorcerer | 1990 | 1g 0s 68c | 2026-12-22 13:14 UTC | 1g 0s 88c | 1g 20s 40c | volatile | 10 of 12 | 3 | -50% |
-| Ballast Maul of the Tiger | 1990 | 1g 99s 99c | 2026-12-23 10:27 UTC | 2g 25s 28c | 2g 25s 0c | volatile | 12 of 12 | 2 | +0% |
+| Ballast Maul of the Prophet | 1990 | 2g 0s 55c | 2026-12-23 19:07 UTC | 1g 0s 73c | 1g 0s 69c | steady | 11 of 12 | 3 | +0% |
+| Ballast Maul of the Sorcerer | 1990 | 1g 0s 0c | 2026-12-23 19:07 UTC | 1g 0s 68c | 1g 20s 40c | moving | 11 of 12 | 3 | -32% |
+| Ballast Maul of the Tiger | 1990 | 2g 99s 98c | 2026-12-23 19:07 UTC | 2g 25s 28c | 2g 25s 0c | volatile | 12 of 12 | 3 | +0% |
 | Ballast Maul of the Whale | 1990 | 1g 0s 64c | 2026-12-23 10:27 UTC | 1g 0s 68c | 1g 0s 69c | steady | 11 of 12 | 3 | +0% |
-| Ballast Maul of the Wolf | 1990 | 1g 0s 67c | 2026-12-23 10:27 UTC | 1g 49s 99c | 1g 63s 99c | moving | 10 of 12 | 2 | -16% |
-| Barbed Club | 15222 | 12s 20c | 2026-12-23 10:27 UTC | 12s 19c | 12s 5c | steady | 12 of 12 | 66 | +2% |
-| Barbed Club of Agility | 15222 | 1g 0s 0c | 2026-12-23 10:27 UTC | 43s 0c | 14s 10c | volatile | 11 of 12 | 3 | +220% |
+| Ballast Maul of the Wolf | 1990 | 1g 98s 99c | 2026-12-23 19:07 UTC | 1g 49s 99c | 1g 63s 99c | moving | 10 of 12 | 2 | -16% |
+| Barbed Club | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 19c | 12s 5c | steady | 12 of 12 | 70 | +2% |
+| Barbed Club of Agility | 15222 | 45s 99c | 2026-12-23 19:07 UTC | 43s 0c | 14s 10c | volatile | 11 of 12 | 3 | +220% |
 | Barbed Club of Arcane Protection | 15222 | 12s 25c | 2026-12-23 10:27 UTC | 12s 32c | 12s 42c | volatile | 10 of 12 | 1 | -1% |
-| Barbed Club of Defense | 15222 | 22s 24c | 2026-12-23 10:27 UTC | 28s 98c | 25s 61c | moving | 10 of 12 | 2 | +133% |
+| Barbed Club of Defense | 15222 | 30s 56c | 2026-12-23 19:07 UTC | 28s 98c | 25s 61c | moving | 10 of 12 | 2 | +133% |
 | Barbed Club of Fire Protection | 15222 | 28s 44c | 2026-12-23 10:27 UTC | 25s 57c | 25s 57c | volatile | 12 of 12 | 2 | -2% |
-| Barbed Club of Frost Protection | 15222 | 59s 91c | 2026-12-22 13:14 UTC | 12s 89c | 12s 99c | volatile | 11 of 12 | 2 | -53% |
+| Barbed Club of Frost Protection | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 89c | 12s 89c | volatile | 12 of 12 | 2 | -30% |
 | Barbed Club of Healing | 15222 | 12s 20c | 2026-12-23 10:27 UTC | 12s 28c | 12s 23c | steady | 12 of 12 | 6 | +1% |
-| Barbed Club of Holy Wrath | 15222 | 29s 99c | 2026-12-23 10:27 UTC | 49s 99c | 30s 0c | volatile | 9 of 12 | 4 | +79% |
+| Barbed Club of Holy Wrath | 15222 | 29s 0c | 2026-12-23 19:07 UTC | 49s 99c | 30s 0c | volatile | 9 of 12 | 4 | +79% |
 | Barbed Club of Intellect | 15222 | 12s 17c | 2026-11-24 16:00 UTC | 12s 17c |  | steady | 0 of 12 |  |  |
-| Barbed Club of Intellect (2) | 15222 | 12s 20c | 2026-12-23 10:27 UTC | 12s 80c | 12s 30c | steady | 11 of 12 | 2 | +6% |
-| Barbed Club of Magic | 15222 | 12s 20c | 2026-12-23 10:27 UTC | 12s 56c | 12s 83c | volatile | 12 of 12 | 5 | -25% |
+| Barbed Club of Intellect (2) | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 80c | 12s 30c | steady | 11 of 12 | 2 | +6% |
+| Barbed Club of Magic | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 56c | 12s 83c | volatile | 12 of 12 | 5 | -25% |
 | Barbed Club of Nature Protection | 15222 | 18s 0c | 2026-12-23 10:27 UTC | 18s 0c | 15s 89c | moving | 11 of 12 | 2 | +41% |
-| Barbed Club of Power | 15222 | 50s 98c | 2026-12-23 10:27 UTC | 44s 81c | 19s 0c | volatile | 11 of 12 | 5 | +251% |
-| Barbed Club of Shadow Protection | 15222 | 12s 26c | 2026-12-22 13:14 UTC | 14s 4c | 12s 46c | moving | 10 of 12 | 2 | +13% |
+| Barbed Club of Power | 15222 | 47s 49c | 2026-12-23 19:07 UTC | 44s 81c | 19s 0c | volatile | 11 of 12 | 5 | +251% |
+| Barbed Club of Shadow Protection | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 27c | 12s 45c | moving | 11 of 12 | 1 | -2% |
 | Barbed Club of Spirit | 15222 | 12s 18c | 2026-11-24 16:00 UTC | 13s 89c |  | volatile | 0 of 12 |  |  |
-| Barbed Club of Spirit (2) | 15222 | 12s 26c | 2026-12-22 13:14 UTC | 12s 28c | 12s 26c | steady | 11 of 12 | 3 | +1% |
-| Barbed Club of Stamina (2) | 15222 | 12s 20c | 2026-12-23 10:27 UTC | 12s 88c | 12s 88c | volatile | 12 of 12 | 4 | -50% |
-| Barbed Club of Strength | 15222 | 23s 0c | 2026-12-22 13:14 UTC | 50s 99c | 23s 0c | volatile | 9 of 12 | 2 | +268% |
-| Barbed Club of the Bear | 15222 | 98s 0c | 2026-12-23 10:27 UTC | 29s 70c | 33s 0c | volatile | 11 of 12 | 3 | -10% |
-| Barbed Club of the Boar | 15222 | 49s 99c | 2026-12-23 10:27 UTC | 52s 62c | 15s 0c | volatile | 9 of 12 | 3 | +324% |
-| Barbed Club of the Eagle | 15222 | 44s 9c | 2026-12-23 10:27 UTC | 27s 28c | 14s 0c | volatile | 12 of 12 | 2 | +113% |
-| Barbed Club of the Falcon | 15222 | 44s 28c | 2026-12-23 10:27 UTC | 12s 25c | 12s 17c | steady | 12 of 12 | 3 | +1% |
-| Barbed Club of the Gorilla | 15222 | 89s 98c | 2026-12-23 10:27 UTC | 80s 47c | 22s 49c | volatile | 12 of 12 | 3 | +391% |
-| Barbed Club of the Monkey | 15222 | 2g 11s 99c | 2026-12-23 10:27 UTC | 21s 0c | 21s 0c | volatile | 11 of 12 | 4 | -17% |
+| Barbed Club of Spirit (2) | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 28c | 12s 23c | steady | 12 of 12 | 3 | +1% |
+| Barbed Club of Stamina (2) | 15222 | 98s 99c | 2026-12-23 19:07 UTC | 12s 88c | 12s 88c | volatile | 12 of 12 | 4 | -50% |
+| Barbed Club of Strength | 15222 | 38s 0c | 2026-12-23 19:07 UTC | 50s 99c | 30s 50c | volatile | 10 of 12 | 3 | +300% |
+| Barbed Club of the Bear | 15222 | 98s 0c | 2026-12-23 19:07 UTC | 29s 70c | 33s 0c | volatile | 11 of 12 | 3 | -10% |
+| Barbed Club of the Boar | 15222 | 19s 80c | 2026-12-23 19:07 UTC | 37s 53c | 15s 0c | moving | 9 of 12 | 3 | +203% |
+| Barbed Club of the Eagle | 15222 | 42s 8c | 2026-12-23 19:07 UTC | 27s 28c | 14s 0c | volatile | 12 of 12 | 2 | +113% |
+| Barbed Club of the Falcon | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 20c | 12s 17c | steady | 12 of 12 | 3 | +1% |
+| Barbed Club of the Gorilla | 15222 | 35s 98c | 2026-12-23 19:07 UTC | 53s 47c | 22s 49c | volatile | 12 of 12 | 4 | +226% |
+| Barbed Club of the Monkey | 15222 | 1g 23s 99c | 2026-12-23 19:07 UTC | 21s 0c | 21s 0c | volatile | 11 of 12 | 4 | -17% |
 | Barbed Club of the Owl | 15222 | 12s 20c | 2026-12-23 10:27 UTC | 12s 25c | 12s 42c | steady | 12 of 12 | 2 | -2% |
-| Barbed Club of the Tiger | 15222 | 69s 93c | 2026-12-23 10:27 UTC | 25s 48c | 22s 72c | volatile | 12 of 12 | 2 | +16% |
-| Barbed Club of the Whale | 15222 | 23s 99c | 2026-12-21 15:43 UTC | 24s 49c | 18s 19c | volatile | 10 of 12 | 4 | +100% |
-| Barbed Club of the Wolf | 15222 | 39s 0c | 2026-12-23 10:27 UTC | 25s 90c | 14s 37c | volatile | 12 of 12 | 4 | +81% |
-| Battered Mallet | 1814 | 6s 3c | 2026-12-23 10:27 UTC | 6s 4c | 6s 5c | steady | 12 of 12 | 9 | -6% |
-| Battering Hammer | 3198 | 27s 27c | 2026-12-23 10:27 UTC | 27s 34c | 27s 34c | steady | 12 of 12 | 45 | +0% |
-| Battering Hammer of Agility | 3198 | 50s 26c | 2026-12-23 10:27 UTC | 75s 39c | 50s 26c | volatile | 11 of 12 | 2 | +93% |
-| Battering Hammer of Arcane Protection | 3198 | 29s 0c | 2026-12-19 08:23 UTC | 29s 0c | 29s 0c | steady | 7 of 12 | 2 | +7% |
-| Battering Hammer of Defense | 3198 | 27s 34c | 2026-12-22 13:14 UTC | 65s 0c | 65s 0c | moving | 11 of 12 | 1 | +79% |
-| Battering Hammer of Fire Protection | 3198 | 27s 33c | 2026-12-23 10:27 UTC | 27s 35c | 27s 78c | steady | 9 of 12 | 1 | -4% |
-| Battering Hammer of Frost Protection | 3198 | 27s 33c | 2026-12-23 10:27 UTC | 28s 68c | 27s 78c | steady | 9 of 12 | 1 | +3% |
-| Battering Hammer of Healing | 3198 | 27s 27c | 2026-12-23 10:27 UTC | 27s 33c | 27s 33c | steady | 11 of 12 | 6 | +0% |
-| Battering Hammer of Holy Wrath | 3198 | 58s 99c | 2026-12-23 10:27 UTC | 54s 49c | 30s 33c | volatile | 9 of 12 | 2 | +100% |
+| Barbed Club of the Tiger | 15222 | 23s 20c | 2026-12-23 19:07 UTC | 22s 8c | 22s 8c | moving | 12 of 12 | 2 | +1% |
+| Barbed Club of the Whale | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 40c | 12s 40c | volatile | 11 of 12 | 5 | -32% |
+| Barbed Club of the Wolf | 15222 | 12s 20c | 2026-12-23 19:07 UTC | 12s 60c | 12s 77c | volatile | 12 of 12 | 4 | -12% |
+| Battered Mallet | 1814 | 6s 0c | 2026-12-23 19:07 UTC | 6s 2c | 6s 5c | steady | 12 of 12 | 9 | -6% |
+| Battering Hammer | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 27s 34c | 27s 34c | steady | 12 of 12 | 50 | +0% |
+| Battering Hammer of Agility | 3198 | 49s 26c | 2026-12-23 19:07 UTC | 75s 39c | 50s 26c | volatile | 11 of 12 | 2 | +93% |
+| Battering Hammer of Arcane Protection | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 29s 0c | 28s 39c | steady | 8 of 12 | 2 | +4% |
+| Battering Hammer of Defense | 3198 | 3g 28s 92c | 2026-12-23 19:07 UTC | 65s 0c | 65s 0c | moving | 12 of 12 | 1 | +41% |
+| Battering Hammer of Fire Protection | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 27s 35c | 27s 78c | steady | 9 of 12 | 2 | -4% |
+| Battering Hammer of Frost Protection | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 28s 68c | 27s 78c | steady | 9 of 12 | 1 | +3% |
+| Battering Hammer of Healing | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 27s 33c | 27s 33c | steady | 11 of 12 | 6 | +0% |
+| Battering Hammer of Holy Wrath | 3198 | 58s 99c | 2026-12-23 19:07 UTC | 54s 49c | 30s 33c | volatile | 9 of 12 | 2 | +100% |
 | Battering Hammer of Intellect | 3198 | 27s 40c | 2026-11-24 16:00 UTC | 27s 40c |  | steady | 0 of 12 |  |  |
-| Battering Hammer of Intellect (2) | 3198 | 3g 28s 92c | 2026-12-23 10:27 UTC | 28s 19c | 27s 66c | moving | 12 of 12 | 2 | +2% |
-| Battering Hammer of Magic | 3198 | 47s 98c | 2026-12-23 10:27 UTC | 27s 75c | 27s 75c | steady | 11 of 12 | 5 | +0% |
-| Battering Hammer of Nature Protection | 3198 | 27s 37c | 2026-12-21 15:43 UTC | 27s 55c | 27s 37c | steady | 7 of 12 | 1 | +1% |
-| Battering Hammer of Power | 3198 | 86s 0c | 2026-12-23 10:27 UTC | 75s 99c | 75s 99c | volatile | 12 of 12 | 2 | -14% |
-| Battering Hammer of Shadow Protection | 3198 | 1g 27s 55c | 2026-12-19 08:23 UTC | 27s 78c | 27s 78c | steady | 8 of 12 | 1 | +2% |
+| Battering Hammer of Intellect (2) | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 27s 38c | 27s 47c | steady | 12 of 12 | 2 | -1% |
+| Battering Hammer of Magic | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 27s 40c | 27s 55c | steady | 11 of 12 | 6 | -1% |
+| Battering Hammer of Nature Protection | 3198 | 50s 0c | 2026-12-23 19:07 UTC | 28s 75c | 27s 46c | steady | 8 of 12 | 1 | +5% |
+| Battering Hammer of Power | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 47s 36c | 58s 21c | volatile | 12 of 12 | 2 | -47% |
+| Battering Hammer of Shadow Protection | 3198 | 1g 25s 55c | 2026-12-23 19:07 UTC | 1g 25s 55c | 27s 79c | moving | 9 of 12 | 1 | +352% |
 | Battering Hammer of Spirit | 3198 | 29s 34c | 2026-11-24 16:00 UTC | 29s 34c |  | steady | 0 of 12 |  |  |
-| Battering Hammer of Spirit (2) | 3198 | 27s 34c | 2026-12-22 13:14 UTC | 27s 34c | 27s 33c | steady | 8 of 12 | 2 | +0% |
+| Battering Hammer of Spirit (2) | 3198 | 27s 27c | 2026-12-23 19:07 UTC | 27s 32c | 27s 32c | steady | 9 of 12 | 1 | -5% |
 | Battering Hammer of Stamina | 3198 | 27s 44c | 2026-11-24 16:00 UTC | 27s 44c |  | too new | 0 of 12 |  |  |
 | Battering Hammer of Stamina (2) | 3198 | 37s 34c | 2026-12-22 13:14 UTC | 28s 75c | 29s 36c | moving | 10 of 12 | 2 | -17% |
-| Battering Hammer of Strength | 3198 | 65s 0c | 2026-12-23 10:27 UTC | 74s 0c | 74s 0c | moving | 11 of 12 | 4 | -3% |
-| Battering Hammer of the Bear | 3198 | 49s 0c | 2026-12-23 10:27 UTC | 63s 47c | 61s 50c | volatile | 10 of 12 | 4 | +3% |
+| Battering Hammer of Strength | 3198 | 65s 0c | 2026-12-23 19:07 UTC | 74s 0c | 74s 0c | moving | 11 of 12 | 4 | -3% |
+| Battering Hammer of the Bear | 3198 | 45s 23c | 2026-12-23 19:07 UTC | 63s 47c | 61s 50c | volatile | 10 of 12 | 4 | +3% |
 | Battering Hammer of the Boar | 3198 | 27s 33c | 2026-12-22 13:14 UTC | 28s 4c | 28s 75c | moving | 9 of 12 | 1 | -9% |
-| Battering Hammer of the Eagle | 3198 | 99s 98c | 2026-12-23 10:27 UTC | 29s 0c | 32s 47c | volatile | 10 of 12 | 2 | -37% |
-| Battering Hammer of the Falcon | 3198 | 27s 75c | 2026-12-19 21:49 UTC | 28s 60c | 28s 75c | volatile | 9 of 12 | 3 | -43% |
-| Battering Hammer of the Gorilla | 3198 | 76s 99c | 2026-12-22 13:14 UTC | 70s 99c | 57s 49c | volatile | 8 of 12 | 2 | +156% |
-| Battering Hammer of the Monkey | 3198 | 88s 0c | 2026-12-23 10:27 UTC | 69s 16c | 60s 0c | volatile | 11 of 12 | 4 | +15% |
-| Battering Hammer of the Owl | 3198 | 27s 33c | 2026-12-22 13:14 UTC | 27s 39c | 27s 40c | steady | 11 of 12 | 2 | +0% |
-| Battering Hammer of the Tiger | 3198 | 1g 86s 0c | 2026-12-22 13:14 UTC | 86s 50c | 87s 0c | moving | 11 of 12 | 3 | -3% |
-| Battering Hammer of the Whale | 3198 | 27s 27c | 2026-12-23 10:27 UTC | 27s 51c | 27s 60c | steady | 10 of 12 | 2 | -1% |
-| Battering Hammer of the Wolf | 3198 | 27s 27c | 2026-12-23 10:27 UTC | 28s 99c | 27s 66c | volatile | 12 of 12 | 3 | +6% |
-| Battlesmasher | 15224 | 26s 70c | 2026-12-23 10:27 UTC | 26s 86c | 26s 85c | steady | 12 of 12 | 53 | +0% |
+| Battering Hammer of the Eagle | 3198 | 27s 27c | 2026-12-23 19:07 UTC | 29s 0c | 29s 0c | moving | 10 of 12 | 2 | -37% |
+| Battering Hammer of the Falcon | 3198 | 27s 25c | 2026-12-23 19:07 UTC | 28s 25c | 28s 60c | steady | 10 of 12 | 3 | -3% |
+| Battering Hammer of the Gorilla | 3198 | 76s 99c | 2026-12-23 19:07 UTC | 76s 99c | 64s 99c | volatile | 9 of 12 | 2 | +98% |
+| Battering Hammer of the Monkey | 3198 | 87s 4c | 2026-12-23 19:07 UTC | 68s 68c | 60s 0c | volatile | 11 of 12 | 4 | +14% |
+| Battering Hammer of the Owl | 3198 | 45s 37c | 2026-12-23 19:07 UTC | 27s 39c | 27s 47c | moving | 12 of 12 | 2 | -1% |
+| Battering Hammer of the Tiger | 3198 | 1g 99s 0c | 2026-12-23 19:07 UTC | 97s 0c | 92s 48c | volatile | 12 of 12 | 3 | +8% |
+| Battering Hammer of the Whale | 3198 | 27s 23c | 2026-12-23 19:07 UTC | 27s 51c | 27s 60c | steady | 10 of 12 | 2 | -1% |
+| Battering Hammer of the Wolf | 3198 | 88s 98c | 2026-12-23 19:07 UTC | 28s 99c | 27s 66c | volatile | 12 of 12 | 3 | +6% |
+| Battlesmasher | 15224 | 26s 79c | 2026-12-23 19:07 UTC | 26s 86c | 26s 85c | steady | 12 of 12 | 54 | +0% |
 | Battlesmasher of Agility | 15224 | 33s 33c | 2026-12-23 10:27 UTC | 33s 33c | 29s 49c | volatile | 11 of 12 | 2 | +14% |
-| Battlesmasher of Arcane Protection | 15224 | 35s 85c | 2026-12-23 10:27 UTC | 31s 36c | 30s 0c | moving | 7 of 12 | 1 | +5% |
-| Battlesmasher of Defense | 15224 | 55s 0c | 2026-12-22 13:14 UTC | 55s 0c | 28s 30c | volatile | 10 of 12 | 2 | +105% |
-| Battlesmasher of Fire Protection | 15224 | 50s 0c | 2026-12-22 13:14 UTC | 59s 95c | 50s 0c | volatile | 10 of 12 | 2 | +122% |
-| Battlesmasher of Frost Protection | 15224 | 26s 85c | 2026-12-23 10:27 UTC | 26s 85c | 26s 85c | moving | 5 of 12 | 2 |  |
-| Battlesmasher of Healing | 15224 | 26s 79c | 2026-12-23 10:27 UTC | 27s 77c | 26s 95c | volatile | 12 of 12 | 4 | +3% |
-| Battlesmasher of Holy Wrath | 15224 | 26s 79c | 2026-12-23 10:27 UTC | 26s 91c | 26s 90c | steady | 9 of 12 | 2 | +0% |
-| Battlesmasher of Intellect | 15224 | 26s 90c | 2026-11-23 15:16 UTC | 36s 40c |  | too new | 0 of 12 |  |  |
+| Battlesmasher of Arcane Protection | 15224 | 26s 79c | 2026-12-23 19:07 UTC | 26s 83c | 28s 98c | steady | 7 of 12 | 1 | -11% |
+| Battlesmasher of Defense | 15224 | 55s 0c | 2026-12-23 19:07 UTC | 55s 0c | 28s 60c | volatile | 11 of 12 | 2 | +105% |
+| Battlesmasher of Fire Protection | 15224 | 50s 0c | 2026-12-23 19:07 UTC | 59s 95c | 50s 0c | volatile | 11 of 12 | 2 | +122% |
+| Battlesmasher of Frost Protection | 15224 | 50s 80c | 2026-12-23 19:07 UTC | 26s 85c | 26s 85c | moving | 5 of 12 | 2 |  |
+| Battlesmasher of Healing | 15224 | 3g 99s 98c | 2026-12-23 19:07 UTC | 27s 77c | 26s 95c | volatile | 12 of 12 | 4 | +3% |
+| Battlesmasher of Holy Wrath | 15224 | 45s 88c | 2026-12-23 19:07 UTC | 26s 91c | 26s 90c | steady | 9 of 12 | 2 | +0% |
+| Battlesmasher of Intellect | 15224 | 26s 90c | 2026-11-23 | 36s 40c |  | too new | 0 of 12 |  |  |
 | Battlesmasher of Intellect (2) | 15224 | 99s 75c | 2026-12-23 10:27 UTC | 28s 62c | 26s 97c | steady | 12 of 12 | 2 | +6% |
-| Battlesmasher of Magic | 15224 | 26s 70c | 2026-12-23 10:27 UTC | 28s 78c | 27s 79c | steady | 12 of 12 | 6 | +8% |
-| Battlesmasher of Nature Protection | 15224 | 26s 87c | 2026-12-22 13:14 UTC | 26s 88c | 26s 95c | steady | 9 of 12 | 3 | +0% |
-| Battlesmasher of Power | 15224 | 53s 0c | 2026-12-22 13:14 UTC | 40s 99c | 28s 97c | volatile | 10 of 12 | 4 | +52% |
-| Battlesmasher of Shadow Protection | 15224 | 26s 95c | 2026-12-23 10:27 UTC | 65s 90c | 55s 47c | volatile | 12 of 12 | 2 | +22% |
+| Battlesmasher of Magic | 15224 | 26s 79c | 2026-12-23 19:07 UTC | 28s 78c | 27s 79c | steady | 12 of 12 | 6 | +8% |
+| Battlesmasher of Nature Protection | 15224 | 26s 79c | 2026-12-23 19:07 UTC | 26s 86c | 26s 92c | steady | 10 of 12 | 2 | +0% |
+| Battlesmasher of Power | 15224 | 1g 0s 98c | 2026-12-23 19:07 UTC | 40s 99c | 28s 98c | volatile | 11 of 12 | 3 | +52% |
+| Battlesmasher of Shadow Protection | 15224 | 26s 79c | 2026-12-23 19:07 UTC | 65s 90c | 55s 47c | volatile | 12 of 12 | 2 | +22% |
 | Battlesmasher of Spirit | 15224 | 29s 0c | 2026-11-24 16:00 UTC | 26s 90c |  | steady | 0 of 12 |  |  |
 | Battlesmasher of Spirit (2) | 15224 | 26s 87c | 2026-12-22 13:14 UTC | 26s 90c | 26s 91c | steady | 10 of 12 | 1 | +0% |
 | Battlesmasher of Stamina | 15224 | 30s 90c | 2026-11-24 16:00 UTC | 33s 90c |  | steady | 0 of 12 |  |  |
-| Battlesmasher of Stamina (2) | 15224 | 80s 85c | 2026-12-21 15:43 UTC | 27s 94c | 27s 94c | moving | 8 of 12 | 4 | -2% |
-| Battlesmasher of Strength | 15224 | 47s 0c | 2026-12-22 13:14 UTC | 62s 72c | 50s 0c | volatile | 10 of 12 | 3 | +53% |
+| Battlesmasher of Stamina (2) | 15224 | 26s 79c | 2026-12-23 19:07 UTC | 26s 99c | 26s 99c | steady | 9 of 12 | 4 | -3% |
+| Battlesmasher of Strength | 15224 | 55s 64c | 2026-12-23 19:07 UTC | 65s 54c | 50s 0c | volatile | 11 of 12 | 3 | +31% |
 | Battlesmasher of the Bear | 15224 | 99s 79c | 2026-12-23 10:27 UTC | 72s 79c | 52s 8c | volatile | 10 of 12 | 2 | +40% |
-| Battlesmasher of the Boar | 15224 | 27s 0c | 2026-12-19 21:49 UTC | 28s 90c | 28s 79c | moving | 8 of 12 | 2 | +7% |
-| Battlesmasher of the Eagle | 15224 | 49s 99c | 2026-12-23 10:27 UTC | 28s 97c | 28s 97c | volatile | 11 of 12 | 3 | +4% |
+| Battlesmasher of the Boar | 15224 | 78s 95c | 2026-12-23 19:07 UTC | 28s 83c | 28s 90c | moving | 9 of 12 | 1 | +0% |
+| Battlesmasher of the Eagle | 15224 | 49s 99c | 2026-12-23 19:07 UTC | 28s 97c | 28s 97c | volatile | 11 of 12 | 3 | +4% |
 | Battlesmasher of the Falcon | 15224 | 26s 80c | 2026-12-23 10:27 UTC | 28s 59c | 26s 90c | steady | 11 of 12 | 2 | +6% |
-| Battlesmasher of the Gorilla | 15224 | 35s 87c | 2026-12-22 13:14 UTC | 35s 87c | 27s 0c | moving | 9 of 12 | 2 | +34% |
-| Battlesmasher of the Monkey | 15224 | 90s 79c | 2026-12-23 10:27 UTC | 52s 60c | 52s 60c | volatile | 11 of 12 | 2 | +32% |
+| Battlesmasher of the Gorilla | 15224 | 26s 79c | 2026-12-23 19:07 UTC | 27s 0c | 26s 94c | moving | 10 of 12 | 2 | +1% |
+| Battlesmasher of the Monkey | 15224 | 99s 80c | 2026-12-23 19:07 UTC | 52s 60c | 52s 60c | volatile | 11 of 12 | 2 | +32% |
 | Battlesmasher of the Owl | 15224 | 99s 80c | 2026-12-23 10:27 UTC | 27s 80c | 26s 90c | moving | 11 of 12 | 2 | +3% |
-| Battlesmasher of the Tiger | 15224 | 1g 0s 0c | 2026-12-23 10:27 UTC | 1g 2s 50c | 69s 97c | volatile | 12 of 12 | 4 | +131% |
+| Battlesmasher of the Tiger | 15224 | 98s 0c | 2026-12-23 19:07 UTC | 1g 1s 50c | 69s 97c | volatile | 12 of 12 | 4 | +129% |
 | Battlesmasher of the Whale | 15224 | 26s 79c | 2026-12-23 10:27 UTC | 26s 87c | 26s 95c | steady | 11 of 12 | 2 | -4% |
 | Battlesmasher of the Wolf | 15224 | 26s 87c | 2026-12-23 10:27 UTC | 26s 93c | 26s 92c | steady | 12 of 12 | 2 | +0% |
-| Battleworn Hammer | 2361 | 10g 0s 0c | 2026-12-23 10:27 UTC | 35s 89c | 30s 40c | volatile | 12 of 12 | 7 | +79% |
-| Beatstick | 3190 | 5s 0c | 2026-12-23 10:27 UTC | 6s 28c | 5s 29c | volatile | 12 of 12 | 18 | +73% |
-| Beazel's Basher | 13024 | 2g 20s 0c | 2026-12-23 10:27 UTC | 2g 30s 48c | 2g 10s 4c | volatile | 12 of 12 | 14 | +28% |
-| Big Black Mace | 7945 | 2g 50s 96c | 2026-12-23 10:27 UTC | 2g 57s 97c | 2g 65s 99c | steady | 12 of 12 | 157 | -4% |
-| Billy Club | 4563 | 1s 74c | 2026-12-23 10:27 UTC | 1s 83c | 1s 94c | moving | 12 of 12 | 7 | -8% |
-| Birchwood Maul | 4570 | 11s 0c | 2026-12-23 10:27 UTC | 11s 49c | 10s 45c | steady | 12 of 12 | 104 | +15% |
+| Battleworn Hammer | 2361 | 90s 0c | 2026-12-23 19:07 UTC | 35s 89c | 30s 40c | volatile | 12 of 12 | 8 | +79% |
+| Beatstick | 3190 | 3s 60c | 2026-12-23 19:07 UTC | 6s 28c | 5s 28c | volatile | 12 of 12 | 18 | +73% |
+| Beazel's Basher | 13024 | 10g 0s 0c | 2026-12-23 19:07 UTC | 2g 30s 48c | 2g 10s 4c | volatile | 12 of 12 | 14 | +28% |
+| Big Black Mace | 7945 | 2g 54s 94c | 2026-12-23 19:07 UTC | 2g 57s 97c | 2g 65s 99c | steady | 12 of 12 | 157 | -4% |
+| Billy Club | 4563 | 1s 18c | 2026-12-23 19:07 UTC | 1s 83c | 1s 94c | moving | 12 of 12 | 8 | -8% |
+| Birchwood Maul | 4570 | 10s 0c | 2026-12-23 19:07 UTC | 11s 19c | 10s 20c | steady | 12 of 12 | 106 | +12% |
 | Birchwood Maul of Agility | 4570 | 48s 0c | 2026-12-23 10:27 UTC | 52s 50c | 55s 49c | moving | 12 of 12 | 4 | -7% |
-| Birchwood Maul of Arcane Protection | 4570 | 12s 0c | 2026-12-22 13:14 UTC | 34s 0c | 30s 20c | volatile | 7 of 12 | 2 | +13% |
-| Birchwood Maul of Defense | 4570 | 27s 99c | 2026-12-22 13:14 UTC | 37s 0c | 27s 99c | volatile | 11 of 12 | 4 | +139% |
+| Birchwood Maul of Arcane Protection | 4570 | 18s 0c | 2026-12-23 19:07 UTC | 26s 0c | 24s 10c | volatile | 8 of 12 | 2 | +26% |
+| Birchwood Maul of Defense | 4570 | 19s 1c | 2026-12-23 19:07 UTC | 31s 49c | 26s 49c | volatile | 12 of 12 | 4 | +80% |
 | Birchwood Maul of Fire Protection | 4570 | 22s 66c | 2026-12-22 13:14 UTC | 30s 19c | 25s 66c | volatile | 11 of 12 | 2 | +64% |
-| Birchwood Maul of Frost Protection | 4570 | 25s 0c | 2026-12-23 10:27 UTC | 20s 49c | 22s 99c | moving | 10 of 12 | 2 | -23% |
-| Birchwood Maul of Healing | 4570 | 11s 0c | 2026-12-23 10:27 UTC | 11s 60c | 10s 52c | steady | 12 of 12 | 8 | +16% |
+| Birchwood Maul of Frost Protection | 4570 | 22s 99c | 2026-12-23 19:07 UTC | 20s 49c | 21s 99c | moving | 10 of 12 | 2 | -23% |
+| Birchwood Maul of Healing | 4570 | 10s 0c | 2026-12-23 19:07 UTC | 11s 30c | 10s 40c | steady | 12 of 12 | 10 | +13% |
 | Birchwood Maul of Holy Wrath | 4570 | 12s 0c | 2026-12-22 13:14 UTC | 80s 75c | 77s 99c | volatile | 9 of 12 | 4 | +2% |
 | Birchwood Maul of Intellect | 4570 | 11s 78c | 2026-11-24 16:00 UTC | 11s 78c |  | volatile | 0 of 12 |  |  |
-| Birchwood Maul of Intellect (2) | 4570 | 46s 99c | 2026-12-23 10:27 UTC | 14s 25c | 25s 0c | volatile | 11 of 12 | 4 | -68% |
-| Birchwood Maul of Magic | 4570 | 50s 0c | 2026-12-23 10:27 UTC | 27s 99c | 13s 99c | volatile | 12 of 12 | 6 | +122% |
-| Birchwood Maul of Nature Protection | 4570 | 35s 0c | 2026-12-23 10:27 UTC | 17s 75c | 22s 0c | volatile | 12 of 12 | 2 | -46% |
-| Birchwood Maul of Power | 4570 | 49s 0c | 2026-12-23 10:27 UTC | 53s 50c | 56s 90c | volatile | 10 of 12 | 4 | -8% |
-| Birchwood Maul of Shadow Protection | 4570 | 44s 55c | 2026-12-23 10:27 UTC | 25s 0c | 29s 16c | volatile | 12 of 12 | 2 | -29% |
+| Birchwood Maul of Intellect (2) | 4570 | 10s 0c | 2026-12-23 19:07 UTC | 12s 0c | 23s 89c | volatile | 11 of 12 | 4 | -73% |
+| Birchwood Maul of Magic | 4570 | 11s 0c | 2026-12-23 19:07 UTC | 13s 60c | 12s 60c | volatile | 12 of 12 | 6 | +8% |
+| Birchwood Maul of Nature Protection | 4570 | 32s 99c | 2026-12-23 19:07 UTC | 17s 75c | 22s 0c | volatile | 12 of 12 | 2 | -46% |
+| Birchwood Maul of Power | 4570 | 58s 0c | 2026-12-23 19:07 UTC | 53s 50c | 56s 90c | volatile | 10 of 12 | 4 | -8% |
+| Birchwood Maul of Shadow Protection | 4570 | 44s 44c | 2026-12-23 19:07 UTC | 25s 0c | 29s 16c | volatile | 12 of 12 | 2 | -29% |
 | Birchwood Maul of Spirit | 4570 | 9s 84c | 2026-11-24 16:00 UTC | 19s 0c |  | volatile | 0 of 12 |  |  |
-| Birchwood Maul of Spirit (2) | 4570 | 11s 0c | 2026-12-23 10:27 UTC | 11s 0c | 14s 25c | volatile | 11 of 12 | 5 | -56% |
+| Birchwood Maul of Spirit (2) | 4570 | 10s 0c | 2026-12-23 19:07 UTC | 10s 98c | 14s 25c | volatile | 11 of 12 | 5 | -56% |
 | Birchwood Maul of Stamina | 4570 | 11s 50c | 2026-11-24 16:00 UTC | 25s 78c |  | too new | 0 of 12 |  |  |
-| Birchwood Maul of Stamina (2) | 4570 | 11s 0c | 2026-12-23 10:27 UTC | 24s 50c | 40s 24c | volatile | 10 of 12 | 3 | -39% |
-| Birchwood Maul of Strength | 4570 | 60s 0c | 2026-12-23 10:27 UTC | 89s 50c | 71s 50c | volatile | 12 of 12 | 4 | +27% |
-| Birchwood Maul of the Bear | 4570 | 95s 0c | 2026-12-23 10:27 UTC | 1g 5s 0c | 85s 0c | moving | 11 of 12 | 4 | +30% |
-| Birchwood Maul of the Boar | 4570 | 56s 0c | 2026-12-23 10:27 UTC | 43s 54c | 56s 0c | moving | 11 of 12 | 6 | -26% |
-| Birchwood Maul of the Eagle | 4570 | 35s 54c | 2026-12-23 10:27 UTC | 35s 76c | 35s 76c | volatile | 12 of 12 | 6 | -6% |
+| Birchwood Maul of Stamina (2) | 4570 | 25s 0c | 2026-12-23 19:07 UTC | 24s 50c | 40s 24c | volatile | 10 of 12 | 3 | -39% |
+| Birchwood Maul of Strength | 4570 | 49s 0c | 2026-12-23 19:07 UTC | 89s 50c | 71s 50c | volatile | 12 of 12 | 4 | +27% |
+| Birchwood Maul of the Bear | 4570 | 95s 0c | 2026-12-23 19:07 UTC | 1g 5s 0c | 85s 0c | moving | 11 of 12 | 4 | +30% |
+| Birchwood Maul of the Boar | 4570 | 55s 0c | 2026-12-23 19:07 UTC | 43s 54c | 55s 0c | moving | 11 of 12 | 6 | -26% |
+| Birchwood Maul of the Eagle | 4570 | 35s 0c | 2026-12-23 19:07 UTC | 35s 49c | 35s 49c | volatile | 12 of 12 | 7 | -7% |
 | Birchwood Maul of the Falcon | 4570 | 35s 0c | 2026-12-23 10:27 UTC | 47s 99c | 41s 85c | volatile | 12 of 12 | 5 | +15% |
-| Birchwood Maul of the Gorilla | 4570 | 1g 0s 0c | 2026-12-23 10:27 UTC | 93s 98c | 80s 99c | moving | 12 of 12 | 4 | +45% |
-| Birchwood Maul of the Monkey | 4570 | 40s 0c | 2026-12-23 10:27 UTC | 89s 0c | 90s 0c | moving | 11 of 12 | 8 | -6% |
-| Birchwood Maul of the Owl | 4570 | 11s 0c | 2026-12-23 10:27 UTC | 14s 25c | 14s 25c | volatile | 11 of 12 | 4 | -10% |
-| Birchwood Maul of the Tiger | 4570 | 1g 0s 0c | 2026-12-23 10:27 UTC | 1g 16s 50c | 99s 99c | moving | 10 of 12 | 2 | +17% |
-| Birchwood Maul of the Whale | 4570 | 11s 0c | 2026-12-23 10:27 UTC | 11s 0c | 13s 0c | volatile | 11 of 12 | 5 | -70% |
-| Birchwood Maul of the Wolf | 4570 | 27s 0c | 2026-12-23 10:27 UTC | 45s 27c | 39s 64c | volatile | 11 of 12 | 3 | +16% |
-| Black Malice | 3194 | 8g 0s 0c | 2026-12-23 10:27 UTC | 8g 87s 50c | 8g 25s 0c | moving | 12 of 12 | 13 | +27% |
-| Blackrock Mace | 1296 | 1g 0s 0c | 2026-12-23 10:27 UTC | 2g 15s 0c | 2g 0s 0c | volatile | 9 of 12 | 3 | +207% |
-| Blanchard's Stout | 13046 | 10g 99s 0c | 2026-12-23 10:27 UTC | 6g 65s 46c | 6g 65s 46c | moving | 12 of 12 | 12 | +2% |
-| Blesswind Hammer | 15229 | 3g 90s 90c | 2026-12-23 10:27 UTC | 3g 19s 57c | 3g 19s 40c | steady | 12 of 12 | 70 | +0% |
-| Blesswind Hammer of Agility | 15229 | 4g 55s 0c | 2026-12-22 13:14 UTC | 4g 4s 97c | 4g 90s 0c | volatile | 9 of 12 | 3 | -21% |
+| Birchwood Maul of the Gorilla | 4570 | 75s 0c | 2026-12-23 19:07 UTC | 87s 49c | 75s 0c | moving | 12 of 12 | 4 | +35% |
+| Birchwood Maul of the Monkey | 4570 | 47s 0c | 2026-12-23 19:07 UTC | 89s 0c | 90s 0c | moving | 11 of 12 | 8 | -6% |
+| Birchwood Maul of the Owl | 4570 | 29s 99c | 2026-12-23 19:07 UTC | 14s 25c | 14s 25c | volatile | 11 of 12 | 4 | -10% |
+| Birchwood Maul of the Tiger | 4570 | 1g 11s 0c | 2026-12-23 19:07 UTC | 1g 16s 50c | 99s 99c | moving | 10 of 12 | 2 | +17% |
+| Birchwood Maul of the Whale | 4570 | 20s 44c | 2026-12-23 19:07 UTC | 11s 0c | 13s 0c | volatile | 11 of 12 | 5 | -70% |
+| Birchwood Maul of the Wolf | 4570 | 28s 0c | 2026-12-23 19:07 UTC | 45s 27c | 39s 64c | volatile | 11 of 12 | 3 | +16% |
+| Black Malice | 3194 | 7g 99s 0c | 2026-12-23 19:07 UTC | 8g 87s 50c | 8g 25s 0c | moving | 12 of 12 | 13 | +27% |
+| Blackrock Mace | 1296 | 1g 50s 0c | 2026-12-23 19:07 UTC | 2g 15s 0c | 2g 0s 0c | volatile | 9 of 12 | 3 | +207% |
+| Blanchard's Stout | 13046 | 9g 99s 0c | 2026-12-23 19:07 UTC | 6g 65s 46c | 6g 65s 46c | moving | 12 of 12 | 12 | +2% |
+| Blesswind Hammer | 15229 | 3g 29s 99c | 2026-12-23 19:07 UTC | 3g 19s 57c | 3g 19s 40c | steady | 12 of 12 | 74 | +0% |
+| Blesswind Hammer of Agility | 15229 | 3g 45s 77c | 2026-12-23 19:07 UTC | 3g 45s 77c | 4g 17s 88c | volatile | 10 of 12 | 3 | -51% |
 | Blesswind Hammer of Arcane Protection | 15229 | 3g 19s 77c | 2026-12-22 13:14 UTC | 3g 19s 86c | 3g 74s 50c | moving | 8 of 12 | 2 | -31% |
-| Blesswind Hammer of Defense | 15229 | 3g 19s 76c | 2026-12-22 13:14 UTC | 3g 34s 59c | 3g 34s 59c | moving | 10 of 12 | 2 | +5% |
-| Blesswind Hammer of Fire Protection | 15229 | 3g 19s 76c | 2026-12-22 13:14 UTC | 3g 54s 99c | 4g 48s 99c | moving | 9 of 12 | 2 | -29% |
-| Blesswind Hammer of Frost Protection | 15229 | 5g 21s 0c | 2026-12-18 10:37 UTC | 3g 19s 80c | 4g 9s 90c | moving | 6 of 12 | 1 | -21% |
-| Blesswind Hammer of Healing | 15229 | 6g 77s 91c | 2026-12-23 10:27 UTC | 5g 98s 84c | 5g 19s 77c | volatile | 9 of 12 | 3 | +20% |
-| Blesswind Hammer of Holy Wrath | 15229 | 3g 19s 77c | 2026-12-22 13:14 UTC | 3g 49s 0c | 3g 34s 40c | moving | 6 of 12 | 2 | +9% |
-| Blesswind Hammer of Intellect (2) | 15229 | 4g 19s 95c | 2026-12-22 13:14 UTC | 4g 0s 0c | 3g 75s 48c | volatile | 10 of 12 | 3 | +19% |
-| Blesswind Hammer of Magic | 15229 | 9g 89s 49c | 2026-12-23 10:27 UTC | 7g 54s 24c | 8g 75s 40c | volatile | 12 of 12 | 3 | -14% |
-| Blesswind Hammer of Nature Protection | 15229 | 3g 19s 94c | 2026-12-22 13:14 UTC | 3g 19s 95c | 3g 19s 94c | steady | 5 of 12 | 2 | +0% |
-| Blesswind Hammer of Power | 15229 | 3g 19s 77c | 2026-12-22 13:14 UTC | 3g 19s 58c | 3g 19s 97c | volatile | 11 of 12 | 2 | -49% |
-| Blesswind Hammer of Shadow Protection | 15229 | 3g 19s 76c | 2026-12-22 13:14 UTC | 4g 1s 99c | 3g 99s 99c | steady | 8 of 12 | 2 | +12% |
+| Blesswind Hammer of Defense | 15229 | 3g 30s 0c | 2026-12-23 19:07 UTC | 3g 39s 50c | 3g 30s 0c | moving | 11 of 12 | 2 | +6% |
+| Blesswind Hammer of Fire Protection | 15229 | 4g 0s 0c | 2026-12-23 19:07 UTC | 4g 0s 0c | 4g 24s 49c | moving | 10 of 12 | 2 | -20% |
+| Blesswind Hammer of Frost Protection | 15229 | 3g 50s 77c | 2026-12-23 19:07 UTC | 4g 35s 88c | 3g 50s 77c | moving | 7 of 12 | 1 | +36% |
+| Blesswind Hammer of Healing | 15229 | 4g 49s 99c | 2026-12-23 19:07 UTC | 4g 84s 88c | 5g 0s 0c | volatile | 9 of 12 | 3 | -3% |
+| Blesswind Hammer of Holy Wrath | 15229 | 3g 50s 50c | 2026-12-23 19:07 UTC | 3g 49s 75c | 3g 49s 0c | steady | 7 of 12 | 2 | +9% |
+| Blesswind Hammer of Intellect (2) | 15229 | 4g 99s 99c | 2026-12-23 19:07 UTC | 4g 49s 99c | 4g 0s 0c | moving | 11 of 12 | 3 | +28% |
+| Blesswind Hammer of Magic | 15229 | 9g 89s 49c | 2026-12-23 19:07 UTC | 7g 54s 24c | 8g 75s 40c | volatile | 12 of 12 | 4 | -14% |
+| Blesswind Hammer of Nature Protection | 15229 | 3g 77s 77c | 2026-12-23 19:07 UTC | 3g 34s 47c | 3g 19s 94c | steady | 6 of 12 | 2 | +5% |
+| Blesswind Hammer of Power | 15229 | 3g 40s 50c | 2026-12-23 19:07 UTC | 3g 19s 86c | 3g 30s 23c | volatile | 12 of 12 | 2 | -37% |
+| Blesswind Hammer of Shadow Protection | 15229 | 3g 50s 50c | 2026-12-23 19:07 UTC | 4g 1s 99c | 3g 99s 99c | steady | 9 of 12 | 2 | +12% |
 | Blesswind Hammer of Spirit | 15229 | 3g 20s 0c | 2026-11-24 16:00 UTC | 6g 30s 0c |  | moving | 0 of 12 |  |  |
-| Blesswind Hammer of Spirit (2) | 15229 | 3g 19s 98c | 2026-12-21 15:43 UTC | 3g 19s 40c | 3g 20s 48c | steady | 10 of 12 | 2 | -1% |
+| Blesswind Hammer of Spirit (2) | 15229 | 3g 30s 0c | 2026-12-23 19:07 UTC | 3g 19s 98c | 3g 20s 98c | steady | 11 of 12 | 2 | +0% |
 | Blesswind Hammer of Stamina | 15229 | 9g 38s 0c | 2026-11-24 16:00 UTC | 10g 38s 0c |  | steady | 0 of 12 |  |  |
-| Blesswind Hammer of Stamina (2) | 15229 | 5g 80s 0c | 2026-12-23 10:27 UTC | 5g 80s 0c | 4g 57s 99c | moving | 10 of 12 | 2 | +81% |
-| Blesswind Hammer of Strength | 15229 | 3g 19s 77c | 2026-12-22 13:14 UTC | 3g 65s 0c | 4g 9s 59c | moving | 10 of 12 | 3 | -11% |
-| Blesswind Hammer of the Bandit | 15229 | 3g 19s 95c | 2026-12-22 13:14 UTC | 3g 19s 69c | 3g 19s 80c | steady | 11 of 12 | 4 | +0% |
-| Blesswind Hammer of the Bear | 15229 | 3g 90s 90c | 2026-12-23 10:27 UTC | 5g 99s 26c | 4g 0s 0c | moving | 11 of 12 | 2 | +87% |
-| Blesswind Hammer of the Beast | 15229 | 3g 19s 77c | 2026-12-22 13:14 UTC | 3g 49s 99c | 3g 35s 99c | volatile | 10 of 12 | 3 | +9% |
-| Blesswind Hammer of the Boar | 15229 | 3g 19s 76c | 2026-12-22 13:14 UTC | 3g 19s 85c | 3g 20s 0c | moving | 11 of 12 | 2 | +0% |
-| Blesswind Hammer of the Champion | 15229 | 4g 78s 86c | 2026-12-23 10:27 UTC | 4g 78s 86c | 3g 80s 97c | moving | 11 of 12 | 2 | +49% |
-| Blesswind Hammer of the Channeler | 15229 | 12g 19s 78c | 2026-12-23 10:27 UTC | 6g 0s 99c | 4g 50s 0c | moving | 10 of 12 | 2 | +50% |
+| Blesswind Hammer of Stamina (2) | 15229 | 3g 29s 99c | 2026-12-23 19:07 UTC | 3g 49s 0c | 3g 39s 49c | volatile | 10 of 12 | 2 | +9% |
+| Blesswind Hammer of Strength | 15229 | 3g 30s 0c | 2026-12-23 19:07 UTC | 3g 30s 0c | 3g 99s 99c | moving | 11 of 12 | 3 | -26% |
+| Blesswind Hammer of the Bandit | 15229 | 3g 45s 50c | 2026-12-23 19:07 UTC | 3g 32s 74c | 3g 19s 89c | steady | 12 of 12 | 4 | +4% |
+| Blesswind Hammer of the Bear | 15229 | 7g 38s 0c | 2026-12-23 19:07 UTC | 5g 99s 26c | 4g 0s 0c | moving | 11 of 12 | 2 | +87% |
+| Blesswind Hammer of the Beast | 15229 | 3g 29s 99c | 2026-12-23 19:07 UTC | 3g 39s 99c | 3g 29s 99c | volatile | 11 of 12 | 3 | +6% |
+| Blesswind Hammer of the Boar | 15229 | 4g 20s 0c | 2026-12-23 19:07 UTC | 3g 19s 85c | 3g 20s 0c | moving | 12 of 12 | 2 | -11% |
+| Blesswind Hammer of the Champion | 15229 | 4g 20s 0c | 2026-12-23 19:07 UTC | 4g 20s 0c | 3g 80s 97c | moving | 11 of 12 | 2 | +31% |
+| Blesswind Hammer of the Channeler | 15229 | 4g 75s 0c | 2026-12-23 19:07 UTC | 5g 25s 0c | 4g 37s 50c | moving | 10 of 12 | 2 | +31% |
 | Blesswind Hammer of the Defender | 15229 | 6g 19s 98c | 2026-12-22 13:14 UTC | 3g 69s 47c | 3g 80s 97c | moving | 9 of 12 | 2 | +5% |
-| Blesswind Hammer of the Eagle | 15229 | 5g 33s 90c | 2026-12-23 10:27 UTC | 3g 19s 77c | 3g 80s 98c | steady | 9 of 12 | 1 | -19% |
-| Blesswind Hammer of the Elder | 15229 | 4g 99s 99c | 2026-12-23 10:27 UTC | 4g 99s 99c | 6g 4s 64c | moving | 12 of 12 | 3 | -22% |
-| Blesswind Hammer of the Falcon | 15229 | 3g 19s 76c | 2026-12-22 13:14 UTC | 3g 34s 49c | 3g 34s 49c | moving | 10 of 12 | 2 | +5% |
-| Blesswind Hammer of the Gorilla | 15229 | 3g 19s 60c | 2026-12-22 13:14 UTC | 3g 19s 60c | 3g 19s 89c | steady | 10 of 12 | 1 | -9% |
-| Blesswind Hammer of the Hierophant | 15229 | 4g 95s 0c | 2026-12-23 10:27 UTC | 4g 95s 0c | 3g 80s 98c | moving | 11 of 12 | 3 | +41% |
-| Blesswind Hammer of the Monkey | 15229 | 3g 19s 76c | 2026-12-22 13:14 UTC | 3g 66s 0c | 3g 40s 48c | moving | 10 of 12 | 3 | +14% |
+| Blesswind Hammer of the Eagle | 15229 | 5g 29s 90c | 2026-12-23 19:07 UTC | 3g 19s 77c | 3g 80s 98c | steady | 9 of 12 | 1 | -19% |
+| Blesswind Hammer of the Elder | 15229 | 4g 10s 0c | 2026-12-23 19:07 UTC | 4g 55s 0c | 6g 4s 64c | moving | 12 of 12 | 3 | -29% |
+| Blesswind Hammer of the Falcon | 15229 | 4g 75s 86c | 2026-12-23 19:07 UTC | 3g 34s 49c | 3g 49s 0c | moving | 11 of 12 | 2 | -12% |
+| Blesswind Hammer of the Gorilla | 15229 | 4g 75s 0c | 2026-12-23 19:07 UTC | 3g 19s 79c | 3g 19s 98c | moving | 11 of 12 | 1 | -16% |
+| Blesswind Hammer of the Hierophant | 15229 | 4g 90s 0c | 2026-12-23 19:07 UTC | 4g 90s 0c | 3g 80s 98c | moving | 11 of 12 | 3 | +39% |
+| Blesswind Hammer of the Monkey | 15229 | 3g 30s 0c | 2026-12-23 19:07 UTC | 3g 66s 0c | 3g 30s 0c | moving | 11 of 12 | 3 | +14% |
 | Blesswind Hammer of the Owl | 15229 | 3g 19s 76c | 2026-12-22 13:14 UTC | 4g 0s 99c | 3g 50s 48c | moving | 10 of 12 | 3 | +25% |
-| Blesswind Hammer of the Physician | 15229 | 7g 0s 0c | 2026-12-22 13:14 UTC | 3g 34s 20c | 3g 49s 0c | volatile | 11 of 12 | 3 | -39% |
-| Blesswind Hammer of the Prophet | 15229 | 6g 50s 0c | 2026-12-23 10:27 UTC | 4g 97s 50c | 5g 59s 65c | moving | 10 of 12 | 4 | -26% |
-| Blesswind Hammer of the Sorcerer | 15229 | 5g 20s 0c | 2026-12-22 13:14 UTC | 6g 9s 59c | 6g 86s 7c | moving | 11 of 12 | 3 | -19% |
-| Blesswind Hammer of the Tiger | 15229 | 7g 89s 99c | 2026-12-23 10:27 UTC | 4g 24s 45c | 4g 7s 99c | volatile | 12 of 12 | 2 | +8% |
-| Blesswind Hammer of the Whale | 15229 | 3g 19s 0c | 2026-12-22 13:14 UTC | 3g 19s 35c | 3g 19s 45c | steady | 6 of 12 | 2 | +0% |
-| Blesswind Hammer of the Wolf | 15229 | 38g 30s 88c | 2026-12-23 10:27 UTC | 3g 19s 86c | 3g 19s 86c | steady | 10 of 12 | 2 | +0% |
+| Blesswind Hammer of the Physician | 15229 | 4g 70s 46c | 2026-12-23 19:07 UTC | 3g 69s 50c | 3g 69s 50c | volatile | 12 of 12 | 3 | -11% |
+| Blesswind Hammer of the Prophet | 15229 | 3g 30s 0c | 2026-12-23 19:07 UTC | 4g 12s 50c | 4g 97s 50c | volatile | 10 of 12 | 4 | -39% |
+| Blesswind Hammer of the Sorcerer | 15229 | 4g 39s 99c | 2026-12-23 19:07 UTC | 6g 9s 59c | 6g 52s 63c | moving | 12 of 12 | 3 | -16% |
+| Blesswind Hammer of the Tiger | 15229 | 3g 29s 99c | 2026-12-23 19:07 UTC | 3g 39s 49c | 3g 39s 49c | volatile | 12 of 12 | 3 | -14% |
+| Blesswind Hammer of the Whale | 15229 | 3g 29s 99c | 2026-12-23 19:07 UTC | 3g 19s 35c | 3g 19s 50c | steady | 7 of 12 | 2 | +0% |
+| Blesswind Hammer of the Wolf | 15229 | 3g 50s 50c | 2026-12-23 19:07 UTC | 3g 19s 86c | 3g 19s 86c | steady | 10 of 12 | 2 | +0% |
 | Block Mallet | 1938 | 80s 0c | 2026-11-29 | 80s 0c |  | too new | 0 of 12 |  |  |
-| Bludgeoning Cudgel | 1823 | 70s 0c | 2026-12-23 10:27 UTC | 8s 34c | 8s 34c | steady | 12 of 12 | 6 | -1% |
-| Bludstone Hammer | 13028 | 13g 98s 58c | 2026-12-23 10:27 UTC | 6g 94s 47c | 6g 84s 49c | moving | 12 of 12 | 16 | +2% |
-| Blunting Mace | 4021 | 72s 0c | 2026-12-23 10:27 UTC | 72s 0c | 72s 0c | steady | 12 of 12 | 8 | +0% |
-| Bonesnapper | 13027 | 4g 9s 98c | 2026-12-23 10:27 UTC | 4g 10s 48c | 4g 10s 48c | moving | 12 of 12 | 20 | -3% |
-| Broken Wine Bottle | 6651 | 95g 4s 0c | 2026-12-23 10:27 UTC | 49g 99s 99c | 49g 99s 99c | volatile | 3 of 12 | 1 |  |
-| Bronze Mace | 2848 | 85s 0c | 2026-12-23 10:27 UTC | 16s 72c | 19s 62c | moving | 12 of 12 | 22 | -16% |
-| Bronze Warhammer | 7956 | 15s 77c | 2026-12-23 10:27 UTC | 15s 99c | 15s 94c | steady | 12 of 12 | 152 | +1% |
-| Bruiser Club | 4439 | 49s 99c | 2026-12-23 10:27 UTC | 26s 49c | 27s 0c | moving | 12 of 12 | 4 | -15% |
-| Brutehammer | 15267 | 7g 89s 79c | 2026-12-23 10:27 UTC | 7g 85s 16c | 7g 74s 62c | steady | 12 of 12 | 24 | +3% |
-| Brutehammer of Agility | 15267 | 7g 89s 79c | 2026-12-23 10:27 UTC | 8g 29s 78c | 8g 29s 78c | moving | 7 of 12 | 1 | -4% |
+| Bludgeoning Cudgel | 1823 | 60s 0c | 2026-12-23 19:07 UTC | 8s 34c | 8s 34c | steady | 12 of 12 | 8 | -1% |
+| Bludstone Hammer | 13028 | 10g 89s 98c | 2026-12-23 19:07 UTC | 6g 94s 47c | 6g 84s 49c | moving | 12 of 12 | 18 | +2% |
+| Blunting Mace | 4021 | 72s 0c | 2026-12-23 19:07 UTC | 72s 0c | 72s 0c | steady | 12 of 12 | 8 | +0% |
+| Bonesnapper | 13027 | 3g 80s 79c | 2026-12-23 19:07 UTC | 4g 5s 96c | 4g 5s 96c | moving | 12 of 12 | 20 | -5% |
+| Broken Wine Bottle | 6651 | 90g 4s 0c | 2026-12-23 19:07 UTC | 49g 99s 99c | 49g 99s 99c | volatile | 3 of 12 | 1 |  |
+| Bronze Mace | 2848 | 49s 99c | 2026-12-23 19:07 UTC | 16s 72c | 19s 62c | moving | 12 of 12 | 23 | -16% |
+| Bronze Warhammer | 7956 | 15s 50c | 2026-12-23 19:07 UTC | 15s 99c | 15s 94c | steady | 12 of 12 | 152 | +1% |
+| Bruiser Club | 4439 | 49s 0c | 2026-12-23 19:07 UTC | 26s 49c | 27s 0c | moving | 12 of 12 | 4 | -15% |
+| Brutehammer | 15267 | 7g 89s 77c | 2026-12-23 19:07 UTC | 7g 85s 16c | 7g 74s 62c | steady | 12 of 12 | 24 | +3% |
+| Brutehammer of Agility | 15267 | 7g 89s 77c | 2026-12-23 19:07 UTC | 8g 29s 78c | 8g 29s 78c | moving | 7 of 12 | 1 | -4% |
 | Brutehammer of Arcane Protection | 15267 | 8g 40s 79c | 2026-12-22 13:14 UTC | 7g 89s 79c | 7g 89s 79c | steady | 3 of 12 | 1 |  |
-| Brutehammer of Defense | 15267 | 8g 20s 78c | 2026-12-22 13:14 UTC | 8g 13s 38c | 8g 20s 78c | volatile | 5 of 12 | 1 | -58% |
+| Brutehammer of Defense | 15267 | 7g 89s 77c | 2026-12-23 19:07 UTC | 8g 5s 99c | 8g 13s 38c | volatile | 6 of 12 | 2 | -59% |
 | Brutehammer of Fire Protection | 15267 | 8g 40s 0c | 2026-12-19 21:49 UTC | 7g 70s 0c | 8g 5s 0c | steady | 4 of 12 | 2 | -18% |
 | Brutehammer of Frost Protection | 15267 | 8g 99s 90c | 2026-12-07 13:15 UTC | 8g 99s 99c |  | steady | 0 of 12 |  |  |
 | Brutehammer of Healing | 15267 | 25g 99s 36c | 2026-12-23 10:27 UTC | 8g 25s 39c | 8g 92s 49c | moving | 6 of 12 | 1 | -20% |
@@ -265,9 +265,9 @@
 | Brutehammer of Intellect (2) | 15267 | 7g 89s 79c | 2026-12-23 10:27 UTC | 8g 20s 78c | 8g 35s 38c | steady | 8 of 12 | 2 | -3% |
 | Brutehammer of Magic | 15267 | 8g 50s 0c | 2026-12-19 21:49 UTC | 7g 91s 50c | 8g 50s 0c | steady | 5 of 12 | 1 | -12% |
 | Brutehammer of Nature Protection | 15267 | 8g 40s 78c | 2026-12-22 13:14 UTC | 8g 22s 39c | 9g 0s 0c | steady | 5 of 12 | 1 | -9% |
-| Brutehammer of Power | 15267 | 7g 98s 88c | 2026-12-18 20:18 UTC | 8g 72s 50c | 9g 30s 0c | steady | 5 of 12 | 2 | -13% |
+| Brutehammer of Power | 15267 | 7g 89s 77c | 2026-12-23 19:07 UTC | 7g 94s 32c | 8g 72s 50c | moving | 6 of 12 | 2 | -19% |
 | Brutehammer of Shadow Protection | 15267 | 7g 89s 79c | 2026-12-23 10:27 UTC | 7g 89s 79c | 7g 89s 79c | steady | 5 of 12 | 1 |  |
-| Brutehammer of Spirit (2) | 15267 | 7g 89s 79c | 2026-12-23 10:27 UTC | 8g 29s 99c | 8g 29s 99c | moving | 10 of 12 | 1 | +6% |
+| Brutehammer of Spirit (2) | 15267 | 7g 89s 77c | 2026-12-23 19:07 UTC | 8g 29s 99c | 8g 29s 99c | moving | 10 of 12 | 2 | +6% |
 | Brutehammer of Stamina | 15267 | 72g 24s 36c | 2026-11-24 16:00 UTC | 72g 24s 36c |  | too new | 0 of 12 |  |  |
 | Brutehammer of Stamina (2) | 15267 | 7g 89s 79c | 2026-12-23 10:27 UTC | 7g 97s 39c | 7g 84s 89c | steady | 8 of 12 | 1 | +2% |
 | Brutehammer of Strength | 15267 | 10g 0s 0c | 2026-12-22 13:14 UTC | 9g 15s 0c | 8g 30s 0c | moving | 7 of 12 | 1 | +5% |
@@ -280,952 +280,952 @@
 | Brutehammer of the Elder | 15267 | 7g 89s 78c | 2026-12-21 15:43 UTC | 7g 89s 78c | 7g 89s 78c | steady | 5 of 12 | 1 | -6% |
 | Brutehammer of the Falcon | 15267 | 7g 89s 79c | 2026-12-23 10:27 UTC | 7g 89s 79c | 7g 69s 39c | steady | 6 of 12 | 2 |  |
 | Brutehammer of the Gorilla | 15267 | 7g 89s 55c | 2026-12-21 15:43 UTC | 7g 89s 55c | 8g 4s 80c | steady | 4 of 12 | 1 |  |
-| Brutehammer of the Hierophant | 15267 | 7g 80s 78c | 2026-12-22 13:14 UTC | 7g 89s 80c | 8g 20s 5c | moving | 7 of 12 | 1 | -14% |
-| Brutehammer of the Knight | 15267 | 21g 98s 78c | 2026-12-23 10:27 UTC | 14g 99s 99c | 8g 99s 90c | volatile | 7 of 12 | 1 | +79% |
+| Brutehammer of the Hierophant | 15267 | 8g 30s 0c | 2026-12-23 19:07 UTC | 8g 9s 90c | 8g 25s 2c | moving | 8 of 12 | 1 | -7% |
+| Brutehammer of the Knight | 15267 | 7g 89s 79c | 2026-12-23 19:07 UTC | 7g 89s 80c | 7g 89s 80c | moving | 7 of 12 | 2 | -6% |
 | Brutehammer of the Monkey | 15267 | 44g 78s 70c | 2026-12-23 10:27 UTC | 39g 78s 20c | 39g 78s 20c | volatile | 10 of 12 | 2 | -2% |
 | Brutehammer of the Owl | 15267 | 7g 89s 79c | 2026-12-21 15:43 UTC | 7g 61s 39c | 7g 59s 62c | steady | 6 of 12 | 2 | +0% |
 | Brutehammer of the Physician | 15267 | 7g 89s 80c | 2026-12-21 15:43 UTC | 8g 43s 0c | 8g 84s 78c | volatile | 6 of 12 | 1 | -9% |
 | Brutehammer of the Prophet | 15267 | 12g 0s 0c | 2026-12-23 10:27 UTC | 9g 99s 44c | 12g 0s 0c | volatile | 7 of 12 | 2 | -41% |
 | Brutehammer of the Sorcerer | 15267 | 7g 89s 80c | 2026-12-23 10:27 UTC | 7g 89s 90c | 7g 89s 80c | steady | 7 of 12 | 1 | +5% |
-| Brutehammer of the Tiger | 15267 | 30g 0s 0c | 2026-12-22 13:14 UTC | 8g 30s 99c | 15g 30s 0c | volatile | 7 of 12 | 1 | -72% |
+| Brutehammer of the Tiger | 15267 | 30g 0s 0c | 2026-12-23 19:07 UTC | 19g 15s 49c | 22g 65s 0c | volatile | 8 of 12 | 1 | -35% |
 | Brutehammer of the Whale | 15267 | 8g 25s 78c | 2026-12-23 10:27 UTC | 8g 25s 78c | 8g 25s 78c | steady | 7 of 12 | 1 | -2% |
-| Brutehammer of the Wolf | 15267 | 8g 20s 78c | 2026-12-22 13:14 UTC | 8g 9s 83c | 8g 20s 78c | steady | 5 of 12 | 1 | -10% |
-| Bulky Bludgeon | 1825 | 15s 50c | 2026-12-23 10:27 UTC | 15s 49c | 15s 49c | steady | 12 of 12 | 9 | +0% |
-| Bulky Maul | 13821 | 1g 79s 90c | 2026-12-23 10:27 UTC | 1g 79s 93c | 1g 80s 0c | steady | 12 of 12 | 14 | +0% |
-| Burrowing Shovel | 6205 | 4g 0s 0c | 2026-11-23 15:16 UTC | 4g 40s 0c |  | steady | 0 of 12 |  |  |
-| Carpenter's Mallet | 1415 | 12s 0c | 2026-12-23 10:27 UTC | 1s 85c | 2s 0c | volatile | 12 of 12 | 4 | -23% |
+| Brutehammer of the Wolf | 15267 | 7g 89s 77c | 2026-12-23 19:07 UTC | 7g 98s 88c | 8g 9s 83c | steady | 6 of 12 | 1 | -11% |
+| Bulky Bludgeon | 1825 | 15s 50c | 2026-12-23 19:07 UTC | 15s 49c | 15s 49c | steady | 12 of 12 | 9 | +0% |
+| Bulky Maul | 13821 | 1g 79s 90c | 2026-12-23 19:07 UTC | 1g 79s 93c | 1g 80s 0c | steady | 12 of 12 | 14 | +0% |
+| Burrowing Shovel | 6205 | 4g 0s 0c | 2026-11-23 | 4g 40s 0c |  | steady | 0 of 12 |  |  |
+| Carpenter's Mallet | 1415 | 6s 0c | 2026-12-23 19:07 UTC | 1s 85c | 2s 0c | volatile | 12 of 12 | 7 | -23% |
 | Changuk Smasher | 17055 | 40g 0s 0c | 2026-12-23 10:27 UTC | 40g 0s 0c | 18g 0s 0c | volatile | 11 of 12 | 2 | +135% |
-| Clout Mace | 13820 | 1g 20s 35c | 2026-12-23 10:27 UTC | 1g 20s 36c | 1g 20s 42c | steady | 12 of 12 | 13 | +0% |
-| Club | 2130 | 35s 37c | 2026-12-23 10:27 UTC | 20s 18c | 23s 44c | volatile | 12 of 12 | 34 | -14% |
-| Cobalt Crusher | 7730 | 25g 55s 23c | 2026-12-23 10:27 UTC | 9g 99s 49c | 10g 45s 0c | moving | 12 of 12 | 8 | -4% |
+| Clout Mace | 13820 | 1g 20s 35c | 2026-12-23 19:07 UTC | 1g 20s 36c | 1g 20s 42c | steady | 12 of 12 | 14 | +0% |
+| Club | 2130 | 35s 36c | 2026-12-23 19:07 UTC | 20s 18c | 23s 44c | volatile | 12 of 12 | 34 | -14% |
+| Cobalt Crusher | 7730 | 17g 98s 96c | 2026-12-23 19:07 UTC | 9g 99s 49c | 10g 45s 0c | moving | 12 of 12 | 8 | -4% |
 | Combat Tuning Wrench | 282550 | 50g 0s 0c | 2026-12-22 13:14 UTC | 26g 7s 0c | 3g 75s 0c | volatile | 3 of 12 | 1 |  |
-| Conk Hammer | 3208 | 2g 55s 98c | 2026-12-23 10:27 UTC | 2g 59s 97c | 2g 66s 49c | steady | 12 of 12 | 55 | -4% |
-| Conk Hammer of Agility | 3208 | 2g 55s 98c | 2026-12-23 10:27 UTC | 2g 66s 99c | 2g 71s 0c | steady | 9 of 12 | 2 | -1% |
+| Conk Hammer | 3208 | 2g 52s 97c | 2026-12-23 19:07 UTC | 2g 59s 97c | 2g 66s 49c | steady | 12 of 12 | 55 | -4% |
+| Conk Hammer of Agility | 3208 | 2g 70s 98c | 2026-12-23 19:07 UTC | 2g 66s 99c | 2g 71s 0c | steady | 9 of 12 | 2 | -1% |
 | Conk Hammer of Arcane Protection | 3208 | 2g 60s 0c | 2026-12-19 21:49 UTC | 14g 7s 50c | 5g 2s 99c | volatile | 9 of 12 | 2 | +272% |
 | Conk Hammer of Defense | 3208 | 5g 0s 0c | 2026-12-21 15:43 UTC | 3g 54s 97c | 3g 52s 48c | moving | 6 of 12 | 1 | +9% |
-| Conk Hammer of Fire Protection | 3208 | 2g 99s 99c | 2026-12-23 10:27 UTC | 2g 81s 49c | 2g 75s 0c | moving | 9 of 12 | 2 | +2% |
+| Conk Hammer of Fire Protection | 3208 | 2g 54s 99c | 2026-12-23 19:07 UTC | 2g 58s 99c | 2g 65s 0c | moving | 9 of 12 | 2 | -6% |
 | Conk Hammer of Frost Protection | 3208 | 2g 90s 0c | 2026-12-23 10:27 UTC | 2g 90s 0c | 2g 90s 0c | moving | 5 of 12 | 1 |  |
-| Conk Hammer of Healing | 3208 | 2g 70s 90c | 2026-12-22 13:14 UTC | 4g 2s 99c | 3g 79s 99c | moving | 8 of 12 | 2 | +9% |
-| Conk Hammer of Holy Wrath | 3208 | 2g 70s 90c | 2026-12-22 13:14 UTC | 5g 67s 95c | 3g 44s 99c | volatile | 10 of 12 | 2 | +79% |
-| Conk Hammer of Intellect | 3208 | 2g 55s 25c | 2026-11-23 15:16 UTC | 2g 77s 62c |  | too new | 0 of 12 |  |  |
-| Conk Hammer of Intellect (2) | 3208 | 2g 81s 78c | 2026-12-19 21:49 UTC | 3g 99s 0c | 3g 99s 0c | volatile | 9 of 12 | 2 | +23% |
-| Conk Hammer of Magic | 3208 | 2g 70s 90c | 2026-12-22 13:14 UTC | 2g 75s 95c | 2g 81s 0c | moving | 5 of 12 | 2 | -20% |
-| Conk Hammer of Nature Protection | 3208 | 4g 0s 0c | 2026-12-23 10:27 UTC | 4g 0s 0c | 3g 69s 50c | moving | 10 of 12 | 1 | +34% |
-| Conk Hammer of Power | 3208 | 2g 70s 90c | 2026-12-23 10:27 UTC | 2g 70s 90c | 2g 70s 90c | steady | 11 of 12 | 1 | -3% |
-| Conk Hammer of Shadow Protection | 3208 | 2g 79s 95c | 2026-12-21 15:43 UTC | 2g 80s 86c | 2g 82s 78c | steady | 8 of 12 | 2 | -20% |
+| Conk Hammer of Healing | 3208 | 4g 5s 99c | 2026-12-23 19:07 UTC | 4g 5s 99c | 3g 89s 98c | moving | 9 of 12 | 2 | +21% |
+| Conk Hammer of Holy Wrath | 3208 | 2g 54s 99c | 2026-12-23 19:07 UTC | 2g 70s 44c | 2g 89s 99c | volatile | 11 of 12 | 2 | -32% |
+| Conk Hammer of Intellect | 3208 | 2g 55s 25c | 2026-11-23 | 2g 77s 62c |  | too new | 0 of 12 |  |  |
+| Conk Hammer of Intellect (2) | 3208 | 2g 54s 97c | 2026-12-23 19:07 UTC | 3g 3s 39c | 3g 64s 0c | volatile | 10 of 12 | 2 | -24% |
+| Conk Hammer of Magic | 3208 | 18g 54s 97c | 2026-12-23 19:07 UTC | 2g 81s 0c | 2g 85s 0c | moving | 6 of 12 | 2 | -3% |
+| Conk Hammer of Nature Protection | 3208 | 2g 55s 59c | 2026-12-23 19:07 UTC | 3g 69s 50c | 3g 18s 49c | moving | 10 of 12 | 1 | +24% |
+| Conk Hammer of Power | 3208 | 4g 0s 90c | 2026-12-23 19:07 UTC | 2g 70s 90c | 2g 70s 90c | steady | 11 of 12 | 1 | -3% |
+| Conk Hammer of Shadow Protection | 3208 | 5g 53s 0c | 2026-12-23 19:07 UTC | 2g 83s 78c | 2g 83s 78c | moving | 9 of 12 | 2 | -9% |
 | Conk Hammer of Spirit | 3208 | 3g 55s 0c | 2026-11-24 16:00 UTC | 3g 49s 0c |  | moving | 0 of 12 |  |  |
 | Conk Hammer of Spirit (2) | 3208 | 2g 89s 96c | 2026-12-22 13:14 UTC | 2g 89s 96c | 2g 80s 98c | moving | 10 of 12 | 2 | +7% |
 | Conk Hammer of Stamina (2) | 3208 | 2g 68s 0c | 2026-12-15 20:23 UTC | 2g 80s 50c | 2g 71s 0c | steady | 5 of 12 | 3 | +0% |
 | Conk Hammer of Strength | 3208 | 2g 55s 98c | 2026-12-23 10:27 UTC | 3g 8s 50c | 3g 9s 50c | moving | 12 of 12 | 2 | -5% |
-| Conk Hammer of the Bear | 3208 | 2g 58s 85c | 2026-12-23 10:27 UTC | 2g 90s 0c | 2g 90s 0c | moving | 10 of 12 | 2 | +0% |
-| Conk Hammer of the Beast | 3208 | 2g 70s 90c | 2026-12-22 13:14 UTC | 2g 70s 44c | 2g 70s 90c | steady | 11 of 12 | 5 | -9% |
-| Conk Hammer of the Boar | 3208 | 2g 70s 90c | 2026-12-22 13:14 UTC | 2g 67s 95c | 2g 79s 94c | moving | 9 of 12 | 1 | -22% |
-| Conk Hammer of the Champion | 3208 | 2g 55s 98c | 2026-12-23 10:27 UTC | 3g 85s 44c | 3g 0s 99c | moving | 9 of 12 | 2 | +28% |
+| Conk Hammer of the Bear | 3208 | 2g 52s 97c | 2026-12-23 19:07 UTC | 2g 90s 0c | 2g 90s 0c | moving | 10 of 12 | 2 | +0% |
+| Conk Hammer of the Beast | 3208 | 2g 54s 97c | 2026-12-23 19:07 UTC | 2g 70s 44c | 2g 70s 44c | steady | 12 of 12 | 6 | +0% |
+| Conk Hammer of the Boar | 3208 | 2g 54s 99c | 2026-12-23 19:07 UTC | 2g 65s 44c | 2g 75s 42c | moving | 10 of 12 | 1 | -17% |
+| Conk Hammer of the Champion | 3208 | 2g 54s 97c | 2026-12-23 19:07 UTC | 3g 85s 44c | 3g 0s 99c | moving | 9 of 12 | 2 | +28% |
 | Conk Hammer of the Channeler | 3208 | 2g 58s 85c | 2026-12-23 10:27 UTC | 3g 6s 91c | 3g 29s 0c | moving | 9 of 12 | 2 | -7% |
 | Conk Hammer of the Eagle | 3208 | 2g 58s 85c | 2026-12-23 10:27 UTC | 2g 76s 88c | 2g 83s 78c | steady | 11 of 12 | 2 | -4% |
-| Conk Hammer of the Elder | 3208 | 2g 57s 98c | 2026-12-23 10:27 UTC | 2g 81s 78c | 2g 90s 99c | moving | 11 of 12 | 1 | -26% |
-| Conk Hammer of the Falcon | 3208 | 2g 70s 70c | 2026-12-21 15:43 UTC | 2g 65s 0c | 2g 70s 85c | steady | 10 of 12 | 3 | -9% |
-| Conk Hammer of the Gorilla | 3208 | 5g 11s 55c | 2026-12-23 10:27 UTC | 3g 15s 12c | 3g 34s 72c | volatile | 8 of 12 | 2 | -32% |
-| Conk Hammer of the Hierophant | 3208 | 4g 20s 0c | 2026-12-21 15:43 UTC | 2g 73s 39c | 2g 85s 89c | steady | 8 of 12 | 2 | -7% |
-| Conk Hammer of the Knight | 3208 | 2g 70s 0c | 2026-12-23 10:27 UTC | 2g 65s 0c | 2g 70s 45c | moving | 8 of 12 | 2 | -27% |
-| Conk Hammer of the Monkey | 3208 | 5g 69s 99c | 2026-12-21 15:43 UTC | 3g 9s 98c | 3g 12s 98c | moving | 10 of 12 | 2 | +2% |
-| Conk Hammer of the Owl | 3208 | 2g 70s 70c | 2026-12-21 15:43 UTC | 2g 65s 0c | 2g 70s 99c | steady | 9 of 12 | 2 | -17% |
-| Conk Hammer of the Physician | 3208 | 2g 55s 98c | 2026-12-23 10:27 UTC | 2g 70s 49c | 2g 70s 99c | moving | 12 of 12 | 2 | +0% |
-| Conk Hammer of the Prophet | 3208 | 2g 58s 85c | 2026-12-23 10:27 UTC | 2g 79s 95c | 2g 79s 95c | moving | 11 of 12 | 2 | -12% |
-| Conk Hammer of the Sorcerer | 3208 | 6g 99s 99c | 2026-12-23 10:27 UTC | 4g 55s 0c | 5g 42s 47c | moving | 10 of 12 | 2 | -19% |
-| Conk Hammer of the Tiger | 3208 | 2g 70s 90c | 2026-12-22 13:14 UTC | 3g 39s 44c | 2g 95s 0c | moving | 9 of 12 | 2 | +10% |
-| Conk Hammer of the Whale | 3208 | 2g 57s 98c | 2026-12-23 10:27 UTC | 2g 69s 99c | 2g 70s 90c | steady | 11 of 12 | 2 | -1% |
-| Conk Hammer of the Wolf | 3208 | 4g 44s 54c | 2026-12-22 13:14 UTC | 2g 74s 48c | 2g 88s 99c | moving | 9 of 12 | 2 | -13% |
-| Copper Mace | 2844 | 5s 50c | 2026-12-23 10:27 UTC | 8s 88c | 8s 77c | volatile | 12 of 12 | 42 | +11% |
-| Cracked Sledge | 1414 | 1s 50c | 2026-12-23 10:27 UTC | 1s 5c | 1s 10c | moving | 12 of 12 | 9 | -9% |
-| Cranial Thumper | 4303 | 40s 56c | 2026-12-23 10:27 UTC | 44s 95c | 44s 95c | volatile | 12 of 12 | 6 | +19% |
+| Conk Hammer of the Elder | 3208 | 2g 54s 98c | 2026-12-23 19:07 UTC | 2g 81s 78c | 2g 90s 99c | moving | 11 of 12 | 1 | -26% |
+| Conk Hammer of the Falcon | 3208 | 3g 40s 0c | 2026-12-23 19:07 UTC | 2g 70s 70c | 2g 71s 0c | steady | 11 of 12 | 3 | -1% |
+| Conk Hammer of the Gorilla | 3208 | 5g 11s 55c | 2026-12-23 19:07 UTC | 3g 15s 12c | 3g 34s 72c | volatile | 8 of 12 | 2 | -32% |
+| Conk Hammer of the Hierophant | 3208 | 2g 55s 59c | 2026-12-23 19:07 UTC | 2g 70s 89c | 2g 81s 78c | steady | 9 of 12 | 2 | -7% |
+| Conk Hammer of the Knight | 3208 | 2g 69s 0c | 2026-12-23 19:07 UTC | 2g 64s 50c | 2g 69s 95c | moving | 8 of 12 | 2 | -27% |
+| Conk Hammer of the Monkey | 3208 | 3g 54s 97c | 2026-12-23 19:07 UTC | 3g 54s 97c | 3g 54s 97c | moving | 11 of 12 | 1 | +32% |
+| Conk Hammer of the Owl | 3208 | 2g 70s 0c | 2026-12-23 19:07 UTC | 2g 66s 49c | 2g 70s 84c | steady | 10 of 12 | 2 | -9% |
+| Conk Hammer of the Physician | 3208 | 2g 55s 58c | 2026-12-23 19:07 UTC | 2g 70s 49c | 2g 70s 99c | moving | 12 of 12 | 2 | +0% |
+| Conk Hammer of the Prophet | 3208 | 2g 54s 97c | 2026-12-23 19:07 UTC | 2g 79s 95c | 2g 79s 95c | moving | 11 of 12 | 2 | -12% |
+| Conk Hammer of the Sorcerer | 3208 | 6g 50s 99c | 2026-12-23 19:07 UTC | 4g 55s 0c | 5g 42s 47c | moving | 10 of 12 | 2 | -19% |
+| Conk Hammer of the Tiger | 3208 | 4g 49s 99c | 2026-12-23 19:07 UTC | 3g 39s 44c | 3g 12s 0c | moving | 10 of 12 | 2 | +9% |
+| Conk Hammer of the Whale | 3208 | 2g 54s 99c | 2026-12-23 19:07 UTC | 2g 69s 99c | 2g 70s 90c | moving | 11 of 12 | 2 | -1% |
+| Conk Hammer of the Wolf | 3208 | 2g 54s 99c | 2026-12-23 19:07 UTC | 2g 59s 97c | 2g 79s 99c | moving | 10 of 12 | 2 | -10% |
+| Copper Mace | 2844 | 4s 70c | 2026-12-23 19:07 UTC | 8s 88c | 8s 77c | volatile | 12 of 12 | 42 | +11% |
+| Cracked Sledge | 1414 | 1s 50c | 2026-12-23 19:07 UTC | 1s 5c | 1s 10c | moving | 12 of 12 | 10 | -9% |
+| Cranial Thumper | 4303 | 1g 25s 0c | 2026-12-23 19:07 UTC | 44s 95c | 44s 95c | volatile | 12 of 12 | 6 | +19% |
 | Crested Scepter | 3414 | 30g 0s 0c | 2026-12-23 10:27 UTC | 26g 50s 0c | 22g 56s 85c | volatile | 12 of 12 | 4 | +33% |
-| Crusader's Mace | 215376 | 12s 71c | 2026-12-23 10:27 UTC | 12s 90c | 12s 90c | moving | 12 of 12 | 30 | +1% |
-| Crushing Maul | 4022 | 1g 20s 88c | 2026-12-23 10:27 UTC | 1g 22s 90c | 1g 24s 93c | steady | 12 of 12 | 8 | -4% |
-| Cudgel | 2492 | 40s 60c | 2026-12-23 10:27 UTC | 27s 28c | 33s 50c | volatile | 12 of 12 | 23 | -19% |
-| Dark Iron Pulverizer | 11608 | 90g 0s 0c | 2026-12-22 13:14 UTC | 87g 0s 0c | 79g 86s 0c | moving | 9 of 12 | 2 | +39% |
-| Deadman Club | 3294 | 10g 0s 0c | 2026-12-22 13:14 UTC | 6g 50s 0c | 10g 0s 0c | moving | 8 of 12 | 2 | -35% |
-| Deadwood Sledge | 13025 | 2g 5s 50c | 2026-12-23 10:27 UTC | 1g 99s 97c | 1g 72s 0c | moving | 12 of 12 | 21 | +27% |
-| Den Guardian's Crusher | 284700 | 2g 50s 2c | 2026-12-23 10:27 UTC | 5g 25s 0c | 1g 70s 0c | volatile | 9 of 12 | 2 | +338% |
-| Dense Triangle Mace | 3203 | 10g 0s 0c | 2026-12-23 10:27 UTC | 8g 49s 45c | 6g 66s 45c | volatile | 12 of 12 | 11 | +43% |
-| Diamond Hammer | 2194 | 7g 12s 0c | 2026-12-23 10:27 UTC | 5g 41s 0c | 3g 16s 97c | volatile | 12 of 12 | 16 | +100% |
-| Diamond-Tip Bludgeon | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 58s 40c | 2g 61s 48c | steady | 12 of 12 | 49 | -4% |
-| Diamond-Tip Bludgeon of Agility | 15227 | 2g 59s 99c | 2026-12-23 10:27 UTC | 2g 59s 99c | 2g 74s 20c | steady | 9 of 12 | 2 | -9% |
-| Diamond-Tip Bludgeon of Arcane Protection | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 60s 77c | 3g 0s 0c | steady | 8 of 12 | 2 | -13% |
-| Diamond-Tip Bludgeon of Defense | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 82s 59c | 2g 88s 99c | steady | 9 of 12 | 1 | -6% |
+| Crusader's Mace | 215376 | 12s 70c | 2026-12-23 19:07 UTC | 12s 90c | 12s 90c | moving | 12 of 12 | 30 | +1% |
+| Crushing Maul | 4022 | 1g 20s 88c | 2026-12-23 19:07 UTC | 1g 22s 90c | 1g 24s 93c | steady | 12 of 12 | 8 | -4% |
+| Cudgel | 2492 | 40s 60c | 2026-12-23 19:07 UTC | 27s 28c | 33s 50c | volatile | 12 of 12 | 23 | -19% |
+| Dark Iron Pulverizer | 11608 | 100g 0s 0c | 2026-12-23 19:07 UTC | 89g 50s 0c | 82g 43s 0c | moving | 10 of 12 | 2 | +27% |
+| Deadman Club | 3294 | 1g 98s 0c | 2026-12-23 19:07 UTC | 3g 0s 0c | 10g 0s 0c | volatile | 9 of 12 | 2 | -70% |
+| Deadwood Sledge | 13025 | 1g 89s 98c | 2026-12-23 19:07 UTC | 1g 94s 97c | 1g 72s 0c | moving | 12 of 12 | 21 | +24% |
+| Den Guardian's Crusher | 284700 | 1g 80s 1c | 2026-12-23 19:07 UTC | 4g 90s 0c | 1g 70s 0c | volatile | 9 of 12 | 2 | +308% |
+| Dense Triangle Mace | 3203 | 6g 66s 66c | 2026-12-23 19:07 UTC | 6g 82s 78c | 6g 50s 33c | volatile | 12 of 12 | 11 | +15% |
+| Diamond Hammer | 2194 | 5g 90s 0c | 2026-12-23 19:07 UTC | 4g 80s 0c | 3g 16s 97c | volatile | 12 of 12 | 18 | +77% |
+| Diamond-Tip Bludgeon | 15227 | 2g 55s 78c | 2026-12-23 19:07 UTC | 2g 57s 39c | 2g 61s 48c | steady | 12 of 12 | 52 | -4% |
+| Diamond-Tip Bludgeon of Agility | 15227 | 2g 80s 99c | 2026-12-23 19:07 UTC | 2g 59s 99c | 2g 74s 20c | steady | 9 of 12 | 2 | -9% |
+| Diamond-Tip Bludgeon of Arcane Protection | 15227 | 2g 57s 80c | 2026-12-23 19:07 UTC | 2g 60s 77c | 3g 0s 0c | steady | 8 of 12 | 2 | -13% |
+| Diamond-Tip Bludgeon of Defense | 15227 | 2g 55s 79c | 2026-12-23 19:07 UTC | 2g 82s 59c | 2g 88s 99c | steady | 9 of 12 | 2 | -6% |
 | Diamond-Tip Bludgeon of Fire Protection | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 58s 90c | 2g 74s 0c | moving | 7 of 12 | 1 | -7% |
-| Diamond-Tip Bludgeon of Frost Protection | 15227 | 2g 60s 0c | 2026-12-22 13:14 UTC | 2g 70s 0c | 2g 90s 0c | steady | 8 of 12 | 1 | -13% |
-| Diamond-Tip Bludgeon of Healing | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 4g 89s 99c | 4g 89s 99c | moving | 8 of 12 | 2 | +0% |
-| Diamond-Tip Bludgeon of Holy Wrath | 15227 | 2g 65s 0c | 2026-12-23 10:27 UTC | 2g 65s 0c | 2g 65s 0c | steady | 9 of 12 | 1 | +0% |
+| Diamond-Tip Bludgeon of Frost Protection | 15227 | 2g 56s 79c | 2026-12-23 19:07 UTC | 2g 65s 0c | 2g 80s 0c | steady | 9 of 12 | 1 | -12% |
+| Diamond-Tip Bludgeon of Healing | 15227 | 3g 70s 77c | 2026-12-23 19:07 UTC | 4g 89s 99c | 4g 89s 99c | moving | 8 of 12 | 2 | +0% |
+| Diamond-Tip Bludgeon of Holy Wrath | 15227 | 2g 56s 79c | 2026-12-23 19:07 UTC | 2g 65s 0c | 2g 65s 0c | steady | 9 of 12 | 1 | +0% |
 | Diamond-Tip Bludgeon of Intellect | 15227 | 4g 20s 0c | 2026-11-24 16:00 UTC | 3g 20s 0c |  | too new | 0 of 12 |  |  |
-| Diamond-Tip Bludgeon of Intellect (2) | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 3g 18s 89c | 3g 11s 7c | moving | 8 of 12 | 2 | +3% |
+| Diamond-Tip Bludgeon of Intellect (2) | 15227 | 2g 56s 79c | 2026-12-23 19:07 UTC | 3g 18s 39c | 3g 11s 7c | moving | 8 of 12 | 2 | +2% |
 | Diamond-Tip Bludgeon of Magic | 15227 | 5g 50s 99c | 2026-12-21 15:43 UTC | 3g 31s 49c | 2g 79s 0c | moving | 7 of 12 | 1 | +3% |
 | Diamond-Tip Bludgeon of Nature Protection | 15227 | 4g 31s 0c | 2026-12-23 10:27 UTC | 2g 66s 0c | 3g 81s 0c | moving | 10 of 12 | 1 | -38% |
-| Diamond-Tip Bludgeon of Power | 15227 | 3g 0s 11c | 2026-12-23 10:27 UTC | 2g 64s 0c | 2g 68s 44c | steady | 10 of 12 | 2 | -5% |
-| Diamond-Tip Bludgeon of Shadow Protection | 15227 | 2g 56s 0c | 2026-12-19 21:49 UTC | 2g 81s 9c | 3g 12s 9c | moving | 6 of 12 | 2 | -16% |
+| Diamond-Tip Bludgeon of Power | 15227 | 2g 95s 79c | 2026-12-23 19:07 UTC | 2g 64s 0c | 2g 68s 44c | steady | 10 of 12 | 2 | -5% |
+| Diamond-Tip Bludgeon of Shadow Protection | 15227 | 2g 60s 0c | 2026-12-23 19:07 UTC | 2g 60s 0c | 3g 2s 19c | steady | 7 of 12 | 2 | -19% |
 | Diamond-Tip Bludgeon of Spirit | 15227 | 2g 50s 0c | 2026-11-22 | 2g 50s 0c |  | too new | 0 of 12 |  |  |
 | Diamond-Tip Bludgeon of Spirit (2) | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 98s 49c | 2g 99s 99c | moving | 11 of 12 | 2 | -21% |
 | Diamond-Tip Bludgeon of Stamina | 15227 | 2g 20s 0c | 2026-11-24 16:00 UTC | 2g 20s 0c |  | moving | 0 of 12 |  |  |
 | Diamond-Tip Bludgeon of Stamina (2) | 15227 | 2g 63s 0c | 2026-12-23 10:27 UTC | 3g 55s 0c | 2g 90s 0c | moving | 11 of 12 | 2 | +25% |
-| Diamond-Tip Bludgeon of Strength | 15227 | 3g 80s 99c | 2026-12-23 10:27 UTC | 2g 71s 99c | 2g 82s 49c | moving | 10 of 12 | 2 | -7% |
-| Diamond-Tip Bludgeon of the Bandit | 15227 | 2g 63s 0c | 2026-12-22 13:14 UTC | 2g 63s 50c | 2g 70s 90c | moving | 11 of 12 | 4 | -5% |
-| Diamond-Tip Bludgeon of the Bear | 15227 | 2g 59s 0c | 2026-12-22 13:14 UTC | 2g 61s 50c | 2g 67s 49c | steady | 8 of 12 | 1 | -19% |
-| Diamond-Tip Bludgeon of the Beast | 15227 | 8g 38s 0c | 2026-12-23 10:27 UTC | 2g 66s 0c | 2g 76s 21c | steady | 11 of 12 | 2 | -4% |
-| Diamond-Tip Bludgeon of the Boar | 15227 | 2g 59s 99c | 2026-12-23 10:27 UTC | 2g 64s 0c | 2g 74s 20c | steady | 11 of 12 | 2 | -5% |
-| Diamond-Tip Bludgeon of the Champion | 15227 | 3g 20s 0c | 2026-12-23 10:27 UTC | 2g 95s 0c | 3g 0s 0c | moving | 8 of 12 | 1 | -5% |
-| Diamond-Tip Bludgeon of the Channeler | 15227 | 2g 65s 0c | 2026-12-22 13:14 UTC | 3g 32s 50c | 3g 0s 17c | volatile | 9 of 12 | 1 | +7% |
-| Diamond-Tip Bludgeon of the Defender | 15227 | 2g 63s 0c | 2026-12-23 10:27 UTC | 3g 0s 0c | 2g 79s 0c | steady | 9 of 12 | 2 | +8% |
+| Diamond-Tip Bludgeon of Strength | 15227 | 2g 55s 78c | 2026-12-23 19:07 UTC | 2g 59s 89c | 2g 79s 49c | steady | 10 of 12 | 2 | -11% |
+| Diamond-Tip Bludgeon of the Bandit | 15227 | 2g 89s 0c | 2026-12-23 19:07 UTC | 2g 63s 50c | 2g 73s 55c | steady | 12 of 12 | 4 | -5% |
+| Diamond-Tip Bludgeon of the Bear | 15227 | 2g 64s 0c | 2026-12-23 19:07 UTC | 2g 63s 0c | 2g 64s 0c | steady | 9 of 12 | 1 | -15% |
+| Diamond-Tip Bludgeon of the Beast | 15227 | 8g 37s 99c | 2026-12-23 19:07 UTC | 2g 66s 0c | 2g 76s 21c | steady | 11 of 12 | 2 | -4% |
+| Diamond-Tip Bludgeon of the Boar | 15227 | 2g 55s 79c | 2026-12-23 19:07 UTC | 2g 64s 0c | 2g 74s 20c | steady | 11 of 12 | 2 | -5% |
+| Diamond-Tip Bludgeon of the Champion | 15227 | 2g 56s 79c | 2026-12-23 19:07 UTC | 2g 63s 39c | 2g 75s 49c | moving | 8 of 12 | 2 | -15% |
+| Diamond-Tip Bludgeon of the Channeler | 15227 | 2g 56s 79c | 2026-12-23 19:07 UTC | 2g 64s 50c | 2g 82s 58c | moving | 10 of 12 | 1 | -15% |
+| Diamond-Tip Bludgeon of the Defender | 15227 | 2g 62s 0c | 2026-12-23 19:07 UTC | 3g 0s 0c | 2g 79s 0c | steady | 9 of 12 | 2 | +8% |
 | Diamond-Tip Bludgeon of the Eagle | 15227 | 2g 55s 0c | 2026-12-18 10:37 UTC | 2g 65s 49c | 2g 70s 99c | steady | 5 of 12 | 2 | -15% |
 | Diamond-Tip Bludgeon of the Elder | 15227 | 2g 69s 0c | 2026-12-22 13:14 UTC | 2g 69s 0c | 2g 95s 59c | steady | 4 of 12 | 2 |  |
-| Diamond-Tip Bludgeon of the Falcon | 15227 | 2g 63s 0c | 2026-12-22 13:14 UTC | 2g 59s 69c | 2g 70s 99c | steady | 9 of 12 | 2 | -7% |
-| Diamond-Tip Bludgeon of the Gorilla | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 60s 40c | 2g 77s 60c | steady | 10 of 12 | 2 | -7% |
+| Diamond-Tip Bludgeon of the Falcon | 15227 | 2g 63s 0c | 2026-12-23 19:07 UTC | 2g 63s 0c | 2g 67s 49c | steady | 10 of 12 | 2 | -6% |
+| Diamond-Tip Bludgeon of the Gorilla | 15227 | 2g 56s 79c | 2026-12-23 19:07 UTC | 2g 59s 89c | 2g 77s 60c | steady | 10 of 12 | 2 | -8% |
 | Diamond-Tip Bludgeon of the Hierophant | 15227 | 2g 63s 0c | 2026-12-22 13:14 UTC | 2g 61s 49c | 2g 64s 0c | steady | 9 of 12 | 3 | -7% |
-| Diamond-Tip Bludgeon of the Monkey | 15227 | 2g 75s 0c | 2026-12-23 10:27 UTC | 2g 75s 0c | 2g 83s 0c | steady | 11 of 12 | 2 | -3% |
-| Diamond-Tip Bludgeon of the Owl | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 60s 90c | 2g 67s 45c | moving | 6 of 12 | 2 | -12% |
-| Diamond-Tip Bludgeon of the Physician | 15227 | 2g 84s 0c | 2026-12-21 15:43 UTC | 2g 58s 98c | 2g 84s 0c | moving | 8 of 12 | 2 | -26% |
+| Diamond-Tip Bludgeon of the Monkey | 15227 | 3g 30s 0c | 2026-12-23 19:07 UTC | 2g 75s 0c | 2g 83s 0c | steady | 11 of 12 | 2 | -3% |
+| Diamond-Tip Bludgeon of the Owl | 15227 | 2g 56s 79c | 2026-12-23 19:07 UTC | 2g 60s 39c | 2g 67s 45c | moving | 6 of 12 | 2 | -12% |
+| Diamond-Tip Bludgeon of the Physician | 15227 | 2g 57s 80c | 2026-12-23 19:07 UTC | 2g 60s 39c | 2g 84s 0c | steady | 9 of 12 | 2 | -13% |
 | Diamond-Tip Bludgeon of the Prophet | 15227 | 2g 79s 99c | 2026-12-23 10:27 UTC | 3g 41s 49c | 3g 0s 0c | volatile | 11 of 12 | 2 | +22% |
-| Diamond-Tip Bludgeon of the Sorcerer | 15227 | 4g 0s 0c | 2026-12-23 10:27 UTC | 2g 79s 99c | 3g 17s 9c | steady | 6 of 12 | 1 | -13% |
-| Diamond-Tip Bludgeon of the Tiger | 15227 | 2g 70s 0c | 2026-12-23 10:27 UTC | 2g 70s 0c | 2g 74s 95c | moving | 10 of 12 | 1 | -10% |
-| Diamond-Tip Bludgeon of the Whale | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 57s 80c | 2g 80s 0c | steady | 7 of 12 | 2 | -11% |
-| Diamond-Tip Bludgeon of the Wolf | 15227 | 2g 57s 80c | 2026-12-23 10:27 UTC | 2g 75s 90c | 2g 85s 0c | steady | 9 of 12 | 2 | -3% |
-| Dreamslayer | 7752 | 6g 50s 90c | 2026-12-23 10:27 UTC | 6g 50s 90c | 3g 20s 99c | volatile | 11 of 12 | 7 | +162% |
+| Diamond-Tip Bludgeon of the Sorcerer | 15227 | 2g 55s 78c | 2026-12-23 19:07 UTC | 2g 55s 78c | 2g 96s 9c | steady | 6 of 12 | 2 | -21% |
+| Diamond-Tip Bludgeon of the Tiger | 15227 | 2g 55s 79c | 2026-12-23 19:07 UTC | 2g 62s 89c | 2g 74s 95c | moving | 10 of 12 | 2 | -13% |
+| Diamond-Tip Bludgeon of the Whale | 15227 | 2g 55s 78c | 2026-12-23 19:07 UTC | 2g 56s 0c | 2g 80s 0c | steady | 7 of 12 | 2 | -11% |
+| Diamond-Tip Bludgeon of the Wolf | 15227 | 2g 57s 79c | 2026-12-23 19:07 UTC | 2g 75s 89c | 2g 85s 0c | steady | 9 of 12 | 2 | -3% |
+| Dreamslayer | 7752 | 6g 0s 0c | 2026-12-23 19:07 UTC | 6g 0s 0c | 3g 20s 99c | volatile | 11 of 12 | 9 | +141% |
 | Driftwood Club | 1394 | 12g 12s 0c | 2026-12-23 10:27 UTC | 5g 55s 55c | 5g 27s 77c | volatile | 10 of 12 | 3 | +11% |
-| Ebony Boneclub | 10571 | 8g 0s 0c | 2026-12-23 10:27 UTC | 7g 99s 0c | 5g 69s 0c | moving | 11 of 12 | 6 | +49% |
-| Enchanted Battlehammer | 12776 | 18g 0s 0c | 2026-12-23 10:27 UTC | 19g 50s 45c | 19g 0s 36c | moving | 12 of 12 | 13 | +7% |
-| Excavator's Brand | 9386 | 20g 54s 97c | 2026-12-23 10:27 UTC | 17g 70s 0c | 15g 38s 90c | moving | 11 of 12 | 8 | +36% |
-| Face Smasher | 1483 | 6g 4s 99c | 2026-12-23 10:27 UTC | 6g 52s 40c | 4g 89s 50c | volatile | 12 of 12 | 13 | +76% |
-| Farmer's Shovel | 3334 | 25s 0c | 2026-12-23 10:27 UTC | 6s 72c | 5s 70c | volatile | 12 of 12 | 51 | +48% |
-| Fierce Mauler | 15266 | 7g 75s 0c | 2026-12-23 10:27 UTC | 7g 50s 99c | 7g 49s 23c | steady | 12 of 12 | 65 | +1% |
-| Fierce Mauler of Agility | 15266 | 20g 30s 88c | 2026-12-23 10:27 UTC | 14g 0s 43c | 8g 10s 0c | moving | 9 of 12 | 3 | +73% |
-| Fierce Mauler of Arcane Protection | 15266 | 7g 98s 89c | 2026-12-23 10:27 UTC | 7g 98s 89c | 7g 70s 88c | steady | 8 of 12 | 1 | +4% |
-| Fierce Mauler of Defense | 15266 | 7g 80s 80c | 2026-12-23 10:27 UTC | 9g 7s 94c | 9g 10s 9c | moving | 11 of 12 | 2 | +0% |
+| Ebony Boneclub | 10571 | 7g 99s 97c | 2026-12-23 19:07 UTC | 7g 99s 0c | 5g 69s 0c | moving | 11 of 12 | 7 | +49% |
+| Enchanted Battlehammer | 12776 | 17g 99s 99c | 2026-12-23 19:07 UTC | 19g 50s 45c | 19g 0s 36c | moving | 12 of 12 | 14 | +7% |
+| Excavator's Brand | 9386 | 20g 32s 96c | 2026-12-23 19:07 UTC | 17g 70s 0c | 15g 38s 90c | moving | 11 of 12 | 8 | +36% |
+| Face Smasher | 1483 | 8g 99s 0c | 2026-12-23 19:07 UTC | 6g 52s 40c | 4g 89s 50c | volatile | 12 of 12 | 13 | +76% |
+| Farmer's Shovel | 3334 | 12s 0c | 2026-12-23 19:07 UTC | 6s 72c | 5s 70c | volatile | 12 of 12 | 52 | +48% |
+| Fierce Mauler | 15266 | 7g 44s 0c | 2026-12-23 19:07 UTC | 7g 45s 99c | 7g 45s 99c | steady | 12 of 12 | 72 | +1% |
+| Fierce Mauler of Agility | 15266 | 7g 44s 0c | 2026-12-23 19:07 UTC | 7g 68s 89c | 7g 69s 99c | steady | 9 of 12 | 4 | -5% |
+| Fierce Mauler of Arcane Protection | 15266 | 7g 70s 90c | 2026-12-23 19:07 UTC | 7g 70s 90c | 7g 70s 88c | steady | 8 of 12 | 2 | +0% |
+| Fierce Mauler of Defense | 15266 | 7g 80s 80c | 2026-12-23 19:07 UTC | 9g 7s 94c | 9g 10s 9c | moving | 11 of 12 | 2 | +0% |
 | Fierce Mauler of Fire Protection | 15266 | 9g 0s 45c | 2026-12-23 10:27 UTC | 7g 69s 99c | 7g 50s 88c | steady | 9 of 12 | 1 | +4% |
-| Fierce Mauler of Frost Protection | 15266 | 9g 33s 0c | 2026-12-16 04:15 UTC | 8g 79s 0c | 8g 79s 0c | moving | 6 of 12 | 2 | -4% |
-| Fierce Mauler of Healing | 15266 | 8g 50s 56c | 2026-12-22 13:14 UTC | 9g 0s 0c | 9g 11s 11c | steady | 9 of 12 | 2 | -3% |
-| Fierce Mauler of Holy Wrath | 15266 | 9g 50s 0c | 2026-12-23 10:27 UTC | 7g 85s 0c | 8g 0s 0c | steady | 9 of 12 | 2 | -2% |
+| Fierce Mauler of Frost Protection | 15266 | 7g 74s 99c | 2026-12-23 19:07 UTC | 7g 74s 99c | 8g 25s 0c | steady | 7 of 12 | 1 |  |
+| Fierce Mauler of Healing | 15266 | 7g 59s 99c | 2026-12-23 19:07 UTC | 8g 50s 56c | 9g 5s 55c | steady | 10 of 12 | 2 | -7% |
+| Fierce Mauler of Holy Wrath | 15266 | 7g 70s 90c | 2026-12-23 19:07 UTC | 7g 65s 45c | 7g 70s 90c | steady | 9 of 12 | 2 | -4% |
 | Fierce Mauler of Intellect | 15266 | 7g 0s 0c | 2026-11-22 | 7g 0s 0c |  | too new | 0 of 12 |  |  |
-| Fierce Mauler of Intellect (2) | 15266 | 9g 37s 89c | 2026-12-19 21:49 UTC | 7g 34s 95c | 7g 70s 88c | steady | 7 of 12 | 2 | -14% |
-| Fierce Mauler of Magic | 15266 | 65g 28s 60c | 2026-12-22 13:14 UTC | 7g 40s 99c | 7g 52s 94c | volatile | 10 of 12 | 3 | -14% |
+| Fierce Mauler of Intellect (2) | 15266 | 7g 44s 0c | 2026-12-23 19:07 UTC | 9g 20s 0c | 7g 57s 44c | moving | 8 of 12 | 2 | +25% |
+| Fierce Mauler of Magic | 15266 | 7g 70s 88c | 2026-12-23 19:07 UTC | 7g 55s 0c | 7g 55s 0c | volatile | 11 of 12 | 3 | -3% |
 | Fierce Mauler of Nature Protection | 15266 | 9g 40s 0c | 2026-12-22 13:14 UTC | 7g 45s 0c | 8g 25s 22c | steady | 8 of 12 | 1 | -16% |
-| Fierce Mauler of Power | 15266 | 10g 79s 0c | 2026-12-22 13:14 UTC | 7g 84s 44c | 7g 84s 44c | moving | 10 of 12 | 3 | -4% |
+| Fierce Mauler of Power | 15266 | 9g 89s 88c | 2026-12-23 19:07 UTC | 8g 15s 43c | 7g 89s 88c | moving | 11 of 12 | 3 | +6% |
 | Fierce Mauler of Shadow Protection | 15266 | 7g 89s 1c | 2026-12-23 10:27 UTC | 7g 89s 1c | 8g 12s 50c | steady | 10 of 12 | 1 | -4% |
 | Fierce Mauler of Spirit | 15266 | 7g 70s 0c | 2026-11-24 16:00 UTC | 7g 35s 0c |  | too new | 0 of 12 |  |  |
-| Fierce Mauler of Spirit (2) | 15266 | 8g 29s 99c | 2026-12-23 10:27 UTC | 7g 88s 80c | 8g 19s 99c | steady | 9 of 12 | 3 | -4% |
-| Fierce Mauler of Stamina | 15266 | 8g 8s 8c | 2026-11-23 15:16 UTC | 8g 8s 8c |  | too new | 0 of 12 |  |  |
-| Fierce Mauler of Stamina (2) | 15266 | 7g 78s 0c | 2026-12-23 10:27 UTC | 7g 68s 99c | 7g 78s 0c | moving | 9 of 12 | 2 | -18% |
-| Fierce Mauler of Strength | 15266 | 8g 50s 0c | 2026-12-23 10:27 UTC | 7g 57s 49c | 8g 9s 28c | steady | 10 of 12 | 2 | -9% |
-| Fierce Mauler of the Bear | 15266 | 7g 78s 0c | 2026-12-23 10:27 UTC | 7g 78s 0c | 7g 66s 50c | steady | 10 of 12 | 3 | +5% |
-| Fierce Mauler of the Beast | 15266 | 8g 17s 0c | 2026-12-23 10:27 UTC | 7g 71s 40c | 7g 65s 80c | steady | 9 of 12 | 7 | +1% |
+| Fierce Mauler of Spirit (2) | 15266 | 8g 29s 99c | 2026-12-23 19:07 UTC | 7g 88s 80c | 8g 19s 99c | steady | 9 of 12 | 3 | -4% |
+| Fierce Mauler of Stamina | 15266 | 8g 8s 8c | 2026-11-23 | 8g 8s 8c |  | too new | 0 of 12 |  |  |
+| Fierce Mauler of Stamina (2) | 15266 | 7g 44s 0c | 2026-12-23 19:07 UTC | 7g 57s 49c | 7g 59s 99c | moving | 9 of 12 | 2 | -19% |
+| Fierce Mauler of Strength | 15266 | 9g 80s 99c | 2026-12-23 19:07 UTC | 7g 57s 49c | 8g 9s 28c | steady | 10 of 12 | 2 | -9% |
+| Fierce Mauler of the Bear | 15266 | 7g 74s 98c | 2026-12-23 19:07 UTC | 7g 74s 98c | 7g 64s 99c | steady | 10 of 12 | 3 | +5% |
+| Fierce Mauler of the Beast | 15266 | 7g 70s 0c | 2026-12-23 19:07 UTC | 7g 62s 0c | 7g 65s 80c | steady | 9 of 12 | 7 | +0% |
 | Fierce Mauler of the Boar | 15266 | 65g 28s 60c | 2026-12-23 10:27 UTC | 7g 88s 33c | 7g 71s 38c | moving | 12 of 12 | 2 | +5% |
 | Fierce Mauler of the Champion | 15266 | 7g 78s 0c | 2026-12-23 10:27 UTC | 8g 99s 99c | 8g 65s 49c | steady | 10 of 12 | 2 | +8% |
-| Fierce Mauler of the Channeler | 15266 | 7g 88s 80c | 2026-12-23 10:27 UTC | 7g 88s 80c | 8g 20s 91c | steady | 10 of 12 | 3 | -6% |
-| Fierce Mauler of the Eagle | 15266 | 8g 0s 0c | 2026-12-22 13:14 UTC | 7g 47s 99c | 7g 47s 99c | steady | 9 of 12 | 3 | -7% |
+| Fierce Mauler of the Channeler | 15266 | 7g 88s 80c | 2026-12-23 19:07 UTC | 7g 88s 80c | 8g 20s 91c | steady | 10 of 12 | 3 | -6% |
+| Fierce Mauler of the Eagle | 15266 | 7g 70s 90c | 2026-12-23 19:07 UTC | 7g 47s 99c | 7g 59s 44c | steady | 10 of 12 | 3 | -7% |
 | Fierce Mauler of the Elder | 15266 | 15g 98s 99c | 2026-12-23 10:27 UTC | 12g 99s 49c | 8g 9s 94c | volatile | 12 of 12 | 2 | +69% |
-| Fierce Mauler of the Falcon | 15266 | 7g 90s 88c | 2026-12-23 10:27 UTC | 7g 59s 99c | 7g 75s 43c | steady | 10 of 12 | 2 | -18% |
-| Fierce Mauler of the Gorilla | 15266 | 7g 75s 0c | 2026-12-23 10:27 UTC | 7g 75s 0c | 8g 0s 0c | moving | 11 of 12 | 3 | -9% |
-| Fierce Mauler of the Hierophant | 15266 | 7g 79s 0c | 2026-12-23 10:27 UTC | 7g 61s 99c | 7g 99s 44c | steady | 10 of 12 | 3 | -7% |
-| Fierce Mauler of the Knight | 15266 | 7g 75s 0c | 2026-12-23 10:27 UTC | 7g 86s 94c | 7g 86s 94c | steady | 12 of 12 | 3 | +3% |
-| Fierce Mauler of the Monkey | 15266 | 7g 78s 0c | 2026-12-23 10:27 UTC | 7g 59s 49c | 7g 55s 0c | steady | 10 of 12 | 3 | +1% |
+| Fierce Mauler of the Falcon | 15266 | 7g 70s 90c | 2026-12-23 19:07 UTC | 7g 59s 99c | 7g 65s 44c | steady | 10 of 12 | 2 | -18% |
+| Fierce Mauler of the Gorilla | 15266 | 7g 70s 90c | 2026-12-23 19:07 UTC | 7g 70s 90c | 8g 0s 0c | moving | 11 of 12 | 3 | -9% |
+| Fierce Mauler of the Hierophant | 15266 | 7g 70s 90c | 2026-12-23 19:07 UTC | 7g 57s 94c | 7g 99s 44c | steady | 10 of 12 | 3 | -7% |
+| Fierce Mauler of the Knight | 15266 | 7g 70s 90c | 2026-12-23 19:07 UTC | 7g 84s 89c | 7g 84s 89c | steady | 12 of 12 | 3 | +2% |
+| Fierce Mauler of the Monkey | 15266 | 7g 70s 99c | 2026-12-23 19:07 UTC | 7g 55s 98c | 7g 55s 0c | steady | 10 of 12 | 3 | +0% |
 | Fierce Mauler of the Owl | 15266 | 7g 77s 99c | 2026-12-23 10:27 UTC | 7g 47s 99c | 7g 47s 99c | steady | 11 of 12 | 3 | -3% |
-| Fierce Mauler of the Physician | 15266 | 7g 78s 0c | 2026-12-23 10:27 UTC | 7g 88s 95c | 7g 71s 50c | steady | 10 of 12 | 3 | +5% |
-| Fierce Mauler of the Prophet | 15266 | 10g 50s 0c | 2026-12-23 10:27 UTC | 9g 38s 50c | 9g 49s 0c | moving | 11 of 12 | 2 | -1% |
-| Fierce Mauler of the Sorcerer | 15266 | 10g 30s 0c | 2026-12-22 13:14 UTC | 10g 30s 0c | 8g 19s 99c | moving | 8 of 12 | 2 | +26% |
+| Fierce Mauler of the Physician | 15266 | 7g 77s 99c | 2026-12-23 19:07 UTC | 7g 88s 94c | 7g 71s 49c | steady | 10 of 12 | 3 | +5% |
+| Fierce Mauler of the Prophet | 15266 | 8g 50s 0c | 2026-12-23 19:07 UTC | 8g 50s 0c | 8g 50s 0c | moving | 11 of 12 | 3 | -10% |
+| Fierce Mauler of the Sorcerer | 15266 | 7g 60s 0c | 2026-12-23 19:07 UTC | 8g 95s 0c | 8g 19s 99c | moving | 9 of 12 | 2 | +9% |
 | Fierce Mauler of the Tiger | 15266 | 7g 79s 0c | 2026-12-23 10:27 UTC | 7g 99s 0c | 7g 99s 0c | steady | 11 of 12 | 2 | +3% |
-| Fierce Mauler of the Whale | 15266 | 7g 78s 0c | 2026-12-23 10:27 UTC | 7g 78s 0c | 7g 85s 0c | steady | 11 of 12 | 4 | -8% |
-| Fierce Mauler of the Wolf | 15266 | 7g 69s 99c | 2026-12-21 15:43 UTC | 7g 30s 44c | 7g 52s 47c | moving | 8 of 12 | 2 | -22% |
-| Fight Club | 7736 | 14g 99s 99c | 2026-12-22 13:14 UTC | 11g 99s 99c | 8g 77s 0c | volatile | 11 of 12 | 6 | +41% |
+| Fierce Mauler of the Whale | 15266 | 7g 78s 0c | 2026-12-23 19:07 UTC | 7g 78s 0c | 7g 85s 0c | steady | 11 of 12 | 4 | -8% |
+| Fierce Mauler of the Wolf | 15266 | 7g 70s 90c | 2026-12-23 19:07 UTC | 7g 69s 99c | 7g 69s 99c | steady | 9 of 12 | 2 | +0% |
+| Fight Club | 7736 | 9g 99s 99c | 2026-12-23 19:07 UTC | 11g 99s 99c | 9g 38s 49c | volatile | 12 of 12 | 6 | +44% |
 | Flail | 925 | 1g 0s 0c | 2026-11-28 10:37 UTC | 1g 0s 0c |  | volatile | 0 of 12 |  |  |
-| Flanged Mace | 766 | 98s 0c | 2026-12-23 10:27 UTC | 6s 60c | 8s 12c | volatile | 12 of 12 | 15 | -19% |
-| Foulmountain Family Hammer | 285212 | 34s 99c | 2026-12-23 10:27 UTC | 34s 99c | 39s 59c | volatile | 11 of 12 | 9 | -36% |
+| Flanged Mace | 766 | 20s 18c | 2026-12-23 19:07 UTC | 6s 60c | 8s 12c | volatile | 12 of 12 | 18 | -19% |
+| Foulmountain Family Hammer | 285212 | 34s 0c | 2026-12-23 19:07 UTC | 34s 0c | 39s 59c | volatile | 11 of 12 | 9 | -38% |
 | Frostmane Club | 2259 | 4g 99s 98c | 2026-12-23 10:27 UTC | 4g 49s 97c | 4g 49s 97c | steady | 6 of 12 | 2 |  |
 | Frostmane Scepter | 3223 | 4g 99s 0c | 2026-12-23 10:27 UTC | 4g 99s 0c | 4g 99s 0c | steady | 6 of 12 | 1 |  |
-| Giant Club | 15226 | 87s 36c | 2026-12-23 10:27 UTC | 87s 69c | 87s 45c | steady | 12 of 12 | 83 | +0% |
+| Giant Club | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 87s 69c | 87s 45c | steady | 12 of 12 | 83 | +0% |
 | Giant Club of Agility | 15226 | 1g 87s 19c | 2026-12-22 13:14 UTC | 89s 0c | 94s 0c | moving | 11 of 12 | 2 | -5% |
 | Giant Club of Arcane Protection | 15226 | 89s 22c | 2026-12-21 15:43 UTC | 1g 14s 61c | 89s 22c | moving | 9 of 12 | 3 | +30% |
-| Giant Club of Defense | 15226 | 90s 0c | 2026-12-21 15:43 UTC | 89s 0c | 89s 50c | steady | 8 of 12 | 2 | -11% |
-| Giant Club of Fire Protection | 15226 | 96s 99c | 2026-12-23 10:27 UTC | 93s 49c | 93s 49c | steady | 8 of 12 | 1 | +0% |
-| Giant Club of Frost Protection | 15226 | 87s 36c | 2026-12-23 10:27 UTC | 87s 82c | 88s 0c | steady | 11 of 12 | 2 | +0% |
+| Giant Club of Defense | 15226 | 87s 36c | 2026-12-23 19:07 UTC | 88s 22c | 89s 0c | steady | 9 of 12 | 2 | -12% |
+| Giant Club of Fire Protection | 15226 | 1g 87s 36c | 2026-12-23 19:07 UTC | 93s 49c | 93s 49c | steady | 8 of 12 | 1 | +0% |
+| Giant Club of Frost Protection | 15226 | 88s 10c | 2026-12-23 19:07 UTC | 87s 82c | 88s 0c | steady | 11 of 12 | 2 | +0% |
 | Giant Club of Healing | 15226 | 1g 86s 99c | 2026-12-22 13:14 UTC | 88s 58c | 89s 22c | volatile | 11 of 12 | 3 | -33% |
 | Giant Club of Holy Wrath | 15226 | 1g 85s 45c | 2026-12-23 10:27 UTC | 1g 36s 72c | 88s 0c | volatile | 10 of 12 | 2 | +56% |
-| Giant Club of Intellect | 15226 | 87s 50c | 2026-11-23 15:16 UTC | 87s 53c |  | too new | 0 of 12 |  |  |
-| Giant Club of Intellect (2) | 15226 | 1g 25s 48c | 2026-12-22 13:14 UTC | 1g 26s 48c | 1g 27s 48c | volatile | 11 of 12 | 2 | -12% |
-| Giant Club of Magic | 15226 | 2g 50s 0c | 2026-12-22 13:14 UTC | 1g 28s 79c | 1g 0s 24c | volatile | 10 of 12 | 3 | +28% |
-| Giant Club of Nature Protection | 15226 | 88s 13c | 2026-12-23 10:27 UTC | 87s 95c | 87s 72c | steady | 8 of 12 | 1 | +1% |
-| Giant Club of Power | 15226 | 10g 50s 60c | 2026-12-23 10:27 UTC | 89s 16c | 88s 6c | volatile | 12 of 12 | 4 | +2% |
+| Giant Club of Intellect | 15226 | 87s 50c | 2026-11-23 | 87s 53c |  | too new | 0 of 12 |  |  |
+| Giant Club of Intellect (2) | 15226 | 2g 62s 65c | 2026-12-23 19:07 UTC | 1g 26s 48c | 1g 27s 48c | volatile | 12 of 12 | 2 | -32% |
+| Giant Club of Magic | 15226 | 1g 90s 20c | 2026-12-23 19:07 UTC | 1g 80s 10c | 1g 0s 99c | volatile | 11 of 12 | 3 | +81% |
+| Giant Club of Nature Protection | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 87s 95c | 87s 47c | steady | 8 of 12 | 1 | +1% |
+| Giant Club of Power | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 88s 6c | 87s 72c | steady | 12 of 12 | 4 | +1% |
 | Giant Club of Shadow Protection | 15226 | 90s 20c | 2026-12-21 15:43 UTC | 88s 36c | 88s 78c | steady | 7 of 12 | 1 | +1% |
 | Giant Club of Spirit | 15226 | 1g 0s 0c | 2026-11-24 16:00 UTC | 87s 58c |  | steady | 0 of 12 |  |  |
 | Giant Club of Spirit (2) | 15226 | 88s 20c | 2026-12-22 13:14 UTC | 88s 7c | 87s 97c | steady | 8 of 12 | 2 | +1% |
-| Giant Club of Stamina | 15226 | 87s 79c | 2026-11-23 15:16 UTC | 87s 68c |  | too new | 0 of 12 |  |  |
-| Giant Club of Stamina (2) | 15226 | 88s 13c | 2026-12-22 13:14 UTC | 87s 95c | 87s 77c | steady | 10 of 12 | 2 | +1% |
+| Giant Club of Stamina | 15226 | 87s 79c | 2026-11-23 | 87s 68c |  | too new | 0 of 12 |  |  |
+| Giant Club of Stamina (2) | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 87s 77c | 87s 60c | steady | 11 of 12 | 2 | +0% |
 | Giant Club of Strength | 15226 | 87s 36c | 2026-12-23 10:27 UTC | 87s 82c | 88s 19c | steady | 11 of 12 | 2 | -8% |
-| Giant Club of the Bandit | 15226 | 1g 0s 54c | 2026-12-22 13:14 UTC | 88s 72c | 87s 45c | steady | 11 of 12 | 4 | +1% |
-| Giant Club of the Bear | 15226 | 1g 1s 1c | 2026-12-22 13:14 UTC | 87s 70c | 89s 20c | moving | 11 of 12 | 3 | -32% |
-| Giant Club of the Beast | 15226 | 1g 0s 0c | 2026-12-23 10:27 UTC | 88s 10c | 88s 0c | steady | 12 of 12 | 3 | +0% |
-| Giant Club of the Boar | 15226 | 87s 45c | 2026-12-23 10:27 UTC | 87s 94c | 87s 94c | steady | 11 of 12 | 3 | -6% |
-| Giant Club of the Champion | 15226 | 1g 10s 45c | 2026-12-22 13:14 UTC | 1g 0s 0c | 95s 0c | steady | 7 of 12 | 1 | +9% |
+| Giant Club of the Bandit | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 88s 72c | 87s 45c | steady | 12 of 12 | 4 | +1% |
+| Giant Club of the Bear | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 87s 70c | 88s 57c | moving | 12 of 12 | 2 | -12% |
+| Giant Club of the Beast | 15226 | 1g 0s 0c | 2026-12-23 19:07 UTC | 88s 10c | 88s 0c | steady | 12 of 12 | 3 | +0% |
+| Giant Club of the Boar | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 87s 94c | 87s 94c | steady | 11 of 12 | 3 | -6% |
+| Giant Club of the Champion | 15226 | 1g 10s 45c | 2026-12-23 19:07 UTC | 1g 10s 45c | 97s 50c | steady | 8 of 12 | 1 | +16% |
 | Giant Club of the Channeler | 15226 | 1g 49s 98c | 2026-12-22 13:14 UTC | 1g 30s 44c | 1g 49s 44c | moving | 11 of 12 | 2 | -24% |
 | Giant Club of the Defender | 15226 | 88s 20c | 2026-12-22 13:14 UTC | 88s 20c | 89s 0c | steady | 9 of 12 | 2 | -2% |
-| Giant Club of the Eagle | 15226 | 88s 15c | 2026-12-23 10:27 UTC | 88s 14c | 88s 0c | moving | 11 of 12 | 2 | +1% |
-| Giant Club of the Elder | 15226 | 88s 15c | 2026-12-22 13:14 UTC | 88s 7c | 99s 0c | moving | 11 of 12 | 2 | -16% |
-| Giant Club of the Falcon | 15226 | 99s 20c | 2026-12-22 13:14 UTC | 88s 78c | 88s 39c | steady | 10 of 12 | 2 | +1% |
-| Giant Club of the Gorilla | 15226 | 1g 34s 89c | 2026-12-23 10:27 UTC | 1g 12s 84c | 88s 60c | moving | 12 of 12 | 3 | +29% |
-| Giant Club of the Hierophant | 15226 | 87s 36c | 2026-12-23 10:27 UTC | 87s 94c | 87s 99c | steady | 11 of 12 | 4 | -1% |
-| Giant Club of the Monkey | 15226 | 99s 20c | 2026-12-23 10:27 UTC | 89s 0c | 88s 9c | steady | 10 of 12 | 2 | +2% |
-| Giant Club of the Owl | 15226 | 1g 31s 33c | 2026-12-23 10:27 UTC | 90s 53c | 88s 99c | moving | 12 of 12 | 2 | +2% |
-| Giant Club of the Physician | 15226 | 1g 10s 0c | 2026-12-23 10:27 UTC | 99s 0c | 1g 4s 75c | moving | 12 of 12 | 4 | -19% |
+| Giant Club of the Eagle | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 88s 6c | 87s 99c | moving | 11 of 12 | 2 | +1% |
+| Giant Club of the Elder | 15226 | 1g 44s 39c | 2026-12-23 19:07 UTC | 1g 16s 27c | 1g 4s 55c | moving | 12 of 12 | 2 | +11% |
+| Giant Club of the Falcon | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 88s 78c | 88s 0c | steady | 11 of 12 | 2 | +1% |
+| Giant Club of the Gorilla | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 94s 40c | 87s 72c | steady | 12 of 12 | 4 | +8% |
+| Giant Club of the Hierophant | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 87s 94c | 87s 99c | steady | 11 of 12 | 4 | -1% |
+| Giant Club of the Monkey | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 88s 19c | 87s 72c | steady | 10 of 12 | 2 | +1% |
+| Giant Club of the Owl | 15226 | 1g 31s 33c | 2026-12-23 19:07 UTC | 90s 53c | 88s 99c | moving | 12 of 12 | 2 | +2% |
+| Giant Club of the Physician | 15226 | 87s 36c | 2026-12-23 19:07 UTC | 87s 72c | 93s 75c | moving | 12 of 12 | 4 | -28% |
 | Giant Club of the Prophet | 15226 | 2g 87s 40c | 2026-12-23 10:27 UTC | 1g 0s 0c | 93s 99c | volatile | 10 of 12 | 3 | +14% |
 | Giant Club of the Sorcerer | 15226 | 99s 0c | 2026-12-22 13:14 UTC | 1g 29s 99c | 1g 15s 0c | moving | 7 of 12 | 3 | +49% |
-| Giant Club of the Tiger | 15226 | 88s 13c | 2026-12-22 13:14 UTC | 89s 16c | 90s 20c | moving | 11 of 12 | 3 | -8% |
+| Giant Club of the Tiger | 15226 | 87s 33c | 2026-12-23 19:07 UTC | 87s 86c | 89s 16c | steady | 12 of 12 | 3 | -9% |
 | Giant Club of the Whale | 15226 | 1g 34s 60c | 2026-12-19 21:49 UTC | 88s 36c | 89s 34c | steady | 8 of 12 | 2 | -6% |
 | Giant Club of the Wolf | 15226 | 88s 13c | 2026-12-23 10:27 UTC | 88s 4c | 88s 4c | steady | 12 of 12 | 2 | -6% |
-| Giant Mace | 1197 | 44s 0c | 2026-12-23 10:27 UTC | 48s 0c | 46s 0c | volatile | 12 of 12 | 6 | +26% |
-| Gnoll Punisher | 1214 | 1g 24s 81c | 2026-12-23 10:27 UTC | 1g 17s 73c | 1g 17s 73c | moving | 12 of 12 | 3 | -2% |
-| Gnoll Skull Basher | 1440 | 2g 52s 55c | 2026-12-23 10:27 UTC | 3g 86s 0c | 4g 92s 50c | moving | 12 of 12 | 4 | -22% |
-| Goblin Nutcracker | 8194 | 1g 38s 67c | 2026-12-23 10:27 UTC | 1g 38s 75c | 1g 38s 72c | steady | 12 of 12 | 53 | +0% |
-| Goblin Nutcracker of Agility | 8194 | 1g 83s 78c | 2026-12-23 10:27 UTC | 1g 83s 78c | 1g 83s 99c | moving | 11 of 12 | 3 | -18% |
+| Giant Mace | 1197 | 45s 0c | 2026-12-23 19:07 UTC | 48s 0c | 46s 0c | volatile | 12 of 12 | 6 | +26% |
+| Gnoll Punisher | 1214 | 1g 0s 0c | 2026-12-23 19:07 UTC | 1g 16s 36c | 1g 16s 36c | moving | 12 of 12 | 3 | -3% |
+| Gnoll Skull Basher | 1440 | 2g 0s 0c | 2026-12-23 19:07 UTC | 3g 86s 0c | 4g 92s 50c | moving | 12 of 12 | 4 | -22% |
+| Goblin Nutcracker | 8194 | 1g 38s 66c | 2026-12-23 19:07 UTC | 1g 38s 75c | 1g 38s 72c | steady | 12 of 12 | 53 | +0% |
+| Goblin Nutcracker of Agility | 8194 | 1g 70s 0c | 2026-12-23 19:07 UTC | 1g 70s 0c | 1g 83s 99c | moving | 11 of 12 | 3 | -24% |
 | Goblin Nutcracker of Arcane Protection | 8194 | 1g 38s 77c | 2026-12-21 15:43 UTC | 1g 38s 82c | 1g 38s 82c | steady | 8 of 12 | 1 | +0% |
 | Goblin Nutcracker of Defense | 8194 | 1g 40s 74c | 2026-12-22 13:14 UTC | 1g 38s 80c | 1g 38s 80c | steady | 7 of 12 | 1 | +0% |
-| Goblin Nutcracker of Fire Protection | 8194 | 2g 64s 99c | 2026-12-22 13:14 UTC | 2g 64s 99c | 1g 52s 0c | volatile | 6 of 12 | 1 | +91% |
-| Goblin Nutcracker of Frost Protection | 8194 | 1g 38s 84c | 2026-12-19 21:49 UTC | 1g 38s 84c |  | steady | 2 of 12 | 2 |  |
+| Goblin Nutcracker of Fire Protection | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 2g 64s 99c | 1g 39s 0c | volatile | 7 of 12 | 1 | +91% |
+| Goblin Nutcracker of Frost Protection | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 38s 75c | 1g 38s 84c | steady | 3 of 12 | 1 |  |
 | Goblin Nutcracker of Healing | 8194 | 2g 69s 78c | 2026-12-23 10:27 UTC | 2g 69s 78c | 2g 36s 28c | moving | 10 of 12 | 2 | +93% |
 | Goblin Nutcracker of Holy Wrath | 8194 | 1g 38s 77c | 2026-12-22 13:14 UTC | 1g 92s 50c | 1g 38s 84c | moving | 11 of 12 | 2 | +39% |
 | Goblin Nutcracker of Intellect | 8194 | 1g 38s 98c | 2026-11-24 16:00 UTC | 1g 38s 99c |  | too new | 0 of 12 |  |  |
 | Goblin Nutcracker of Intellect (2) | 8194 | 1g 38s 78c | 2026-12-21 15:43 UTC | 1g 41s 92c | 1g 38s 84c | moving | 7 of 12 | 1 | +2% |
 | Goblin Nutcracker of Magic | 8194 | 2g 50s 0c | 2026-12-22 13:14 UTC | 1g 60s 0c | 1g 60s 0c | moving | 11 of 12 | 2 | +11% |
 | Goblin Nutcracker of Nature Protection | 8194 | 1g 38s 84c | 2026-12-19 21:49 UTC | 1g 38s 84c | 1g 38s 80c | steady | 4 of 12 | 1 |  |
-| Goblin Nutcracker of Power | 8194 | 1g 84s 0c | 2026-12-23 10:27 UTC | 1g 39s 58c | 1g 39s 58c | volatile | 9 of 12 | 2 | -35% |
+| Goblin Nutcracker of Power | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 38s 77c | 1g 39s 58c | volatile | 9 of 12 | 2 | -35% |
 | Goblin Nutcracker of Shadow Protection | 8194 | 1g 38s 68c | 2026-12-23 10:27 UTC | 1g 38s 82c | 1g 38s 87c | steady | 9 of 12 | 1 | -7% |
 | Goblin Nutcracker of Spirit | 8194 | 1g 50s 98c | 2026-11-24 16:00 UTC | 2g 39s 99c |  | moving | 0 of 12 |  |  |
 | Goblin Nutcracker of Spirit (2) | 8194 | 1g 38s 67c | 2026-12-23 10:27 UTC | 1g 38s 84c | 1g 38s 75c | steady | 9 of 12 | 1 | +0% |
 | Goblin Nutcracker of Stamina | 8194 | 2g 45s 0c | 2026-11-24 16:00 UTC | 2g 45s 0c |  | steady | 0 of 12 |  |  |
-| Goblin Nutcracker of Stamina (2) | 8194 | 1g 38s 78c | 2026-12-21 15:43 UTC | 1g 38s 81c | 1g 38s 74c | steady | 8 of 12 | 2 | +0% |
-| Goblin Nutcracker of Strength | 8194 | 2g 40s 0c | 2026-12-19 08:23 UTC | 1g 45s 0c | 1g 39s 58c | moving | 7 of 12 | 2 | +4% |
-| Goblin Nutcracker of the Bandit | 8194 | 3g 79s 99c | 2026-12-22 13:14 UTC | 1g 38s 81c | 1g 38s 84c | steady | 11 of 12 | 2 | +0% |
+| Goblin Nutcracker of Stamina (2) | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 38s 81c | 1g 38s 70c | steady | 9 of 12 | 2 | +0% |
+| Goblin Nutcracker of Strength | 8194 | 1g 99s 99c | 2026-12-23 19:07 UTC | 1g 99s 99c | 1g 42s 29c | moving | 8 of 12 | 2 | +44% |
+| Goblin Nutcracker of the Bandit | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 38s 81c | 1g 38s 81c | steady | 12 of 12 | 2 | +0% |
 | Goblin Nutcracker of the Bear | 8194 | 2g 0s 0c | 2026-12-23 10:27 UTC | 1g 38s 87c | 1g 74s 50c | moving | 10 of 12 | 2 | -31% |
-| Goblin Nutcracker of the Beast | 8194 | 1g 38s 68c | 2026-12-23 10:27 UTC | 1g 38s 81c | 1g 38s 84c | steady | 12 of 12 | 2 | +0% |
-| Goblin Nutcracker of the Boar | 8194 | 1g 38s 67c | 2026-12-23 10:27 UTC | 1g 38s 80c | 1g 38s 80c | moving | 10 of 12 | 2 | -13% |
-| Goblin Nutcracker of the Champion | 8194 | 2g 38s 66c | 2026-12-22 13:14 UTC | 1g 50s 0c | 1g 50s 0c | moving | 9 of 12 | 1 | -16% |
-| Goblin Nutcracker of the Channeler | 8194 | 1g 38s 74c | 2026-12-23 10:27 UTC | 1g 38s 80c | 1g 38s 74c | steady | 8 of 12 | 2 | +0% |
+| Goblin Nutcracker of the Beast | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 38s 81c | 1g 38s 84c | steady | 12 of 12 | 2 | +0% |
+| Goblin Nutcracker of the Boar | 8194 | 1g 38s 66c | 2026-12-23 19:07 UTC | 1g 38s 80c | 1g 38s 80c | moving | 10 of 12 | 2 | -13% |
+| Goblin Nutcracker of the Champion | 8194 | 2g 38s 66c | 2026-12-23 19:07 UTC | 2g 38s 66c | 1g 64s 24c | moving | 10 of 12 | 1 | +72% |
+| Goblin Nutcracker of the Channeler | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 38s 80c | 1g 38s 71c | steady | 8 of 12 | 2 | +0% |
 | Goblin Nutcracker of the Defender | 8194 | 1g 38s 68c | 2026-12-23 10:27 UTC | 1g 38s 84c | 1g 54s 49c | moving | 8 of 12 | 2 | -18% |
 | Goblin Nutcracker of the Eagle | 8194 | 1g 38s 68c | 2026-12-23 10:27 UTC | 1g 38s 76c | 1g 38s 78c | moving | 10 of 12 | 2 | -13% |
 | Goblin Nutcracker of the Elder | 8194 | 5g 38s 74c | 2026-12-23 10:27 UTC | 1g 60s 0c | 1g 79s 85c | volatile | 8 of 12 | 1 | -27% |
 | Goblin Nutcracker of the Falcon | 8194 | 1g 38s 70c | 2026-12-23 10:27 UTC | 1g 38s 72c | 1g 38s 70c | steady | 7 of 12 | 1 | +0% |
 | Goblin Nutcracker of the Gorilla | 8194 | 1g 38s 68c | 2026-12-23 10:27 UTC | 1g 89s 98c | 1g 80s 77c | moving | 11 of 12 | 1 | +37% |
-| Goblin Nutcracker of the Hierophant | 8194 | 2g 29s 99c | 2026-12-23 10:27 UTC | 1g 38s 87c | 1g 38s 87c | moving | 12 of 12 | 2 | -3% |
-| Goblin Nutcracker of the Monkey | 8194 | 1g 38s 70c | 2026-12-23 10:27 UTC | 1g 38s 84c | 1g 43s 92c | moving | 10 of 12 | 2 | -31% |
-| Goblin Nutcracker of the Owl | 8194 | 1g 38s 68c | 2026-12-23 10:27 UTC | 1g 60s 0c | 1g 60s 0c | moving | 11 of 12 | 2 | +15% |
+| Goblin Nutcracker of the Hierophant | 8194 | 2g 38s 69c | 2026-12-23 19:07 UTC | 1g 38s 87c | 1g 38s 87c | moving | 12 of 12 | 2 | -3% |
+| Goblin Nutcracker of the Monkey | 8194 | 1g 38s 66c | 2026-12-23 19:07 UTC | 1g 38s 84c | 1g 43s 92c | moving | 10 of 12 | 2 | -31% |
+| Goblin Nutcracker of the Owl | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 60s 0c | 1g 60s 0c | moving | 11 of 12 | 2 | +15% |
 | Goblin Nutcracker of the Physician | 8194 | 1g 99s 65c | 2026-12-22 13:14 UTC | 2g 17s 15c | 2g 34s 66c | moving | 11 of 12 | 2 | -12% |
-| Goblin Nutcracker of the Prophet | 8194 | 4g 48s 90c | 2026-12-23 10:27 UTC | 2g 19s 99c | 1g 38s 82c | moving | 10 of 12 | 2 | +59% |
-| Goblin Nutcracker of the Sorcerer | 8194 | 3g 90s 0c | 2026-12-22 13:14 UTC | 2g 64s 43c | 1g 39s 58c | volatile | 9 of 12 | 2 | +90% |
-| Goblin Nutcracker of the Tiger | 8194 | 1g 38s 68c | 2026-12-23 10:27 UTC | 1g 38s 79c | 1g 97s 2c | moving | 11 of 12 | 2 | -30% |
+| Goblin Nutcracker of the Prophet | 8194 | 2g 0s 0c | 2026-12-23 19:07 UTC | 2g 0s 0c | 1g 38s 82c | moving | 10 of 12 | 3 | +44% |
+| Goblin Nutcracker of the Sorcerer | 8194 | 3g 90s 0c | 2026-12-23 19:07 UTC | 3g 90s 0c | 1g 80s 4c | volatile | 10 of 12 | 2 | +180% |
+| Goblin Nutcracker of the Tiger | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 38s 79c | 1g 97s 2c | moving | 11 of 12 | 2 | -30% |
 | Goblin Nutcracker of the Whale | 8194 | 1g 38s 77c | 2026-12-21 15:43 UTC | 1g 94s 5c | 1g 66s 42c | moving | 8 of 12 | 1 | +40% |
-| Goblin Nutcracker of the Wolf | 8194 | 1g 38s 70c | 2026-12-23 10:27 UTC | 1g 38s 82c | 1g 38s 84c | steady | 12 of 12 | 2 | +0% |
-| Goblin Power Shovel | 1991 | 2g 12s 65c | 2026-12-23 10:27 UTC | 2g 79s 83c | 2g 69s 0c | volatile | 11 of 12 | 6 | +22% |
+| Goblin Nutcracker of the Wolf | 8194 | 1g 38s 67c | 2026-12-23 19:07 UTC | 1g 38s 82c | 1g 38s 84c | steady | 12 of 12 | 2 | +0% |
+| Goblin Power Shovel | 1991 | 2g 12s 64c | 2026-12-23 19:07 UTC | 2g 79s 83c | 2g 69s 0c | volatile | 11 of 12 | 6 | +22% |
 | Golden Iron Destroyer | 3852 | 1g 87s 94c | 2026-12-23 10:27 UTC | 1g 87s 94c | 1g 80s 0c | moving | 11 of 12 | 7 | +4% |
-| Greater Maul | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 57s 73c | 2g 62s 0c | steady | 12 of 12 | 56 | -4% |
-| Greater Maul of Agility | 15262 | 2g 55s 50c | 2026-12-23 10:27 UTC | 2g 62s 99c | 2g 65s 99c | steady | 8 of 12 | 2 | -5% |
-| Greater Maul of Arcane Protection | 15262 | 2g 66s 87c | 2026-12-19 21:49 UTC | 2g 66s 87c | 3g 9s 0c | moving | 6 of 12 | 1 | -16% |
-| Greater Maul of Defense | 15262 | 3g 30s 0c | 2026-12-23 10:27 UTC | 2g 74s 44c | 2g 75s 0c | moving | 9 of 12 | 2 | +0% |
-| Greater Maul of Fire Protection | 15262 | 2g 65s 0c | 2026-12-23 10:27 UTC | 2g 64s 50c | 2g 65s 0c | volatile | 7 of 12 | 2 | -3% |
-| Greater Maul of Frost Protection | 15262 | 2g 59s 0c | 2026-12-23 10:27 UTC | 2g 65s 99c | 2g 90s 0c | volatile | 7 of 12 | 2 | -10% |
-| Greater Maul of Healing | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 55s 47c | 2g 67s 99c | steady | 10 of 12 | 2 | -10% |
+| Greater Maul | 15262 | 2g 54s 0c | 2026-12-23 19:07 UTC | 2g 57s 0c | 2g 62s 0c | steady | 12 of 12 | 60 | -4% |
+| Greater Maul of Agility | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 62s 99c | 2g 65s 99c | steady | 8 of 12 | 2 | -5% |
+| Greater Maul of Arcane Protection | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 60s 93c | 3g 9s 0c | moving | 7 of 12 | 1 | -16% |
+| Greater Maul of Defense | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 57s 50c | 2g 65s 25c | steady | 9 of 12 | 2 | -6% |
+| Greater Maul of Fire Protection | 15262 | 18g 55s 50c | 2026-12-23 19:07 UTC | 2g 64s 50c | 2g 65s 0c | volatile | 7 of 12 | 2 | -3% |
+| Greater Maul of Frost Protection | 15262 | 2g 55s 46c | 2026-12-23 19:07 UTC | 2g 65s 99c | 2g 90s 0c | volatile | 7 of 12 | 2 | -10% |
+| Greater Maul of Healing | 15262 | 3g 24s 25c | 2026-12-23 19:07 UTC | 2g 55s 47c | 2g 67s 99c | steady | 10 of 12 | 2 | -10% |
 | Greater Maul of Holy Wrath | 15262 | 5g 50s 99c | 2026-12-23 10:27 UTC | 2g 65s 0c | 2g 79s 99c | steady | 10 of 12 | 2 | -6% |
-| Greater Maul of Intellect | 15262 | 2g 15s 99c | 2026-11-23 15:16 UTC | 2g 19s 99c |  | too new | 0 of 12 |  |  |
-| Greater Maul of Intellect (2) | 15262 | 2g 67s 0c | 2026-12-22 13:14 UTC | 2g 62s 50c | 2g 78s 50c | steady | 10 of 12 | 2 | -12% |
-| Greater Maul of Magic | 15262 | 25g 86s 24c | 2026-12-23 10:27 UTC | 2g 84s 90c | 2g 89s 99c | moving | 10 of 12 | 2 | -8% |
-| Greater Maul of Nature Protection | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 59s 73c | 2g 74s 0c | moving | 9 of 12 | 1 | -7% |
+| Greater Maul of Intellect | 15262 | 2g 15s 99c | 2026-11-23 | 2g 19s 99c |  | too new | 0 of 12 |  |  |
+| Greater Maul of Intellect (2) | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 62s 50c | 2g 67s 0c | steady | 11 of 12 | 2 | -12% |
+| Greater Maul of Magic | 15262 | 15g 86s 24c | 2026-12-23 19:07 UTC | 2g 84s 90c | 2g 89s 99c | moving | 10 of 12 | 2 | -8% |
+| Greater Maul of Nature Protection | 15262 | 2g 55s 47c | 2026-12-23 19:07 UTC | 2g 59s 73c | 2g 74s 0c | moving | 9 of 12 | 1 | -7% |
 | Greater Maul of Power | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 55s 47c | 2g 73s 0c | steady | 7 of 12 | 3 |  |
-| Greater Maul of Shadow Protection | 15262 | 5g 0s 0c | 2026-12-19 21:49 UTC | 3g 74s 50c | 3g 50s 99c | moving | 5 of 12 | 1 | +15% |
-| Greater Maul of Spirit | 15262 | 2g 15s 99c | 2026-11-23 15:16 UTC | 2g 15s 99c |  | too new | 0 of 12 |  |  |
-| Greater Maul of Spirit (2) | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 61s 86c | 2g 74s 50c | steady | 10 of 12 | 2 | -8% |
-| Greater Maul of Stamina | 15262 | 2g 15s 99c | 2026-11-23 15:16 UTC | 2g 18s 49c |  | too new | 0 of 12 |  |  |
-| Greater Maul of Stamina (2) | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 64s 94c | 2g 65s 94c | moving | 8 of 12 | 2 | -18% |
-| Greater Maul of Strength | 15262 | 2g 60s 0c | 2026-12-23 10:27 UTC | 2g 64s 0c | 2g 66s 0c | steady | 11 of 12 | 2 | -6% |
-| Greater Maul of the Bear | 15262 | 2g 85s 0c | 2026-12-23 10:27 UTC | 2g 77s 0c | 2g 86s 0c | steady | 10 of 12 | 2 | -10% |
-| Greater Maul of the Beast | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 62s 93c | 2g 65s 25c | steady | 11 of 12 | 5 | -4% |
+| Greater Maul of Shadow Protection | 15262 | 4g 55s 0c | 2026-12-23 19:07 UTC | 4g 55s 0c | 3g 65s 49c | moving | 6 of 12 | 1 | +30% |
+| Greater Maul of Spirit | 15262 | 2g 15s 99c | 2026-11-23 | 2g 15s 99c |  | too new | 0 of 12 |  |  |
+| Greater Maul of Spirit (2) | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 61s 86c | 2g 74s 50c | steady | 10 of 12 | 2 | -8% |
+| Greater Maul of Stamina | 15262 | 2g 15s 99c | 2026-11-23 | 2g 18s 49c |  | too new | 0 of 12 |  |  |
+| Greater Maul of Stamina (2) | 15262 | 2g 55s 47c | 2026-12-23 19:07 UTC | 2g 64s 94c | 2g 65s 94c | moving | 8 of 12 | 2 | -18% |
+| Greater Maul of Strength | 15262 | 3g 99s 99c | 2026-12-23 19:07 UTC | 2g 64s 0c | 2g 66s 0c | steady | 11 of 12 | 2 | -6% |
+| Greater Maul of the Bear | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 62s 0c | 2g 86s 0c | steady | 10 of 12 | 2 | -15% |
+| Greater Maul of the Beast | 15262 | 2g 54s 0c | 2026-12-23 19:07 UTC | 2g 62s 93c | 2g 65s 25c | steady | 11 of 12 | 5 | -4% |
 | Greater Maul of the Boar | 15262 | 3g 80s 80c | 2026-12-21 15:43 UTC | 2g 57s 99c | 2g 72s 12c | moving | 8 of 12 | 2 | -6% |
 | Greater Maul of the Champion | 15262 | 2g 55s 50c | 2026-12-23 10:27 UTC | 2g 61s 75c | 3g 16s 0c | moving | 10 of 12 | 2 | -29% |
-| Greater Maul of the Channeler | 15262 | 2g 65s 99c | 2026-12-21 15:43 UTC | 3g 23s 39c | 2g 84s 99c | volatile | 10 of 12 | 2 | +13% |
-| Greater Maul of the Eagle | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 66s 88c | 2g 90s 0c | moving | 9 of 12 | 2 | -20% |
-| Greater Maul of the Elder | 15262 | 2g 65s 0c | 2026-12-21 15:43 UTC | 2g 60s 96c | 2g 72s 85c | steady | 8 of 12 | 2 | -9% |
-| Greater Maul of the Falcon | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 55s 47c | 2g 65s 99c | steady | 11 of 12 | 2 | -8% |
-| Greater Maul of the Gorilla | 15262 | 2g 66s 0c | 2026-12-22 13:14 UTC | 2g 60s 0c | 2g 65s 99c | steady | 10 of 12 | 2 | -9% |
-| Greater Maul of the Hierophant | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 57s 73c | 2g 63s 10c | steady | 12 of 12 | 2 | -10% |
-| Greater Maul of the Knight | 15262 | 2g 68s 97c | 2026-12-23 10:27 UTC | 2g 62s 93c | 2g 66s 0c | steady | 11 of 12 | 2 | -7% |
+| Greater Maul of the Channeler | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 3g 80s 80c | 2g 82s 0c | moving | 11 of 12 | 3 | +35% |
+| Greater Maul of the Eagle | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 66s 88c | 2g 90s 0c | moving | 9 of 12 | 2 | -20% |
+| Greater Maul of the Elder | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 60s 0c | 2g 65s 0c | steady | 9 of 12 | 2 | -8% |
+| Greater Maul of the Falcon | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 55s 0c | 2g 65s 99c | steady | 11 of 12 | 3 | -8% |
+| Greater Maul of the Gorilla | 15262 | 2g 65s 0c | 2026-12-23 19:07 UTC | 2g 65s 0c | 2g 65s 99c | steady | 11 of 12 | 2 | -7% |
+| Greater Maul of the Hierophant | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 57s 50c | 2g 63s 10c | steady | 12 of 12 | 2 | -10% |
+| Greater Maul of the Knight | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 58s 43c | 2g 64s 0c | steady | 11 of 12 | 2 | -9% |
 | Greater Maul of the Monkey | 15262 | 2g 55s 50c | 2026-12-23 10:27 UTC | 2g 66s 0c | 2g 74s 0c | moving | 11 of 12 | 2 | -12% |
 | Greater Maul of the Owl | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 3g 14s 98c | 2g 91s 49c | moving | 12 of 12 | 2 | +16% |
-| Greater Maul of the Physician | 15262 | 2g 58s 99c | 2026-12-23 10:27 UTC | 2g 65s 99c | 2g 69s 0c | moving | 11 of 12 | 2 | -5% |
+| Greater Maul of the Physician | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 65s 99c | 2g 69s 0c | moving | 11 of 12 | 2 | -5% |
 | Greater Maul of the Prophet | 15262 | 2g 55s 47c | 2026-12-23 10:27 UTC | 2g 81s 50c | 2g 72s 0c | moving | 9 of 12 | 3 | +3% |
-| Greater Maul of the Sorcerer | 15262 | 2g 59s 0c | 2026-12-23 10:27 UTC | 2g 69s 0c | 2g 84s 0c | moving | 11 of 12 | 1 | -6% |
-| Greater Maul of the Tiger | 15262 | 3g 0s 0c | 2026-12-22 13:14 UTC | 3g 4s 0c | 3g 0s 0c | moving | 7 of 12 | 1 | -4% |
+| Greater Maul of the Sorcerer | 15262 | 3g 33s 0c | 2026-12-23 19:07 UTC | 2g 69s 0c | 2g 84s 0c | moving | 11 of 12 | 1 | -6% |
+| Greater Maul of the Tiger | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 3g 0s 0c | 2g 91s 50c | moving | 8 of 12 | 2 | +6% |
 | Greater Maul of the Whale | 15262 | 2g 80s 0c | 2026-12-22 13:14 UTC | 2g 65s 50c | 2g 80s 0c | moving | 9 of 12 | 2 | -19% |
-| Greater Maul of the Wolf | 15262 | 3g 14s 90c | 2026-12-22 13:14 UTC | 2g 66s 79c | 2g 70s 25c | steady | 9 of 12 | 2 | -11% |
-| Greenhammer | 279261 | 248g 99s 99c | 2026-12-23 10:27 UTC | 225g 99s 99c | 274g 49s 98c | moving | 12 of 12 | 8 | -31% |
-| Gruklash's Basher | 282070 | 7g 99s 99c | 2026-12-23 10:27 UTC | 7g 99s 99c | 8g 22s 0c | steady | 12 of 12 | 4 | -6% |
+| Greater Maul of the Wolf | 15262 | 2g 55s 0c | 2026-12-23 19:07 UTC | 2g 66s 79c | 2g 68s 52c | steady | 10 of 12 | 2 | -11% |
+| Greenhammer | 279261 | 244g 99s 99c | 2026-12-23 19:07 UTC | 225g 99s 99c | 272g 49s 98c | moving | 12 of 12 | 8 | -31% |
+| Gruklash's Basher | 282070 | 8g 20s 98c | 2026-12-23 19:07 UTC | 7g 99s 99c | 8g 22s 0c | steady | 12 of 12 | 4 | -6% |
 | Hammer | 2028 | 3g 44s 81c | 2026-12-23 10:27 UTC | 2g 57s 99c | 2g 16s 0c | volatile | 7 of 12 | 2 |  |
-| Hammer of the Northern Wind | 810 | 10g 44s 0c | 2026-12-23 10:27 UTC | 11g 25s 0c | 11g 10s 0c | steady | 12 of 12 | 22 | +6% |
-| Hand of Edward the Odd | 2243 | 719g 42s 29c | 2026-12-23 10:27 UTC | 633g 49s 99c | 620g 99s 49c | steady | 12 of 12 | 8 | +3% |
-| Heaven's Light | 13026 | 10g 50s 0c | 2026-12-23 10:27 UTC | 2g 70s 26c | 2g 77s 50c | moving | 12 of 12 | 16 | -7% |
-| Heavy Bronze Mace | 3491 | 1g 9s 92c | 2026-12-23 10:27 UTC | 86s 74c | 89s 83c | moving | 12 of 12 | 60 | -9% |
-| Heavy Copper Maul | 6214 | 73s 0c | 2026-12-23 10:27 UTC | 54s 94c | 54s 94c | moving | 12 of 12 | 42 | +0% |
+| Hammer of the Northern Wind | 810 | 9g 50s 79c | 2026-12-23 19:07 UTC | 11g 25s 0c | 11g 10s 0c | steady | 12 of 12 | 24 | +6% |
+| Hand of Edward the Odd | 2243 | 700g 99s 99c | 2026-12-23 19:07 UTC | 633g 49s 99c | 620g 99s 49c | steady | 12 of 12 | 8 | +3% |
+| Heaven's Light | 13026 | 3g 24s 99c | 2026-12-23 19:07 UTC | 2g 70s 26c | 2g 77s 50c | moving | 12 of 12 | 16 | -7% |
+| Heavy Bronze Mace | 3491 | 99s 99c | 2026-12-23 19:07 UTC | 86s 74c | 89s 83c | moving | 12 of 12 | 60 | -9% |
+| Heavy Copper Maul | 6214 | 58s 0c | 2026-12-23 19:07 UTC | 54s 94c | 54s 94c | moving | 12 of 12 | 46 | +0% |
 | Heavy Gnoll War Club | 1218 | 7g 99s 0c | 2026-12-23 10:27 UTC | 8g 49s 50c | 7g 99s 0c | volatile | 7 of 12 | 1 |  |
-| Heavy Hammer | 1510 | 3s 0c | 2026-12-23 10:27 UTC | 1s 50c | 1s 50c | steady | 12 of 12 | 6 | -1% |
-| Heavy Spiked Mace | 4778 | 1g 1s 47c | 2026-12-23 10:27 UTC | 1g 8s 47c | 1g 8s 47c | moving | 12 of 12 | 6 | -3% |
-| Hefty Battlehammer | 15259 | 33s 64c | 2026-12-23 10:27 UTC | 33s 32c | 32s 99c | steady | 12 of 12 | 48 | +1% |
+| Heavy Hammer | 1510 | 3s 0c | 2026-12-23 19:07 UTC | 1s 50c | 1s 50c | steady | 12 of 12 | 6 | -1% |
+| Heavy Spiked Mace | 4778 | 95s 98c | 2026-12-23 19:07 UTC | 1g 7s 73c | 1g 7s 73c | moving | 12 of 12 | 7 | -3% |
+| Hefty Battlehammer | 15259 | 32s 97c | 2026-12-23 19:07 UTC | 32s 99c | 32s 99c | steady | 12 of 12 | 50 | +0% |
 | Hefty Battlehammer of Agility | 15259 | 51s 0c | 2026-12-23 10:27 UTC | 69s 0c | 79s 0c | volatile | 11 of 12 | 4 | -48% |
 | Hefty Battlehammer of Arcane Protection | 15259 | 33s 73c | 2026-12-23 10:27 UTC | 33s 73c | 33s 73c | steady | 7 of 12 | 2 | +1% |
-| Hefty Battlehammer of Defense | 15259 | 49s 95c | 2026-12-22 13:14 UTC | 33s 10c | 33s 10c | steady | 10 of 12 | 1 | +0% |
+| Hefty Battlehammer of Defense | 15259 | 33s 62c | 2026-12-23 19:07 UTC | 33s 36c | 33s 10c | steady | 11 of 12 | 1 | +1% |
 | Hefty Battlehammer of Fire Protection | 15259 | 33s 70c | 2026-12-23 10:27 UTC | 33s 54c | 33s 19c | steady | 10 of 12 | 2 | +2% |
 | Hefty Battlehammer of Frost Protection | 15259 | 33s 79c | 2026-12-23 10:27 UTC | 33s 19c | 33s 39c | steady | 9 of 12 | 1 | -2% |
-| Hefty Battlehammer of Healing | 15259 | 33s 70c | 2026-12-23 10:27 UTC | 33s 0c | 32s 99c | steady | 10 of 12 | 6 | +0% |
-| Hefty Battlehammer of Holy Wrath | 15259 | 1g 50s 0c | 2026-12-22 13:14 UTC | 33s 40c | 33s 40c | volatile | 9 of 12 | 2 | +1% |
-| Hefty Battlehammer of Intellect | 15259 | 33s 0c | 2026-11-23 15:16 UTC | 33s 2c |  | too new | 0 of 12 |  |  |
-| Hefty Battlehammer of Intellect (2) | 15259 | 33s 73c | 2026-12-23 10:27 UTC | 33s 73c | 32s 99c | steady | 9 of 12 | 1 | +2% |
-| Hefty Battlehammer of Magic | 15259 | 33s 65c | 2026-12-23 10:27 UTC | 33s 52c | 33s 0c | steady | 12 of 12 | 5 | +2% |
-| Hefty Battlehammer of Nature Protection | 15259 | 47s 0c | 2026-12-22 13:14 UTC | 33s 30c | 34s 44c | moving | 8 of 12 | 1 | -5% |
+| Hefty Battlehammer of Healing | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 32s 99c | 32s 99c | steady | 10 of 12 | 7 | +0% |
+| Hefty Battlehammer of Holy Wrath | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 33s 40c | 33s 20c | volatile | 10 of 12 | 2 | +1% |
+| Hefty Battlehammer of Intellect | 15259 | 33s 0c | 2026-11-23 | 33s 2c |  | too new | 0 of 12 |  |  |
+| Hefty Battlehammer of Intellect (2) | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 32s 99c | 32s 99c | steady | 9 of 12 | 1 | +0% |
+| Hefty Battlehammer of Magic | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 33s 20c | 33s 0c | steady | 12 of 12 | 5 | +1% |
+| Hefty Battlehammer of Nature Protection | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 33s 0c | 33s 90c | steady | 9 of 12 | 1 | -6% |
 | Hefty Battlehammer of Power | 15259 | 33s 70c | 2026-12-23 10:27 UTC | 61s 85c | 33s 70c | steady | 5 of 12 | 2 | +87% |
 | Hefty Battlehammer of Shadow Protection | 15259 | 33s 73c | 2026-12-23 10:27 UTC | 33s 88c | 33s 73c | volatile | 11 of 12 | 3 | +3% |
 | Hefty Battlehammer of Spirit | 15259 | 33s 0c | 2026-11-24 16:00 UTC | 33s 4c |  | steady | 0 of 12 |  |  |
-| Hefty Battlehammer of Spirit (2) | 15259 | 33s 64c | 2026-12-23 10:27 UTC | 33s 51c | 33s 0c | steady | 11 of 12 | 3 | +2% |
+| Hefty Battlehammer of Spirit (2) | 15259 | 32s 97c | 2026-12-23 19:07 UTC | 33s 19c | 32s 99c | steady | 11 of 12 | 3 | +1% |
 | Hefty Battlehammer of Stamina | 15259 | 33s 0c | 2026-11-24 16:00 UTC | 33s 4c |  | steady | 0 of 12 |  |  |
-| Hefty Battlehammer of Stamina (2) | 15259 | 33s 98c | 2026-12-22 13:14 UTC | 33s 19c | 33s 0c | steady | 9 of 12 | 3 | +1% |
-| Hefty Battlehammer of Strength | 15259 | 1g 30s 73c | 2026-12-23 10:27 UTC | 55s 0c | 60s 50c | volatile | 12 of 12 | 2 | -23% |
+| Hefty Battlehammer of Stamina (2) | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 32s 99c | 32s 99c | steady | 10 of 12 | 3 | +0% |
+| Hefty Battlehammer of Strength | 15259 | 58s 62c | 2026-12-23 19:07 UTC | 55s 0c | 56s 81c | volatile | 12 of 12 | 2 | -23% |
 | Hefty Battlehammer of the Bear | 15259 | 1g 47s 96c | 2026-12-23 10:27 UTC | 97s 97c | 1g 47s 96c | volatile | 9 of 12 | 2 | -66% |
 | Hefty Battlehammer of the Boar | 15259 | 33s 74c | 2026-12-23 10:27 UTC | 34s 52c | 33s 0c | steady | 12 of 12 | 2 | +5% |
-| Hefty Battlehammer of the Eagle | 15259 | 33s 90c | 2026-12-22 13:14 UTC | 33s 4c | 33s 0c | steady | 11 of 12 | 3 | +0% |
-| Hefty Battlehammer of the Falcon | 15259 | 33s 73c | 2026-12-23 10:27 UTC | 33s 85c | 33s 36c | steady | 10 of 12 | 2 | +3% |
-| Hefty Battlehammer of the Gorilla | 15259 | 33s 64c | 2026-12-23 10:27 UTC | 40s 77c | 56s 95c | volatile | 10 of 12 | 2 | -51% |
-| Hefty Battlehammer of the Monkey | 15259 | 47s 99c | 2026-12-21 15:43 UTC | 32s 95c | 53s 99c | volatile | 6 of 12 | 1 | -61% |
-| Hefty Battlehammer of the Owl | 15259 | 33s 73c | 2026-12-23 10:27 UTC | 33s 98c | 33s 73c | volatile | 9 of 12 | 2 | +3% |
-| Hefty Battlehammer of the Tiger | 15259 | 1g 59s 0c | 2026-12-23 10:27 UTC | 1g 30s 48c | 92s 50c | volatile | 8 of 12 | 1 | +74% |
-| Hefty Battlehammer of the Whale | 15259 | 33s 73c | 2026-12-23 10:27 UTC | 33s 73c | 33s 0c | steady | 10 of 12 | 2 | +2% |
-| Hefty Battlehammer of the Wolf | 15259 | 33s 88c | 2026-12-23 10:27 UTC | 44s 64c | 40s 0c | moving | 11 of 12 | 2 | +35% |
-| Huge Stone Club | 1523 | 1g 2s 98c | 2026-12-23 10:27 UTC | 1g 3s 0c | 1g 3s 0c | steady | 12 of 12 | 8 | +0% |
-| Icepane Warhammer | 2254 | 7g 99s 0c | 2026-12-18 10:37 UTC | 7g 99s 0c | 11g 53s 50c | moving | 4 of 12 | 1 | -60% |
-| Iridescent Hammer | 5541 | 1g 9s 0c | 2026-12-23 10:27 UTC | 1g 9s 50c | 1g 7s 43c | moving | 12 of 12 | 42 | +7% |
-| Iron Morningstar | 250606 | 1g 55s 0c | 2026-12-23 10:27 UTC | 1g 87s 50c | 1g 92s 99c | moving | 12 of 12 | 8 | -6% |
-| Ironwood Maul | 4777 | 1g 49s 85c | 2026-12-23 10:27 UTC | 97s 49c | 95s 42c | moving | 12 of 12 | 6 | +3% |
+| Hefty Battlehammer of the Eagle | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 33s 4c | 32s 99c | steady | 12 of 12 | 2 | +0% |
+| Hefty Battlehammer of the Falcon | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 33s 48c | 32s 99c | steady | 10 of 12 | 2 | +1% |
+| Hefty Battlehammer of the Gorilla | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 40s 65c | 56s 95c | volatile | 10 of 12 | 2 | -51% |
+| Hefty Battlehammer of the Monkey | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 32s 98c | 47s 99c | volatile | 7 of 12 | 1 | -52% |
+| Hefty Battlehammer of the Owl | 15259 | 33s 62c | 2026-12-23 19:07 UTC | 33s 98c | 33s 62c | volatile | 9 of 12 | 2 | +3% |
+| Hefty Battlehammer of the Tiger | 15259 | 99s 99c | 2026-12-23 19:07 UTC | 1g 5s 48c | 92s 49c | volatile | 8 of 12 | 1 | +41% |
+| Hefty Battlehammer of the Whale | 15259 | 32s 98c | 2026-12-23 19:07 UTC | 33s 11c | 32s 99c | steady | 10 of 12 | 2 | +0% |
+| Hefty Battlehammer of the Wolf | 15259 | 33s 62c | 2026-12-23 19:07 UTC | 44s 64c | 40s 0c | moving | 11 of 12 | 2 | +35% |
+| Huge Stone Club | 1523 | 1g 2s 98c | 2026-12-23 19:07 UTC | 1g 3s 0c | 1g 3s 0c | steady | 12 of 12 | 8 | +0% |
+| Icepane Warhammer | 2254 | 7g 99s 0c | 2026-12-23 19:07 UTC | 7g 99s 0c | 7g 99s 0c | volatile | 5 of 12 | 1 | -47% |
+| Iridescent Hammer | 5541 | 95s 0c | 2026-12-23 19:07 UTC | 1g 4s 99c | 1g 2s 92c | moving | 12 of 12 | 50 | +3% |
+| Iron Morningstar | 250606 | 1g 55s 0c | 2026-12-23 19:07 UTC | 1g 87s 50c | 1g 92s 99c | moving | 12 of 12 | 8 | -6% |
+| Ironwood Maul | 4777 | 1g 30s 70c | 2026-12-23 19:07 UTC | 97s 49c | 95s 42c | moving | 12 of 12 | 7 | +3% |
 | Ironwood Treebranch | 911 | 3g 99s 90c | 2026-12-23 10:27 UTC | 5g 99s 45c | 5g 99s 45c | moving | 6 of 12 | 2 |  |
-| Jagged Star | 15223 | 23s 60c | 2026-12-23 10:27 UTC | 23s 68c | 23s 66c | steady | 12 of 12 | 52 | +0% |
-| Jagged Star of Agility | 15223 | 1g 0s 0c | 2026-12-23 10:27 UTC | 33s 70c | 23s 77c | moving | 11 of 12 | 3 | +42% |
-| Jagged Star of Arcane Protection | 15223 | 2g 85s 12c | 2026-12-23 10:27 UTC | 26s 0c | 25s 0c | moving | 10 of 12 | 1 | +8% |
+| Jagged Star | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 68c | 23s 66c | steady | 12 of 12 | 58 | +0% |
+| Jagged Star of Agility | 15223 | 23s 60c | 2026-12-23 19:07 UTC | 23s 77c | 23s 70c | moving | 11 of 12 | 3 | +0% |
+| Jagged Star of Arcane Protection | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 70c | 23s 85c | moving | 10 of 12 | 1 | -1% |
 | Jagged Star of Defense | 15223 | 23s 60c | 2026-12-23 10:27 UTC | 23s 67c | 23s 68c | steady | 8 of 12 | 2 | +0% |
-| Jagged Star of Fire Protection | 15223 | 23s 67c | 2026-12-22 13:14 UTC | 23s 70c | 23s 69c | volatile | 10 of 12 | 2 | +0% |
+| Jagged Star of Fire Protection | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 70c | 23s 68c | volatile | 11 of 12 | 2 | +0% |
 | Jagged Star of Frost Protection | 15223 | 46s 74c | 2026-12-22 13:14 UTC | 35s 24c | 23s 72c | steady | 8 of 12 | 1 | +49% |
-| Jagged Star of Healing | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 23s 68c | 23s 68c | steady | 12 of 12 | 6 | +0% |
-| Jagged Star of Holy Wrath | 15223 | 23s 67c | 2026-12-22 13:14 UTC | 23s 70c | 52s 9c | volatile | 10 of 12 | 3 | -70% |
+| Jagged Star of Healing | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 68c | 23s 68c | steady | 12 of 12 | 6 | +0% |
+| Jagged Star of Holy Wrath | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 70c | 24s 50c | volatile | 11 of 12 | 3 | -71% |
 | Jagged Star of Intellect | 15223 | 36s 69c | 2026-11-24 16:00 UTC | 23s 73c |  | moving | 0 of 12 |  |  |
 | Jagged Star of Intellect (2) | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 23s 65c | 23s 66c | steady | 10 of 12 | 2 | +0% |
-| Jagged Star of Magic | 15223 | 23s 60c | 2026-12-23 10:27 UTC | 23s 68c | 23s 68c | steady | 12 of 12 | 5 | +0% |
-| Jagged Star of Nature Protection | 15223 | 23s 67c | 2026-12-22 13:14 UTC | 23s 73c | 23s 70c | moving | 9 of 12 | 2 | +0% |
-| Jagged Star of Power | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 23s 74c | 23s 68c | volatile | 12 of 12 | 2 | +0% |
+| Jagged Star of Magic | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 68c | 23s 68c | steady | 12 of 12 | 6 | +0% |
+| Jagged Star of Nature Protection | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 68c | 23s 68c | moving | 10 of 12 | 2 | -21% |
+| Jagged Star of Power | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 74c | 23s 68c | volatile | 12 of 12 | 2 | +0% |
 | Jagged Star of Shadow Protection | 15223 | 23s 67c | 2026-12-22 13:14 UTC | 23s 72c | 23s 68c | moving | 7 of 12 | 2 | -1% |
 | Jagged Star of Spirit | 15223 | 29s 99c | 2026-11-24 16:00 UTC | 23s 70c |  | moving | 0 of 12 |  |  |
-| Jagged Star of Spirit (2) | 15223 | 23s 62c | 2026-12-23 10:27 UTC | 23s 66c | 23s 67c | steady | 9 of 12 | 2 | +0% |
+| Jagged Star of Spirit (2) | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 66c | 23s 67c | steady | 9 of 12 | 2 | +0% |
 | Jagged Star of Stamina | 15223 | 29s 99c | 2026-11-24 16:00 UTC | 23s 73c |  | moving | 0 of 12 |  |  |
-| Jagged Star of Stamina (2) | 15223 | 59s 62c | 2026-12-23 10:27 UTC | 23s 70c | 23s 70c | steady | 10 of 12 | 2 | +0% |
-| Jagged Star of Strength | 15223 | 29s 98c | 2026-12-23 10:27 UTC | 29s 98c | 25s 15c | moving | 10 of 12 | 2 | +27% |
-| Jagged Star of the Bear | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 26s 54c | 26s 54c | volatile | 11 of 12 | 2 | +6% |
-| Jagged Star of the Boar | 15223 | 29s 65c | 2026-12-23 10:27 UTC | 23s 70c | 24s 10c | volatile | 12 of 12 | 4 | -57% |
-| Jagged Star of the Eagle | 15223 | 23s 70c | 2026-12-22 13:14 UTC | 23s 70c | 23s 70c | steady | 10 of 12 | 2 | +0% |
-| Jagged Star of the Falcon | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 23s 68c | 23s 69c | volatile | 12 of 12 | 2 | -31% |
-| Jagged Star of the Gorilla | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 34s 60c | 23s 77c | moving | 9 of 12 | 2 | +47% |
-| Jagged Star of the Monkey | 15223 | 23s 67c | 2026-12-22 13:14 UTC | 27s 7c | 23s 75c | volatile | 11 of 12 | 2 | +12% |
+| Jagged Star of Stamina (2) | 15223 | 23s 60c | 2026-12-23 19:07 UTC | 23s 70c | 23s 65c | steady | 10 of 12 | 2 | +0% |
+| Jagged Star of Strength | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 77c | 23s 71c | moving | 10 of 12 | 2 | +0% |
+| Jagged Star of the Bear | 15223 | 23s 60c | 2026-12-23 19:07 UTC | 26s 54c | 26s 54c | volatile | 11 of 12 | 2 | +6% |
+| Jagged Star of the Boar | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 68c | 23s 70c | volatile | 12 of 12 | 4 | -57% |
+| Jagged Star of the Eagle | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 70c | 23s 70c | steady | 11 of 12 | 3 | +0% |
+| Jagged Star of the Falcon | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 68c | 23s 69c | volatile | 12 of 12 | 2 | -31% |
+| Jagged Star of the Gorilla | 15223 | 23s 62c | 2026-12-23 19:07 UTC | 34s 60c | 23s 77c | moving | 9 of 12 | 2 | +47% |
+| Jagged Star of the Monkey | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 27s 7c | 23s 71c | volatile | 12 of 12 | 2 | +14% |
 | Jagged Star of the Owl | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 29s 97c | 29s 0c | moving | 11 of 12 | 1 | +24% |
-| Jagged Star of the Tiger | 15223 | 40s 0c | 2026-12-23 10:27 UTC | 30s 70c | 35s 0c | moving | 11 of 12 | 3 | -19% |
-| Jagged Star of the Whale | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 23s 68c | 23s 70c | steady | 11 of 12 | 3 | -9% |
-| Jagged Star of the Wolf | 15223 | 23s 61c | 2026-12-23 10:27 UTC | 23s 68c | 23s 69c | steady | 12 of 12 | 2 | +0% |
-| Kazon's Maul | 2058 | 5g 99s 99c | 2026-12-23 10:27 UTC | 8g 75s 0c | 15g 0s 0c | volatile | 12 of 12 | 3 | -70% |
-| Kobold Mining Mallet | 1389 | 4g 99s 0c | 2026-12-23 10:27 UTC | 4g 99s 0c | 4g 99s 0c | moving | 6 of 12 | 1 |  |
+| Jagged Star of the Tiger | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 79c | 33s 50c | moving | 11 of 12 | 4 | -37% |
+| Jagged Star of the Whale | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 68c | 23s 70c | steady | 11 of 12 | 3 | -9% |
+| Jagged Star of the Wolf | 15223 | 23s 59c | 2026-12-23 19:07 UTC | 23s 68c | 23s 69c | steady | 12 of 12 | 2 | +0% |
+| Kazon's Maul | 2058 | 8g 50s 0c | 2026-12-23 19:07 UTC | 8g 75s 0c | 15g 0s 0c | volatile | 12 of 12 | 3 | -70% |
+| Kobold Mining Mallet | 1389 | 4g 99s 0c | 2026-12-23 19:07 UTC | 4g 99s 0c | 4g 99s 0c | moving | 6 of 12 | 1 |  |
 | Kobold Mining Shovel | 1195 | 1g 98s 60c | 2026-12-15 20:23 UTC | 1g 98s 65c | 1g 98s 65c | moving | 3 of 12 | 1 | +22% |
 | Korg Bat | 1679 | 1g 0s 0c | 2026-12-23 10:27 UTC | 1g 0s 0c | 99s 94c | steady | 12 of 12 | 12 | +0% |
-| Kovork's Rattle | 5256 | 1g 9s 0c | 2026-12-23 10:27 UTC | 99s 5c | 1g 3s 54c | moving | 12 of 12 | 5 | -9% |
-| Large Bear Bone | 11411 | 14s 85c | 2026-12-23 10:27 UTC | 14s 99c | 14s 97c | steady | 12 of 12 | 28 | +0% |
-| Large Club | 2480 | 27s 25c | 2026-12-23 10:27 UTC | 27s 37c | 28s 92c | moving | 12 of 12 | 28 | -24% |
-| Large War Club | 3782 | 34s 96c | 2026-12-23 10:27 UTC | 34s 96c | 34s 96c | moving | 12 of 12 | 14 | -4% |
-| Last Month's Mutton | 19292 | 30g 61s 0c | 2026-12-23 10:27 UTC | 4g 0s 0c | 3g 49s 50c | volatile | 12 of 12 | 4 | +68% |
+| Kovork's Rattle | 5256 | 90s 0c | 2026-12-23 19:07 UTC | 95s 55c | 99s 54c | moving | 12 of 12 | 5 | -12% |
+| Large Bear Bone | 11411 | 14s 85c | 2026-12-23 19:07 UTC | 14s 99c | 14s 97c | steady | 12 of 12 | 32 | +0% |
+| Large Club | 2480 | 27s 0c | 2026-12-23 19:07 UTC | 27s 37c | 28s 92c | moving | 12 of 12 | 28 | -24% |
+| Large War Club | 3782 | 34s 95c | 2026-12-23 19:07 UTC | 34s 95c | 34s 96c | moving | 12 of 12 | 14 | -4% |
+| Last Month's Mutton | 19292 | 3g 0s 0c | 2026-12-23 19:07 UTC | 3g 50s 0c | 3g 0s 0c | volatile | 12 of 12 | 4 | +47% |
 | Last Year's Mutton | 19293 | 4g 50s 3c | 2026-12-23 10:27 UTC | 4g 50s 3c | 4g 0s 2c | moving | 4 of 12 | 2 |  |
-| Leaden Mace | 865 | 50s 80c | 2026-12-23 10:27 UTC | 50s 84c | 50s 84c | steady | 12 of 12 | 57 | +0% |
-| Leaden Mace of Agility | 865 | 50s 94c | 2026-12-22 13:14 UTC | 50s 96c | 50s 98c | volatile | 11 of 12 | 3 | -49% |
+| Leaden Mace | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 84c | 50s 84c | steady | 12 of 12 | 58 | +0% |
+| Leaden Mace of Agility | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 90c | 50s 96c | volatile | 12 of 12 | 2 | -66% |
 | Leaden Mace of Arcane Protection | 865 | 50s 98c | 2026-12-21 15:43 UTC | 50s 88c | 50s 82c | steady | 4 of 12 | 2 | +0% |
-| Leaden Mace of Defense | 865 | 50s 70c | 2026-12-19 21:49 UTC | 50s 95c | 50s 87c | steady | 7 of 12 | 2 | +0% |
+| Leaden Mace of Defense | 865 | 1g 50s 80c | 2026-12-23 19:07 UTC | 50s 85c | 50s 91c | volatile | 8 of 12 | 2 | +0% |
 | Leaden Mace of Fire Protection | 865 | 50s 95c | 2026-12-22 13:14 UTC | 50s 90c | 50s 90c | steady | 7 of 12 | 1 | +0% |
-| Leaden Mace of Frost Protection | 865 | 1g 3s 79c | 2026-12-22 13:14 UTC | 50s 95c | 1g 3s 81c | volatile | 9 of 12 | 2 | -75% |
-| Leaden Mace of Healing | 865 | 1g 25s 92c | 2026-12-23 10:27 UTC | 1g 50s 69c | 1g 25s 93c | volatile | 9 of 12 | 2 | +100% |
-| Leaden Mace of Holy Wrath | 865 | 1g 0s 0c | 2026-12-22 13:14 UTC | 1g 0s 0c | 52s 32c | volatile | 8 of 12 | 1 | +91% |
+| Leaden Mace of Frost Protection | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 87c | 1g 3s 80c | volatile | 10 of 12 | 2 | -75% |
+| Leaden Mace of Healing | 865 | 1g 25s 90c | 2026-12-23 19:07 UTC | 1g 50s 69c | 1g 25s 93c | volatile | 9 of 12 | 2 | +100% |
+| Leaden Mace of Holy Wrath | 865 | 50s 80c | 2026-12-23 19:07 UTC | 75s 49c | 51s 66c | volatile | 9 of 12 | 1 | +46% |
 | Leaden Mace of Intellect | 865 | 50s 90c | 2026-11-22 | 50s 90c |  | too new | 0 of 12 |  |  |
-| Leaden Mace of Intellect (2) | 865 | 99s 0c | 2026-12-23 10:27 UTC | 99s 0c | 99s 0c | volatile | 11 of 12 | 2 | +87% |
-| Leaden Mace of Magic | 865 | 1g 50s 85c | 2026-12-22 13:14 UTC | 50s 95c | 1g 0s 0c | volatile | 9 of 12 | 2 | -49% |
+| Leaden Mace of Intellect (2) | 865 | 50s 80c | 2026-12-23 19:07 UTC | 74s 93c | 52s 99c | volatile | 11 of 12 | 2 | +41% |
+| Leaden Mace of Magic | 865 | 1g 50s 85c | 2026-12-23 19:07 UTC | 1g 50s 85c | 1g 25s 0c | volatile | 10 of 12 | 2 | +51% |
 | Leaden Mace of Nature Protection | 865 | 1g 0s 0c | 2026-12-22 13:14 UTC | 75s 35c | 62s 81c | moving | 6 of 12 | 1 | +20% |
 | Leaden Mace of Power | 865 | 50s 89c | 2026-12-22 13:14 UTC | 50s 89c | 50s 89c | moving | 7 of 12 | 3 | -9% |
 | Leaden Mace of Shadow Protection | 865 | 50s 94c | 2026-12-22 13:14 UTC | 50s 89c | 50s 85c | steady | 7 of 12 | 1 | +0% |
-| Leaden Mace of Spirit | 865 | 50s 88c | 2026-11-23 15:51 UTC | 50s 88c |  | too new | 0 of 12 |  |  |
-| Leaden Mace of Spirit (2) | 865 | 50s 70c | 2026-12-19 21:49 UTC | 50s 85c | 50s 85c | steady | 8 of 12 | 2 | +0% |
+| Leaden Mace of Spirit | 865 | 50s 88c | 2026-11-23 | 50s 88c |  | too new | 0 of 12 |  |  |
+| Leaden Mace of Spirit (2) | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 82c | 50s 85c | steady | 9 of 12 | 2 | +0% |
 | Leaden Mace of Stamina | 865 | 50s 89c | 2026-11-24 16:00 UTC | 50s 89c |  | volatile | 0 of 12 |  |  |
-| Leaden Mace of Stamina (2) | 865 | 50s 99c | 2026-12-21 15:43 UTC | 50s 95c | 50s 89c | steady | 7 of 12 | 1 | +0% |
-| Leaden Mace of Strength | 865 | 50s 89c | 2026-12-22 13:14 UTC | 50s 94c | 50s 96c | steady | 9 of 12 | 2 | -2% |
-| Leaden Mace of the Bandit | 865 | 50s 94c | 2026-12-23 10:27 UTC | 50s 96c | 50s 94c | moving | 12 of 12 | 3 | +0% |
+| Leaden Mace of Stamina (2) | 865 | 60s 94c | 2026-12-23 19:07 UTC | 50s 99c | 50s 92c | steady | 8 of 12 | 1 | +0% |
+| Leaden Mace of Strength | 865 | 70s 67c | 2026-12-23 19:07 UTC | 50s 99c | 50s 97c | steady | 10 of 12 | 2 | +0% |
+| Leaden Mace of the Bandit | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 93c | 50s 92c | moving | 12 of 12 | 3 | +0% |
 | Leaden Mace of the Bear | 865 | 50s 80c | 2026-12-23 10:27 UTC | 80s 99c | 50s 96c | moving | 11 of 12 | 2 | +59% |
-| Leaden Mace of the Beast | 865 | 1g 88s 88c | 2026-12-23 10:27 UTC | 65s 47c | 50s 94c | moving | 12 of 12 | 2 | +29% |
-| Leaden Mace of the Boar | 865 | 50s 89c | 2026-12-22 13:14 UTC | 50s 88c | 50s 92c | steady | 10 of 12 | 2 | +0% |
-| Leaden Mace of the Champion | 865 | 1g 54s 0c | 2026-12-23 10:27 UTC | 2g 27s 42c | 54s 0c | volatile | 8 of 12 | 1 | +325% |
-| Leaden Mace of the Channeler | 865 | 2g 3s 84c | 2026-12-22 13:14 UTC | 1g 89s 42c | 1g 0s 1c | volatile | 11 of 12 | 2 | +151% |
-| Leaden Mace of the Defender | 865 | 50s 89c | 2026-12-22 13:14 UTC | 58s 37c | 58s 41c | volatile | 10 of 12 | 2 | -25% |
-| Leaden Mace of the Eagle | 865 | 50s 89c | 2026-12-22 13:14 UTC | 50s 88c | 50s 89c | moving | 10 of 12 | 2 | +0% |
-| Leaden Mace of the Elder | 865 | 1g 95s 94c | 2026-12-22 13:14 UTC | 1g 58s 39c | 1g 20s 75c | volatile | 10 of 12 | 2 | +58% |
-| Leaden Mace of the Falcon | 865 | 50s 80c | 2026-12-23 10:27 UTC | 50s 86c | 50s 96c | steady | 9 of 12 | 3 | -4% |
-| Leaden Mace of the Gorilla | 865 | 50s 94c | 2026-12-22 13:14 UTC | 50s 94c | 50s 90c | steady | 10 of 12 | 2 | +0% |
-| Leaden Mace of the Hierophant | 865 | 50s 89c | 2026-12-22 13:14 UTC | 50s 93c | 50s 98c | steady | 9 of 12 | 2 | +0% |
-| Leaden Mace of the Monkey | 865 | 79s 0c | 2026-12-23 10:27 UTC | 87s 0c | 87s 0c | volatile | 12 of 12 | 2 | -3% |
-| Leaden Mace of the Owl | 865 | 50s 89c | 2026-12-23 10:27 UTC | 50s 89c | 50s 92c | steady | 10 of 12 | 2 | +0% |
-| Leaden Mace of the Physician | 865 | 90s 80c | 2026-12-22 13:14 UTC | 1g 38s 50c | 90s 80c | volatile | 11 of 12 | 2 | +172% |
-| Leaden Mace of the Prophet | 865 | 1g 25s 93c | 2026-12-22 13:14 UTC | 1g 7s 43c | 1g 25s 93c | volatile | 9 of 12 | 3 | -37% |
-| Leaden Mace of the Sorcerer | 865 | 2g 35s 88c | 2026-12-23 10:27 UTC | 1g 95s 99c | 1g 99s 96c | volatile | 11 of 12 | 2 | -2% |
-| Leaden Mace of the Tiger | 865 | 2g 90s 0c | 2026-12-22 13:14 UTC | 1g 42s 93c | 50s 99c | volatile | 7 of 12 | 1 | +181% |
-| Leaden Mace of the Whale | 865 | 80s 98c | 2026-12-23 10:27 UTC | 80s 98c | 50s 97c | moving | 8 of 12 | 2 | +59% |
-| Leaden Mace of the Wolf | 865 | 88s 70c | 2026-12-22 13:14 UTC | 50s 95c | 50s 91c | moving | 10 of 12 | 2 | +0% |
-| Looming Gavel | 13048 | 6g 91s 0c | 2026-12-23 10:27 UTC | 3g 64s 49c | 2g 51s 50c | volatile | 12 of 12 | 14 | +83% |
-| Mace | 852 | 20s 98c | 2026-12-23 10:27 UTC | 44s 49c | 34s 92c | volatile | 12 of 12 | 4 | +44% |
-| Mass of McGowan | 13006 | 24g 99s 99c | 2026-12-23 10:27 UTC | 23g 99s 99c | 25g 67s 50c | moving | 12 of 12 | 10 | -19% |
-| Masterwork Stormhammer | 12794 | 69g 95s 99c | 2026-12-23 10:27 UTC | 67g 97s 95c | 76g 36s 74c | steady | 12 of 12 | 6 | -12% |
+| Leaden Mace of the Beast | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 90c | 50s 90c | steady | 12 of 12 | 2 | +0% |
+| Leaden Mace of the Boar | 865 | 89s 95c | 2026-12-23 19:07 UTC | 50s 88c | 50s 95c | steady | 11 of 12 | 2 | +0% |
+| Leaden Mace of the Champion | 865 | 50s 80c | 2026-12-23 19:07 UTC | 1g 75s 91c | 53s 50c | volatile | 8 of 12 | 1 | +229% |
+| Leaden Mace of the Channeler | 865 | 50s 80c | 2026-12-23 19:07 UTC | 1g 12s 92c | 75s 48c | volatile | 12 of 12 | 2 | +50% |
+| Leaden Mace of the Defender | 865 | 1g 11s 88c | 2026-12-23 19:07 UTC | 58s 37c | 65s 86c | volatile | 11 of 12 | 2 | -26% |
+| Leaden Mace of the Eagle | 865 | 1g 75s 80c | 2026-12-23 19:07 UTC | 50s 88c | 50s 89c | moving | 11 of 12 | 2 | -37% |
+| Leaden Mace of the Elder | 865 | 1g 80s 87c | 2026-12-23 19:07 UTC | 1g 50s 85c | 1g 20s 84c | volatile | 11 of 12 | 2 | +25% |
+| Leaden Mace of the Falcon | 865 | 50s 88c | 2026-12-23 19:07 UTC | 50s 86c | 50s 96c | steady | 9 of 12 | 3 | -4% |
+| Leaden Mace of the Gorilla | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 87c | 50s 87c | steady | 11 of 12 | 2 | +0% |
+| Leaden Mace of the Hierophant | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 89c | 50s 93c | steady | 10 of 12 | 2 | +0% |
+| Leaden Mace of the Monkey | 865 | 50s 80c | 2026-12-23 19:07 UTC | 74s 50c | 75s 50c | volatile | 12 of 12 | 2 | -17% |
+| Leaden Mace of the Owl | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 87c | 50s 92c | steady | 10 of 12 | 2 | +0% |
+| Leaden Mace of the Physician | 865 | 50s 80c | 2026-12-23 19:07 UTC | 94s 40c | 90s 80c | volatile | 12 of 12 | 2 | +82% |
+| Leaden Mace of the Prophet | 865 | 99s 99c | 2026-12-23 19:07 UTC | 94s 46c | 1g 12s 96c | volatile | 10 of 12 | 2 | -44% |
+| Leaden Mace of the Sorcerer | 865 | 50s 80c | 2026-12-23 19:07 UTC | 80s 99c | 1g 99s 96c | moving | 11 of 12 | 2 | -59% |
+| Leaden Mace of the Tiger | 865 | 50s 80c | 2026-12-23 19:07 UTC | 95s 87c | 50s 94c | volatile | 8 of 12 | 1 | +88% |
+| Leaden Mace of the Whale | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 98c | 50s 95c | steady | 8 of 12 | 2 | +0% |
+| Leaden Mace of the Wolf | 865 | 50s 80c | 2026-12-23 19:07 UTC | 50s 84c | 50s 87c | moving | 11 of 12 | 1 | +0% |
+| Looming Gavel | 13048 | 3g 99s 99c | 2026-12-23 19:07 UTC | 3g 50s 48c | 2g 51s 50c | volatile | 12 of 12 | 16 | +76% |
+| Mace | 852 | 25s 97c | 2026-12-23 19:07 UTC | 44s 49c | 34s 92c | volatile | 12 of 12 | 4 | +44% |
+| Mass of McGowan | 13006 | 22g 99s 99c | 2026-12-23 19:07 UTC | 23g 0s 0c | 25g 67s 50c | moving | 12 of 12 | 10 | -23% |
+| Masterwork Stormhammer | 12794 | 69g 95s 88c | 2026-12-23 19:07 UTC | 67g 97s 89c | 76g 36s 74c | steady | 12 of 12 | 7 | -12% |
 | Maul | 924 | 1g 1s 0c | 2026-12-03 | 1g 25s 4c |  | moving | 0 of 12 |  |  |
-| Midnight Mace | 936 | 2g 13s 9c | 2026-12-23 10:27 UTC | 2g 6s 4c | 1g 60s 69c | moving | 12 of 12 | 17 | +47% |
-| Mighty Iron Hammer | 3492 | 88s 18c | 2026-12-23 10:27 UTC | 1g 2s 58c | 1g 3s 62c | moving | 12 of 12 | 16 | -1% |
-| Mithril Warhammer | 250608 | 1g 17s 99c | 2026-12-23 10:27 UTC | 1g 14s 49c | 1g 47s 80c | volatile | 12 of 12 | 24 | -36% |
+| Midnight Mace | 936 | 1g 99s 0c | 2026-12-23 19:07 UTC | 1g 98s 99c | 1g 60s 69c | moving | 12 of 12 | 17 | +42% |
+| Mighty Iron Hammer | 3492 | 85s 16c | 2026-12-23 19:07 UTC | 1g 2s 58c | 1g 3s 62c | moving | 12 of 12 | 18 | -1% |
+| Mithril Warhammer | 250608 | 1g 17s 99c | 2026-12-23 19:07 UTC | 1g 14s 49c | 1g 47s 80c | volatile | 12 of 12 | 33 | -36% |
 | Mo'grosh Masher | 2821 | 5g 99s 0c | 2026-12-23 10:27 UTC | 6g 99s 0c | 6g 99s 0c | steady | 6 of 12 | 1 |  |
 | Molok's Masher | 282702 | 2g 29s 0c | 2026-12-19 21:49 UTC | 2g 29s 0c | 3g 0s 33c | volatile | 5 of 12 | 1 | -24% |
-| Morning Star | 2532 | 9g 58s 0c | 2026-12-16 04:15 UTC | 10g 7s 90c | 10g 7s 90c | moving | 4 of 12 | 1 | +25% |
-| Mug O' Hurt | 4090 | 2g 49s 93c | 2026-12-23 10:27 UTC | 2g 78s 45c | 2g 45s 45c | moving | 12 of 12 | 15 | +20% |
-| Murphstar | 1207 | 98s 71c | 2026-12-23 10:27 UTC | 98s 87c | 98s 84c | steady | 12 of 12 | 66 | +0% |
+| Morning Star | 2532 | 9g 9s 9c | 2026-12-23 19:07 UTC | 9g 9s 9c | 9g 58s 0c | steady | 5 of 12 | 1 |  |
+| Mug O' Hurt | 4090 | 2g 39s 93c | 2026-12-23 19:07 UTC | 2g 78s 45c | 2g 40s 48c | moving | 12 of 12 | 15 | +20% |
+| Murphstar | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 87c | 98s 84c | steady | 12 of 12 | 66 | +0% |
 | Murphstar of Agility | 1207 | 98s 84c | 2026-12-23 10:27 UTC | 98s 84c | 98s 88c | steady | 11 of 12 | 1 | +0% |
 | Murphstar of Arcane Protection | 1207 | 1g 98s 85c | 2026-12-23 10:27 UTC | 99s 77c | 98s 89c | steady | 12 of 12 | 1 | +1% |
-| Murphstar of Defense | 1207 | 98s 85c | 2026-12-22 13:14 UTC | 99s 0c | 98s 91c | steady | 9 of 12 | 2 | +0% |
+| Murphstar of Defense | 1207 | 1g 30s 97c | 2026-12-23 19:07 UTC | 1g 0s 0c | 98s 95c | steady | 10 of 12 | 2 | +1% |
 | Murphstar of Fire Protection | 1207 | 98s 85c | 2026-12-23 10:27 UTC | 1g 97s 84c | 98s 89c | volatile | 10 of 12 | 1 | +100% |
 | Murphstar of Frost Protection | 1207 | 1g 27s 16c | 2026-12-22 13:14 UTC | 1g 27s 16c | 1g 27s 16c | moving | 9 of 12 | 2 | -12% |
-| Murphstar of Healing | 1207 | 1g 98s 79c | 2026-12-23 10:27 UTC | 1g 55s 0c | 1g 45s 95c | moving | 11 of 12 | 3 | +27% |
-| Murphstar of Holy Wrath | 1207 | 98s 88c | 2026-12-22 13:14 UTC | 1g 0s 78c | 98s 88c | steady | 9 of 12 | 2 | +2% |
+| Murphstar of Healing | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 99s 0c | 99s 0c | volatile | 11 of 12 | 3 | -19% |
+| Murphstar of Holy Wrath | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 88c | 98s 87c | steady | 10 of 12 | 2 | +0% |
 | Murphstar of Intellect | 1207 | 98s 85c | 2026-11-24 16:00 UTC | 98s 85c |  | steady | 0 of 12 |  |  |
 | Murphstar of Intellect (2) | 1207 | 98s 84c | 2026-12-22 13:14 UTC | 99s 0c | 1g 14s 49c | moving | 10 of 12 | 2 | -37% |
 | Murphstar of Magic | 1207 | 1g 50s 0c | 2026-12-21 15:43 UTC | 3g 48s 68c | 1g 98s 69c | volatile | 9 of 12 | 1 | +115% |
 | Murphstar of Nature Protection | 1207 | 98s 78c | 2026-12-19 21:49 UTC | 98s 91c | 98s 83c | steady | 8 of 12 | 2 | +0% |
-| Murphstar of Power | 1207 | 1g 4s 0c | 2026-12-21 15:43 UTC | 1g 2s 43c | 98s 85c | moving | 8 of 12 | 2 | +4% |
-| Murphstar of Shadow Protection | 1207 | 98s 82c | 2026-12-23 10:27 UTC | 1g 20s 0c | 98s 88c | steady | 11 of 12 | 1 | +21% |
+| Murphstar of Power | 1207 | 1g 48s 99c | 2026-12-23 19:07 UTC | 1g 16s 99c | 98s 91c | steady | 9 of 12 | 3 | +18% |
+| Murphstar of Shadow Protection | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 1g 20s 0c | 98s 88c | steady | 11 of 12 | 1 | +21% |
 | Murphstar of Spirit | 1207 | 98s 84c | 2026-11-24 16:00 UTC | 98s 86c |  | steady | 0 of 12 |  |  |
-| Murphstar of Spirit (2) | 1207 | 1g 27s 16c | 2026-12-23 10:27 UTC | 1g 20s 0c | 1g 20s 0c | volatile | 11 of 12 | 1 | -19% |
+| Murphstar of Spirit (2) | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 99s 0c | 99s 0c | volatile | 11 of 12 | 1 | -34% |
 | Murphstar of Stamina | 1207 | 1g 45s 37c | 2026-11-24 16:00 UTC | 1g 22s 11c |  | too new | 0 of 12 |  |  |
 | Murphstar of Stamina (2) | 1207 | 2g 0s 0c | 2026-12-22 13:14 UTC | 99s 0c | 98s 85c | steady | 10 of 12 | 2 | +0% |
-| Murphstar of Strength | 1207 | 98s 87c | 2026-12-22 13:14 UTC | 98s 87c | 98s 86c | steady | 10 of 12 | 3 | +0% |
-| Murphstar of the Bandit | 1207 | 98s 80c | 2026-12-23 10:27 UTC | 98s 84c | 98s 84c | steady | 11 of 12 | 3 | +0% |
-| Murphstar of the Bear | 1207 | 98s 84c | 2026-12-23 10:27 UTC | 98s 84c | 98s 85c | steady | 8 of 12 | 2 | +0% |
+| Murphstar of Strength | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 87c | 98s 85c | steady | 11 of 12 | 3 | +0% |
+| Murphstar of the Bandit | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 84c | 98s 84c | steady | 11 of 12 | 3 | +0% |
+| Murphstar of the Bear | 1207 | 1g 28s 71c | 2026-12-23 19:07 UTC | 98s 84c | 98s 85c | steady | 8 of 12 | 2 | +0% |
 | Murphstar of the Beast | 1207 | 98s 79c | 2026-12-23 10:27 UTC | 1g 4s 99c | 98s 91c | volatile | 11 of 12 | 2 | +6% |
-| Murphstar of the Boar | 1207 | 1g 15s 0c | 2026-12-22 13:14 UTC | 1g 15s 0c | 98s 86c | steady | 10 of 12 | 2 | +16% |
-| Murphstar of the Champion | 1207 | 98s 87c | 2026-12-22 13:14 UTC | 98s 88c | 98s 88c | steady | 10 of 12 | 2 | +0% |
-| Murphstar of the Channeler | 1207 | 1g 50s 71c | 2026-12-23 10:27 UTC | 1g 50s 71c | 1g 50s 0c | moving | 11 of 12 | 1 | +15% |
-| Murphstar of the Defender | 1207 | 98s 85c | 2026-12-16 04:15 UTC | 98s 88c | 98s 88c | moving | 4 of 12 | 2 | +0% |
+| Murphstar of the Boar | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 1g 15s 0c | 98s 85c | steady | 11 of 12 | 2 | +16% |
+| Murphstar of the Champion | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 88c | 98s 87c | steady | 11 of 12 | 1 | +0% |
+| Murphstar of the Channeler | 1207 | 3g 98s 71c | 2026-12-23 19:07 UTC | 1g 50s 71c | 1g 50s 0c | moving | 11 of 12 | 1 | +15% |
+| Murphstar of the Defender | 1207 | 1g 98s 79c | 2026-12-23 19:07 UTC | 1g 98s 79c | 98s 91c | volatile | 5 of 12 | 1 |  |
 | Murphstar of the Eagle | 1207 | 98s 84c | 2026-12-22 13:14 UTC | 98s 90c | 98s 90c | steady | 8 of 12 | 2 | +0% |
-| Murphstar of the Elder | 1207 | 1g 20s 50c | 2026-12-22 13:14 UTC | 2g 50s 30c | 1g 40s 28c | volatile | 10 of 12 | 2 | +118% |
+| Murphstar of the Elder | 1207 | 1g 10s 0c | 2026-12-23 19:07 UTC | 2g 50s 30c | 1g 30s 0c | volatile | 11 of 12 | 2 | +150% |
 | Murphstar of the Falcon | 1207 | 1g 49s 80c | 2026-12-19 21:49 UTC | 98s 91c | 98s 89c | moving | 8 of 12 | 2 | +0% |
-| Murphstar of the Gorilla | 1207 | 98s 90c | 2026-12-22 13:14 UTC | 98s 90c | 98s 87c | steady | 11 of 12 | 2 | +0% |
-| Murphstar of the Hierophant | 1207 | 98s 79c | 2026-12-23 10:27 UTC | 1g 89s 10c | 1g 50s 90c | moving | 11 of 12 | 2 | +51% |
-| Murphstar of the Monkey | 1207 | 2g 98s 70c | 2026-12-23 10:27 UTC | 99s 0c | 99s 0c | moving | 12 of 12 | 2 | -10% |
-| Murphstar of the Owl | 1207 | 1g 80s 0c | 2026-12-23 10:27 UTC | 98s 95c | 98s 86c | steady | 12 of 12 | 2 | +0% |
-| Murphstar of the Physician | 1207 | 98s 71c | 2026-12-23 10:27 UTC | 99s 0c | 1g 0s 55c | moving | 11 of 12 | 2 | -21% |
-| Murphstar of the Prophet | 1207 | 98s 84c | 2026-12-22 13:14 UTC | 1g 33s 83c | 1g 20s 0c | volatile | 11 of 12 | 3 | +35% |
+| Murphstar of the Gorilla | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 90c | 98s 86c | steady | 12 of 12 | 2 | +0% |
+| Murphstar of the Hierophant | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 1g 89s 10c | 1g 50s 90c | moving | 11 of 12 | 2 | +51% |
+| Murphstar of the Monkey | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 92c | 98s 92c | steady | 12 of 12 | 2 | -10% |
+| Murphstar of the Owl | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 87c | 98s 85c | steady | 12 of 12 | 2 | +0% |
+| Murphstar of the Physician | 1207 | 1g 25s 0c | 2026-12-23 19:07 UTC | 99s 0c | 1g 0s 55c | moving | 11 of 12 | 2 | -21% |
+| Murphstar of the Prophet | 1207 | 1g 20s 50c | 2026-12-23 19:07 UTC | 1g 23s 83c | 1g 20s 25c | moving | 12 of 12 | 3 | +25% |
 | Murphstar of the Sorcerer | 1207 | 2g 59s 0c | 2026-12-19 21:49 UTC | 1g 97s 90c | 1g 97s 90c | volatile | 5 of 12 | 3 | -31% |
-| Murphstar of the Tiger | 1207 | 98s 83c | 2026-12-23 10:27 UTC | 1g 49s 50c | 98s 95c | volatile | 12 of 12 | 3 | +51% |
-| Murphstar of the Whale | 1207 | 1g 4s 99c | 2026-12-23 10:27 UTC | 1g 4s 99c | 1g 4s 99c | volatile | 11 of 12 | 2 | -47% |
-| Murphstar of the Wolf | 1207 | 98s 87c | 2026-12-22 13:14 UTC | 98s 88c | 98s 87c | steady | 11 of 12 | 2 | +0% |
-| Oak Mallet | 3193 | 20s 90c | 2026-12-23 10:27 UTC | 20s 84c | 20s 80c | steady | 12 of 12 | 56 | +0% |
-| Oak Mallet of Agility | 3193 | 1g 69s 52c | 2026-12-23 10:27 UTC | 77s 99c | 77s 99c | moving | 10 of 12 | 4 | -7% |
-| Oak Mallet of Arcane Protection | 3193 | 32s 67c | 2026-12-23 10:27 UTC | 46s 0c | 33s 0c | volatile | 11 of 12 | 1 | +120% |
-| Oak Mallet of Defense | 3193 | 30s 0c | 2026-12-23 10:27 UTC | 30s 0c | 26s 0c | moving | 6 of 12 | 2 | +44% |
-| Oak Mallet of Fire Protection | 3193 | 35s 0c | 2026-12-22 13:14 UTC | 36s 85c | 34s 0c | moving | 10 of 12 | 1 | +21% |
+| Murphstar of the Tiger | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 1g 49s 50c | 98s 95c | volatile | 12 of 12 | 3 | +51% |
+| Murphstar of the Whale | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 1g 1s 99c | 1g 4s 99c | volatile | 11 of 12 | 2 | -49% |
+| Murphstar of the Wolf | 1207 | 98s 71c | 2026-12-23 19:07 UTC | 98s 88c | 98s 87c | steady | 12 of 12 | 2 | +0% |
+| Oak Mallet | 3193 | 20s 85c | 2026-12-23 19:07 UTC | 20s 82c | 20s 80c | steady | 12 of 12 | 57 | +0% |
+| Oak Mallet of Agility | 3193 | 80s 52c | 2026-12-23 19:07 UTC | 77s 99c | 77s 99c | moving | 10 of 12 | 4 | -7% |
+| Oak Mallet of Arcane Protection | 3193 | 33s 0c | 2026-12-23 19:07 UTC | 46s 0c | 33s 0c | volatile | 11 of 12 | 1 | +120% |
+| Oak Mallet of Defense | 3193 | 30s 0c | 2026-12-23 19:07 UTC | 30s 0c | 26s 0c | moving | 6 of 12 | 2 | +44% |
+| Oak Mallet of Fire Protection | 3193 | 20s 89c | 2026-12-23 19:07 UTC | 34s 0c | 33s 0c | moving | 11 of 12 | 1 | +12% |
 | Oak Mallet of Frost Protection | 3193 | 22s 0c | 2026-12-22 13:14 UTC | 22s 0c | 24s 50c | volatile | 9 of 12 | 1 | -10% |
-| Oak Mallet of Healing | 3193 | 49s 99c | 2026-12-23 10:27 UTC | 21s 39c | 26s 39c | volatile | 12 of 12 | 5 | -43% |
+| Oak Mallet of Healing | 3193 | 20s 90c | 2026-12-23 19:07 UTC | 20s 84c | 21s 45c | volatile | 12 of 12 | 5 | -44% |
 | Oak Mallet of Holy Wrath | 3193 | 2g 48s 64c | 2026-12-22 13:14 UTC | 70s 90c | 53s 7c | volatile | 8 of 12 | 1 | +77% |
 | Oak Mallet of Intellect | 3193 | 35s 0c | 2026-11-24 16:00 UTC | 35s 0c |  | moving | 0 of 12 |  |  |
-| Oak Mallet of Intellect (2) | 3193 | 20s 90c | 2026-12-23 10:27 UTC | 20s 85c | 20s 89c | moving | 9 of 12 | 2 | +0% |
-| Oak Mallet of Magic | 3193 | 20s 90c | 2026-12-23 10:27 UTC | 21s 44c | 21s 44c | volatile | 12 of 12 | 4 | -47% |
+| Oak Mallet of Intellect (2) | 3193 | 80s 90c | 2026-12-23 19:07 UTC | 20s 85c | 20s 89c | moving | 9 of 12 | 2 | +0% |
+| Oak Mallet of Magic | 3193 | 20s 85c | 2026-12-23 19:07 UTC | 21s 41c | 21s 43c | volatile | 12 of 12 | 4 | -47% |
 | Oak Mallet of Nature Protection | 3193 | 20s 90c | 2026-12-23 10:27 UTC | 28s 33c | 20s 89c | moving | 9 of 12 | 2 | +36% |
-| Oak Mallet of Power | 3193 | 1g 20s 67c | 2026-12-23 10:27 UTC | 66s 0c | 1g 9s 10c | volatile | 11 of 12 | 3 | -47% |
-| Oak Mallet of Shadow Protection | 3193 | 20s 90c | 2026-12-23 10:27 UTC | 46s 58c | 35s 39c | volatile | 12 of 12 | 2 | +33% |
+| Oak Mallet of Power | 3193 | 1g 20s 0c | 2026-12-23 19:07 UTC | 66s 0c | 1g 9s 10c | volatile | 11 of 12 | 4 | -47% |
+| Oak Mallet of Shadow Protection | 3193 | 60s 0c | 2026-12-23 19:07 UTC | 46s 58c | 35s 39c | volatile | 12 of 12 | 2 | +33% |
 | Oak Mallet of Spirit | 3193 | 20s 69c | 2026-11-24 16:00 UTC | 20s 69c |  | steady | 0 of 12 |  |  |
 | Oak Mallet of Spirit (2) | 3193 | 20s 90c | 2026-12-23 10:27 UTC | 21s 45c | 20s 84c | moving | 12 of 12 | 2 | +3% |
 | Oak Mallet of Stamina | 3193 | 20s 69c | 2026-11-24 16:00 UTC | 20s 70c |  | too new | 0 of 12 |  |  |
-| Oak Mallet of Stamina (2) | 3193 | 22s 0c | 2026-12-22 13:14 UTC | 26s 44c | 33s 90c | volatile | 9 of 12 | 3 | -57% |
-| Oak Mallet of Strength | 3193 | 72s 0c | 2026-12-23 10:27 UTC | 72s 0c | 80s 0c | moving | 10 of 12 | 4 | -21% |
-| Oak Mallet of the Bear | 3193 | 95s 0c | 2026-12-23 10:27 UTC | 90s 50c | 85s 50c | moving | 12 of 12 | 3 | +9% |
-| Oak Mallet of the Boar | 3193 | 85s 0c | 2026-12-23 10:27 UTC | 52s 94c | 75s 27c | moving | 12 of 12 | 3 | -34% |
-| Oak Mallet of the Eagle | 3193 | 49s 99c | 2026-12-23 10:27 UTC | 49s 99c | 50s 99c | volatile | 11 of 12 | 2 | -16% |
-| Oak Mallet of the Falcon | 3193 | 45s 0c | 2026-12-23 10:27 UTC | 55s 0c | 50s 0c | volatile | 8 of 12 | 2 | +164% |
-| Oak Mallet of the Gorilla | 3193 | 86s 0c | 2026-12-23 10:27 UTC | 87s 0c | 87s 0c | volatile | 11 of 12 | 3 | -11% |
-| Oak Mallet of the Monkey | 3193 | 81s 0c | 2026-12-23 10:27 UTC | 79s 50c | 85s 0c | moving | 12 of 12 | 3 | -14% |
-| Oak Mallet of the Owl | 3193 | 20s 90c | 2026-12-23 10:27 UTC | 26s 44c | 40s 0c | moving | 11 of 12 | 3 | -47% |
-| Oak Mallet of the Tiger | 3193 | 1g 2s 0c | 2026-12-23 10:27 UTC | 1g 2s 0c | 1g 0s 0c | moving | 9 of 12 | 3 | +24% |
-| Oak Mallet of the Whale | 3193 | 20s 90c | 2026-12-23 10:27 UTC | 22s 0c | 21s 45c | steady | 6 of 12 | 1 | +6% |
-| Oak Mallet of the Wolf | 3193 | 34s 99c | 2026-12-23 10:27 UTC | 34s 99c | 35s 47c | volatile | 11 of 12 | 4 | -42% |
+| Oak Mallet of Stamina (2) | 3193 | 50s 80c | 2026-12-23 19:07 UTC | 32s 89c | 34s 39c | volatile | 10 of 12 | 2 | -31% |
+| Oak Mallet of Strength | 3193 | 1g 21s 0c | 2026-12-23 19:07 UTC | 72s 0c | 80s 0c | moving | 10 of 12 | 4 | -21% |
+| Oak Mallet of the Bear | 3193 | 76s 0c | 2026-12-23 19:07 UTC | 85s 50c | 85s 0c | moving | 12 of 12 | 3 | +3% |
+| Oak Mallet of the Boar | 3193 | 60s 0c | 2026-12-23 19:07 UTC | 52s 94c | 65s 27c | moving | 12 of 12 | 3 | -34% |
+| Oak Mallet of the Eagle | 3193 | 20s 89c | 2026-12-23 19:07 UTC | 20s 89c | 50s 99c | volatile | 11 of 12 | 2 | -65% |
+| Oak Mallet of the Falcon | 3193 | 44s 0c | 2026-12-23 19:07 UTC | 55s 0c | 50s 0c | volatile | 8 of 12 | 2 | +164% |
+| Oak Mallet of the Gorilla | 3193 | 59s 99c | 2026-12-23 19:07 UTC | 87s 0c | 87s 0c | volatile | 11 of 12 | 3 | -11% |
+| Oak Mallet of the Monkey | 3193 | 89s 0c | 2026-12-23 19:07 UTC | 79s 50c | 85s 0c | moving | 12 of 12 | 3 | -14% |
+| Oak Mallet of the Owl | 3193 | 20s 89c | 2026-12-23 19:07 UTC | 26s 44c | 40s 0c | moving | 11 of 12 | 3 | -47% |
+| Oak Mallet of the Tiger | 3193 | 1g 1s 0c | 2026-12-23 19:07 UTC | 1g 1s 0c | 1g 0s 0c | moving | 9 of 12 | 4 | +23% |
+| Oak Mallet of the Whale | 3193 | 25s 89c | 2026-12-23 19:07 UTC | 22s 0c | 21s 45c | steady | 6 of 12 | 2 | +6% |
+| Oak Mallet of the Wolf | 3193 | 34s 99c | 2026-12-23 19:07 UTC | 34s 99c | 35s 47c | volatile | 11 of 12 | 4 | -42% |
 | Ornamental Mace | 1815 | 3s 70c | 2026-12-23 10:27 UTC | 3s 87c | 3s 75c | steady | 12 of 12 | 9 | +5% |
-| Oscillating Power Hammer | 9488 | 7g 99s 0c | 2026-12-23 10:27 UTC | 5g 3s 84c | 4g 96s 50c | moving | 12 of 12 | 6 | +1% |
-| Painbringer | 15265 | 5g 16s 0c | 2026-12-23 10:27 UTC | 4g 98s 70c | 4g 99s 25c | steady | 12 of 12 | 87 | -1% |
-| Painbringer of Agility | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 4g 99s 99c | 5g 21s 39c | steady | 10 of 12 | 2 | -9% |
+| Oscillating Power Hammer | 9488 | 5g 99s 99c | 2026-12-23 19:07 UTC | 5g 3s 84c | 4g 96s 50c | moving | 12 of 12 | 6 | +1% |
+| Painbringer | 15265 | 4g 99s 0c | 2026-12-23 19:07 UTC | 4g 98s 45c | 4g 99s 0c | steady | 12 of 12 | 96 | -1% |
+| Painbringer of Agility | 15265 | 4g 99s 94c | 2026-12-23 19:07 UTC | 4g 99s 94c | 5g 21s 39c | steady | 10 of 12 | 3 | -9% |
 | Painbringer of Arcane Protection | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 10s 0c | 5g 50s 0c | moving | 11 of 12 | 2 | -32% |
-| Painbringer of Defense | 15265 | 5g 18s 0c | 2026-12-23 10:27 UTC | 5g 8s 99c | 5g 6s 50c | steady | 12 of 12 | 3 | +0% |
-| Painbringer of Fire Protection | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 19s 49c | 5g 21s 99c | moving | 12 of 12 | 2 | -3% |
-| Painbringer of Frost Protection | 15265 | 5g 20s 0c | 2026-12-22 13:14 UTC | 4g 93s 94c | 5g 8s 0c | moving | 11 of 12 | 1 | -18% |
-| Painbringer of Healing | 15265 | 5g 21s 99c | 2026-12-22 13:14 UTC | 6g 24s 70c | 6g 49s 90c | moving | 11 of 12 | 3 | -3% |
-| Painbringer of Holy Wrath | 15265 | 7g 1s 0c | 2026-12-22 13:14 UTC | 4g 97s 90c | 4g 99s 50c | moving | 9 of 12 | 2 | -10% |
-| Painbringer of Intellect (2) | 15265 | 5g 16s 0c | 2026-12-23 10:27 UTC | 4g 98s 70c | 4g 99s 98c | steady | 9 of 12 | 3 | -14% |
-| Painbringer of Magic | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 19s 45c | 5g 35s 45c | moving | 12 of 12 | 4 | -11% |
-| Painbringer of Nature Protection | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 8s 50c | 5g 18s 50c | moving | 12 of 12 | 4 | -5% |
-| Painbringer of Power | 15265 | 10g 0s 0c | 2026-12-23 10:27 UTC | 5g 11s 95c | 5g 32s 0c | moving | 12 of 12 | 2 | -6% |
-| Painbringer of Shadow Protection | 15265 | 5g 84s 90c | 2026-12-23 10:27 UTC | 5g 84s 90c | 6g 11s 97c | volatile | 9 of 12 | 2 | -5% |
+| Painbringer of Defense | 15265 | 4g 99s 0c | 2026-12-23 19:07 UTC | 4g 99s 49c | 5g 2s 49c | steady | 12 of 12 | 3 | -1% |
+| Painbringer of Fire Protection | 15265 | 4g 99s 94c | 2026-12-23 19:07 UTC | 5g 11s 44c | 5g 21s 99c | moving | 12 of 12 | 2 | -4% |
+| Painbringer of Frost Protection | 15265 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 98s 95c | 5g 4s 0c | steady | 12 of 12 | 1 | -13% |
+| Painbringer of Healing | 15265 | 5g 12s 99c | 2026-12-23 19:07 UTC | 5g 59s 25c | 6g 30s 93c | moving | 12 of 12 | 3 | -14% |
+| Painbringer of Holy Wrath | 15265 | 6g 0s 80c | 2026-12-23 19:07 UTC | 4g 99s 50c | 5g 10s 24c | moving | 10 of 12 | 2 | -4% |
+| Painbringer of Intellect (2) | 15265 | 5g 0s 90c | 2026-12-23 19:07 UTC | 4g 98s 70c | 4g 99s 98c | steady | 9 of 12 | 3 | -14% |
+| Painbringer of Magic | 15265 | 5g 0s 0c | 2026-12-23 19:07 UTC | 5g 10s 95c | 5g 35s 45c | moving | 12 of 12 | 4 | -13% |
+| Painbringer of Nature Protection | 15265 | 5g 15s 0c | 2026-12-23 19:07 UTC | 5g 7s 50c | 5g 17s 50c | moving | 12 of 12 | 4 | -5% |
+| Painbringer of Power | 15265 | 5g 25s 0c | 2026-12-23 19:07 UTC | 5g 11s 95c | 5g 25s 0c | steady | 12 of 12 | 2 | -6% |
+| Painbringer of Shadow Protection | 15265 | 5g 84s 80c | 2026-12-23 19:07 UTC | 5g 84s 80c | 6g 11s 97c | volatile | 9 of 12 | 3 | -5% |
 | Painbringer of Spirit | 15265 | 49g 36s 0c | 2026-11-24 16:00 UTC | 49g 36s 0c |  | volatile | 0 of 12 |  |  |
-| Painbringer of Spirit (2) | 15265 | 5g 18s 0c | 2026-12-23 10:27 UTC | 5g 8s 99c | 5g 8s 99c | steady | 12 of 12 | 2 | -1% |
+| Painbringer of Spirit (2) | 15265 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 99s 99c | 4g 99s 99c | steady | 12 of 12 | 2 | -2% |
 | Painbringer of Stamina | 15265 | 9g 99s 0c | 2026-11-24 16:00 UTC | 7g 48s 95c |  | too new | 0 of 12 |  |  |
-| Painbringer of Stamina (2) | 15265 | 5g 18s 0c | 2026-12-23 10:27 UTC | 5g 9s 0c | 5g 14s 0c | moving | 12 of 12 | 4 | -6% |
-| Painbringer of Strength | 15265 | 7g 77s 77c | 2026-12-23 10:27 UTC | 4g 99s 94c | 5g 7s 50c | steady | 12 of 12 | 4 | -3% |
-| Painbringer of the Bear | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 8s 50c | 5g 45s 48c | moving | 10 of 12 | 2 | -26% |
-| Painbringer of the Beast | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 4g 98s 70c | 4g 99s 75c | steady | 12 of 12 | 8 | -5% |
-| Painbringer of the Boar | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 0s 44c | 5g 8s 99c | moving | 12 of 12 | 3 | -8% |
-| Painbringer of the Champion | 15265 | 5g 25s 0c | 2026-12-22 13:14 UTC | 5g 10s 0c | 5g 39s 0c | moving | 9 of 12 | 2 | -12% |
-| Painbringer of the Channeler | 15265 | 5g 20s 0c | 2026-12-22 13:14 UTC | 4g 89s 99c | 4g 99s 99c | steady | 10 of 12 | 3 | -12% |
-| Painbringer of the Eagle | 15265 | 5g 18s 98c | 2026-12-23 10:27 UTC | 5g 11s 98c | 5g 12s 98c | steady | 10 of 12 | 2 | -1% |
-| Painbringer of the Elder | 15265 | 9g 82s 89c | 2026-12-23 10:27 UTC | 5g 9s 90c | 5g 15s 49c | moving | 12 of 12 | 2 | -1% |
+| Painbringer of Stamina (2) | 15265 | 5g 0s 80c | 2026-12-23 19:07 UTC | 5g 0s 40c | 5g 9s 50c | moving | 12 of 12 | 4 | -7% |
+| Painbringer of Strength | 15265 | 5g 16s 0c | 2026-12-23 19:07 UTC | 4g 99s 94c | 5g 7s 50c | steady | 12 of 12 | 4 | -3% |
+| Painbringer of the Bear | 15265 | 4g 99s 0c | 2026-12-23 19:07 UTC | 4g 99s 50c | 5g 45s 48c | moving | 10 of 12 | 2 | -27% |
+| Painbringer of the Beast | 15265 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 98s 70c | 4g 99s 75c | steady | 12 of 12 | 8 | -5% |
+| Painbringer of the Boar | 15265 | 4g 99s 94c | 2026-12-23 19:07 UTC | 4g 99s 92c | 5g 0s 49c | moving | 12 of 12 | 3 | -8% |
+| Painbringer of the Champion | 15265 | 5g 0s 80c | 2026-12-23 19:07 UTC | 5g 0s 40c | 5g 29s 50c | moving | 10 of 12 | 2 | -14% |
+| Painbringer of the Channeler | 15265 | 129g 99s 99c | 2026-12-23 19:07 UTC | 5g 0s 0c | 5g 0s 0c | steady | 11 of 12 | 3 | -4% |
+| Painbringer of the Eagle | 15265 | 5g 13s 0c | 2026-12-23 19:07 UTC | 5g 8s 99c | 5g 9s 99c | steady | 10 of 12 | 2 | -2% |
+| Painbringer of the Elder | 15265 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 98s 95c | 5g 5s 0c | steady | 12 of 12 | 2 | -3% |
 | Painbringer of the Falcon | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 8s 50c | 5g 5s 0c | steady | 12 of 12 | 3 | +1% |
-| Painbringer of the Gorilla | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 4g 97s 90c | 5g 9s 0c | steady | 9 of 12 | 3 | -4% |
-| Painbringer of the Hierophant | 15265 | 5g 16s 0c | 2026-12-23 10:27 UTC | 5g 7s 99c | 5g 7s 99c | steady | 12 of 12 | 5 | -1% |
-| Painbringer of the Knight | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 10s 0c | 5g 10s 0c | steady | 11 of 12 | 3 | +0% |
-| Painbringer of the Monkey | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 4g 98s 95c | 5g 13s 50c | moving | 12 of 12 | 2 | -15% |
-| Painbringer of the Owl | 15265 | 5g 18s 97c | 2026-12-23 10:27 UTC | 5g 0s 0c | 5g 22s 0c | moving | 11 of 12 | 4 | -17% |
-| Painbringer of the Physician | 15265 | 5g 18s 0c | 2026-12-23 10:27 UTC | 4g 99s 50c | 5g 18s 0c | steady | 11 of 12 | 2 | -7% |
-| Painbringer of the Prophet | 15265 | 5g 16s 0c | 2026-12-23 10:27 UTC | 5g 7s 99c | 5g 4s 99c | steady | 12 of 12 | 3 | +1% |
-| Painbringer of the Sorcerer | 15265 | 5g 16s 0c | 2026-12-23 10:27 UTC | 4g 99s 99c | 5g 10s 50c | steady | 10 of 12 | 2 | -11% |
-| Painbringer of the Tiger | 15265 | 5g 17s 0c | 2026-12-23 10:27 UTC | 5g 19s 49c | 5g 50s 50c | moving | 11 of 12 | 4 | -10% |
+| Painbringer of the Gorilla | 15265 | 4g 99s 95c | 2026-12-23 19:07 UTC | 4g 97s 90c | 4g 99s 95c | steady | 9 of 12 | 3 | -4% |
+| Painbringer of the Hierophant | 15265 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 99s 99c | 4g 99s 99c | steady | 12 of 12 | 5 | -2% |
+| Painbringer of the Knight | 15265 | 5g 17s 0c | 2026-12-23 19:07 UTC | 5g 10s 0c | 5g 10s 0c | steady | 11 of 12 | 3 | +0% |
+| Painbringer of the Monkey | 15265 | 4g 99s 0c | 2026-12-23 19:07 UTC | 4g 98s 45c | 5g 5s 0c | moving | 12 of 12 | 2 | -15% |
+| Painbringer of the Owl | 15265 | 4g 99s 0c | 2026-12-23 19:07 UTC | 4g 99s 0c | 5g 22s 0c | moving | 11 of 12 | 4 | -17% |
+| Painbringer of the Physician | 15265 | 5g 0s 0c | 2026-12-23 19:07 UTC | 4g 99s 50c | 5g 0s 0c | steady | 11 of 12 | 2 | -7% |
+| Painbringer of the Prophet | 15265 | 5g 15s 0c | 2026-12-23 19:07 UTC | 5g 7s 49c | 5g 4s 99c | steady | 12 of 12 | 3 | +1% |
+| Painbringer of the Sorcerer | 15265 | 5g 15s 0c | 2026-12-23 19:07 UTC | 4g 99s 99c | 5g 10s 0c | steady | 10 of 12 | 2 | -11% |
+| Painbringer of the Tiger | 15265 | 4g 99s 95c | 2026-12-23 19:07 UTC | 5g 10s 99c | 5g 50s 50c | moving | 11 of 12 | 4 | -12% |
 | Painbringer of the Whale | 15265 | 5g 18s 95c | 2026-12-23 10:27 UTC | 5g 21s 90c | 5g 21s 90c | moving | 11 of 12 | 2 | -3% |
-| Painbringer of the Wolf | 15265 | 5g 18s 98c | 2026-12-23 10:27 UTC | 4g 99s 25c | 5g 3s 75c | steady | 12 of 12 | 3 | -2% |
-| Persuader | 22384 | 598g 89s 90c | 2026-12-23 10:27 UTC | 617g 26s 76c | 634g 24s 99c | steady | 12 of 12 | 11 | -17% |
-| Petrified Shinbone | 1958 | 89s 0c | 2026-12-22 13:14 UTC | 62s 0c | 65s 0c | volatile | 9 of 12 | 2 | -6% |
-| Priest's Mace | 2075 | 4s 89c | 2026-12-23 10:27 UTC | 4s 87c | 4s 87c | moving | 12 of 12 | 90 | +2% |
-| Priest's Mace of Agility | 2075 | 25s 25c | 2026-12-23 10:27 UTC | 17s 76c | 11s 3c | volatile | 12 of 12 | 6 | +105% |
-| Priest's Mace of Arcane Protection | 2075 | 7s 99c | 2026-12-21 15:43 UTC | 5s 36c | 5s 36c | moving | 9 of 12 | 3 | -32% |
-| Priest's Mace of Defense | 2075 | 70s 90c | 2026-12-23 10:27 UTC | 17s 55c | 7s 87c | volatile | 12 of 12 | 3 | +224% |
+| Painbringer of the Wolf | 15265 | 5g 18s 98c | 2026-12-23 19:07 UTC | 4g 99s 25c | 5g 3s 75c | steady | 12 of 12 | 4 | -2% |
+| Persuader | 22384 | 615g 99s 89c | 2026-12-23 19:07 UTC | 617g 26s 76c | 634g 24s 99c | steady | 12 of 12 | 11 | -17% |
+| Petrified Shinbone | 1958 | 87s 0c | 2026-12-23 19:07 UTC | 73s 50c | 65s 50c | volatile | 10 of 12 | 2 | +12% |
+| Priest's Mace | 2075 | 6s 19c | 2026-12-23 19:07 UTC | 4s 87c | 4s 87c | moving | 12 of 12 | 98 | +2% |
+| Priest's Mace of Agility | 2075 | 25s 24c | 2026-12-23 19:07 UTC | 17s 75c | 11s 3c | volatile | 12 of 12 | 6 | +105% |
+| Priest's Mace of Arcane Protection | 2075 | 46s 32c | 2026-12-23 19:07 UTC | 6s 67c | 5s 92c | moving | 10 of 12 | 3 | +13% |
+| Priest's Mace of Defense | 2075 | 15s 0c | 2026-12-23 19:07 UTC | 12s 62c | 7s 87c | volatile | 12 of 12 | 4 | +133% |
 | Priest's Mace of Fire Protection | 2075 | 4s 90c | 2026-12-23 10:27 UTC | 5s 93c | 7s 97c | moving | 12 of 12 | 2 | -30% |
-| Priest's Mace of Frost Protection | 2075 | 4s 90c | 2026-12-22 13:14 UTC | 7s 79c | 9s 48c | volatile | 11 of 12 | 1 | -20% |
-| Priest's Mace of Healing | 2075 | 24s 46c | 2026-12-23 10:27 UTC | 19s 23c | 14s 90c | volatile | 12 of 12 | 6 | +37% |
+| Priest's Mace of Frost Protection | 2075 | 6s 19c | 2026-12-23 19:07 UTC | 6s 99c | 8s 63c | volatile | 12 of 12 | 2 | -81% |
+| Priest's Mace of Healing | 2075 | 6s 19c | 2026-12-23 19:07 UTC | 13s 50c | 13s 50c | volatile | 12 of 12 | 8 | -4% |
 | Priest's Mace of Holy Wrath | 2075 | 7s 39c | 2026-12-21 15:43 UTC | 19s 99c | 27s 24c | volatile | 8 of 12 | 4 | -27% |
 | Priest's Mace of Intellect | 2075 | 10s 60c | 2026-11-24 16:00 UTC | 7s 60c |  | moving | 0 of 12 |  |  |
 | Priest's Mace of Intellect (2) | 2075 | 24s 89c | 2026-12-23 10:27 UTC | 17s 58c | 15s 47c | volatile | 12 of 12 | 4 | +14% |
-| Priest's Mace of Magic | 2075 | 39s 0c | 2026-12-23 10:27 UTC | 39s 0c | 39s 47c | volatile | 9 of 12 | 7 | -3% |
-| Priest's Mace of Nature Protection | 2075 | 46s 32c | 2026-12-23 10:27 UTC | 10s 80c | 9s 0c | moving | 9 of 12 | 3 | +44% |
-| Priest's Mace of Power | 2075 | 8s 0c | 2026-12-21 15:43 UTC | 29s 0c | 25s 0c | volatile | 9 of 12 | 3 | +16% |
-| Priest's Mace of Shadow Protection | 2075 | 8s 0c | 2026-12-23 10:27 UTC | 6s 45c | 5s 90c | volatile | 10 of 12 | 2 | +9% |
+| Priest's Mace of Magic | 2075 | 19s 0c | 2026-12-23 19:07 UTC | 25s 0c | 39s 47c | volatile | 9 of 12 | 7 | -38% |
+| Priest's Mace of Nature Protection | 2075 | 46s 32c | 2026-12-23 19:07 UTC | 10s 80c | 9s 0c | moving | 9 of 12 | 3 | +44% |
+| Priest's Mace of Power | 2075 | 29s 0c | 2026-12-23 19:07 UTC | 18s 50c | 25s 0c | volatile | 10 of 12 | 4 | -26% |
+| Priest's Mace of Shadow Protection | 2075 | 86s 0c | 2026-12-23 19:07 UTC | 6s 45c | 5s 90c | volatile | 10 of 12 | 2 | +9% |
 | Priest's Mace of Spirit | 2075 | 5s 0c | 2026-11-24 16:00 UTC | 9s 20c |  | moving | 0 of 12 |  |  |
-| Priest's Mace of Spirit (2) | 2075 | 14s 44c | 2026-12-21 15:43 UTC | 5s 34c | 7s 0c | volatile | 10 of 12 | 2 | -67% |
+| Priest's Mace of Spirit (2) | 2075 | 18s 33c | 2026-12-23 19:07 UTC | 5s 36c | 8s 50c | volatile | 11 of 12 | 3 | -48% |
 | Priest's Mace of Stamina | 2075 | 5s 0c | 2026-11-24 16:00 UTC | 10s 0c |  | moving | 0 of 12 |  |  |
 | Priest's Mace of Stamina (2) | 2075 | 4s 89c | 2026-12-23 10:27 UTC | 6s 90c | 7s 39c | volatile | 11 of 12 | 6 | -54% |
-| Priest's Mace of Strength | 2075 | 37s 20c | 2026-12-23 10:27 UTC | 16s 18c | 17s 57c | volatile | 12 of 12 | 5 | -8% |
-| Priest's Mace of the Bear | 2075 | 2g 4s 19c | 2026-12-23 10:27 UTC | 29s 27c | 35s 0c | volatile | 11 of 12 | 6 | -34% |
-| Priest's Mace of the Boar | 2075 | 42s 0c | 2026-12-23 10:27 UTC | 32s 44c | 29s 89c | volatile | 12 of 12 | 4 | +38% |
-| Priest's Mace of the Eagle | 2075 | 50s 0c | 2026-12-23 10:27 UTC | 37s 49c | 20s 0c | volatile | 11 of 12 | 4 | +153% |
-| Priest's Mace of the Falcon | 2075 | 10s 0c | 2026-12-23 10:27 UTC | 5s 36c | 5s 68c | volatile | 10 of 12 | 4 | -11% |
-| Priest's Mace of the Gorilla | 2075 | 26s 0c | 2026-12-23 10:27 UTC | 10s 19c | 25s 0c | volatile | 11 of 12 | 3 | -78% |
-| Priest's Mace of the Monkey | 2075 | 29s 99c | 2026-12-23 10:27 UTC | 25s 4c | 19s 41c | volatile | 12 of 12 | 6 | +44% |
-| Priest's Mace of the Owl | 2075 | 47s 75c | 2026-12-23 10:27 UTC | 33s 50c | 47s 75c | volatile | 11 of 12 | 6 | -33% |
-| Priest's Mace of the Tiger | 2075 | 17s 0c | 2026-12-23 10:27 UTC | 15s 90c | 17s 99c | volatile | 10 of 12 | 7 | -18% |
-| Priest's Mace of the Whale | 2075 | 10s 0c | 2026-12-23 10:27 UTC | 10s 14c | 10s 0c | moving | 11 of 12 | 4 | +55% |
-| Priest's Mace of the Wolf | 2075 | 8s 0c | 2026-12-23 10:27 UTC | 7s 99c | 8s 0c | volatile | 12 of 12 | 4 | -22% |
+| Priest's Mace of Strength | 2075 | 27s 20c | 2026-12-23 19:07 UTC | 16s 18c | 17s 57c | volatile | 12 of 12 | 5 | -8% |
+| Priest's Mace of the Bear | 2075 | 2g 4s 0c | 2026-12-23 19:07 UTC | 29s 27c | 35s 0c | volatile | 11 of 12 | 6 | -34% |
+| Priest's Mace of the Boar | 2075 | 25s 0c | 2026-12-23 19:07 UTC | 29s 89c | 28s 18c | volatile | 12 of 12 | 4 | +27% |
+| Priest's Mace of the Eagle | 2075 | 19s 19c | 2026-12-23 19:07 UTC | 22s 87c | 19s 19c | volatile | 11 of 12 | 4 | +55% |
+| Priest's Mace of the Falcon | 2075 | 9s 99c | 2026-12-23 19:07 UTC | 5s 36c | 5s 68c | volatile | 10 of 12 | 4 | -11% |
+| Priest's Mace of the Gorilla | 2075 | 26s 0c | 2026-12-23 19:07 UTC | 10s 19c | 25s 0c | volatile | 11 of 12 | 3 | -78% |
+| Priest's Mace of the Monkey | 2075 | 13s 0c | 2026-12-23 19:07 UTC | 20s 10c | 18s 98c | moving | 12 of 12 | 8 | +16% |
+| Priest's Mace of the Owl | 2075 | 45s 0c | 2026-12-23 19:07 UTC | 33s 50c | 45s 0c | volatile | 11 of 12 | 6 | -33% |
+| Priest's Mace of the Tiger | 2075 | 30s 0c | 2026-12-23 19:07 UTC | 15s 90c | 17s 99c | volatile | 10 of 12 | 7 | -18% |
+| Priest's Mace of the Whale | 2075 | 6s 19c | 2026-12-23 19:07 UTC | 10s 14c | 7s 80c | volatile | 11 of 12 | 4 | +55% |
+| Priest's Mace of the Wolf | 2075 | 23s 50c | 2026-12-23 19:07 UTC | 7s 99c | 8s 0c | volatile | 12 of 12 | 4 | -22% |
 | Putrid Wooden Hammer | 3262 | 39s 0c | 2026-12-23 10:27 UTC | 95s 0c | 95s 0c | volatile | 12 of 12 | 3 | +14% |
-| Ragehammer | 10626 | 19g 97s 99c | 2026-12-23 10:27 UTC | 19g 48s 99c | 19g 97s 99c | steady | 11 of 12 | 9 | -3% |
-| Rakzur Club | 12983 | 4g 99s 0c | 2026-12-23 10:27 UTC | 5g 27s 27c | 4g 99s 50c | moving | 12 of 12 | 15 | +11% |
-| Rock Hammer | 2026 | 33s 0c | 2026-12-22 13:14 UTC | 60s 0c | 99s 0c | volatile | 7 of 12 | 3 | -39% |
+| Ragehammer | 10626 | 19g 0s 1c | 2026-12-23 19:07 UTC | 19g 0s 0c | 19g 80s 0c | moving | 11 of 12 | 9 | -5% |
+| Rakzur Club | 12983 | 4g 77s 0c | 2026-12-23 19:07 UTC | 5g 22s 27c | 4g 94s 49c | moving | 12 of 12 | 17 | +10% |
+| Rock Hammer | 2026 | 2g 61s 89c | 2026-12-23 19:07 UTC | 1g 38s 52c | 1g 44s 50c | volatile | 8 of 12 | 2 | -4% |
 | Rock Maul | 1826 | 17s 60c | 2026-12-23 10:27 UTC | 17s 87c | 17s 87c | steady | 12 of 12 | 9 | +0% |
 | Rockhide Strongfish | 19808 | 3g 0s 0c | 2026-12-21 15:43 UTC | 4g 74s 50c | 5g 0s 0c | volatile | 10 of 12 | 4 | -35% |
-| Royal Mallet | 15263 | 2g 89s 0c | 2026-12-23 10:27 UTC | 2g 89s 0c | 2g 89s 0c | steady | 12 of 12 | 54 | +0% |
-| Royal Mallet of Agility | 15263 | 2g 99s 0c | 2026-12-23 10:27 UTC | 2g 97s 0c | 2g 97s 0c | steady | 10 of 12 | 1 | -4% |
-| Royal Mallet of Arcane Protection | 15263 | 3g 80s 0c | 2026-12-23 10:27 UTC | 3g 34s 45c | 3g 99s 99c | moving | 9 of 12 | 1 | -16% |
-| Royal Mallet of Defense | 15263 | 2g 95s 0c | 2026-12-21 15:43 UTC | 10g 88s 90c | 4g 0s 0c | volatile | 9 of 12 | 1 | +227% |
+| Royal Mallet | 15263 | 2g 90s 0c | 2026-12-23 19:07 UTC | 2g 89s 0c | 2g 89s 0c | steady | 12 of 12 | 54 | +0% |
+| Royal Mallet of Agility | 15263 | 2g 99s 0c | 2026-12-23 19:07 UTC | 2g 97s 0c | 2g 97s 0c | steady | 10 of 12 | 1 | -4% |
+| Royal Mallet of Arcane Protection | 15263 | 4g 89s 93c | 2026-12-23 19:07 UTC | 3g 34s 45c | 3g 99s 99c | moving | 9 of 12 | 1 | -16% |
+| Royal Mallet of Defense | 15263 | 2g 90s 0c | 2026-12-23 19:07 UTC | 10g 88s 90c | 3g 54s 50c | volatile | 10 of 12 | 1 | +252% |
 | Royal Mallet of Fire Protection | 15263 | 2g 95s 0c | 2026-12-21 15:43 UTC | 2g 89s 49c | 2g 90s 74c | steady | 7 of 12 | 1 | -12% |
-| Royal Mallet of Frost Protection | 15263 | 2g 89s 0c | 2026-12-23 10:27 UTC | 2g 89s 0c | 2g 90s 74c | steady | 9 of 12 | 1 | -2% |
+| Royal Mallet of Frost Protection | 15263 | 3g 10s 99c | 2026-12-23 19:07 UTC | 2g 89s 0c | 2g 90s 74c | steady | 9 of 12 | 1 | -2% |
 | Royal Mallet of Healing | 15263 | 4g 19s 99c | 2026-12-21 15:43 UTC | 3g 59s 50c | 4g 0s 0c | moving | 9 of 12 | 1 | +3% |
-| Royal Mallet of Holy Wrath | 15263 | 3g 19s 0c | 2026-12-19 21:49 UTC | 3g 4s 49c | 3g 9s 47c | steady | 6 of 12 | 1 | +1% |
+| Royal Mallet of Holy Wrath | 15263 | 20g 0s 0c | 2026-12-23 19:07 UTC | 3g 49s 74c | 3g 19s 0c | moving | 7 of 12 | 1 | +19% |
 | Royal Mallet of Intellect | 15263 | 3g 50s 0c | 2026-11-24 16:00 UTC | 4g 25s 0c |  | too new | 0 of 12 |  |  |
 | Royal Mallet of Intellect (2) | 15263 | 3g 97s 0c | 2026-12-19 21:49 UTC | 3g 4s 99c | 3g 59s 0c | steady | 9 of 12 | 2 | -15% |
 | Royal Mallet of Magic | 15263 | 2g 89s 0c | 2026-12-23 10:27 UTC | 2g 89s 0c | 3g 19s 98c | moving | 11 of 12 | 2 | -10% |
 | Royal Mallet of Nature Protection | 15263 | 2g 94s 0c | 2026-12-21 15:43 UTC | 2g 91s 50c | 2g 94s 0c | steady | 5 of 12 | 2 | -11% |
-| Royal Mallet of Power | 15263 | 8g 95s 0c | 2026-12-23 10:27 UTC | 2g 95s 0c | 2g 97s 47c | steady | 10 of 12 | 2 | -2% |
+| Royal Mallet of Power | 15263 | 8g 95s 0c | 2026-12-23 19:07 UTC | 2g 95s 0c | 2g 97s 47c | steady | 10 of 12 | 2 | -2% |
 | Royal Mallet of Shadow Protection | 15263 | 2g 89s 0c | 2026-12-23 10:27 UTC | 2g 88s 90c | 2g 89s 98c | moving | 8 of 12 | 1 | -1% |
 | Royal Mallet of Spirit | 15263 | 2g 89s 89c | 2026-11-24 16:00 UTC | 2g 89s 89c |  | too new | 0 of 12 |  |  |
-| Royal Mallet of Spirit (2) | 15263 | 3g 49s 0c | 2026-12-23 10:27 UTC | 3g 49s 0c | 3g 33s 0c | moving | 11 of 12 | 2 | +10% |
+| Royal Mallet of Spirit (2) | 15263 | 3g 49s 0c | 2026-12-23 19:07 UTC | 3g 49s 0c | 3g 33s 0c | moving | 11 of 12 | 2 | +10% |
 | Royal Mallet of Stamina | 15263 | 2g 90s 50c | 2026-11-22 | 2g 90s 50c |  | too new | 0 of 12 |  |  |
-| Royal Mallet of Stamina (2) | 15263 | 2g 95s 28c | 2026-12-21 15:43 UTC | 2g 89s 0c | 2g 95s 28c | steady | 9 of 12 | 1 | -11% |
+| Royal Mallet of Stamina (2) | 15263 | 6g 50s 95c | 2026-12-23 19:07 UTC | 2g 95s 28c | 2g 97s 64c | steady | 10 of 12 | 1 | -2% |
 | Royal Mallet of Strength | 15263 | 2g 90s 0c | 2026-12-23 10:27 UTC | 2g 90s 0c | 2g 90s 0c | steady | 11 of 12 | 3 | +0% |
-| Royal Mallet of the Bear | 15263 | 3g 0s 90c | 2026-12-19 21:49 UTC | 2g 89s 0c | 2g 94s 94c | moving | 8 of 12 | 2 | -24% |
-| Royal Mallet of the Beast | 15263 | 2g 95s 0c | 2026-12-21 15:43 UTC | 2g 95s 0c | 2g 99s 95c | steady | 9 of 12 | 4 | -6% |
+| Royal Mallet of the Bear | 15263 | 4g 49s 98c | 2026-12-23 19:07 UTC | 3g 0s 90c | 2g 99s 90c | moving | 9 of 12 | 2 | +2% |
+| Royal Mallet of the Beast | 15263 | 2g 90s 0c | 2026-12-23 19:07 UTC | 2g 90s 0c | 2g 97s 47c | steady | 10 of 12 | 4 | -3% |
 | Royal Mallet of the Boar | 15263 | 2g 89s 0c | 2026-12-23 10:27 UTC | 2g 89s 0c | 2g 95s 0c | moving | 9 of 12 | 2 | -16% |
 | Royal Mallet of the Champion | 15263 | 2g 95s 0c | 2026-12-21 15:43 UTC | 2g 89s 0c | 2g 97s 50c | steady | 8 of 12 | 1 | -17% |
 | Royal Mallet of the Channeler | 15263 | 2g 95s 0c | 2026-12-21 15:43 UTC | 2g 97s 95c | 3g 0s 90c | volatile | 9 of 12 | 2 | -19% |
 | Royal Mallet of the Eagle | 15263 | 3g 10s 99c | 2026-12-23 10:27 UTC | 3g 10s 99c | 3g 13s 48c | moving | 10 of 12 | 2 | -2% |
 | Royal Mallet of the Elder | 15263 | 4g 0s 0c | 2026-12-23 10:27 UTC | 2g 95s 0c | 2g 99s 90c | steady | 10 of 12 | 2 | -2% |
-| Royal Mallet of the Falcon | 15263 | 4g 66s 87c | 2026-12-23 10:27 UTC | 3g 83s 88c | 4g 4s 0c | moving | 11 of 12 | 2 | -5% |
-| Royal Mallet of the Gorilla | 15263 | 24g 66s 66c | 2026-12-23 10:27 UTC | 2g 99s 60c | 2g 98s 98c | moving | 11 of 12 | 2 | +0% |
-| Royal Mallet of the Hierophant | 15263 | 2g 89s 0c | 2026-12-23 10:27 UTC | 3g 5s 45c | 3g 0s 38c | moving | 12 of 12 | 1 | +2% |
+| Royal Mallet of the Falcon | 15263 | 3g 55s 18c | 2026-12-23 19:07 UTC | 3g 28s 3c | 3g 55s 18c | moving | 11 of 12 | 2 | -19% |
+| Royal Mallet of the Gorilla | 15263 | 5g 66s 66c | 2026-12-23 19:07 UTC | 2g 99s 60c | 2g 98s 98c | moving | 11 of 12 | 2 | +0% |
+| Royal Mallet of the Hierophant | 15263 | 34g 66s 68c | 2026-12-23 19:07 UTC | 3g 5s 45c | 3g 0s 38c | moving | 12 of 12 | 1 | +2% |
 | Royal Mallet of the Knight | 15263 | 3g 77s 0c | 2026-12-23 10:27 UTC | 2g 95s 28c | 2g 99s 99c | moving | 11 of 12 | 2 | -2% |
 | Royal Mallet of the Monkey | 15263 | 2g 95s 0c | 2026-12-21 15:43 UTC | 2g 95s 0c | 2g 97s 47c | moving | 8 of 12 | 2 | -2% |
-| Royal Mallet of the Owl | 15263 | 3g 47s 22c | 2026-12-23 10:27 UTC | 2g 95s 0c | 2g 95s 0c | moving | 11 of 12 | 2 | -8% |
+| Royal Mallet of the Owl | 15263 | 2g 90s 0c | 2026-12-23 19:07 UTC | 2g 92s 50c | 2g 95s 0c | moving | 11 of 12 | 2 | -9% |
 | Royal Mallet of the Physician | 15263 | 2g 94s 0c | 2026-12-21 15:43 UTC | 2g 97s 44c | 2g 99s 99c | moving | 7 of 12 | 3 | -1% |
-| Royal Mallet of the Prophet | 15263 | 2g 95s 0c | 2026-12-21 15:43 UTC | 2g 97s 94c | 3g 16s 94c | volatile | 10 of 12 | 3 | -44% |
-| Royal Mallet of the Sorcerer | 15263 | 2g 89s 0c | 2026-12-23 10:27 UTC | 4g 38s 93c | 3g 0s 0c | moving | 9 of 12 | 2 | +46% |
+| Royal Mallet of the Prophet | 15263 | 4g 3s 2c | 2026-12-23 19:07 UTC | 2g 95s 0c | 3g 33s 0c | volatile | 11 of 12 | 3 | -56% |
+| Royal Mallet of the Sorcerer | 15263 | 6g 88s 87c | 2026-12-23 19:07 UTC | 4g 38s 93c | 3g 0s 0c | moving | 9 of 12 | 2 | +46% |
 | Royal Mallet of the Tiger | 15263 | 5g 98s 33c | 2026-12-21 15:43 UTC | 2g 94s 95c | 3g 15s 45c | moving | 8 of 12 | 2 | -17% |
-| Royal Mallet of the Whale | 15263 | 2g 89s 0c | 2026-12-23 10:27 UTC | 2g 88s 95c | 2g 89s 0c | steady | 9 of 12 | 2 | -4% |
+| Royal Mallet of the Whale | 15263 | 12g 89s 0c | 2026-12-23 19:07 UTC | 2g 88s 95c | 2g 89s 0c | steady | 9 of 12 | 2 | -4% |
 | Royal Mallet of the Wolf | 15263 | 2g 95s 0c | 2026-12-21 15:43 UTC | 3g 15s 90c | 3g 15s 90c | moving | 9 of 12 | 2 | +0% |
-| Runed Mithril Hammer | 7946 | 2g 58s 99c | 2026-12-23 10:27 UTC | 2g 60s 45c | 2g 64s 49c | steady | 12 of 12 | 89 | -7% |
-| Rusty Warhammer | 1514 | 2s 92c | 2026-12-23 10:27 UTC | 2s 92c | 2s 94c | steady | 12 of 12 | 10 | -1% |
-| Scarlet Judge's Mace | 284072 | 8g 66s 79c | 2026-12-21 15:43 UTC | 17g 77s 99c | 25g 81s 0c | volatile | 10 of 12 | 2 | -31% |
-| Sequoia Branch | 15261 | 1g 35s 19c | 2026-12-23 10:27 UTC | 1g 35s 22c | 1g 35s 22c | steady | 12 of 12 | 54 | +0% |
-| Sequoia Branch of Agility | 15261 | 1g 35s 26c | 2026-12-21 15:43 UTC | 2g 32s 19c | 2g 32s 19c | volatile | 10 of 12 | 3 | +59% |
-| Sequoia Branch of Arcane Protection | 15261 | 1g 75s 0c | 2026-12-19 21:49 UTC | 1g 97s 1c | 1g 97s 1c | moving | 7 of 12 | 1 | +6% |
+| Runed Mithril Hammer | 7946 | 2g 58s 0c | 2026-12-23 19:07 UTC | 2g 60s 45c | 2g 64s 49c | steady | 12 of 12 | 108 | -7% |
+| Rusty Warhammer | 1514 | 4s 80c | 2026-12-23 19:07 UTC | 2s 92c | 2s 94c | steady | 12 of 12 | 12 | -1% |
+| Scarlet Judge's Mace | 284072 | 8g 82s 0c | 2026-12-23 19:07 UTC | 15g 0s 99c | 25g 80s 0c | moving | 11 of 12 | 2 | -42% |
+| Sequoia Branch | 15261 | 1g 33s 95c | 2026-12-23 19:07 UTC | 1g 35s 22c | 1g 35s 22c | steady | 12 of 12 | 54 | +0% |
+| Sequoia Branch of Agility | 15261 | 2g 50s 0c | 2026-12-23 19:07 UTC | 3g 29s 0c | 2g 50s 0c | volatile | 11 of 12 | 3 | +143% |
+| Sequoia Branch of Arcane Protection | 15261 | 1g 34s 99c | 2026-12-23 19:07 UTC | 1g 75s 0c | 1g 86s 0c | moving | 8 of 12 | 1 | -11% |
 | Sequoia Branch of Defense | 15261 | 1g 35s 76c | 2026-12-19 21:49 UTC | 1g 35s 76c | 1g 35s 76c | steady | 9 of 12 | 1 | -19% |
 | Sequoia Branch of Fire Protection | 15261 | 1g 35s 27c | 2026-12-21 15:43 UTC | 1g 35s 48c | 1g 37s 35c | steady | 4 of 12 | 2 | -3% |
 | Sequoia Branch of Frost Protection | 15261 | 1g 35s 19c | 2026-12-22 13:14 UTC | 1g 35s 32c | 1g 35s 32c | steady | 6 of 12 | 2 | +0% |
 | Sequoia Branch of Healing | 15261 | 3g 61s 8c | 2026-12-21 15:43 UTC | 2g 34s 0c | 3g 61s 8c | volatile | 9 of 12 | 3 | -19% |
 | Sequoia Branch of Holy Wrath | 15261 | 3g 0s 0c | 2026-12-23 10:27 UTC | 2g 50s 0c | 1g 38s 99c | volatile | 9 of 12 | 1 | +82% |
 | Sequoia Branch of Intellect | 15261 | 1g 35s 49c | 2026-11-24 16:00 UTC | 1g 35s 49c |  | too new | 0 of 12 |  |  |
-| Sequoia Branch of Intellect (2) | 15261 | 1g 35s 20c | 2026-12-22 13:14 UTC | 1g 35s 76c | 1g 35s 77c | moving | 10 of 12 | 2 | -5% |
+| Sequoia Branch of Intellect (2) | 15261 | 1g 34s 99c | 2026-12-23 19:07 UTC | 1g 35s 51c | 1g 35s 76c | moving | 11 of 12 | 2 | -9% |
 | Sequoia Branch of Magic | 15261 | 2g 35s 19c | 2026-12-23 10:27 UTC | 1g 35s 77c | 1g 40s 0c | moving | 11 of 12 | 3 | -32% |
 | Sequoia Branch of Nature Protection | 15261 | 3g 50s 0c | 2026-12-23 10:27 UTC | 3g 50s 0c | 1g 51s 70c | volatile | 8 of 12 | 1 | +138% |
-| Sequoia Branch of Power | 15261 | 1g 35s 20c | 2026-12-22 13:14 UTC | 1g 35s 43c | 1g 35s 64c | moving | 8 of 12 | 2 | -32% |
-| Sequoia Branch of Shadow Protection | 15261 | 1g 88s 88c | 2026-12-22 13:14 UTC | 1g 35s 77c | 1g 37s 39c | moving | 10 of 12 | 2 | -20% |
+| Sequoia Branch of Power | 15261 | 1g 33s 95c | 2026-12-23 19:07 UTC | 1g 35s 34c | 1g 35s 49c | moving | 9 of 12 | 2 | -32% |
+| Sequoia Branch of Shadow Protection | 15261 | 1g 88s 88c | 2026-12-23 19:07 UTC | 1g 35s 79c | 1g 39s 0c | moving | 11 of 12 | 1 | -6% |
 | Sequoia Branch of Spirit | 15261 | 1g 35s 29c | 2026-11-24 16:00 UTC | 1g 35s 49c |  | steady | 0 of 12 |  |  |
 | Sequoia Branch of Spirit (2) | 15261 | 3g 34s 90c | 2026-12-22 13:14 UTC | 2g 35s 33c | 1g 35s 76c | steady | 5 of 12 | 2 | +68% |
 | Sequoia Branch of Stamina | 15261 | 1g 35s 29c | 2026-11-24 16:00 UTC | 1g 62s 64c |  | too new | 0 of 12 |  |  |
-| Sequoia Branch of Stamina (2) | 15261 | 2g 29s 99c | 2026-12-23 10:27 UTC | 1g 82s 88c | 1g 39s 0c | moving | 9 of 12 | 2 | +32% |
+| Sequoia Branch of Stamina (2) | 15261 | 2g 0s 0c | 2026-12-23 19:07 UTC | 1g 67s 88c | 1g 39s 0c | moving | 9 of 12 | 2 | +21% |
 | Sequoia Branch of Strength | 15261 | 1g 35s 19c | 2026-12-22 13:14 UTC | 1g 35s 34c | 1g 44s 0c | moving | 8 of 12 | 2 | -9% |
 | Sequoia Branch of the Bear | 15261 | 2g 35s 19c | 2026-12-23 10:27 UTC | 1g 35s 77c | 1g 35s 77c | steady | 10 of 12 | 2 | -5% |
-| Sequoia Branch of the Beast | 15261 | 2g 0s 0c | 2026-12-23 10:27 UTC | 2g 19s 58c | 1g 35s 76c | volatile | 11 of 12 | 3 | +63% |
-| Sequoia Branch of the Boar | 15261 | 1g 35s 26c | 2026-12-21 15:43 UTC | 1g 35s 43c | 1g 35s 76c | steady | 10 of 12 | 2 | -9% |
+| Sequoia Branch of the Beast | 15261 | 1g 33s 98c | 2026-12-23 19:07 UTC | 1g 87s 46c | 1g 35s 38c | volatile | 11 of 12 | 4 | +39% |
+| Sequoia Branch of the Boar | 15261 | 1g 44s 0c | 2026-12-23 19:07 UTC | 1g 35s 76c | 1g 35s 77c | steady | 11 of 12 | 2 | -8% |
 | Sequoia Branch of the Champion | 15261 | 1g 99s 99c | 2026-12-23 10:27 UTC | 1g 80s 76c | 1g 50s 90c | moving | 9 of 12 | 2 | +21% |
-| Sequoia Branch of the Channeler | 15261 | 1g 60s 20c | 2026-12-23 10:27 UTC | 1g 35s 50c | 1g 50s 40c | volatile | 11 of 12 | 2 | -42% |
+| Sequoia Branch of the Channeler | 15261 | 2g 98s 69c | 2026-12-23 19:07 UTC | 1g 35s 50c | 1g 50s 40c | volatile | 11 of 12 | 2 | -42% |
 | Sequoia Branch of the Eagle | 15261 | 1g 35s 19c | 2026-12-23 10:27 UTC | 1g 35s 63c | 1g 40s 65c | moving | 12 of 12 | 3 | -31% |
 | Sequoia Branch of the Elder | 15261 | 1g 35s 20c | 2026-12-22 13:14 UTC | 1g 35s 38c | 1g 35s 41c | steady | 10 of 12 | 2 | -4% |
-| Sequoia Branch of the Falcon | 15261 | 3g 35s 0c | 2026-12-22 13:14 UTC | 1g 35s 62c | 1g 35s 62c | steady | 10 of 12 | 2 | -1% |
-| Sequoia Branch of the Gorilla | 15261 | 1g 35s 26c | 2026-12-21 15:43 UTC | 1g 35s 76c | 1g 35s 63c | steady | 8 of 12 | 2 | +1% |
+| Sequoia Branch of the Falcon | 15261 | 3g 35s 0c | 2026-12-23 19:07 UTC | 1g 35s 76c | 1g 35s 76c | volatile | 11 of 12 | 1 | +0% |
+| Sequoia Branch of the Gorilla | 15261 | 1g 35s 0c | 2026-12-23 19:07 UTC | 1g 35s 50c | 1g 35s 50c | steady | 9 of 12 | 2 | -1% |
 | Sequoia Branch of the Hierophant | 15261 | 16g 23s 60c | 2026-12-23 10:27 UTC | 1g 35s 49c | 1g 35s 76c | moving | 11 of 12 | 3 | -17% |
-| Sequoia Branch of the Knight | 15261 | 5g 55s 55c | 2026-12-23 10:27 UTC | 1g 35s 50c | 1g 39s 0c | steady | 11 of 12 | 2 | -5% |
-| Sequoia Branch of the Monkey | 15261 | 2g 99s 19c | 2026-12-23 10:27 UTC | 2g 0s 0c | 1g 48s 88c | volatile | 10 of 12 | 1 | +44% |
+| Sequoia Branch of the Knight | 15261 | 4g 20s 0c | 2026-12-23 19:07 UTC | 1g 35s 50c | 1g 39s 0c | steady | 11 of 12 | 2 | -5% |
+| Sequoia Branch of the Monkey | 15261 | 2g 99s 19c | 2026-12-23 19:07 UTC | 2g 0s 0c | 1g 48s 88c | volatile | 10 of 12 | 1 | +44% |
 | Sequoia Branch of the Owl | 15261 | 1g 35s 26c | 2026-12-22 13:14 UTC | 1g 35s 44c | 1g 35s 64c | steady | 10 of 12 | 2 | -8% |
-| Sequoia Branch of the Physician | 15261 | 1g 69s 20c | 2026-12-23 10:27 UTC | 1g 69s 20c | 1g 54s 60c | moving | 10 of 12 | 2 | +21% |
-| Sequoia Branch of the Prophet | 15261 | 5g 35s 19c | 2026-12-23 10:27 UTC | 1g 60s 51c | 1g 35s 32c | volatile | 12 of 12 | 3 | +19% |
+| Sequoia Branch of the Physician | 15261 | 1g 35s 0c | 2026-12-23 19:07 UTC | 1g 35s 26c | 1g 37s 69c | moving | 10 of 12 | 2 | -3% |
+| Sequoia Branch of the Prophet | 15261 | 3g 50s 0c | 2026-12-23 19:07 UTC | 1g 60s 51c | 1g 35s 32c | volatile | 12 of 12 | 3 | +19% |
 | Sequoia Branch of the Sorcerer | 15261 | 1g 35s 19c | 2026-12-23 10:27 UTC | 1g 35s 23c | 1g 42s 69c | moving | 10 of 12 | 2 | -22% |
-| Sequoia Branch of the Tiger | 15261 | 5g 29s 0c | 2026-12-23 10:27 UTC | 3g 64s 50c | 2g 17s 70c | volatile | 12 of 12 | 2 | +84% |
-| Sequoia Branch of the Whale | 15261 | 1g 35s 26c | 2026-12-21 15:43 UTC | 1g 35s 40c | 1g 35s 40c | steady | 8 of 12 | 1 | -1% |
-| Sequoia Branch of the Wolf | 15261 | 1g 35s 49c | 2026-12-19 21:49 UTC | 1g 45s 50c | 1g 40s 49c | moving | 8 of 12 | 2 | +6% |
-| Sequoia Hammer | 15225 | 59s 47c | 2026-12-23 10:27 UTC | 59s 49c | 59s 49c | steady | 12 of 12 | 57 | +0% |
-| Sequoia Hammer of Agility | 15225 | 1g 35s 0c | 2026-12-23 10:27 UTC | 60s 0c | 60s 0c | volatile | 11 of 12 | 1 | -8% |
-| Sequoia Hammer of Arcane Protection | 15225 | 59s 47c | 2026-12-23 10:27 UTC | 62s 0c | 61s 0c | steady | 8 of 12 | 1 | +3% |
+| Sequoia Branch of the Tiger | 15261 | 5g 28s 99c | 2026-12-23 19:07 UTC | 3g 64s 49c | 2g 17s 70c | volatile | 12 of 12 | 3 | +84% |
+| Sequoia Branch of the Whale | 15261 | 1g 35s 0c | 2026-12-23 19:07 UTC | 1g 35s 37c | 1g 35s 40c | steady | 9 of 12 | 1 | +0% |
+| Sequoia Branch of the Wolf | 15261 | 1g 34s 98c | 2026-12-23 19:07 UTC | 1g 35s 49c | 1g 35s 49c | moving | 9 of 12 | 2 | -4% |
+| Sequoia Hammer | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 59s 49c | 59s 49c | steady | 12 of 12 | 62 | +0% |
+| Sequoia Hammer of Agility | 15225 | 1g 34s 45c | 2026-12-23 19:07 UTC | 60s 0c | 60s 0c | volatile | 11 of 12 | 2 | -8% |
+| Sequoia Hammer of Arcane Protection | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 62s 0c | 61s 0c | steady | 8 of 12 | 1 | +3% |
 | Sequoia Hammer of Defense | 15225 | 59s 95c | 2026-12-22 13:14 UTC | 59s 97c | 59s 95c | steady | 5 of 12 | 1 | +0% |
-| Sequoia Hammer of Fire Protection | 15225 | 59s 47c | 2026-12-23 10:27 UTC | 85s 1c | 1g 0s 0c | moving | 7 of 12 | 1 | -15% |
+| Sequoia Hammer of Fire Protection | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 85s 1c | 1g 0s 0c | moving | 7 of 12 | 2 | -15% |
 | Sequoia Hammer of Frost Protection | 15225 | 99s 96c | 2026-12-23 10:27 UTC | 99s 96c | 70s 0c | moving | 9 of 12 | 1 | +54% |
-| Sequoia Hammer of Healing | 15225 | 1g 46s 2c | 2026-12-21 15:43 UTC | 1g 20s 19c | 1g 7s 77c | moving | 8 of 12 | 2 | +37% |
+| Sequoia Hammer of Healing | 15225 | 74s 48c | 2026-12-23 19:07 UTC | 1g 20s 19c | 95s 55c | moving | 9 of 12 | 2 | +50% |
 | Sequoia Hammer of Holy Wrath | 15225 | 1g 25s 36c | 2026-12-23 10:27 UTC | 1g 25s 36c | 63s 50c | volatile | 10 of 12 | 1 | +111% |
 | Sequoia Hammer of Intellect | 15225 | 59s 69c | 2026-11-24 16:00 UTC | 59s 90c |  | steady | 0 of 12 |  |  |
-| Sequoia Hammer of Intellect (2) | 15225 | 1g 14s 96c | 2026-12-23 10:27 UTC | 60s 0c | 59s 90c | steady | 10 of 12 | 2 | +1% |
+| Sequoia Hammer of Intellect (2) | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 59s 97c | 59s 68c | steady | 10 of 12 | 2 | +1% |
 | Sequoia Hammer of Magic | 15225 | 2g 0s 0c | 2026-12-23 10:27 UTC | 60s 0c | 69s 0c | volatile | 9 of 12 | 2 | -63% |
 | Sequoia Hammer of Nature Protection | 15225 | 59s 50c | 2026-12-22 13:14 UTC | 59s 65c | 59s 80c | steady | 7 of 12 | 1 | +0% |
-| Sequoia Hammer of Power | 15225 | 1g 0s 0c | 2026-12-23 10:27 UTC | 60s 49c | 60s 49c | moving | 12 of 12 | 2 | -24% |
-| Sequoia Hammer of Shadow Protection | 15225 | 61s 99c | 2026-12-22 13:14 UTC | 60s 0c | 61s 48c | moving | 10 of 12 | 2 | -40% |
+| Sequoia Hammer of Power | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 59s 80c | 59s 95c | moving | 12 of 12 | 2 | -25% |
+| Sequoia Hammer of Shadow Protection | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 60s 0c | 60s 98c | moving | 11 of 12 | 2 | -40% |
 | Sequoia Hammer of Spirit | 15225 | 59s 69c | 2026-11-24 16:00 UTC | 59s 90c |  | steady | 0 of 12 |  |  |
-| Sequoia Hammer of Spirit (2) | 15225 | 62s 0c | 2026-12-21 15:43 UTC | 59s 70c | 59s 57c | steady | 10 of 12 | 3 | +0% |
+| Sequoia Hammer of Spirit (2) | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 59s 50c | 59s 55c | steady | 11 of 12 | 3 | +0% |
 | Sequoia Hammer of Stamina | 15225 | 59s 69c | 2026-11-24 16:00 UTC | 59s 90c |  | steady | 0 of 12 |  |  |
-| Sequoia Hammer of Stamina (2) | 15225 | 59s 50c | 2026-12-19 21:49 UTC | 60s 0c | 59s 76c | steady | 8 of 12 | 2 | +1% |
+| Sequoia Hammer of Stamina (2) | 15225 | 59s 46c | 2026-12-23 19:07 UTC | 60s 1c | 59s 52c | steady | 9 of 12 | 2 | +1% |
 | Sequoia Hammer of Strength | 15225 | 59s 95c | 2026-12-22 13:14 UTC | 59s 95c | 60s 46c | steady | 10 of 12 | 2 | -5% |
-| Sequoia Hammer of the Bandit | 15225 | 1g 0s 0c | 2026-12-23 10:27 UTC | 59s 60c | 59s 54c | steady | 10 of 12 | 4 | +0% |
-| Sequoia Hammer of the Bear | 15225 | 59s 97c | 2026-12-22 13:14 UTC | 60s 99c | 99s 0c | volatile | 11 of 12 | 2 | -50% |
-| Sequoia Hammer of the Beast | 15225 | 2g 49s 99c | 2026-12-23 10:27 UTC | 1g 54s 79c | 59s 90c | volatile | 12 of 12 | 4 | +158% |
-| Sequoia Hammer of the Boar | 15225 | 1g 0s 60c | 2026-12-22 13:14 UTC | 99s 0c | 62s 0c | moving | 9 of 12 | 1 | +65% |
-| Sequoia Hammer of the Champion | 15225 | 79s 97c | 2026-12-23 10:27 UTC | 95s 21c | 70s 70c | moving | 9 of 12 | 2 | +59% |
-| Sequoia Hammer of the Channeler | 15225 | 3g 59s 47c | 2026-12-23 10:27 UTC | 1g 0s 0c | 1g 0s 96c | volatile | 11 of 12 | 2 | -17% |
-| Sequoia Hammer of the Defender | 15225 | 1g 59s 47c | 2026-12-23 10:27 UTC | 1g 44s 5c | 1g 33s 5c | moving | 9 of 12 | 1 | +105% |
+| Sequoia Hammer of the Bandit | 15225 | 99s 99c | 2026-12-23 19:07 UTC | 59s 60c | 59s 54c | steady | 10 of 12 | 4 | +0% |
+| Sequoia Hammer of the Bear | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 60s 98c | 84s 0c | volatile | 12 of 12 | 2 | -50% |
+| Sequoia Hammer of the Beast | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 59s 54c | 59s 70c | moving | 12 of 12 | 4 | -1% |
+| Sequoia Hammer of the Boar | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 80s 50c | 61s 0c | moving | 10 of 12 | 1 | +35% |
+| Sequoia Hammer of the Champion | 15225 | 7g 14s 96c | 2026-12-23 19:07 UTC | 95s 21c | 70s 70c | moving | 9 of 12 | 2 | +59% |
+| Sequoia Hammer of the Channeler | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 90s 49c | 1g 0s 0c | volatile | 11 of 12 | 2 | -25% |
+| Sequoia Hammer of the Defender | 15225 | 1g 20s 45c | 2026-12-23 19:07 UTC | 1g 26s 75c | 1g 20s 45c | volatile | 9 of 12 | 1 | +80% |
 | Sequoia Hammer of the Eagle | 15225 | 80s 44c | 2026-12-23 10:27 UTC | 60s 0c | 60s 0c | steady | 10 of 12 | 2 | +0% |
 | Sequoia Hammer of the Elder | 15225 | 1g 11s 11c | 2026-12-23 10:27 UTC | 99s 10c | 99s 10c | moving | 10 of 12 | 1 | +14% |
 | Sequoia Hammer of the Falcon | 15225 | 1g 0s 50c | 2026-12-22 13:14 UTC | 70s 52c | 59s 99c | steady | 11 of 12 | 2 | +19% |
-| Sequoia Hammer of the Gorilla | 15225 | 80s 0c | 2026-12-22 13:14 UTC | 61s 99c | 59s 95c | moving | 10 of 12 | 2 | +4% |
-| Sequoia Hammer of the Hierophant | 15225 | 59s 47c | 2026-12-23 10:27 UTC | 60s 99c | 59s 80c | volatile | 11 of 12 | 2 | +2% |
+| Sequoia Hammer of the Gorilla | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 61s 99c | 59s 90c | moving | 11 of 12 | 2 | +4% |
+| Sequoia Hammer of the Hierophant | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 60s 99c | 59s 80c | volatile | 11 of 12 | 2 | +2% |
 | Sequoia Hammer of the Monkey | 15225 | 60s 97c | 2026-12-22 13:14 UTC | 60s 97c | 60s 98c | moving | 11 of 12 | 2 | -5% |
 | Sequoia Hammer of the Owl | 15225 | 60s 98c | 2026-12-21 15:43 UTC | 60s 48c | 59s 56c | steady | 10 of 12 | 2 | +2% |
-| Sequoia Hammer of the Physician | 15225 | 1g 59s 49c | 2026-12-22 13:14 UTC | 66s 16c | 60s 0c | steady | 11 of 12 | 1 | +11% |
+| Sequoia Hammer of the Physician | 15225 | 1g 0s 45c | 2026-12-23 19:07 UTC | 81s 0c | 61s 0c | moving | 12 of 12 | 1 | +36% |
 | Sequoia Hammer of the Prophet | 15225 | 95s 0c | 2026-12-23 10:27 UTC | 95s 0c | 95s 0c | moving | 12 of 12 | 2 | +0% |
-| Sequoia Hammer of the Sorcerer | 15225 | 60s 98c | 2026-12-21 15:43 UTC | 70s 49c | 89s 50c | volatile | 10 of 12 | 2 | -52% |
-| Sequoia Hammer of the Tiger | 15225 | 1g 49s 99c | 2026-12-21 15:43 UTC | 64s 50c | 59s 95c | steady | 6 of 12 | 1 | +9% |
-| Sequoia Hammer of the Whale | 15225 | 59s 47c | 2026-12-23 10:27 UTC | 59s 75c | 60s 0c | steady | 11 of 12 | 1 | -13% |
-| Sequoia Hammer of the Wolf | 15225 | 59s 47c | 2026-12-23 10:27 UTC | 60s 29c | 59s 99c | steady | 12 of 12 | 2 | +1% |
-| Serenity | 12781 | 85g 53s 15c | 2026-12-23 10:27 UTC | 85g 26s 57c | 92g 49s 99c | steady | 10 of 12 | 1 | -11% |
-| Sergeant's Warhammer | 2079 | 9s 15c | 2026-12-23 10:27 UTC | 9s 34c | 9s 27c | steady | 12 of 12 | 82 | +1% |
-| Sergeant's Warhammer of Agility | 2079 | 14s 85c | 2026-12-22 13:14 UTC | 30s 63c | 22s 7c | volatile | 11 of 12 | 5 | +168% |
-| Sergeant's Warhammer of Arcane Protection | 2079 | 9s 15c | 2026-12-23 10:27 UTC | 9s 49c | 9s 64c | volatile | 11 of 12 | 3 | -4% |
-| Sergeant's Warhammer of Defense | 2079 | 19s 94c | 2026-12-23 10:27 UTC | 20s 7c | 20s 7c | volatile | 8 of 12 | 2 | -13% |
-| Sergeant's Warhammer of Fire Protection | 2079 | 9s 45c | 2026-12-23 10:27 UTC | 9s 45c | 9s 45c | steady | 11 of 12 | 1 | -2% |
-| Sergeant's Warhammer of Frost Protection | 2079 | 9s 40c | 2026-12-23 10:27 UTC | 30s 80c | 20s 27c | volatile | 10 of 12 | 4 | +54% |
-| Sergeant's Warhammer of Healing | 2079 | 20s 0c | 2026-12-23 10:27 UTC | 23s 69c | 23s 69c | volatile | 12 of 12 | 9 | -17% |
-| Sergeant's Warhammer of Holy Wrath | 2079 | 90s 25c | 2026-12-23 10:27 UTC | 57s 75c | 53s 87c | volatile | 10 of 12 | 4 | +21% |
+| Sequoia Hammer of the Sorcerer | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 80s 0c | 89s 0c | moving | 11 of 12 | 2 | -15% |
+| Sequoia Hammer of the Tiger | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 60s 0c | 59s 90c | steady | 7 of 12 | 1 | +1% |
+| Sequoia Hammer of the Whale | 15225 | 59s 45c | 2026-12-23 19:07 UTC | 59s 75c | 60s 0c | steady | 11 of 12 | 1 | -13% |
+| Sequoia Hammer of the Wolf | 15225 | 59s 47c | 2026-12-23 19:07 UTC | 60s 29c | 59s 99c | steady | 12 of 12 | 2 | +1% |
+| Serenity | 12781 | 85g 26s 80c | 2026-12-23 19:07 UTC | 85g 13s 40c | 92g 49s 99c | steady | 10 of 12 | 1 | -11% |
+| Sergeant's Warhammer | 2079 | 9s 40c | 2026-12-23 19:07 UTC | 9s 34c | 9s 27c | steady | 12 of 12 | 88 | +1% |
+| Sergeant's Warhammer of Agility | 2079 | 19s 8c | 2026-12-23 19:07 UTC | 20s 57c | 20s 57c | volatile | 12 of 12 | 6 | -23% |
+| Sergeant's Warhammer of Arcane Protection | 2079 | 9s 40c | 2026-12-23 19:07 UTC | 9s 49c | 9s 64c | volatile | 11 of 12 | 3 | -4% |
+| Sergeant's Warhammer of Defense | 2079 | 19s 93c | 2026-12-23 19:07 UTC | 20s 6c | 20s 6c | volatile | 8 of 12 | 2 | -13% |
+| Sergeant's Warhammer of Fire Protection | 2079 | 75s 95c | 2026-12-23 19:07 UTC | 9s 45c | 9s 45c | steady | 11 of 12 | 1 | -2% |
+| Sergeant's Warhammer of Frost Protection | 2079 | 29s 99c | 2026-12-23 19:07 UTC | 30s 80c | 20s 27c | volatile | 10 of 12 | 4 | +54% |
+| Sergeant's Warhammer of Healing | 2079 | 9s 40c | 2026-12-23 19:07 UTC | 23s 69c | 23s 69c | volatile | 12 of 12 | 9 | -17% |
+| Sergeant's Warhammer of Holy Wrath | 2079 | 90s 25c | 2026-12-23 19:07 UTC | 57s 75c | 53s 87c | volatile | 10 of 12 | 4 | +21% |
 | Sergeant's Warhammer of Intellect | 2079 | 50s 29c | 2026-11-24 16:00 UTC | 38s 54c |  | volatile | 0 of 12 |  |  |
-| Sergeant's Warhammer of Intellect (2) | 2079 | 30s 0c | 2026-12-23 10:27 UTC | 19s 91c | 18s 60c | volatile | 11 of 12 | 3 | +7% |
-| Sergeant's Warhammer of Magic | 2079 | 14s 15c | 2026-12-23 10:27 UTC | 41s 74c | 32s 75c | volatile | 12 of 12 | 6 | +27% |
-| Sergeant's Warhammer of Nature Protection | 2079 | 9s 15c | 2026-12-23 10:27 UTC | 9s 48c | 9s 48c | steady | 11 of 12 | 2 | +0% |
-| Sergeant's Warhammer of Power | 2079 | 30s 45c | 2026-12-23 10:27 UTC | 30s 45c | 30s 44c | volatile | 11 of 12 | 4 | +8% |
-| Sergeant's Warhammer of Shadow Protection | 2079 | 9s 40c | 2026-12-23 10:27 UTC | 9s 41c | 10s 0c | volatile | 9 of 12 | 1 | -25% |
+| Sergeant's Warhammer of Intellect (2) | 2079 | 35s 25c | 2026-12-23 19:07 UTC | 19s 91c | 18s 60c | volatile | 11 of 12 | 3 | +7% |
+| Sergeant's Warhammer of Magic | 2079 | 19s 99c | 2026-12-23 19:07 UTC | 41s 74c | 32s 75c | volatile | 12 of 12 | 6 | +27% |
+| Sergeant's Warhammer of Nature Protection | 2079 | 20s 50c | 2026-12-23 19:07 UTC | 9s 48c | 9s 48c | steady | 11 of 12 | 2 | +0% |
+| Sergeant's Warhammer of Power | 2079 | 30s 0c | 2026-12-23 19:07 UTC | 30s 0c | 30s 0c | volatile | 11 of 12 | 4 | +6% |
+| Sergeant's Warhammer of Shadow Protection | 2079 | 15s 0c | 2026-12-23 19:07 UTC | 9s 41c | 10s 0c | volatile | 9 of 12 | 1 | -25% |
 | Sergeant's Warhammer of Spirit | 2079 | 10s 0c | 2026-11-24 16:00 UTC | 10s 0c |  | steady | 0 of 12 |  |  |
-| Sergeant's Warhammer of Spirit (2) | 2079 | 33s 20c | 2026-12-22 13:14 UTC | 9s 63c | 10s 56c | volatile | 10 of 12 | 2 | -10% |
-| Sergeant's Warhammer of Stamina | 2079 | 30s 98c | 2026-11-23 15:51 UTC | 30s 98c |  | too new | 0 of 12 |  |  |
-| Sergeant's Warhammer of Stamina (2) | 2079 | 25s 99c | 2026-12-22 13:14 UTC | 24s 19c | 26s 0c | moving | 11 of 12 | 4 | -8% |
-| Sergeant's Warhammer of Strength | 2079 | 40s 0c | 2026-12-23 10:27 UTC | 30s 10c | 20s 39c | volatile | 11 of 12 | 4 | +58% |
-| Sergeant's Warhammer of the Bear | 2079 | 30s 0c | 2026-12-23 10:27 UTC | 19s 34c | 30s 24c | volatile | 12 of 12 | 2 | -44% |
-| Sergeant's Warhammer of the Boar | 2079 | 15s 40c | 2026-12-23 10:27 UTC | 12s 52c | 9s 80c | moving | 11 of 12 | 3 | +28% |
-| Sergeant's Warhammer of the Eagle | 2079 | 9s 15c | 2026-12-23 10:27 UTC | 10s 19c | 10s 4c | moving | 10 of 12 | 4 | +3% |
-| Sergeant's Warhammer of the Falcon | 2079 | 19s 99c | 2026-12-23 10:27 UTC | 14s 81c | 9s 90c | volatile | 12 of 12 | 2 | +50% |
-| Sergeant's Warhammer of the Gorilla | 2079 | 20s 0c | 2026-12-23 10:27 UTC | 13s 90c | 11s 19c | volatile | 12 of 12 | 3 | +46% |
-| Sergeant's Warhammer of the Monkey | 2079 | 19s 94c | 2026-12-23 10:27 UTC | 16s 32c | 19s 93c | volatile | 12 of 12 | 4 | -38% |
-| Sergeant's Warhammer of the Owl | 2079 | 25s 91c | 2026-12-22 13:14 UTC | 15s 75c | 9s 96c | volatile | 9 of 12 | 3 | +58% |
-| Sergeant's Warhammer of the Tiger | 2079 | 18s 0c | 2026-12-23 10:27 UTC | 18s 74c | 19s 41c | volatile | 12 of 12 | 5 | -3% |
-| Sergeant's Warhammer of the Whale | 2079 | 9s 48c | 2026-12-19 21:49 UTC | 9s 47c | 9s 49c | steady | 8 of 12 | 4 | -4% |
-| Sergeant's Warhammer of the Wolf | 2079 | 9s 15c | 2026-12-23 10:27 UTC | 10s 1c | 9s 86c | volatile | 12 of 12 | 3 | +2% |
+| Sergeant's Warhammer of Spirit (2) | 2079 | 33s 20c | 2026-12-23 19:07 UTC | 9s 63c | 11s 50c | volatile | 11 of 12 | 3 | -20% |
+| Sergeant's Warhammer of Stamina | 2079 | 30s 98c | 2026-11-23 | 30s 98c |  | too new | 0 of 12 |  |  |
+| Sergeant's Warhammer of Stamina (2) | 2079 | 25s 0c | 2026-12-23 19:07 UTC | 25s 49c | 25s 99c | moving | 12 of 12 | 4 | -3% |
+| Sergeant's Warhammer of Strength | 2079 | 28s 38c | 2026-12-23 19:07 UTC | 24s 49c | 20s 39c | volatile | 11 of 12 | 4 | +29% |
+| Sergeant's Warhammer of the Bear | 2079 | 28s 97c | 2026-12-23 19:07 UTC | 19s 34c | 29s 73c | volatile | 12 of 12 | 2 | -44% |
+| Sergeant's Warhammer of the Boar | 2079 | 69s 40c | 2026-12-23 19:07 UTC | 12s 52c | 9s 80c | moving | 11 of 12 | 3 | +28% |
+| Sergeant's Warhammer of the Eagle | 2079 | 20s 55c | 2026-12-23 19:07 UTC | 10s 19c | 10s 4c | moving | 10 of 12 | 4 | +3% |
+| Sergeant's Warhammer of the Falcon | 2079 | 19s 99c | 2026-12-23 19:07 UTC | 14s 81c | 9s 90c | volatile | 12 of 12 | 2 | +50% |
+| Sergeant's Warhammer of the Gorilla | 2079 | 20s 0c | 2026-12-23 19:07 UTC | 13s 90c | 11s 19c | volatile | 12 of 12 | 4 | +46% |
+| Sergeant's Warhammer of the Monkey | 2079 | 18s 98c | 2026-12-23 19:07 UTC | 15s 85c | 19s 45c | volatile | 12 of 12 | 6 | -40% |
+| Sergeant's Warhammer of the Owl | 2079 | 22s 30c | 2026-12-23 19:07 UTC | 15s 75c | 12s 85c | volatile | 10 of 12 | 2 | +58% |
+| Sergeant's Warhammer of the Tiger | 2079 | 12s 40c | 2026-12-23 19:07 UTC | 15s 94c | 19s 41c | volatile | 12 of 12 | 5 | -18% |
+| Sergeant's Warhammer of the Whale | 2079 | 20s 50c | 2026-12-23 19:07 UTC | 9s 83c | 9s 50c | steady | 9 of 12 | 4 | +4% |
+| Sergeant's Warhammer of the Wolf | 2079 | 10s 40c | 2026-12-23 19:07 UTC | 10s 1c | 9s 86c | volatile | 12 of 12 | 3 | +2% |
 | Shadowhide Mace | 1457 | 75s 75c | 2026-12-23 10:27 UTC | 85s 85c | 1g 21s 50c | volatile | 12 of 12 | 2 | -61% |
-| Shadowhide Maul | 1458 | 2g 25s 99c | 2026-12-23 10:27 UTC | 6g 52s 77c | 6g 52s 77c | moving | 6 of 12 | 2 |  |
-| Silver Hand Training Hammer | 215373 | 13s 99c | 2026-12-23 10:27 UTC | 12s 79c | 12s 67c | steady | 12 of 12 | 39 | +1% |
+| Shadowhide Maul | 1458 | 3g 77s 16c | 2026-12-23 19:07 UTC | 6g 52s 77c | 6g 52s 77c | moving | 6 of 12 | 2 |  |
+| Silver Hand Training Hammer | 215373 | 13s 0c | 2026-12-23 19:07 UTC | 12s 79c | 12s 67c | steady | 12 of 12 | 39 | +1% |
 | Sinslayer's Smasher | 284177 | 15g 16s 0c | 2026-12-23 10:27 UTC | 15g 16s 0c | 15g 16s 0c | steady | 6 of 12 | 1 |  |
-| Skeletal Club | 2256 | 2g 10s 0c | 2026-12-23 10:27 UTC | 1g 25s 99c | 1g 9s 94c | moving | 12 of 12 | 23 | +26% |
-| Skullcrusher Mace | 1608 | 2g 47s 0c | 2026-12-23 10:27 UTC | 2g 53s 50c | 2g 53s 44c | steady | 12 of 12 | 62 | +0% |
-| Skullcrusher Mace of Agility | 1608 | 2g 54s 0c | 2026-12-23 10:27 UTC | 2g 54s 0c | 2g 65s 0c | moving | 11 of 12 | 4 | -19% |
+| Skeletal Club | 2256 | 1g 97s 99c | 2026-12-23 19:07 UTC | 1g 25s 99c | 1g 9s 94c | moving | 12 of 12 | 23 | +26% |
+| Skullcrusher Mace | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 53s 50c | 2g 53s 44c | steady | 12 of 12 | 62 | +0% |
+| Skullcrusher Mace of Agility | 1608 | 3g 55s 0c | 2026-12-23 19:07 UTC | 2g 54s 0c | 2g 65s 0c | moving | 11 of 12 | 4 | -19% |
 | Skullcrusher Mace of Arcane Protection | 1608 | 2g 65s 0c | 2026-12-22 13:14 UTC | 2g 79s 0c | 2g 80s 89c | steady | 11 of 12 | 1 | -6% |
 | Skullcrusher Mace of Defense | 1608 | 2g 56s 0c | 2026-12-23 10:27 UTC | 2g 60s 50c | 2g 65s 80c | steady | 9 of 12 | 2 | -12% |
 | Skullcrusher Mace of Fire Protection | 1608 | 2g 65s 0c | 2026-12-22 13:14 UTC | 2g 65s 0c | 2g 85s 0c | volatile | 6 of 12 | 2 | -33% |
-| Skullcrusher Mace of Frost Protection | 1608 | 2g 55s 0c | 2026-12-23 10:27 UTC | 2g 99s 66c | 2g 75s 0c | moving | 10 of 12 | 1 | +17% |
-| Skullcrusher Mace of Healing | 1608 | 2g 70s 99c | 2026-12-22 13:14 UTC | 2g 74s 38c | 2g 80s 0c | moving | 11 of 12 | 1 | -18% |
-| Skullcrusher Mace of Holy Wrath | 1608 | 2g 56s 20c | 2026-12-23 10:27 UTC | 2g 65s 0c | 2g 73s 70c | moving | 11 of 12 | 2 | -16% |
+| Skullcrusher Mace of Frost Protection | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 99s 66c | 2g 75s 0c | moving | 10 of 12 | 1 | +17% |
+| Skullcrusher Mace of Healing | 1608 | 3g 20s 99c | 2026-12-23 19:07 UTC | 2g 74s 38c | 3g 0s 49c | moving | 12 of 12 | 1 | -22% |
+| Skullcrusher Mace of Holy Wrath | 1608 | 2g 55s 50c | 2026-12-23 19:07 UTC | 2g 65s 0c | 2g 73s 70c | moving | 11 of 12 | 2 | -16% |
 | Skullcrusher Mace of Intellect | 1608 | 2g 20s 0c | 2026-11-24 16:00 UTC | 2g 89s 91c |  | steady | 0 of 12 |  |  |
 | Skullcrusher Mace of Intellect (2) | 1608 | 2g 99s 65c | 2026-12-22 13:14 UTC | 2g 99s 65c | 2g 99s 65c | moving | 9 of 12 | 2 | -9% |
 | Skullcrusher Mace of Magic | 1608 | 5g 78s 0c | 2026-12-23 10:27 UTC | 6g 78s 0c | 3g 98s 0c | volatile | 9 of 12 | 1 | +139% |
-| Skullcrusher Mace of Nature Protection | 1608 | 2g 58s 99c | 2026-12-19 21:49 UTC | 2g 52s 99c | 2g 65s 80c | moving | 5 of 12 | 2 | -24% |
-| Skullcrusher Mace of Power | 1608 | 2g 56s 20c | 2026-12-23 10:27 UTC | 2g 59s 99c | 2g 69s 79c | steady | 10 of 12 | 2 | -6% |
+| Skullcrusher Mace of Nature Protection | 1608 | 3g 0s 0c | 2026-12-23 19:07 UTC | 2g 58s 99c | 2g 68s 37c | steady | 6 of 12 | 2 | -4% |
+| Skullcrusher Mace of Power | 1608 | 2g 65s 0c | 2026-12-23 19:07 UTC | 2g 59s 99c | 2g 69s 79c | steady | 10 of 12 | 2 | -6% |
 | Skullcrusher Mace of Shadow Protection | 1608 | 2g 65s 88c | 2026-12-23 10:27 UTC | 2g 65s 88c | 2g 65s 88c | steady | 7 of 12 | 1 | -3% |
-| Skullcrusher Mace of Spirit (2) | 1608 | 2g 65s 0c | 2026-12-22 13:14 UTC | 2g 59s 46c | 2g 65s 0c | moving | 9 of 12 | 3 | -19% |
-| Skullcrusher Mace of Stamina | 1608 | 1g 99s 98c | 2026-11-23 15:16 UTC | 1g 99s 94c |  | too new | 0 of 12 |  |  |
+| Skullcrusher Mace of Spirit (2) | 1608 | 2g 99s 0c | 2026-12-23 19:07 UTC | 2g 65s 0c | 2g 65s 40c | steady | 10 of 12 | 2 | +0% |
+| Skullcrusher Mace of Stamina | 1608 | 1g 99s 98c | 2026-11-23 | 1g 99s 94c |  | too new | 0 of 12 |  |  |
 | Skullcrusher Mace of Stamina (2) | 1608 | 2g 54s 0c | 2026-12-23 10:27 UTC | 2g 57s 23c | 2g 75s 72c | steady | 10 of 12 | 2 | -11% |
-| Skullcrusher Mace of Strength | 1608 | 2g 57s 45c | 2026-12-23 10:27 UTC | 2g 69s 99c | 2g 70s 0c | steady | 11 of 12 | 1 | +0% |
-| Skullcrusher Mace of the Bandit | 1608 | 2g 56s 45c | 2026-12-23 10:27 UTC | 2g 56s 45c | 2g 64s 80c | steady | 11 of 12 | 3 | -7% |
+| Skullcrusher Mace of Strength | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 69s 99c | 2g 70s 0c | steady | 11 of 12 | 1 | +0% |
+| Skullcrusher Mace of the Bandit | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 53s 0c | 2g 64s 80c | steady | 11 of 12 | 3 | -8% |
 | Skullcrusher Mace of the Bear | 1608 | 2g 65s 0c | 2026-12-22 13:14 UTC | 2g 60s 0c | 2g 65s 0c | steady | 9 of 12 | 4 | -8% |
-| Skullcrusher Mace of the Beast | 1608 | 2g 64s 0c | 2026-12-23 10:27 UTC | 2g 64s 50c | 2g 65s 40c | steady | 12 of 12 | 3 | -2% |
-| Skullcrusher Mace of the Boar | 1608 | 3g 0s 0c | 2026-12-22 13:14 UTC | 2g 55s 99c | 2g 65s 80c | steady | 9 of 12 | 4 | -13% |
-| Skullcrusher Mace of the Champion | 1608 | 2g 65s 88c | 2026-12-23 10:27 UTC | 2g 65s 0c | 2g 65s 88c | moving | 9 of 12 | 2 | -22% |
-| Skullcrusher Mace of the Channeler | 1608 | 2g 65s 0c | 2026-12-23 10:27 UTC | 2g 67s 45c | 2g 67s 85c | steady | 12 of 12 | 2 | -1% |
-| Skullcrusher Mace of the Defender | 1608 | 2g 57s 45c | 2026-12-23 10:27 UTC | 2g 64s 7c | 2g 84s 0c | steady | 9 of 12 | 2 | -12% |
-| Skullcrusher Mace of the Eagle | 1608 | 2g 54s 0c | 2026-12-23 10:27 UTC | 2g 54s 0c | 2g 69s 90c | moving | 11 of 12 | 3 | -23% |
-| Skullcrusher Mace of the Elder | 1608 | 2g 47s 0c | 2026-12-23 10:27 UTC | 3g 5s 0c | 2g 82s 90c | moving | 10 of 12 | 2 | +8% |
-| Skullcrusher Mace of the Falcon | 1608 | 2g 55s 0c | 2026-12-23 10:27 UTC | 2g 55s 0c | 2g 60s 0c | steady | 8 of 12 | 1 | -4% |
-| Skullcrusher Mace of the Gorilla | 1608 | 2g 54s 0c | 2026-12-23 10:27 UTC | 2g 64s 94c | 2g 65s 88c | steady | 11 of 12 | 2 | -2% |
-| Skullcrusher Mace of the Hierophant | 1608 | 2g 53s 0c | 2026-12-23 10:27 UTC | 2g 96s 58c | 2g 70s 70c | moving | 11 of 12 | 3 | +12% |
-| Skullcrusher Mace of the Monkey | 1608 | 2g 75s 0c | 2026-12-23 10:27 UTC | 2g 75s 0c | 2g 75s 0c | moving | 12 of 12 | 2 | -15% |
+| Skullcrusher Mace of the Beast | 1608 | 2g 64s 0c | 2026-12-23 19:07 UTC | 2g 64s 50c | 2g 65s 40c | steady | 12 of 12 | 3 | -2% |
+| Skullcrusher Mace of the Boar | 1608 | 2g 84s 0c | 2026-12-23 19:07 UTC | 2g 77s 77c | 2g 71s 78c | steady | 10 of 12 | 4 | +5% |
+| Skullcrusher Mace of the Champion | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 64s 0c | 2g 65s 0c | moving | 9 of 12 | 2 | -23% |
+| Skullcrusher Mace of the Channeler | 1608 | 3g 79s 98c | 2026-12-23 19:07 UTC | 2g 67s 45c | 2g 67s 85c | steady | 12 of 12 | 2 | -1% |
+| Skullcrusher Mace of the Defender | 1608 | 2g 57s 40c | 2026-12-23 19:07 UTC | 2g 64s 5c | 2g 84s 0c | steady | 9 of 12 | 2 | -12% |
+| Skullcrusher Mace of the Eagle | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 53s 0c | 2g 69s 90c | moving | 11 of 12 | 3 | -23% |
+| Skullcrusher Mace of the Elder | 1608 | 2g 54s 0c | 2026-12-23 19:07 UTC | 3g 5s 0c | 2g 82s 90c | moving | 10 of 12 | 2 | +8% |
+| Skullcrusher Mace of the Falcon | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 53s 0c | 2g 60s 0c | steady | 8 of 12 | 2 | -5% |
+| Skullcrusher Mace of the Gorilla | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 64s 94c | 2g 65s 88c | steady | 11 of 12 | 2 | -2% |
+| Skullcrusher Mace of the Hierophant | 1608 | 3g 98s 45c | 2026-12-23 19:07 UTC | 2g 96s 58c | 2g 70s 70c | moving | 11 of 12 | 3 | +12% |
+| Skullcrusher Mace of the Monkey | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 74s 35c | 2g 74s 99c | moving | 12 of 12 | 3 | -15% |
 | Skullcrusher Mace of the Owl | 1608 | 2g 65s 0c | 2026-12-22 13:14 UTC | 2g 67s 85c | 2g 70s 95c | moving | 9 of 12 | 2 | -11% |
-| Skullcrusher Mace of the Physician | 1608 | 2g 57s 50c | 2026-12-23 10:27 UTC | 2g 65s 0c | 2g 70s 39c | steady | 10 of 12 | 2 | -4% |
+| Skullcrusher Mace of the Physician | 1608 | 2g 57s 50c | 2026-12-23 19:07 UTC | 2g 65s 0c | 2g 70s 39c | steady | 10 of 12 | 3 | -4% |
 | Skullcrusher Mace of the Prophet | 1608 | 2g 65s 0c | 2026-12-23 10:27 UTC | 3g 91s 99c | 2g 84s 99c | volatile | 11 of 12 | 3 | +38% |
 | Skullcrusher Mace of the Sorcerer | 1608 | 2g 56s 19c | 2026-12-23 10:27 UTC | 3g 10s 59c | 2g 65s 80c | moving | 9 of 12 | 2 | +17% |
-| Skullcrusher Mace of the Tiger | 1608 | 2g 54s 0c | 2026-12-23 10:27 UTC | 2g 60s 0c | 2g 85s 0c | moving | 11 of 12 | 3 | -21% |
-| Skullcrusher Mace of the Whale | 1608 | 3g 0s 0c | 2026-12-23 10:27 UTC | 2g 69s 90c | 2g 70s 30c | steady | 10 of 12 | 2 | +0% |
+| Skullcrusher Mace of the Tiger | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 60s 0c | 2g 85s 0c | moving | 11 of 12 | 3 | -21% |
+| Skullcrusher Mace of the Whale | 1608 | 2g 53s 0c | 2026-12-23 19:07 UTC | 2g 69s 90c | 2g 69s 90c | steady | 10 of 12 | 2 | +0% |
 | Skullcrusher Mace of the Wolf | 1608 | 2g 57s 45c | 2026-12-23 10:27 UTC | 2g 69s 88c | 2g 70s 42c | steady | 10 of 12 | 2 | -5% |
-| Slaghammer | 1976 | 15g 0s 36c | 2026-12-23 10:27 UTC | 16g 16s 68c | 13g 90s 0c | moving | 11 of 12 | 5 | +41% |
+| Slaghammer | 1976 | 15g 0s 35c | 2026-12-23 19:07 UTC | 16g 16s 67c | 13g 90s 0c | moving | 11 of 12 | 5 | +41% |
 | Small Wooden Hammer | 2055 | 6g 99s 0c | 2026-12-23 10:27 UTC | 5g 99s 0c | 5g 99s 0c | steady | 5 of 12 | 1 |  |
-| Smashing Star | 15228 | 2g 88s 99c | 2026-12-23 10:27 UTC | 2g 82s 99c | 2g 82s 99c | steady | 12 of 12 | 46 | -1% |
-| Smashing Star of Agility | 15228 | 8g 66s 0c | 2026-12-23 10:27 UTC | 2g 82s 99c | 2g 83s 49c | steady | 12 of 12 | 2 | -1% |
+| Smashing Star | 15228 | 2g 88s 97c | 2026-12-23 19:07 UTC | 2g 82s 99c | 2g 82s 99c | steady | 12 of 12 | 46 | -1% |
+| Smashing Star of Agility | 15228 | 6g 66s 0c | 2026-12-23 19:07 UTC | 2g 82s 99c | 2g 83s 49c | steady | 12 of 12 | 2 | -1% |
 | Smashing Star of Arcane Protection | 15228 | 3g 30s 0c | 2026-12-23 10:27 UTC | 2g 99s 0c | 2g 86s 55c | steady | 7 of 12 | 1 | +5% |
-| Smashing Star of Defense | 15228 | 3g 10s 0c | 2026-12-22 13:14 UTC | 2g 83s 45c | 2g 83s 45c | steady | 9 of 12 | 2 | +0% |
+| Smashing Star of Defense | 15228 | 2g 88s 97c | 2026-12-23 19:07 UTC | 2g 86s 21c | 2g 84s 22c | steady | 10 of 12 | 2 | +1% |
 | Smashing Star of Fire Protection | 15228 | 2g 83s 0c | 2026-12-21 15:43 UTC | 4g 74s 49c | 2g 86s 55c | moving | 5 of 12 | 1 | +64% |
 | Smashing Star of Frost Protection | 15228 | 2g 89s 96c | 2026-12-16 04:15 UTC | 2g 88s 25c |  | volatile | 2 of 12 | 2 | -1% |
 | Smashing Star of Healing | 15228 | 3g 20s 0c | 2026-12-22 13:14 UTC | 2g 82s 99c | 2g 83s 50c | volatile | 8 of 12 | 1 | -33% |
 | Smashing Star of Holy Wrath | 15228 | 2g 88s 99c | 2026-12-23 10:27 UTC | 3g 51s 50c | 2g 88s 99c | moving | 7 of 12 | 2 | +24% |
-| Smashing Star of Intellect (2) | 15228 | 3g 9s 0c | 2026-12-22 13:14 UTC | 2g 82s 99c | 2g 83s 99c | steady | 8 of 12 | 2 | -1% |
-| Smashing Star of Magic | 15228 | 3g 0s 0c | 2026-12-22 13:14 UTC | 3g 27s 50c | 4g 0s 0c | volatile | 9 of 12 | 2 | -52% |
-| Smashing Star of Nature Protection | 15228 | 5g 0s 0c | 2026-12-22 13:14 UTC | 2g 85s 0c | 2g 85s 0c | steady | 8 of 12 | 2 | +0% |
-| Smashing Star of Power | 15228 | 3g 10s 0c | 2026-12-23 10:27 UTC | 2g 86s 0c | 3g 25s 0c | moving | 12 of 12 | 2 | -31% |
+| Smashing Star of Intellect (2) | 15228 | 7g 66s 0c | 2026-12-23 19:07 UTC | 3g 19s 49c | 2g 85s 0c | steady | 9 of 12 | 2 | +12% |
+| Smashing Star of Magic | 15228 | 4g 88s 98c | 2026-12-23 19:07 UTC | 3g 77s 50c | 4g 44s 49c | volatile | 10 of 12 | 2 | -45% |
+| Smashing Star of Nature Protection | 15228 | 2g 88s 98c | 2026-12-23 19:07 UTC | 2g 88s 98c | 2g 85s 0c | steady | 9 of 12 | 1 | +1% |
+| Smashing Star of Power | 15228 | 3g 10s 0c | 2026-12-23 19:07 UTC | 2g 86s 0c | 3g 25s 0c | moving | 12 of 12 | 2 | -31% |
 | Smashing Star of Shadow Protection | 15228 | 2g 82s 99c | 2026-12-22 13:14 UTC | 20g 83s 0c | 20g 83s 0c | volatile | 7 of 12 | 2 | +423% |
 | Smashing Star of Spirit | 15228 | 4g 90s 39c | 2026-11-24 16:00 UTC | 4g 90s 39c |  | steady | 0 of 12 |  |  |
-| Smashing Star of Spirit (2) | 15228 | 2g 82s 90c | 2026-12-19 21:49 UTC | 2g 83s 0c | 2g 85s 99c | steady | 8 of 12 | 2 | -5% |
+| Smashing Star of Spirit (2) | 15228 | 2g 88s 98c | 2026-12-23 19:07 UTC | 2g 82s 99c | 2g 86s 0c | steady | 9 of 12 | 2 | -1% |
 | Smashing Star of Stamina (2) | 15228 | 2g 82s 99c | 2026-12-22 13:14 UTC | 2g 82s 98c | 2g 82s 99c | steady | 7 of 12 | 2 | -1% |
-| Smashing Star of Strength | 15228 | 3g 2s 0c | 2026-12-22 13:14 UTC | 2g 84s 0c | 2g 85s 0c | steady | 7 of 12 | 2 | -2% |
-| Smashing Star of the Bandit | 15228 | 2g 89s 0c | 2026-12-23 10:27 UTC | 2g 82s 99c | 2g 82s 99c | steady | 12 of 12 | 3 | -1% |
-| Smashing Star of the Bear | 15228 | 2g 89s 0c | 2026-12-23 10:27 UTC | 5g 0s 0c | 3g 39s 84c | moving | 8 of 12 | 2 | +74% |
+| Smashing Star of Strength | 15228 | 2g 88s 98c | 2026-12-23 19:07 UTC | 2g 85s 99c | 2g 86s 99c | steady | 8 of 12 | 2 | -2% |
+| Smashing Star of the Bandit | 15228 | 2g 88s 98c | 2026-12-23 19:07 UTC | 2g 82s 99c | 2g 82s 99c | steady | 12 of 12 | 3 | -1% |
+| Smashing Star of the Bear | 15228 | 2g 88s 98c | 2026-12-23 19:07 UTC | 5g 0s 0c | 3g 39s 84c | moving | 8 of 12 | 2 | +74% |
 | Smashing Star of the Beast | 15228 | 3g 9s 0c | 2026-12-22 13:14 UTC | 2g 82s 99c | 2g 83s 0c | steady | 9 of 12 | 2 | +0% |
 | Smashing Star of the Boar | 15228 | 2g 88s 99c | 2026-12-23 10:27 UTC | 2g 82s 99c | 2g 84s 49c | steady | 10 of 12 | 1 | -1% |
 | Smashing Star of the Champion | 15228 | 2g 83s 45c | 2026-12-21 15:43 UTC | 2g 83s 45c | 2g 85s 50c | steady | 6 of 12 | 1 | -1% |
 | Smashing Star of the Channeler | 15228 | 4g 48s 0c | 2026-12-23 10:27 UTC | 3g 83s 0c | 3g 71s 49c | moving | 10 of 12 | 2 | +6% |
-| Smashing Star of the Defender | 15228 | 3g 3s 0c | 2026-12-22 13:14 UTC | 2g 82s 99c | 2g 82s 99c | steady | 6 of 12 | 2 | -1% |
+| Smashing Star of the Defender | 15228 | 2g 88s 97c | 2026-12-23 19:07 UTC | 2g 82s 99c | 2g 83s 0c | steady | 7 of 12 | 2 | -1% |
 | Smashing Star of the Eagle | 15228 | 4g 74s 22c | 2026-12-23 10:27 UTC | 2g 83s 0c | 2g 86s 53c | moving | 11 of 12 | 2 | -2% |
 | Smashing Star of the Elder | 15228 | 2g 82s 99c | 2026-12-22 13:14 UTC | 2g 82s 99c | 4g 36s 80c | volatile | 10 of 12 | 2 | -54% |
-| Smashing Star of the Falcon | 15228 | 3g 2s 0c | 2026-12-22 13:14 UTC | 2g 82s 99c | 2g 83s 0c | moving | 7 of 12 | 2 | -3% |
+| Smashing Star of the Falcon | 15228 | 4g 0s 60c | 2026-12-23 19:07 UTC | 2g 83s 0c | 2g 84s 0c | moving | 8 of 12 | 2 | -1% |
 | Smashing Star of the Gorilla | 15228 | 2g 90s 0c | 2026-12-22 13:14 UTC | 2g 87s 50c | 2g 86s 0c | steady | 11 of 12 | 1 | +1% |
-| Smashing Star of the Hierophant | 15228 | 5g 0s 0c | 2026-12-22 13:14 UTC | 2g 85s 0c | 2g 85s 77c | steady | 10 of 12 | 2 | +0% |
+| Smashing Star of the Hierophant | 15228 | 2g 89s 0c | 2026-12-23 19:07 UTC | 2g 89s 0c | 2g 86s 54c | steady | 11 of 12 | 2 | +1% |
 | Smashing Star of the Monkey | 15228 | 3g 60s 0c | 2026-12-23 10:27 UTC | 2g 82s 99c | 2g 86s 50c | steady | 11 of 12 | 2 | -1% |
-| Smashing Star of the Owl | 15228 | 4g 20s 0c | 2026-12-22 13:14 UTC | 2g 82s 98c | 2g 83s 0c | steady | 9 of 12 | 2 | -1% |
-| Smashing Star of the Physician | 15228 | 6g 82s 99c | 2026-12-23 10:27 UTC | 3g 5s 50c | 3g 7s 82c | moving | 8 of 12 | 2 | -14% |
-| Smashing Star of the Prophet | 15228 | 3g 10s 0c | 2026-12-22 13:14 UTC | 4g 83s 72c | 3g 50s 40c | moving | 10 of 12 | 4 | +43% |
-| Smashing Star of the Sorcerer | 15228 | 8g 90s 0c | 2026-12-22 13:14 UTC | 3g 10s 0c | 3g 99s 5c | moving | 8 of 12 | 2 | -22% |
-| Smashing Star of the Tiger | 15228 | 3g 3s 0c | 2026-12-23 10:27 UTC | 3g 3s 0c | 2g 94s 27c | moving | 10 of 12 | 2 | +6% |
-| Smashing Star of the Whale | 15228 | 3g 10s 0c | 2026-12-23 10:27 UTC | 2g 96s 50c | 2g 85s 27c | steady | 10 of 12 | 2 | +4% |
-| Smashing Star of the Wolf | 15228 | 3g 3s 0c | 2026-12-22 13:14 UTC | 2g 82s 99c | 2g 83s 49c | steady | 10 of 12 | 2 | -1% |
-| Solid Iron Maul | 3851 | 1g 70s 90c | 2026-12-23 10:27 UTC | 1g 94s 48c | 1g 74s 48c | moving | 12 of 12 | 41 | +12% |
-| Southsea Lamp | 9359 | 2g 34s 99c | 2026-12-23 10:27 UTC | 2g 10s 44c | 2g 8s 90c | steady | 12 of 12 | 20 | +1% |
-| Spiked Club | 4564 | 8s 70c | 2026-12-23 10:27 UTC | 8s 82c | 7s 17c | moving | 12 of 12 | 88 | +37% |
-| Spiked Club of Agility | 4564 | 49s 99c | 2026-12-21 15:43 UTC | 21s 73c | 20s 91c | volatile | 10 of 12 | 4 | -21% |
-| Spiked Club of Arcane Protection | 4564 | 12s 0c | 2026-12-23 10:27 UTC | 12s 0c | 16s 0c | volatile | 10 of 12 | 2 | -52% |
-| Spiked Club of Defense | 4564 | 50s 0c | 2026-12-23 10:27 UTC | 12s 39c | 16s 40c | volatile | 12 of 12 | 2 | -48% |
-| Spiked Club of Fire Protection | 4564 | 18s 0c | 2026-12-21 15:43 UTC | 6s 49c | 14s 99c | volatile | 9 of 12 | 2 | -68% |
-| Spiked Club of Frost Protection | 4564 | 10s 0c | 2026-12-23 10:27 UTC | 11s 33c | 12s 67c | moving | 9 of 12 | 2 | -13% |
-| Spiked Club of Healing | 4564 | 8s 70c | 2026-12-23 10:27 UTC | 9s 12c | 7s 46c | moving | 12 of 12 | 8 | +35% |
-| Spiked Club of Holy Wrath | 4564 | 44s 97c | 2026-12-23 10:27 UTC | 44s 97c | 40s 98c | volatile | 10 of 12 | 5 | +22% |
+| Smashing Star of the Owl | 15228 | 2g 88s 97c | 2026-12-23 19:07 UTC | 2g 82s 99c | 2g 84s 0c | steady | 10 of 12 | 2 | -1% |
+| Smashing Star of the Physician | 15228 | 6g 80s 0c | 2026-12-23 19:07 UTC | 3g 5s 50c | 3g 7s 82c | moving | 8 of 12 | 2 | -14% |
+| Smashing Star of the Prophet | 15228 | 2g 88s 97c | 2026-12-23 19:07 UTC | 4g 83s 72c | 3g 10s 0c | moving | 11 of 12 | 4 | +64% |
+| Smashing Star of the Sorcerer | 15228 | 10g 87s 89c | 2026-12-23 19:07 UTC | 8g 82s 99c | 3g 99s 5c | volatile | 9 of 12 | 2 | +121% |
+| Smashing Star of the Tiger | 15228 | 3g 3s 0c | 2026-12-23 19:07 UTC | 3g 3s 0c | 2g 94s 27c | moving | 10 of 12 | 2 | +6% |
+| Smashing Star of the Whale | 15228 | 3g 60s 0c | 2026-12-23 19:07 UTC | 2g 96s 50c | 2g 85s 27c | steady | 10 of 12 | 2 | +4% |
+| Smashing Star of the Wolf | 15228 | 2g 88s 97c | 2026-12-23 19:07 UTC | 2g 82s 99c | 2g 84s 0c | steady | 11 of 12 | 2 | -1% |
+| Solid Iron Maul | 3851 | 1g 70s 89c | 2026-12-23 19:07 UTC | 1g 94s 48c | 1g 74s 48c | moving | 12 of 12 | 41 | +12% |
+| Southsea Lamp | 9359 | 2g 30s 0c | 2026-12-23 19:07 UTC | 2g 10s 44c | 2g 8s 90c | steady | 12 of 12 | 20 | +1% |
+| Spiked Club | 4564 | 7s 0c | 2026-12-23 19:07 UTC | 7s 97c | 6s 72c | moving | 12 of 12 | 88 | +24% |
+| Spiked Club of Agility | 4564 | 19s 0c | 2026-12-23 19:07 UTC | 19s 0c | 19s 0c | volatile | 11 of 12 | 4 | +18% |
+| Spiked Club of Arcane Protection | 4564 | 12s 0c | 2026-12-23 19:07 UTC | 12s 0c | 16s 0c | volatile | 10 of 12 | 2 | -52% |
+| Spiked Club of Defense | 4564 | 45s 0c | 2026-12-23 19:07 UTC | 12s 39c | 16s 40c | volatile | 12 of 12 | 2 | -48% |
+| Spiked Club of Fire Protection | 4564 | 7s 0c | 2026-12-23 19:07 UTC | 12s 25c | 11s 99c | volatile | 10 of 12 | 2 | +2% |
+| Spiked Club of Frost Protection | 4564 | 54s 0c | 2026-12-23 19:07 UTC | 11s 33c | 12s 67c | moving | 9 of 12 | 2 | -13% |
+| Spiked Club of Healing | 4564 | 8s 99c | 2026-12-23 19:07 UTC | 9s 12c | 7s 46c | moving | 12 of 12 | 8 | +35% |
+| Spiked Club of Holy Wrath | 4564 | 95s 0c | 2026-12-23 19:07 UTC | 44s 97c | 40s 98c | volatile | 10 of 12 | 5 | +22% |
 | Spiked Club of Intellect | 4564 | 89s 68c | 2026-11-24 16:00 UTC | 49s 29c |  | too new | 0 of 12 |  |  |
-| Spiked Club of Intellect (2) | 4564 | 11s 0c | 2026-12-23 10:27 UTC | 9s 79c | 9s 5c | moving | 11 of 12 | 3 | +28% |
-| Spiked Club of Magic | 4564 | 12s 18c | 2026-12-23 10:27 UTC | 28s 9c | 8s 78c | volatile | 12 of 12 | 6 | +275% |
+| Spiked Club of Intellect (2) | 4564 | 9s 23c | 2026-12-23 19:07 UTC | 9s 23c | 9s 5c | moving | 11 of 12 | 3 | +20% |
+| Spiked Club of Magic | 4564 | 12s 13c | 2026-12-23 19:07 UTC | 28s 6c | 8s 78c | volatile | 12 of 12 | 8 | +274% |
 | Spiked Club of Nature Protection | 4564 | 9s 0c | 2026-12-23 10:27 UTC | 12s 67c | 9s 0c | moving | 11 of 12 | 2 | +71% |
-| Spiked Club of Power | 4564 | 77s 0c | 2026-12-23 10:27 UTC | 93s 99c | 45s 22c | volatile | 10 of 12 | 4 | +149% |
-| Spiked Club of Shadow Protection | 4564 | 40s 0c | 2026-12-23 10:27 UTC | 30s 69c | 30s 68c | volatile | 11 of 12 | 3 | +141% |
+| Spiked Club of Power | 4564 | 76s 0c | 2026-12-23 19:07 UTC | 93s 49c | 45s 22c | volatile | 10 of 12 | 4 | +148% |
+| Spiked Club of Shadow Protection | 4564 | 8s 98c | 2026-12-23 19:07 UTC | 30s 68c | 15s 45c | volatile | 11 of 12 | 3 | +141% |
 | Spiked Club of Spirit | 4564 | 75s 69c | 2026-11-24 16:00 UTC | 98s 49c |  | moving | 0 of 12 |  |  |
-| Spiked Club of Spirit (2) | 4564 | 50s 0c | 2026-12-23 10:27 UTC | 10s 57c | 7s 56c | volatile | 12 of 12 | 4 | +61% |
+| Spiked Club of Spirit (2) | 4564 | 7s 80c | 2026-12-23 19:07 UTC | 8s 44c | 7s 22c | volatile | 12 of 12 | 4 | +29% |
 | Spiked Club of Stamina | 4564 | 58s 0c | 2026-11-24 16:00 UTC | 20s 0c |  | volatile | 0 of 12 |  |  |
-| Spiked Club of Stamina (2) | 4564 | 20s 0c | 2026-12-23 10:27 UTC | 27s 89c | 27s 89c | volatile | 12 of 12 | 5 | -20% |
+| Spiked Club of Stamina (2) | 4564 | 19s 99c | 2026-12-23 19:07 UTC | 27s 89c | 27s 89c | volatile | 12 of 12 | 5 | -20% |
 | Spiked Club of Strength | 4564 | 44s 44c | 2026-12-22 13:14 UTC | 59s 99c | 60s 53c | volatile | 11 of 12 | 7 | -15% |
-| Spiked Club of the Bear | 4564 | 49s 99c | 2026-12-23 10:27 UTC | 67s 0c | 49s 99c | volatile | 11 of 12 | 4 | +37% |
-| Spiked Club of the Boar | 4564 | 49s 28c | 2026-12-23 10:27 UTC | 21s 49c | 22s 49c | volatile | 10 of 12 | 3 | -10% |
-| Spiked Club of the Eagle | 4564 | 12s 0c | 2026-12-23 10:27 UTC | 17s 15c | 19s 99c | volatile | 12 of 12 | 4 | -14% |
+| Spiked Club of the Bear | 4564 | 54s 0c | 2026-12-23 19:07 UTC | 67s 0c | 49s 99c | volatile | 11 of 12 | 4 | +37% |
+| Spiked Club of the Boar | 4564 | 30s 0c | 2026-12-23 19:07 UTC | 21s 49c | 22s 49c | volatile | 10 of 12 | 4 | -10% |
+| Spiked Club of the Eagle | 4564 | 8s 90c | 2026-12-23 19:07 UTC | 16s 15c | 19s 99c | volatile | 12 of 12 | 4 | -19% |
 | Spiked Club of the Falcon | 4564 | 8s 70c | 2026-12-23 10:27 UTC | 17s 86c | 8s 35c | volatile | 12 of 12 | 4 | +140% |
-| Spiked Club of the Gorilla | 4564 | 4g 0s 0c | 2026-12-23 10:27 UTC | 53s 50c | 40s 0c | volatile | 12 of 12 | 5 | +62% |
-| Spiked Club of the Monkey | 4564 | 34s 0c | 2026-12-23 10:27 UTC | 33s 77c | 33s 77c | volatile | 12 of 12 | 4 | -21% |
-| Spiked Club of the Owl | 4564 | 9s 10c | 2026-12-22 13:14 UTC | 7s 77c | 7s 99c | volatile | 11 of 12 | 5 | -14% |
-| Spiked Club of the Tiger | 4564 | 50s 0c | 2026-12-23 10:27 UTC | 50s 0c | 40s 48c | volatile | 11 of 12 | 5 | +33% |
-| Spiked Club of the Whale | 4564 | 15s 80c | 2026-12-22 13:14 UTC | 10s 95c | 13s 99c | volatile | 11 of 12 | 3 | -59% |
-| Spiked Club of the Wolf | 4564 | 50s 99c | 2026-12-23 10:27 UTC | 54s 99c | 28s 0c | volatile | 11 of 12 | 6 | +178% |
+| Spiked Club of the Gorilla | 4564 | 45s 80c | 2026-12-23 19:07 UTC | 43s 40c | 40s 0c | volatile | 12 of 12 | 5 | +32% |
+| Spiked Club of the Monkey | 4564 | 22s 0c | 2026-12-23 19:07 UTC | 27s 77c | 32s 1c | volatile | 12 of 12 | 4 | -35% |
+| Spiked Club of the Owl | 4564 | 7s 80c | 2026-12-23 19:07 UTC | 8s 45c | 7s 94c | volatile | 12 of 12 | 4 | +6% |
+| Spiked Club of the Tiger | 4564 | 48s 0c | 2026-12-23 19:07 UTC | 48s 0c | 40s 48c | volatile | 11 of 12 | 6 | +27% |
+| Spiked Club of the Whale | 4564 | 8s 80c | 2026-12-23 19:07 UTC | 10s 95c | 12s 47c | volatile | 12 of 12 | 4 | -59% |
+| Spiked Club of the Wolf | 4564 | 15s 80c | 2026-12-23 19:07 UTC | 54s 99c | 28s 0c | volatile | 11 of 12 | 7 | +178% |
 | Spiked Wooden Plank | 3329 | 1g 75s 0c | 2026-12-23 10:27 UTC | 1g 42s 0c | 1g 21s 0c | volatile | 8 of 12 | 2 | +42% |
-| Staunch Hammer | 4569 | 6s 19c | 2026-12-23 10:27 UTC | 6s 31c | 6s 14c | steady | 12 of 12 | 93 | +4% |
-| Staunch Hammer of Agility | 4569 | 15s 0c | 2026-12-23 10:27 UTC | 15s 0c | 10s 0c | volatile | 11 of 12 | 4 | +65% |
-| Staunch Hammer of Arcane Protection | 4569 | 17s 99c | 2026-12-23 10:27 UTC | 22s 7c | 15s 99c | volatile | 10 of 12 | 2 | +143% |
-| Staunch Hammer of Defense | 4569 | 30s 80c | 2026-12-23 10:27 UTC | 20s 50c | 13s 54c | volatile | 12 of 12 | 4 | +51% |
-| Staunch Hammer of Fire Protection | 4569 | 5s 90c | 2026-12-19 21:49 UTC | 6s 14c | 6s 20c | moving | 7 of 12 | 2 | -33% |
+| Staunch Hammer | 4569 | 6s 0c | 2026-12-23 19:07 UTC | 6s 22c | 6s 9c | steady | 12 of 12 | 102 | +2% |
+| Staunch Hammer of Agility | 4569 | 14s 98c | 2026-12-23 19:07 UTC | 14s 99c | 10s 0c | volatile | 11 of 12 | 5 | +65% |
+| Staunch Hammer of Arcane Protection | 4569 | 6s 18c | 2026-12-23 19:07 UTC | 22s 7c | 12s 0c | volatile | 10 of 12 | 2 | +143% |
+| Staunch Hammer of Defense | 4569 | 30s 80c | 2026-12-23 19:07 UTC | 20s 50c | 13s 54c | volatile | 12 of 12 | 4 | +51% |
+| Staunch Hammer of Fire Protection | 4569 | 1g 0s 0c | 2026-12-23 19:07 UTC | 12s 96c | 7s 64c | volatile | 8 of 12 | 2 | +109% |
 | Staunch Hammer of Frost Protection | 4569 | 6s 80c | 2026-12-22 13:14 UTC | 6s 80c | 7s 40c | moving | 10 of 12 | 2 | -9% |
-| Staunch Hammer of Healing | 4569 | 6s 19c | 2026-12-23 10:27 UTC | 6s 44c | 6s 77c | volatile | 12 of 12 | 10 | -41% |
-| Staunch Hammer of Holy Wrath | 4569 | 64s 99c | 2026-12-23 10:27 UTC | 14s 24c | 21s 44c | volatile | 12 of 12 | 2 | -69% |
+| Staunch Hammer of Healing | 4569 | 14s 29c | 2026-12-23 19:07 UTC | 6s 44c | 6s 77c | volatile | 12 of 12 | 10 | -41% |
+| Staunch Hammer of Holy Wrath | 4569 | 13s 99c | 2026-12-23 19:07 UTC | 11s 24c | 16s 99c | volatile | 12 of 12 | 3 | -76% |
 | Staunch Hammer of Intellect | 4569 | 7s 29c | 2026-11-24 16:00 UTC | 7s 29c |  | steady | 0 of 12 |  |  |
-| Staunch Hammer of Intellect (2) | 4569 | 6s 19c | 2026-12-23 10:27 UTC | 6s 77c | 6s 19c | steady | 10 of 12 | 4 | +11% |
-| Staunch Hammer of Magic | 4569 | 17s 29c | 2026-12-23 10:27 UTC | 19s 13c | 15s 24c | volatile | 12 of 12 | 9 | +72% |
-| Staunch Hammer of Nature Protection | 4569 | 6s 49c | 2026-12-22 13:14 UTC | 6s 30c | 6s 20c | steady | 8 of 12 | 2 | +2% |
-| Staunch Hammer of Power | 4569 | 65s 0c | 2026-12-23 10:27 UTC | 49s 85c | 28s 85c | volatile | 12 of 12 | 3 | +176% |
-| Staunch Hammer of Shadow Protection | 4569 | 29s 99c | 2026-12-23 10:27 UTC | 7s 0c | 6s 32c | moving | 12 of 12 | 2 | +13% |
+| Staunch Hammer of Intellect (2) | 4569 | 6s 29c | 2026-12-23 19:07 UTC | 6s 77c | 6s 19c | steady | 10 of 12 | 4 | +11% |
+| Staunch Hammer of Magic | 4569 | 6s 0c | 2026-12-23 19:07 UTC | 13s 71c | 11s 10c | volatile | 12 of 12 | 9 | +24% |
+| Staunch Hammer of Nature Protection | 4569 | 6s 18c | 2026-12-23 19:07 UTC | 6s 30c | 6s 20c | steady | 9 of 12 | 1 | +2% |
+| Staunch Hammer of Power | 4569 | 12s 18c | 2026-12-23 19:07 UTC | 36s 69c | 24s 50c | volatile | 12 of 12 | 3 | +103% |
+| Staunch Hammer of Shadow Protection | 4569 | 20s 0c | 2026-12-23 19:07 UTC | 7s 0c | 6s 32c | moving | 12 of 12 | 3 | +13% |
 | Staunch Hammer of Spirit | 4569 | 6s 75c | 2026-11-24 16:00 UTC | 7s 0c |  | volatile | 0 of 12 |  |  |
-| Staunch Hammer of Spirit (2) | 4569 | 6s 19c | 2026-12-23 10:27 UTC | 7s 44c | 6s 45c | volatile | 12 of 12 | 4 | +18% |
+| Staunch Hammer of Spirit (2) | 4569 | 6s 18c | 2026-12-23 19:07 UTC | 7s 44c | 6s 45c | volatile | 12 of 12 | 4 | +18% |
 | Staunch Hammer of Stamina | 4569 | 6s 76c | 2026-11-24 16:00 UTC | 6s 80c |  | steady | 0 of 12 |  |  |
-| Staunch Hammer of Stamina (2) | 4569 | 8s 30c | 2026-12-23 10:27 UTC | 7s 4c | 6s 45c | moving | 11 of 12 | 4 | +15% |
+| Staunch Hammer of Stamina (2) | 4569 | 6s 0c | 2026-12-23 19:07 UTC | 6s 72c | 6s 20c | steady | 11 of 12 | 4 | +10% |
 | Staunch Hammer of Strength | 4569 | 19s 99c | 2026-12-23 10:27 UTC | 18s 87c | 18s 0c | volatile | 12 of 12 | 4 | +65% |
-| Staunch Hammer of the Bear | 4569 | 6s 19c | 2026-12-23 10:27 UTC | 21s 97c | 19s 93c | volatile | 12 of 12 | 5 | +20% |
-| Staunch Hammer of the Boar | 4569 | 15s 19c | 2026-12-23 10:27 UTC | 15s 19c | 7s 11c | volatile | 8 of 12 | 2 | +149% |
+| Staunch Hammer of the Bear | 4569 | 55s 0c | 2026-12-23 19:07 UTC | 21s 97c | 19s 93c | volatile | 12 of 12 | 5 | +20% |
+| Staunch Hammer of the Boar | 4569 | 15s 19c | 2026-12-23 19:07 UTC | 15s 19c | 7s 11c | volatile | 8 of 12 | 2 | +149% |
 | Staunch Hammer of the Eagle | 4569 | 39s 0c | 2026-12-23 10:27 UTC | 35s 50c | 25s 94c | volatile | 12 of 12 | 4 | +171% |
-| Staunch Hammer of the Falcon | 4569 | 6s 19c | 2026-12-23 10:27 UTC | 38s 26c | 8s 21c | volatile | 12 of 12 | 3 | +366% |
-| Staunch Hammer of the Gorilla | 4569 | 20s 61c | 2026-12-22 13:14 UTC | 25s 30c | 18s 10c | volatile | 9 of 12 | 2 | +145% |
-| Staunch Hammer of the Monkey | 4569 | 47s 99c | 2026-12-23 10:27 UTC | 23s 89c | 16s 42c | volatile | 12 of 12 | 6 | +71% |
-| Staunch Hammer of the Owl | 4569 | 6s 19c | 2026-12-23 10:27 UTC | 65s 38c | 9s 99c | volatile | 11 of 12 | 3 | +744% |
-| Staunch Hammer of the Tiger | 4569 | 20s 94c | 2026-12-23 10:27 UTC | 34s 4c | 20s 47c | volatile | 12 of 12 | 8 | +120% |
-| Staunch Hammer of the Whale | 4569 | 6s 61c | 2026-12-22 13:14 UTC | 6s 52c | 6s 44c | steady | 9 of 12 | 3 | +3% |
-| Staunch Hammer of the Wolf | 4569 | 17s 0c | 2026-12-23 10:27 UTC | 6s 45c | 6s 34c | moving | 12 of 12 | 4 | +5% |
-| Steelscale Crushfish | 6360 | 8g 39s 35c | 2026-12-21 15:43 UTC | 5g 0s 0c | 5g 0s 0c | steady | 6 of 12 | 2 | +0% |
-| Stone Club | 3787 | 42s 90c | 2026-12-23 10:27 UTC | 42s 99c | 42s 99c | steady | 12 of 12 | 13 | +0% |
+| Staunch Hammer of the Falcon | 4569 | 9s 88c | 2026-12-23 19:07 UTC | 38s 26c | 8s 21c | volatile | 12 of 12 | 3 | +366% |
+| Staunch Hammer of the Gorilla | 4569 | 45s 0c | 2026-12-23 19:07 UTC | 30s 0c | 19s 35c | volatile | 10 of 12 | 2 | +203% |
+| Staunch Hammer of the Monkey | 4569 | 9s 88c | 2026-12-23 19:07 UTC | 17s 32c | 15s 49c | volatile | 12 of 12 | 8 | +24% |
+| Staunch Hammer of the Owl | 4569 | 73s 44c | 2026-12-23 19:07 UTC | 65s 38c | 9s 99c | volatile | 11 of 12 | 3 | +744% |
+| Staunch Hammer of the Tiger | 4569 | 20s 0c | 2026-12-23 19:07 UTC | 34s 4c | 20s 0c | volatile | 12 of 12 | 8 | +120% |
+| Staunch Hammer of the Whale | 4569 | 20s 5c | 2026-12-23 19:07 UTC | 6s 61c | 6s 47c | moving | 10 of 12 | 3 | +7% |
+| Staunch Hammer of the Wolf | 4569 | 17s 0c | 2026-12-23 19:07 UTC | 6s 45c | 6s 34c | moving | 12 of 12 | 4 | +5% |
+| Steelscale Crushfish | 6360 | 15g 0s 0c | 2026-12-23 19:07 UTC | 8g 39s 35c | 5g 0s 0c | moving | 7 of 12 | 1 | +68% |
+| Stone Club | 3787 | 42s 90c | 2026-12-23 19:07 UTC | 42s 99c | 42s 99c | steady | 12 of 12 | 14 | +0% |
 | Stone Gnoll Hammer | 781 | 4g 99s 0c | 2026-12-23 10:27 UTC | 4g 99s 0c | 4g 99s 0c | steady | 6 of 12 | 1 |  |
-| Stone Hammer | 15260 | 1g 15s 40c | 2026-12-23 10:27 UTC | 1g 15s 42c | 1g 15s 44c | steady | 12 of 12 | 72 | +0% |
-| Stone Hammer of Agility | 15260 | 2g 0s 0c | 2026-12-22 13:14 UTC | 2g 0s 0c | 1g 57s 60c | moving | 10 of 12 | 2 | +73% |
-| Stone Hammer of Arcane Protection | 15260 | 5g 15s 89c | 2026-12-23 10:27 UTC | 1g 15s 48c | 1g 15s 48c | steady | 11 of 12 | 1 | +0% |
-| Stone Hammer of Defense | 15260 | 4g 15s 34c | 2026-12-23 10:27 UTC | 1g 15s 67c | 1g 50s 0c | moving | 9 of 12 | 1 | -34% |
-| Stone Hammer of Fire Protection | 15260 | 2g 0s 0c | 2026-12-23 10:27 UTC | 1g 15s 50c | 1g 15s 70c | moving | 11 of 12 | 3 | +0% |
-| Stone Hammer of Frost Protection | 15260 | 1g 98s 48c | 2026-12-21 15:43 UTC | 1g 98s 48c | 1g 57s 23c | volatile | 8 of 12 | 2 | +71% |
-| Stone Hammer of Healing | 15260 | 1g 15s 40c | 2026-12-23 10:27 UTC | 1g 33s 16c | 1g 16s 23c | volatile | 12 of 12 | 3 | +15% |
-| Stone Hammer of Holy Wrath | 15260 | 1g 90s 0c | 2026-12-23 10:27 UTC | 1g 32s 72c | 1g 32s 99c | moving | 12 of 12 | 2 | -13% |
+| Stone Hammer | 15260 | 1g 15s 32c | 2026-12-23 19:07 UTC | 1g 15s 42c | 1g 15s 44c | steady | 12 of 12 | 76 | +0% |
+| Stone Hammer of Agility | 15260 | 1g 99s 99c | 2026-12-23 19:07 UTC | 2g 0s 0c | 1g 99s 22c | moving | 11 of 12 | 2 | +73% |
+| Stone Hammer of Arcane Protection | 15260 | 5g 11s 11c | 2026-12-23 19:07 UTC | 1g 15s 48c | 1g 15s 48c | steady | 11 of 12 | 1 | +0% |
+| Stone Hammer of Defense | 15260 | 1g 15s 40c | 2026-12-23 19:07 UTC | 1g 15s 40c | 1g 15s 93c | moving | 9 of 12 | 1 | -34% |
+| Stone Hammer of Fire Protection | 15260 | 1g 15s 40c | 2026-12-23 19:07 UTC | 1g 15s 45c | 1g 15s 50c | moving | 11 of 12 | 3 | +0% |
+| Stone Hammer of Frost Protection | 15260 | 3g 0s 0c | 2026-12-23 19:07 UTC | 2g 49s 24c | 1g 98s 48c | volatile | 9 of 12 | 1 | +115% |
+| Stone Hammer of Healing | 15260 | 1g 34s 40c | 2026-12-23 19:07 UTC | 1g 33s 16c | 1g 16s 23c | volatile | 12 of 12 | 3 | +15% |
+| Stone Hammer of Holy Wrath | 15260 | 1g 60s 0c | 2026-12-23 19:07 UTC | 1g 32s 72c | 1g 32s 99c | moving | 12 of 12 | 2 | -13% |
 | Stone Hammer of Intellect | 15260 | 1g 15s 49c | 2026-11-24 16:00 UTC | 1g 15s 50c |  | steady | 0 of 12 |  |  |
 | Stone Hammer of Intellect (2) | 15260 | 1g 15s 50c | 2026-12-21 15:43 UTC | 1g 27s 74c | 1g 15s 75c | steady | 10 of 12 | 2 | +11% |
 | Stone Hammer of Magic | 15260 | 1g 15s 40c | 2026-12-23 10:27 UTC | 1g 15s 42c | 1g 16s 14c | moving | 8 of 12 | 2 | -3% |
-| Stone Hammer of Nature Protection | 15260 | 1g 15s 40c | 2026-12-19 21:49 UTC | 1g 15s 71c | 1g 16s 0c | volatile | 7 of 12 | 2 | -61% |
-| Stone Hammer of Power | 15260 | 1g 55s 0c | 2026-12-23 10:27 UTC | 1g 35s 24c | 1g 15s 98c | volatile | 11 of 12 | 3 | +17% |
-| Stone Hammer of Shadow Protection | 15260 | 4g 0s 0c | 2026-12-22 13:14 UTC | 4g 0s 0c | 2g 14s 84c | volatile | 9 of 12 | 3 | +86% |
+| Stone Hammer of Nature Protection | 15260 | 1g 15s 40c | 2026-12-23 19:07 UTC | 1g 15s 40c | 1g 15s 99c | volatile | 8 of 12 | 2 | -10% |
+| Stone Hammer of Power | 15260 | 1g 55s 0c | 2026-12-23 19:07 UTC | 1g 35s 24c | 1g 15s 98c | volatile | 11 of 12 | 3 | +17% |
+| Stone Hammer of Shadow Protection | 15260 | 5g 48s 0c | 2026-12-23 19:07 UTC | 4g 0s 0c | 3g 7s 42c | volatile | 10 of 12 | 2 | +142% |
 | Stone Hammer of Spirit | 15260 | 1g 15s 50c | 2026-11-22 | 1g 15s 50c |  | too new | 0 of 12 |  |  |
-| Stone Hammer of Spirit (2) | 15260 | 2g 15s 48c | 2026-12-23 10:27 UTC | 1g 15s 45c | 1g 15s 48c | steady | 10 of 12 | 2 | +0% |
+| Stone Hammer of Spirit (2) | 15260 | 1g 15s 33c | 2026-12-23 19:07 UTC | 1g 15s 42c | 1g 15s 46c | steady | 10 of 12 | 2 | +0% |
 | Stone Hammer of Stamina | 15260 | 1g 15s 49c | 2026-11-24 16:00 UTC | 1g 15s 52c |  | too new | 0 of 12 |  |  |
-| Stone Hammer of Stamina (2) | 15260 | 1g 15s 48c | 2026-12-22 13:14 UTC | 1g 30s 42c | 1g 16s 0c | steady | 9 of 12 | 2 | +13% |
-| Stone Hammer of Strength | 15260 | 1g 15s 48c | 2026-12-22 13:14 UTC | 1g 51s 0c | 1g 15s 99c | moving | 9 of 12 | 2 | +30% |
-| Stone Hammer of the Bear | 15260 | 1g 73s 45c | 2026-12-23 10:27 UTC | 1g 55s 0c | 1g 15s 98c | moving | 11 of 12 | 3 | +34% |
-| Stone Hammer of the Beast | 15260 | 1g 15s 40c | 2026-12-23 10:27 UTC | 1g 15s 43c | 1g 15s 44c | steady | 12 of 12 | 5 | +0% |
-| Stone Hammer of the Boar | 15260 | 1g 15s 48c | 2026-12-22 13:14 UTC | 1g 27s 74c | 1g 15s 59c | moving | 11 of 12 | 2 | +10% |
-| Stone Hammer of the Champion | 15260 | 3g 11s 47c | 2026-12-22 13:14 UTC | 3g 11s 47c | 3g 5s 73c | volatile | 10 of 12 | 2 | +12% |
-| Stone Hammer of the Channeler | 15260 | 1g 15s 48c | 2026-12-22 13:14 UTC | 1g 15s 46c | 1g 15s 48c | moving | 11 of 12 | 2 | +0% |
-| Stone Hammer of the Eagle | 15260 | 1g 15s 40c | 2026-12-23 10:27 UTC | 1g 15s 44c | 1g 15s 44c | steady | 10 of 12 | 3 | +0% |
-| Stone Hammer of the Elder | 15260 | 1g 50s 0c | 2026-12-22 13:14 UTC | 1g 32s 71c | 1g 15s 81c | moving | 8 of 12 | 2 | +14% |
+| Stone Hammer of Stamina (2) | 15260 | 1g 15s 33c | 2026-12-23 19:07 UTC | 1g 22s 95c | 1g 15s 74c | steady | 10 of 12 | 2 | +6% |
+| Stone Hammer of Strength | 15260 | 4g 15s 33c | 2026-12-23 19:07 UTC | 2g 68s 66c | 1g 18s 99c | moving | 10 of 12 | 2 | +132% |
+| Stone Hammer of the Bear | 15260 | 1g 50s 0c | 2026-12-23 19:07 UTC | 1g 45s 0c | 1g 15s 98c | moving | 11 of 12 | 3 | +25% |
+| Stone Hammer of the Beast | 15260 | 1g 15s 32c | 2026-12-23 19:07 UTC | 1g 15s 43c | 1g 15s 44c | steady | 12 of 12 | 5 | +0% |
+| Stone Hammer of the Boar | 15260 | 1g 15s 33c | 2026-12-23 19:07 UTC | 1g 15s 48c | 1g 15s 53c | steady | 12 of 12 | 2 | +0% |
+| Stone Hammer of the Champion | 15260 | 2g 99s 99c | 2026-12-23 19:07 UTC | 2g 99s 99c | 2g 99s 99c | volatile | 11 of 12 | 2 | -16% |
+| Stone Hammer of the Channeler | 15260 | 4g 62s 0c | 2026-12-23 19:07 UTC | 1g 15s 49c | 1g 15s 49c | volatile | 12 of 12 | 2 | +0% |
+| Stone Hammer of the Eagle | 15260 | 1g 15s 32c | 2026-12-23 19:07 UTC | 1g 15s 44c | 1g 15s 44c | steady | 10 of 12 | 3 | +0% |
+| Stone Hammer of the Elder | 15260 | 7g 99s 99c | 2026-12-23 19:07 UTC | 1g 50s 0c | 1g 15s 98c | moving | 9 of 12 | 2 | +30% |
 | Stone Hammer of the Falcon | 15260 | 1g 15s 50c | 2026-12-22 13:14 UTC | 1g 15s 50c | 1g 15s 50c | steady | 11 of 12 | 1 | +0% |
-| Stone Hammer of the Gorilla | 15260 | 1g 15s 50c | 2026-12-21 15:43 UTC | 1g 15s 50c | 1g 15s 50c | steady | 9 of 12 | 2 | +0% |
-| Stone Hammer of the Hierophant | 15260 | 2g 38s 34c | 2026-12-23 10:27 UTC | 1g 15s 49c | 1g 15s 48c | steady | 11 of 12 | 4 | +0% |
-| Stone Hammer of the Knight | 15260 | 1g 15s 45c | 2026-12-22 13:14 UTC | 1g 55s 25c | 1g 15s 98c | moving | 11 of 12 | 3 | +34% |
-| Stone Hammer of the Monkey | 15260 | 1g 15s 40c | 2026-12-23 10:27 UTC | 1g 74s 84c | 1g 57s 84c | moving | 12 of 12 | 4 | +24% |
-| Stone Hammer of the Owl | 15260 | 1g 98s 99c | 2026-12-23 10:27 UTC | 1g 98s 99c | 1g 98s 99c | moving | 11 of 12 | 2 | +26% |
-| Stone Hammer of the Physician | 15260 | 1g 71s 33c | 2026-12-23 10:27 UTC | 1g 15s 45c | 1g 15s 47c | steady | 11 of 12 | 4 | +0% |
-| Stone Hammer of the Prophet | 15260 | 1g 40s 47c | 2026-12-23 10:27 UTC | 1g 15s 89c | 1g 15s 49c | steady | 11 of 12 | 3 | +0% |
-| Stone Hammer of the Sorcerer | 15260 | 1g 15s 49c | 2026-12-21 15:43 UTC | 1g 15s 49c | 1g 33s 30c | moving | 8 of 12 | 2 | -42% |
+| Stone Hammer of the Gorilla | 15260 | 1g 15s 40c | 2026-12-23 19:07 UTC | 1g 15s 50c | 1g 15s 49c | steady | 10 of 12 | 2 | +0% |
+| Stone Hammer of the Hierophant | 15260 | 2g 37s 39c | 2026-12-23 19:07 UTC | 1g 15s 49c | 1g 15s 48c | steady | 11 of 12 | 4 | +0% |
+| Stone Hammer of the Knight | 15260 | 1g 99s 0c | 2026-12-23 19:07 UTC | 1g 55s 25c | 1g 15s 99c | moving | 12 of 12 | 3 | +34% |
+| Stone Hammer of the Monkey | 15260 | 1g 97s 77c | 2026-12-23 19:07 UTC | 1g 74s 84c | 1g 57s 84c | moving | 12 of 12 | 4 | +24% |
+| Stone Hammer of the Owl | 15260 | 1g 15s 32c | 2026-12-23 19:07 UTC | 1g 50s 38c | 1g 50s 38c | moving | 11 of 12 | 2 | -5% |
+| Stone Hammer of the Physician | 15260 | 1g 71s 31c | 2026-12-23 19:07 UTC | 1g 15s 45c | 1g 15s 47c | steady | 11 of 12 | 4 | +0% |
+| Stone Hammer of the Prophet | 15260 | 1g 30s 39c | 2026-12-23 19:07 UTC | 1g 15s 89c | 1g 15s 49c | steady | 11 of 12 | 3 | +0% |
+| Stone Hammer of the Sorcerer | 15260 | 3g 40s 39c | 2026-12-23 19:07 UTC | 1g 33s 30c | 1g 51s 11c | volatile | 9 of 12 | 2 | -12% |
 | Stone Hammer of the Tiger | 15260 | 1g 15s 40c | 2026-12-23 10:27 UTC | 1g 99s 63c | 1g 95s 39c | moving | 11 of 12 | 2 | +40% |
-| Stone Hammer of the Whale | 15260 | 1g 49s 0c | 2026-12-23 10:27 UTC | 1g 61s 67c | 1g 15s 96c | moving | 12 of 12 | 2 | +40% |
+| Stone Hammer of the Whale | 15260 | 1g 15s 40c | 2026-12-23 19:07 UTC | 1g 61s 67c | 1g 15s 80c | moving | 12 of 12 | 2 | +40% |
 | Stone Hammer of the Wolf | 15260 | 1g 15s 45c | 2026-12-22 13:14 UTC | 1g 15s 60c | 1g 15s 54c | steady | 10 of 12 | 2 | +0% |
 | Stonesplinter Mace | 2267 | 11s 0c | 2026-12-19 21:49 UTC | 11s 0c |  | too new | 1 of 12 | 1 |  |
-| Stonevault Bonebreaker | 9427 | 39g 0s 0c | 2026-12-23 10:27 UTC | 25g 97s 0c | 19g 97s 0c | volatile | 12 of 12 | 5 | +49% |
-| Stout Battlehammer | 789 | 19s 50c | 2026-12-23 10:27 UTC | 19s 64c | 19s 64c | steady | 12 of 12 | 52 | +0% |
+| Stonevault Bonebreaker | 9427 | 30g 0s 0c | 2026-12-23 19:07 UTC | 25g 47s 50c | 19g 97s 0c | volatile | 12 of 12 | 5 | +46% |
+| Stout Battlehammer | 789 | 19s 54c | 2026-12-23 19:07 UTC | 19s 64c | 19s 64c | steady | 12 of 12 | 58 | +0% |
 | Stout Battlehammer of Agility | 789 | 19s 69c | 2026-12-22 13:14 UTC | 23s 63c | 20s 8c | volatile | 11 of 12 | 2 | +19% |
-| Stout Battlehammer of Arcane Protection | 789 | 60s 0c | 2026-12-22 13:14 UTC | 19s 90c | 19s 90c | steady | 6 of 12 | 2 | +1% |
-| Stout Battlehammer of Defense | 789 | 19s 69c | 2026-12-23 10:27 UTC | 19s 69c | 19s 84c | volatile | 10 of 12 | 2 | -1% |
-| Stout Battlehammer of Fire Protection | 789 | 19s 80c | 2026-12-22 13:14 UTC | 19s 80c | 19s 80c | volatile | 9 of 12 | 2 | +1% |
-| Stout Battlehammer of Frost Protection | 789 | 80s 99c | 2026-12-23 10:27 UTC | 80s 99c | 19s 90c | volatile | 9 of 12 | 1 | +308% |
-| Stout Battlehammer of Healing | 789 | 2g 0s 0c | 2026-12-23 10:27 UTC | 19s 74c | 19s 80c | steady | 11 of 12 | 6 | +0% |
-| Stout Battlehammer of Holy Wrath | 789 | 19s 69c | 2026-12-22 13:14 UTC | 19s 80c | 19s 90c | moving | 8 of 12 | 1 | -1% |
+| Stout Battlehammer of Arcane Protection | 789 | 19s 69c | 2026-12-23 19:07 UTC | 19s 69c | 19s 90c | steady | 7 of 12 | 2 | -1% |
+| Stout Battlehammer of Defense | 789 | 19s 55c | 2026-12-23 19:07 UTC | 19s 62c | 19s 84c | volatile | 10 of 12 | 2 | -2% |
+| Stout Battlehammer of Fire Protection | 789 | 19s 55c | 2026-12-23 19:07 UTC | 19s 80c | 19s 80c | volatile | 10 of 12 | 2 | +0% |
+| Stout Battlehammer of Frost Protection | 789 | 70s 99c | 2026-12-23 19:07 UTC | 75s 99c | 19s 90c | volatile | 9 of 12 | 1 | +282% |
+| Stout Battlehammer of Healing | 789 | 99s 99c | 2026-12-23 19:07 UTC | 19s 74c | 19s 80c | steady | 11 of 12 | 6 | +0% |
+| Stout Battlehammer of Holy Wrath | 789 | 1g 0s 68c | 2026-12-23 19:07 UTC | 60s 24c | 20s 0c | moving | 9 of 12 | 1 | +201% |
 | Stout Battlehammer of Intellect | 789 | 20s 50c | 2026-11-24 16:00 UTC | 20s 50c |  | moving | 0 of 12 |  |  |
-| Stout Battlehammer of Intellect (2) | 789 | 19s 50c | 2026-12-23 10:27 UTC | 19s 85c | 19s 75c | volatile | 12 of 12 | 2 | +1% |
-| Stout Battlehammer of Magic | 789 | 38s 50c | 2026-12-23 10:27 UTC | 19s 74c | 25s 13c | moving | 11 of 12 | 3 | -24% |
-| Stout Battlehammer of Nature Protection | 789 | 1g 0s 0c | 2026-12-23 10:27 UTC | 25s 14c | 22s 60c | steady | 10 of 12 | 1 | +26% |
+| Stout Battlehammer of Intellect (2) | 789 | 19s 68c | 2026-12-23 19:07 UTC | 19s 85c | 19s 75c | volatile | 12 of 12 | 2 | +1% |
+| Stout Battlehammer of Magic | 789 | 38s 50c | 2026-12-23 19:07 UTC | 19s 74c | 25s 13c | moving | 11 of 12 | 4 | -24% |
+| Stout Battlehammer of Nature Protection | 789 | 1g 0s 0c | 2026-12-23 19:07 UTC | 25s 14c | 22s 60c | steady | 10 of 12 | 1 | +26% |
 | Stout Battlehammer of Power | 789 | 39s 80c | 2026-12-23 10:27 UTC | 30s 96c | 20s 8c | volatile | 11 of 12 | 2 | +56% |
-| Stout Battlehammer of Shadow Protection | 789 | 34s 99c | 2026-12-23 10:27 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 9 of 12 | 2 | +43% |
+| Stout Battlehammer of Shadow Protection | 789 | 19s 69c | 2026-12-23 19:07 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 9 of 12 | 2 | +43% |
 | Stout Battlehammer of Spirit | 789 | 19s 65c | 2026-11-24 16:00 UTC | 19s 65c |  | moving | 0 of 12 |  |  |
-| Stout Battlehammer of Spirit (2) | 789 | 50s 50c | 2026-12-23 10:27 UTC | 19s 69c | 19s 70c | steady | 11 of 12 | 2 | +0% |
+| Stout Battlehammer of Spirit (2) | 789 | 19s 69c | 2026-12-23 19:07 UTC | 19s 69c | 19s 69c | steady | 11 of 12 | 2 | +0% |
 | Stout Battlehammer of Stamina | 789 | 19s 65c | 2026-11-24 16:00 UTC | 19s 65c |  | steady | 0 of 12 |  |  |
-| Stout Battlehammer of Stamina (2) | 789 | 19s 50c | 2026-12-23 10:27 UTC | 19s 70c | 19s 75c | steady | 10 of 12 | 2 | +0% |
-| Stout Battlehammer of Strength | 789 | 55s 60c | 2026-12-23 10:27 UTC | 19s 84c | 19s 75c | steady | 8 of 12 | 2 | +0% |
-| Stout Battlehammer of the Bear | 789 | 54s 0c | 2026-12-23 10:27 UTC | 26s 28c | 26s 28c | moving | 12 of 12 | 2 | -10% |
-| Stout Battlehammer of the Boar | 789 | 19s 69c | 2026-12-22 13:14 UTC | 25s 35c | 19s 69c | steady | 9 of 12 | 2 | +30% |
+| Stout Battlehammer of Stamina (2) | 789 | 22s 50c | 2026-12-23 19:07 UTC | 19s 70c | 19s 75c | steady | 10 of 12 | 2 | +0% |
+| Stout Battlehammer of Strength | 789 | 29s 99c | 2026-12-23 19:07 UTC | 19s 84c | 19s 75c | steady | 8 of 12 | 2 | +0% |
+| Stout Battlehammer of the Bear | 789 | 19s 54c | 2026-12-23 19:07 UTC | 19s 90c | 19s 90c | volatile | 12 of 12 | 3 | -32% |
+| Stout Battlehammer of the Boar | 789 | 29s 80c | 2026-12-23 19:07 UTC | 30s 30c | 19s 74c | moving | 10 of 12 | 2 | +54% |
 | Stout Battlehammer of the Eagle | 789 | 19s 50c | 2026-12-23 10:27 UTC | 19s 59c | 19s 70c | steady | 7 of 12 | 2 | -1% |
-| Stout Battlehammer of the Falcon | 789 | 55s 70c | 2026-12-23 10:27 UTC | 55s 70c | 19s 80c | volatile | 11 of 12 | 3 | +182% |
-| Stout Battlehammer of the Gorilla | 789 | 70s 0c | 2026-12-23 10:27 UTC | 45s 0c | 19s 90c | steady | 10 of 12 | 2 | +127% |
-| Stout Battlehammer of the Monkey | 789 | 59s 0c | 2026-12-23 10:27 UTC | 54s 50c | 35s 6c | volatile | 12 of 12 | 2 | +176% |
-| Stout Battlehammer of the Owl | 789 | 19s 50c | 2026-12-23 10:27 UTC | 36s 8c | 20s 0c | volatile | 10 of 12 | 3 | +81% |
-| Stout Battlehammer of the Tiger | 789 | 50s 50c | 2026-12-23 10:27 UTC | 50s 58c | 50s 54c | volatile | 12 of 12 | 4 | +154% |
-| Stout Battlehammer of the Whale | 789 | 19s 50c | 2026-12-23 10:27 UTC | 19s 59c | 19s 65c | steady | 10 of 12 | 2 | -1% |
-| Stout Battlehammer of the Wolf | 789 | 69s 79c | 2026-12-22 13:14 UTC | 30s 0c | 19s 80c | volatile | 11 of 12 | 1 | +52% |
+| Stout Battlehammer of the Falcon | 789 | 19s 68c | 2026-12-23 19:07 UTC | 19s 68c | 19s 69c | steady | 11 of 12 | 3 | +0% |
+| Stout Battlehammer of the Gorilla | 789 | 19s 68c | 2026-12-23 19:07 UTC | 19s 84c | 19s 80c | steady | 10 of 12 | 2 | +0% |
+| Stout Battlehammer of the Monkey | 789 | 58s 0c | 2026-12-23 19:07 UTC | 54s 0c | 35s 6c | volatile | 12 of 12 | 2 | +173% |
+| Stout Battlehammer of the Owl | 789 | 19s 54c | 2026-12-23 19:07 UTC | 36s 8c | 20s 0c | volatile | 10 of 12 | 4 | +81% |
+| Stout Battlehammer of the Tiger | 789 | 45s 49c | 2026-12-23 19:07 UTC | 50s 58c | 48s 3c | volatile | 12 of 12 | 4 | +154% |
+| Stout Battlehammer of the Whale | 789 | 19s 55c | 2026-12-23 19:07 UTC | 19s 59c | 19s 65c | steady | 10 of 12 | 2 | -1% |
+| Stout Battlehammer of the Wolf | 789 | 50s 79c | 2026-12-23 19:07 UTC | 45s 39c | 19s 90c | volatile | 12 of 12 | 1 | +130% |
 | Studded Blackjack | 1913 | 20g 0s 0c | 2026-12-11 07:44 UTC | 20g 0s 0c |  | steady | 1 of 12 | 1 |  |
-| Supreme Smasher | 287015 | 17g 99s 99c | 2026-12-23 10:27 UTC | 20g 49s 99c | 15g 0s 0c | volatile | 11 of 12 | 7 | +52% |
-| Taran Icebreaker | 2915 | 107g 99s 98c | 2026-12-23 10:27 UTC | 99g 98s 0c | 101g 25s 49c | steady | 12 of 12 | 10 | -3% |
-| The Jackhammer | 9423 | 46g 0s 0c | 2026-12-23 10:27 UTC | 72g 99s 99c | 29g 49s 59c | volatile | 12 of 12 | 3 | +261% |
-| The Judge's Gavel | 12528 | 15g 87s 1c | 2026-12-23 10:27 UTC | 6g 9s 0c | 6g 7s 0c | steady | 12 of 12 | 7 | +3% |
-| The Pacifier | 6327 | 45g 99s 99c | 2026-12-23 10:27 UTC | 41g 97s 48c | 38g 89s 50c | moving | 12 of 12 | 4 | +17% |
-| The Shatterer | 7954 | 4g 85s 99c | 2026-12-23 10:27 UTC | 5g 14s 49c | 5g 14s 49c | moving | 12 of 12 | 9 | -5% |
-| The Shoveler | 9391 | 3g 99s 99c | 2026-12-23 10:27 UTC | 3g 49s 99c | 3g 1s 49c | volatile | 12 of 12 | 10 | +16% |
-| Thornstone Sledgehammer | 1722 | 25g 30s 0c | 2026-12-23 10:27 UTC | 6g 89s 0c | 6g 45s 99c | moving | 11 of 12 | 11 | +26% |
-| Thunderstomp's Horn | 286537 | 69s 69c | 2026-12-23 10:27 UTC | 62s 83c | 45s 46c | volatile | 12 of 12 | 10 | +48% |
+| Supreme Smasher | 287015 | 29g 40s 0c | 2026-12-23 19:07 UTC | 20g 49s 99c | 15g 0s 0c | volatile | 11 of 12 | 7 | +52% |
+| Taran Icebreaker | 2915 | 175g 0s 0c | 2026-12-23 19:07 UTC | 99g 98s 0c | 101g 25s 49c | steady | 12 of 12 | 12 | -3% |
+| The Jackhammer | 9423 | 50g 97s 98c | 2026-12-23 19:07 UTC | 72g 99s 99c | 29g 49s 59c | volatile | 12 of 12 | 3 | +261% |
+| The Judge's Gavel | 12528 | 14g 40s 0c | 2026-12-23 19:07 UTC | 6g 9s 0c | 6g 7s 0c | steady | 12 of 12 | 8 | +3% |
+| The Pacifier | 6327 | 35g 99s 98c | 2026-12-23 19:07 UTC | 40g 88s 0c | 36g 99s 49c | moving | 12 of 12 | 4 | +14% |
+| The Shatterer | 7954 | 4g 85s 98c | 2026-12-23 19:07 UTC | 5g 14s 49c | 5g 14s 49c | moving | 12 of 12 | 10 | -5% |
+| The Shoveler | 9391 | 3g 57s 96c | 2026-12-23 19:07 UTC | 3g 28s 97c | 3g 1s 49c | volatile | 12 of 12 | 10 | +9% |
+| Thornstone Sledgehammer | 1722 | 17g 50s 0c | 2026-12-23 19:07 UTC | 6g 89s 0c | 6g 45s 99c | moving | 11 of 12 | 17 | +26% |
+| Thunderstomp's Horn | 286537 | 49s 90c | 2026-12-23 19:07 UTC | 52s 93c | 45s 46c | moving | 12 of 12 | 10 | +24% |
 | Trogg Beater | 3571 | 32s 0c | 2026-12-19 21:49 UTC | 32s 0c |  | too new | 1 of 12 | 1 |  |
 | Truncheon | 2524 | 58s 0c | 2026-12-12 | 58s 0c |  | too new | 1 of 12 | 1 |  |
-| Twig of the World Tree | 13047 | 11g 11s 99c | 2026-12-23 10:27 UTC | 10g 20s 99c | 8g 49s 99c | moving | 12 of 12 | 26 | +29% |
+| Twig of the World Tree | 13047 | 8g 89s 50c | 2026-12-23 19:07 UTC | 9g 9s 75c | 8g 49s 99c | moving | 12 of 12 | 26 | +15% |
 | Viking Warhammer | 1721 | 3g 78s 96c | 2026-12-23 10:27 UTC | 3g 94s 92c | 3g 89s 93c | steady | 12 of 12 | 15 | +1% |
 | Viscous Hammer | 13045 | 10g 75s 99c | 2026-12-23 10:27 UTC | 11g 37s 99c | 10g 48s 50c | moving | 12 of 12 | 12 | +26% |
-| Volcanic Hammer | 12792 | 14g 69s 60c | 2026-12-23 10:27 UTC | 11g 84s 80c | 8g 97s 49c | moving | 10 of 12 | 8 | +32% |
+| Volcanic Hammer | 12792 | 14g 0s 60c | 2026-12-23 19:07 UTC | 11g 50s 30c | 8g 97s 49c | moving | 10 of 12 | 8 | +29% |
 | War Maul | 2533 | 1g 50s 0c | 2026-12-05 17:01 UTC | 1g 50s 0c |  | steady | 0 of 12 |  |  |
 | Weighted Sap | 1926 | 99s 0c | 2026-12-21 15:43 UTC | 99s 0c | 90s 50c | moving | 7 of 12 | 6 | +6% |
-| Wicked Blackjack | 827 | 55s 0c | 2026-12-21 15:43 UTC | 47s 50c | 57s 50c | volatile | 8 of 12 | 2 | -52% |
-| Wicked Spiked Mace | 920 | 1g 99s 99c | 2026-12-23 10:27 UTC | 2g 0s 5c | 2g 0s 12c | volatile | 7 of 12 | 3 |  |
-| Wooden Mallet | 2493 | 14s 92c | 2026-12-23 10:27 UTC | 14s 92c | 27s 71c | moving | 12 of 12 | 18 | -52% |
-| Wooden Maul | 1820 | 9s 63c | 2026-12-23 10:27 UTC | 9s 64c | 9s 67c | steady | 12 of 12 | 4 | -2% |
-| Worn Bludgeon | 280400 | 10g 0s 0c | 2026-12-23 10:27 UTC | 9g 99s 99c | 65s 0c | volatile | 9 of 12 | 1 | +3026% |
-| Worn Mace | 36 | 38s 11c | 2026-12-23 10:27 UTC | 27s 82c | 39s 5c | volatile | 12 of 12 | 12 | -60% |
+| Wicked Blackjack | 827 | 1g 15s 0c | 2026-12-23 19:07 UTC | 55s 0c | 60s 0c | volatile | 9 of 12 | 1 | -27% |
+| Wicked Spiked Mace | 920 | 2g 0s 0c | 2026-12-23 19:07 UTC | 2g 0s 5c | 2g 0s 12c | volatile | 7 of 12 | 3 |  |
+| Wooden Mallet | 2493 | 14s 91c | 2026-12-23 19:07 UTC | 14s 92c | 27s 71c | moving | 12 of 12 | 18 | -52% |
+| Wooden Maul | 1820 | 9s 65c | 2026-12-23 19:07 UTC | 9s 64c | 9s 67c | steady | 12 of 12 | 4 | -2% |
+| Worn Bludgeon | 280400 | 10g 0s 0c | 2026-12-23 19:07 UTC | 9g 99s 99c | 65s 0c | volatile | 9 of 12 | 1 | +3026% |
+| Worn Mace | 36 | 20s 0c | 2026-12-23 19:07 UTC | 18s 77c | 37s 99c | volatile | 12 of 12 | 12 | -73% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

@@ -6,6 +6,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 |---|---|---|---|---|---|---|---|
 | Golden Mantle of the Dawn | 295 | 19058 | 1 | 74g 32s 89c | 51g 27s 2c | 23g 5s 87c | Auctionator |
 | Azure Gustwoven Spaulders | 175 | 277051 | 1 | 22g 93s 50c | 1g 28s 94c | 21g 64s 56c | Auctionator |
+| Chromatic Cloak | 300 | 18509 | 1 | 88g 98s 98c | 74g 31s 5c | 14g 67s 93c | Auctionator |
 | Hide of the Wild | 300 | 18510 | 1 | 147g 37s 40c | 133g 7s 89c | 14g 29s 51c | Auctionator |
 | Black Dragonscale Leggings | 290 | 15052 | 1 | 48g 99s 0c | 39g 43s 15c | 9g 55s 85c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 62s 3c | 13g 21s 0c | 6g 41s 3c | Auctionator |
