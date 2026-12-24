@@ -70,27 +70,27 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Copper Chain Vest | 30 | 3471 | 1 | 42s 94c | 24s 76c | 18s 18c | Auctionator |
 | Steel Weapon Chain | 165 | 6041 | 1 | 1g 39s 86c | 1g 22s 8c | 17s 78c | Auctionator |
 | Iron Morningstar | 165 | 250606 | 1 | 1g 87s 50c | 1g 71s 0c | 16s 50c | Auctionator |
-| Heavy Bronze Mace | 130 | 3491 | 1 | 86s 74c | 70s 36c | 16s 38c | Auctionator |
+| Heavy Bronze Mace | 105 | 3491 | 1 | 86s 74c | 70s 36c | 16s 38c | Auctionator |
 | Heavy Copper Maul | 40 | 6214 | 1 | 54s 94c | 40s 20c | 14s 74c | Auctionator |
 | Orcish War Leggings | 205 | 7929 | 1 | 2g 77s 50c | 2g 63s 22c | 14s 28c | Auctionator |
 | Golden Scale Shoulders | 150 | 3841 | 1 | 1g 10s 0c | 96s 46c | 13s 54c | Auctionator |
 | Ornate Mithril Helm | 0 | 7937 | 1 | 2g 70s 54c | 2g 57s 48c | 13s 6c | Auctionator |
 | Rough Copper Chain Boots | 50 | 277672 | 1 | 40s 44c | 27s 54c | 12s 90c | Auctionator |
-| Pearl-handled Dagger | 110 | 5540 | 1 | 64s 36c | 51s 96c | 12s 40c | Auctionator |
-| Bronze Greatsword | 130 | 7957 | 1 | 96s 99c | 85s 28c | 11s 71c | Auctionator |
+| Pearl-handled Dagger | 85 | 5540 | 1 | 64s 36c | 51s 96c | 12s 40c | Auctionator |
+| Bronze Greatsword | 105 | 7957 | 1 | 96s 99c | 85s 28c | 11s 71c | Auctionator |
 | Master Forge | 300 | 279955 | 1 | 1g 87s 17c | 1g 76s 22c | 10s 95c | Auctionator |
 | Truesilver Rod | 180 | 11144 | 1 | 37s 95c | 28s 60c | 9s 35c | Auctionator |
 | Shining Mithril Helm | 215 | 250543 | 1 | 3g 1s 99c | 2g 92s 77c | 9s 22c | Auctionator |
 | Ornate Mithril Boots | 0 | 7936 | 1 | 2g 87s 83c | 2g 78s 91c | 8s 92c | Auctionator |
 | Thick War Axe | 45 | 3489 | 1 | 56s 25c | 47s 80c | 8s 45c | Auctionator |
-| Big Bronze Knife | 100 | 3848 | 1 | 37s 24c | 29s 26c | 7s 98c | Auctionator |
+| Big Bronze Knife | 80 | 3848 | 1 | 37s 24c | 29s 26c | 7s 98c | Auctionator |
 | Truesilver Breastplate | 240 | 7939 | 1 | 8g 89s 0c | 8g 83s 46c | 5s 54c | Auctionator |
 | Copper Battle Axe | 30 | 3488 | 1 | 45s 41c | 40s 64c | 4s 77c | Auctionator |
 | Golden Iron Destroyer | 145 | 3852 | 1 | 1g 87s 94c | 1g 84s 22c | 3s 72c | Auctionator |
 | Copper Chain Boots | 20 | 3469 | 1 | 27s 45c | 24s 48c | 2s 97c | Auctionator |
 | Blue Glittering Axe | 195 | 7942 | 1 | 2g 79s 81c | 2g 76s 87c | 2s 94c | Auctionator |
-| Golden Rod | 130 | 11128 | 1 | 23s 59c | 20s 80c | 2s 79c | Auctionator |
-| Silver Rod | 80 | 6338 | 1 | 9s 45c | 6s 92c | 2s 53c | Auctionator |
+| Golden Rod | 125 | 11128 | 1 | 23s 59c | 20s 80c | 2s 79c | Auctionator |
+| Silver Rod | 75 | 6338 | 1 | 9s 45c | 6s 92c | 2s 53c | Auctionator |
 | Runed Copper Pants | 35 | 3473 | 1 | 27s 48c | 24s 96c | 2s 52c | Auctionator |
 | Dense Weightstone | 230 | 12643 | 1 | 8s 87c | 6s 67c | 2s 20c | Auctionator |
 | Solid Grinding Stone | 175 | 7966 | 1 | 9s 71c | 7s 76c | 1s 95c | Auctionator |
@@ -100,7 +100,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Solid Sharpening Stone | 175 | 7964 | 1 | 3s 19c | 1s 94c | 1s 25c | Auctionator |
 | Coarse Grinding Stone | 50 | 3478 | 1 | 3s 46c | 2s 24c | 1s 22c | Auctionator |
 | Heavy Sharpening Stone | 100 | 2871 | 1 | 4s 29c | 3s 7c | 1s 22c | Auctionator |
-| Shining Silver Breastplate | 145 | 2870 | 1 | 1g 44s 68c | 1g 43s 46c | 1s 22c | Auctionator |
+| Shining Silver Breastplate | 120 | 2870 | 1 | 1g 44s 68c | 1g 43s 46c | 1s 22c | Auctionator |
 | Copper Shortsword | 25 | 2847 | 1 | 20s 69c | 19s 74c | 95c | Auctionator |
 | Green Iron Hauberk | 180 | 3844 | 1 | 2g 19s 24c | 2g 18s 38c | 86c | Auctionator |
 | Coarse Sharpening Stone | 40 | 2863 | 1 | 1s 88c | 1s 12c | 76c | Auctionator |

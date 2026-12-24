@@ -6,7 +6,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 |---|---|---|---|---|---|---|---|
 | Powerful Anti-Venom | 300 | 19440 | 3 | 22s 26c | 15s 22c | 7s 4c | Auctionator |
 | Heavy Runecloth Bandage | 290 | 14530 | 1 | 11s 1c | 8s 40c | 2s 61c | Auctionator |
-| First Aid Kit | 0 | 279968 | 1 | 1s 81c | 64c | 1s 17c | Auctionator |
+| First Aid Kit | 20 | 279968 | 1 | 1s 81c | 64c | 1s 17c | Auctionator |
 | Runecloth Bandage | 260 | 14529 | 1 | 5s 8c | 4s 20c | 88c | Auctionator |
 | Powerful Poultice | 280 | 255719 | 3 | 3g 74s 97c | 3g 74s 35c | 62c | Auctionator |
 | Heavy Silk Bandage | 180 | 6451 | 1 | 4s 0c | 3s 74c | 26c | Auctionator |

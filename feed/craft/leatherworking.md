@@ -64,12 +64,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Forceful Heavy Armor Kit | 135 | 252453 | 1 | 49s 5c | 42s 70c | 6s 35c | Auctionator |
 | Handstitched Leather Belt | 25 | 4237 | 1 | 9s 73c | 4s 54c | 5s 19c | Auctionator |
 | Cured Thick Hide | 175 | 8172 | 1 | 12s 59c | 8s 90c | 3s 69c | Auctionator |
-| Cured Medium Hide | 90 | 4233 | 1 | 16s 68c | 13s 34c | 3s 34c | Auctionator |
-| Embossed Leather Boots | 55 | 2309 | 1 | 9s 56c | 6s 42c | 3s 14c | Auctionator |
-| Cured Heavy Hide | 135 | 4236 | 1 | 17s 53c | 14s 61c | 2s 92c | Auctionator |
+| Cured Medium Hide | 75 | 4233 | 1 | 16s 68c | 13s 34c | 3s 34c | Auctionator |
+| Embossed Leather Boots | 50 | 2309 | 1 | 9s 56c | 6s 42c | 3s 14c | Auctionator |
+| Cured Heavy Hide | 125 | 4236 | 1 | 17s 53c | 14s 61c | 2s 92c | Auctionator |
 | Handstitched Leather Pants | 15 | 2303 | 1 | 5s 42c | 3s 6c | 2s 36c | Auctionator |
-| Embossed Leather Vest | 40 | 2300 | 1 | 8s 47c | 6s 32c | 2s 15c | Auctionator |
-| Camp Tent | 0 | 279978 | 1 | 5s 32c | 3s 70c | 1s 62c | Auctionator |
+| Embossed Leather Vest | 35 | 2300 | 1 | 8s 47c | 6s 32c | 2s 15c | Auctionator |
+| Camp Tent | 20 | 279978 | 1 | 5s 32c | 3s 70c | 1s 62c | Auctionator |
 | Raptor Hide Harness | 140 | 4455 | 1 | 39s 98c | 38s 36c | 1s 62c | Auctionator |
 | Tanning Rack | 125 | 279941 | 1 | 14s 30c | 13s 76c | 54c | Auctionator |
 
