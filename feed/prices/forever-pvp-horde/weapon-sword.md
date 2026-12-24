@@ -500,6 +500,7 @@
 | Fighter Broadsword of the Wolf | 15212 | 1g 23s 10c | 2026-12-23 19:07 UTC | 36s 0c | 36s 0c | moving | 8 of 12 | 2 | +0% |
 | Fine Longsword | 13816 | 1g 8s 0c | 2026-12-23 19:07 UTC | 1g 5s 98c | 1g 5s 98c | steady | 12 of 12 | 14 | +0% |
 | Fine Scimitar | 4560 | 31s 99c | 2026-12-23 19:07 UTC | 37s 49c | 33s 48c | volatile | 12 of 12 | 23 | +39% |
+| Flamberge | 2521 | 99g 0s 0c | 2026-12-23 19:07 UTC | 99g 0s 0c |  | too new | 1 of 12 | 2 |  |
 | Frost Tiger Blade | 3854 | 2g 0s 98c | 2026-12-23 19:07 UTC | 1g 6s 99c | 1g 22s 49c | volatile | 12 of 12 | 14 | -16% |
 | Frostmane Shortsword | 2258 | 4g 99s 95c | 2026-12-23 10:27 UTC | 4g 99s 96c | 4g 99s 96c | moving | 6 of 12 | 2 |  |
 | Furious Falchion | 15215 | 1g 67s 25c | 2026-12-23 19:07 UTC | 1g 67s 34c | 1g 67s 35c | steady | 12 of 12 | 62 | +0% |
@@ -984,6 +985,7 @@
 | Notched Shortsword of the Wolf | 727 | 15s 0c | 2026-12-23 19:07 UTC | 41s 48c | 35s 0c | volatile | 11 of 12 | 5 | +48% |
 | Old Greatsword | 1513 | 4s 0c | 2026-12-23 19:07 UTC | 2s 93c | 2s 93c | steady | 12 of 12 | 9 | +0% |
 | Onyx Claymore | 3417 | 5g 50s 0c | 2026-12-23 19:07 UTC | 4g 25s 0c | 3g 89s 87c | moving | 12 of 12 | 14 | +9% |
+| Pale Skinner | 5744 | 2g 0s 0c | 2026-12-23 10:27 UTC | 2g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Phantom Blade | 7961 | 8g 99s 96c | 2026-12-23 19:07 UTC | 8g 65s 1c | 8g 78s 25c | steady | 12 of 12 | 59 | -3% |
 | Pitted Defias Shortsword | 2057 | 7g 99s 33c | 2026-12-23 19:07 UTC | 3g 16s 32c | 3g 16s 32c | volatile | 12 of 12 | 2 | +6% |
 | Polished Zweihander | 15249 | 38s 49c | 2026-12-23 19:07 UTC | 38s 67c | 38s 70c | steady | 12 of 12 | 64 | +0% |

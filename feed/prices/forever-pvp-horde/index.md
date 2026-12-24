@@ -16,7 +16,7 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/armor-libram.md`: Armor: Libram, 3 items.
 - `feed/prices/forever-pvp-horde/armor-mail.md`: Armor: Mail, 11386 items.
 - `feed/prices/forever-pvp-horde/armor-miscellaneous.md`: Armor: Miscellaneous, 4567 items.
-- `feed/prices/forever-pvp-horde/armor-plate.md`: Armor: Plate, 5758 items.
+- `feed/prices/forever-pvp-horde/armor-plate.md`: Armor: Plate, 5759 items.
 - `feed/prices/forever-pvp-horde/armor-shield.md`: Armor: Shield, 3084 items.
 - `feed/prices/forever-pvp-horde/armor-totem.md`: Armor: Totem, 2 items.
 - `feed/prices/forever-pvp-horde/consumable-bandages.md`: Consumable: Bandages, 10 items.
@@ -37,7 +37,7 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/miscellaneous-other.md`: Miscellaneous: Other, 10 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-pet.md`: Miscellaneous: Pet, 47 items.
 - `feed/prices/forever-pvp-horde/miscellaneous-reagent.md`: Miscellaneous: Reagent, 31 items.
-- `feed/prices/forever-pvp-horde/other.md`: Other, 16 items.
+- `feed/prices/forever-pvp-horde/other.md`: Other, 12 items.
 - `feed/prices/forever-pvp-horde/projectile.md`: Projectile, 23 items.
 - `feed/prices/forever-pvp-horde/quest-quest.md`: Quest: Quest, 181 items.
 - `feed/prices/forever-pvp-horde/quiver.md`: Quiver, 11 items.
@@ -71,8 +71,8 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/weapon-mace.md`: Weapon: Mace, 1221 items.
 - `feed/prices/forever-pvp-horde/weapon-miscellaneous.md`: Weapon: Miscellaneous, 4 items.
 - `feed/prices/forever-pvp-horde/weapon-polearm.md`: Weapon: Polearm, 20 items.
-- `feed/prices/forever-pvp-horde/weapon-staff.md`: Weapon: Staff, 461 items.
-- `feed/prices/forever-pvp-horde/weapon-sword.md`: Weapon: Sword, 1367 items.
+- `feed/prices/forever-pvp-horde/weapon-staff.md`: Weapon: Staff, 462 items.
+- `feed/prices/forever-pvp-horde/weapon-sword.md`: Weapon: Sword, 1369 items.
 - `feed/prices/forever-pvp-horde/weapon-thrown.md`: Weapon: Thrown, 94 items.
 - `feed/prices/forever-pvp-horde/weapon-wand.md`: Weapon: Wand, 241 items.
 

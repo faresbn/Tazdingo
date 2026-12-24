@@ -5761,6 +5761,7 @@
 | Warleader's Crown | 14866 | 2g 89s 0c | 2026-12-23 19:07 UTC | 2g 89s 50c | 2g 89s 50c | steady | 12 of 12 | 8 | +2% |
 | Warleader's Gauntlets | 14863 | 1g 72s 85c | 2026-12-23 19:07 UTC | 1g 73s 92c | 1g 75s 0c | steady | 12 of 12 | 22 | -1% |
 | Warleader's Greaves | 14865 | 1g 77s 0c | 2026-12-23 10:27 UTC | 1g 83s 98c | 1g 77s 0c | steady | 12 of 12 | 12 | +5% |
+| Warleader's Leggings | 14867 | 2g 99s 0c | 2026-12-23 19:07 UTC | 2g 99s 0c |  | too new | 1 of 12 | 3 |  |
 | Warleader's Shoulders | 14868 | 2g 89s 0c | 2026-12-23 10:27 UTC | 2g 84s 50c | 2g 84s 50c | steady | 12 of 12 | 16 | +3% |
 | Whitesoul Helm | 12633 | 22g 72s 39c | 2026-12-23 19:07 UTC | 16g 41s 22c | 15g 99s 10c | moving | 12 of 12 | 16 | +3% |
 | Wyrmslayer Spaulders | 13066 | 9g 0s 0c | 2026-12-23 19:07 UTC | 9g 75s 44c | 8g 49s 0c | moving | 12 of 12 | 17 | +22% |

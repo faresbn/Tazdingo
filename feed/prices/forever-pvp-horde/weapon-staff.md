@@ -467,5 +467,6 @@
 | Witch Doctor's Cane | 9482 | 2g 99s 98c | 2026-12-23 19:07 UTC | 3g 99s 99c | 6g 49s 15c | volatile | 12 of 12 | 9 | -60% |
 | Witching Stave | 1484 | 10g 99s 86c | 2026-12-23 19:07 UTC | 12g 80s 59c | 11g 49s 93c | moving | 12 of 12 | 10 | +51% |
 | Withered Staff | 1411 | 1s 20c | 2026-12-23 19:07 UTC | 1s 54c | 1s 10c | volatile | 12 of 12 | 12 | +47% |
+| Wrathroot | 286749 | 5g 5s 0c | 2026-12-23 19:07 UTC | 5g 5s 0c |  | too new | 1 of 12 | 1 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
