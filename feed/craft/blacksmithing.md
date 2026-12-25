@@ -7,7 +7,9 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Forest Defender's Axe | 300 | 279260 | 1 | 427g 13s 95c | 328g 41s 97c | 98g 71s 98c | Auctionator |
 | Depleted Thorium Sabatons | 300 | 279263 | 1 | 260g 49s 99c | 180g 33s 9c | 80g 16s 90c | Auctionator |
 | Evergreen Shield | 300 | 279262 | 1 | 242g 27s 41c | 179g 54s 61c | 62g 72s 80c | Auctionator |
+| Heavy Thorium Gauntlets | 300 | 279264 | 1 | 242g 33s 0c | 181g 11s 57c | 61g 21s 43c | Auctionator |
 | Lionheart Helm | 300 | 12640 | 1 | 440g 46s 84c | 387g 78s 48c | 52g 68s 36c | Auctionator |
+| Greenhammer | 300 | 279261 | 1 | 225g 99s 99c | 181g 90s 5c | 44g 9s 94c | Auctionator |
 | Ironwood Blade | 300 | 279259 | 1 | 215g 44s 37c | 181g 11s 57c | 34g 32s 80c | Auctionator |
 | Masterwork Stormhammer | 300 | 12794 | 1 | 67g 97s 89c | 43g 28s 56c | 24g 69s 33c | Auctionator |
 | Legplates of Glory | 300 | 273944 | 1 | 505g 89s 40c | 482g 63s 64c | 23g 25s 76c | Auctionator |
@@ -15,8 +17,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Darkrune Breastplate | 300 | 20550 | 1 | 35g 0s 0c | 25g 21s 50c | 9g 78s 50c | Auctionator |
 | Arcanite Rod | 250 | 16206 | 1 | 80g 92s 83c | 73g 90s 94c | 7g 1s 89c | Auctionator |
 | Whitesoul Helm | 290 | 12633 | 1 | 16g 41s 22c | 11g 92s 74c | 4g 48s 48c | Auctionator |
+| Blazing Rapier | 255 | 12777 | 1 | 22g 48s 0c | 18g 8s 78c | 4g 39s 22c | Auctionator |
 | Thorium Poleaxe | 260 | 250615 | 1 | 33g 19s 77c | 29g 41s 84c | 3g 77s 93c | Auctionator |
-| Blessed Plate Helm | 275 | 250593 | 1 | 23g 5s 55c | 19g 55s 32c | 3g 50s 23c | Auctionator |
 | Arcanite Skeleton Key | 250 | 15872 | 2 | 27g 37s 0c | 24g 80s 98c | 2g 56s 2c | Auctionator |
 | Shining Mithril Breastplate | 195 | 250540 | 1 | 5g 1s 44c | 3g 13s 94c | 1g 87s 50c | Auctionator |
 | Shining Mithril Boots | 200 | 250542 | 1 | 3g 52s 98c | 1g 73s 32c | 1g 79s 66c | Auctionator |
@@ -25,13 +27,17 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Sterling Silver Shoulders | 110 | 250486 | 1 | 2g 13s 0c | 53s 84c | 1g 59s 16c | Auctionator |
 | Golden Scale Gauntlets | 180 | 9366 | 1 | 3g 48s 90c | 2g 2s 40c | 1g 46s 50c | Auctionator |
 | Cloudy Skyforged Pauldrons | 175 | 277041 | 1 | 2g 29s 60c | 92s 12c | 1g 37s 48c | Auctionator |
+| Sterling Silver Leggings | 105 | 250484 | 1 | 2g 15s 0c | 87s 56c | 1g 27s 44c | Auctionator |
 | Steel Spear | 160 | 250605 | 1 | 4g 17s 99c | 3g 4s 62c | 1g 13s 37c | Auctionator |
 | Volcanic Hammer | 265 | 12792 | 1 | 11g 50s 30c | 10g 46s 64c | 1g 3s 66c | Auctionator |
+| Radiant Belt | 235 | 12416 | 1 | 3g 71s 70c | 2g 97s 42c | 74s 28c | Auctionator |
 | Cloudy Skyforged Legguards | 60 | 276996 | 1 | 98s 75c | 25s 48c | 73s 27c | Auctionator |
 | Elemental Sharpening Stone | 300 | 18262 | 1 | 3g 23s 55c | 2g 51s 1c | 72s 54c | Auctionator |
 | Brass Knuckles | 80 | 250602 | 1 | 1g 5s 0c | 34s 10c | 70s 90c | Auctionator |
 | Solid Iron Maul | 130 | 3851 | 1 | 1g 94s 48c | 1g 23s 64c | 70s 84c | Auctionator |
 | Moonsteel Broadsword | 155 | 3853 | 1 | 2g 41s 13c | 1g 76s 87c | 64s 26c | Auctionator |
+| Azure Skyforged Wristguards | 50 | 277017 | 1 | 78s 47c | 15s 30c | 63s 17c | Auctionator |
+| Cloudy Skyforged Wristguards | 50 | 276993 | 1 | 77s 99c | 15s 30c | 62s 69c | Auctionator |
 | Thorium Shield Spike | 250 | 12645 | 1 | 4g 18s 92c | 3g 62s 24c | 56s 68c | Auctionator |
 | Sterling Silver Breastplate | 125 | 250487 | 1 | 1g 60s 49c | 1g 4s 22c | 56s 27c | Auctionator |
 | Sterling Silver Boots | 100 | 250483 | 1 | 1g 13s 94c | 57s 84c | 56s 10c | Auctionator |
@@ -40,6 +46,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Hard Gold Pauldrons | 175 | 250539 | 1 | 1g 99s 97c | 1g 50s 14c | 49s 83c | Auctionator |
 | Cloudy Skyforged Chain | 50 | 276995 | 1 | 67s 87c | 18s 36c | 49s 51c | Auctionator |
 | Azure Skyforged Chain | 50 | 277019 | 1 | 65s 40c | 18s 36c | 47s 4c | Auctionator |
+| Mithril Stiletto | 210 | 250611 | 1 | 3g 3s 15c | 2g 56s 45c | 46s 70c | Auctionator |
 | Azure Skyforged Gauntlets | 55 | 277018 | 1 | 61s 44c | 21s 42c | 40s 2c | Auctionator |
 | Cloudy Skyforged Greaves | 55 | 276997 | 1 | 58s 57c | 21s 42c | 37s 15c | Auctionator |
 | Azure Skyforged Greaves | 55 | 277021 | 1 | 58s 43c | 21s 42c | 37s 1c | Auctionator |
@@ -63,9 +70,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Heavy Bronze Mace | 105 | 3491 | 1 | 86s 74c | 70s 36c | 16s 38c | Auctionator |
 | Heavy Copper Maul | 40 | 6214 | 1 | 54s 94c | 40s 20c | 14s 74c | Auctionator |
 | Orcish War Leggings | 205 | 7929 | 1 | 2g 77s 50c | 2g 63s 22c | 14s 28c | Auctionator |
+| Golden Scale Shoulders | 150 | 3841 | 1 | 1g 10s 0c | 96s 46c | 13s 54c | Auctionator |
 | Ornate Mithril Helm | 0 | 7937 | 1 | 2g 70s 54c | 2g 57s 48c | 13s 6c | Auctionator |
 | Rough Copper Chain Boots | 50 | 277672 | 1 | 40s 44c | 27s 54c | 12s 90c | Auctionator |
 | Pearl-handled Dagger | 85 | 5540 | 1 | 64s 36c | 51s 96c | 12s 40c | Auctionator |
+| Bronze Greatsword | 105 | 7957 | 1 | 96s 99c | 85s 28c | 11s 71c | Auctionator |
+| Bronze Battle Axe | 110 | 7958 | 1 | 83s 16c | 72s 16c | 11s 0c | Auctionator |
 | Master Forge | 300 | 279955 | 1 | 1g 87s 17c | 1g 76s 22c | 10s 95c | Auctionator |
 | Truesilver Rod | 180 | 11144 | 1 | 37s 95c | 28s 60c | 9s 35c | Auctionator |
 | Shining Mithril Helm | 215 | 250543 | 1 | 3g 1s 99c | 2g 92s 77c | 9s 22c | Auctionator |
@@ -94,6 +104,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Solid Weightstone | 175 | 7965 | 1 | 2s 57c | 1s 94c | 63c | Auctionator |
 | Heavy Grinding Stone | 100 | 3486 | 1 | 9s 72c | 9s 21c | 51c | Auctionator |
 | Coarse Weightstone | 40 | 3240 | 1 | 1s 35c | 1s 12c | 23c | Auctionator |
-| Greaves of Glory | 300 | 273947 | 1 | 479g 99s 91c | 286g 23s 28c | 193g 76s 63c | Auctionator snapshot |
+| Greaves of Glory | 300 | 273947 | 1 | 479g 99s 90c | 286g 23s 28c | 193g 76s 62c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

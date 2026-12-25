@@ -13,7 +13,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Living Shoulders | 245 | 15061 | 1 | 29g 0s 0c | 22g 64s 0c | 6g 36s 0c | Auctionator |
 | Stormshroud Shoulders | 270 | 15058 | 1 | 21g 48s 0c | 15g 35s 43c | 6g 12s 57c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 18g 89s 99c | 13g 15s 0c | 5g 74s 99c | Auctionator |
-| Hivethrasher's Claws | 285 | 275613 | 1 | 14g 12s 65c | 8g 90s 88c | 5g 21s 77c | Auctionator |
 | Stormshroud Armor | 260 | 15056 | 1 | 27g 49s 50c | 22g 82s 42c | 4g 67s 8c | Auctionator |
 | Chimeric Gloves | 240 | 15074 | 1 | 4g 76s 0c | 2g 9s 72c | 2g 66s 28c | Auctionator |
 | Volcanic Breastplate | 260 | 15053 | 1 | 5g 51s 19c | 3g 43s 93c | 2g 7s 26c | Auctionator |
@@ -22,6 +21,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Stormshroud Pants | 250 | 15057 | 1 | 12g 99s 99c | 11g 73s 62c | 1g 26s 37c | Auctionator |
 | Warbear Woolies | 260 | 15065 | 1 | 12g 50s 24c | 11g 47s 96c | 1g 2s 28c | Auctionator |
 | Devilsaur Leggings | 290 | 15062 | 1 | 24g 71s 3c | 23g 77s 73c | 93s 30c | Auctionator |
+| Cloudy Gustwoven Hood | 175 | 277042 | 1 | 2g 49s 97c | 1g 64s 59c | 85s 38c | Auctionator |
 | Cloudy Windraveled Cover | 175 | 277044 | 1 | 2g 46s 47c | 1g 64s 59c | 81s 88c | Auctionator |
 | Barbaric Bracers | 130 | 18948 | 1 | 1g 62s 4c | 1g 1s 12c | 60s 92c | Auctionator |
 | Cloudy Gustwoven Spaulders | 175 | 277043 | 1 | 1g 85s 44c | 1g 28s 56c | 56s 88c | Auctionator |

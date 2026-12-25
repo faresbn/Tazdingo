@@ -17,11 +17,13 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Lifelike Mechanical Toad | 265 | 15996 | 1 | 8g 65s 74c | 6g 71s 54c | 1g 94s 20c | Auctionator |
 | Steam Tonk Controller | 275 | 22728 | 1 | 2g 91s 16c | 99s 90c | 1g 91s 26c | Auctionator |
 | Dimensional Ripper - Everlook | 0 | 18984 | 1 | 11g 78s 91c | 10g 18s 89c | 1g 60s 2c | Auctionator |
+| Centaur Banner Deployment Device | 190 | 269900 | 1 | 4g 74s 98c | 3g 24s 0c | 1g 50s 98c | Auctionator |
 | Goblin Jumper Cables XL | 265 | 18587 | 1 | 20g 15s 12c | 18g 67s 54c | 1g 47s 58c | Auctionator |
 | Field Repair Bot 74A | 300 | 18232 | 1 | 9g 37s 61c | 8g 22s 60c | 1g 15s 1c | Auctionator |
 | Gnomish Mind Control Cap | 235 | 10726 | 1 | 4g 20s 73c | 3g 23s 0c | 97s 73c | Auctionator |
 | Truesilver Transformer | 260 | 18631 | 1 | 4g 82s 36c | 3g 90s 20c | 92s 16c | Auctionator |
 | Unsanctified Grenade | 260 | 284869 | 3 | 6g 30s 99c | 5g 54s 39c | 76s 60c | Auctionator |
+| Gnomish Shrink Ray | 205 | 10716 | 1 | 1g 83s 4c | 1g 16s 67c | 66s 37c | Auctionator |
 | Goblin Rocket Boots | 130 | 7189 | 1 | 3g 22s 76c | 2g 58s 1c | 64s 75c | Auctionator |
 | Swiftfeather Arrow | 300 | 274387 | 200 | 5g 8s 0c | 4g 46s 6c | 61s 94c | Auctionator |
 | Stealthman 52 | 300 | 260827 | 1 | 1g 99s 98c | 1g 51s 98c | 48s 0c | Auctionator |
@@ -53,7 +55,9 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Goblin Sapper Charge | 205 | 10646 | 1 | 48s 27c | 40s 50c | 7s 77c | Auctionator |
 | SAF-T Casing | 215 | 260804 | 1 | 31s 85c | 25s 2c | 6s 83c | Auctionator |
 | Thorium Shells | 285 | 15997 | 200 | 54s 0c | 48s 1c | 5s 99c | Auctionator |
+| Mithril Heavy-bore Rifle | 220 | 10510 | 1 | 1g 78s 82c | 1g 73s 31c | 5s 51c | Auctionator |
 | EZ-Thro Grenade | 200 | 260803 | 1 | 30s 16c | 24s 71c | 5s 45c | Auctionator |
+| Solid Dynamite | 175 | 10507 | 2 | 9s 78c | 6s 61c | 3s 17c | Auctionator |
 | Big Iron Bomb | 190 | 4394 | 2 | 29s 36c | 26s 32c | 3s 4c | Auctionator |
 | Iron Grenade | 175 | 4390 | 3 | 13s 17c | 10s 31c | 2s 86c | Auctionator |
 | Iron Strut | 160 | 4387 | 1 | 11s 52c | 8s 68c | 2s 84c | Auctionator |
