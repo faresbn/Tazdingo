@@ -48,7 +48,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Azure Windraveled Footwraps | 55 | 277033 | 1 | 36s 16c | 4s 74c | 31s 42c | Auctionator |
 | Warbear Harness | 250 | 15064 | 1 | 11g 69s 96c | 11g 39s 68c | 30s 28c | Auctionator |
 | Deviate Scale Gloves | 80 | 6467 | 1 | 75s 0c | 55s 12c | 19s 88c | Auctionator |
-| Murloc Scale Belt | 65 | 5780 | 1 | 32s 92c | 13s 44c | 19s 48c | Auctionator |
 | Comfortable Leather Hat | 175 | 8174 | 1 | 1g 36s 2c | 1g 17s 6c | 18s 96c | Auctionator |
 | Dark Leather Shoulders | 115 | 4252 | 1 | 56s 33c | 40s 56c | 15s 77c | Auctionator |
 | White Leather Jerkin | 40 | 2311 | 1 | 20s 22c | 6s 37c | 13s 85c | Auctionator |

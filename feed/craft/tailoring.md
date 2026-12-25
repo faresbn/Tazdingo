@@ -47,7 +47,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Azure Stormsewn Shoes | 55 | 277039 | 1 | 45s 92c | 2s 70c | 43s 22c | Auctionator |
 | Shadoweave Gloves | 205 | 10023 | 1 | 2g 35s 60c | 1g 92s 50c | 43s 10c | Auctionator |
 | Stormcloth Boots | 205 | 10039 | 1 | 2g 72s 49c | 2g 31s 24c | 41s 25c | Auctionator |
-| Earthen Silk Slippers | 145 | 254013 | 1 | 2g 2s 49c | 1g 63s 82c | 38s 67c | Auctionator |
 | Shadoweave Robe | 195 | 10004 | 1 | 1g 38s 17c | 1g 1s 51c | 36s 66c | Auctionator |
 | Ghostweave Cord | 215 | 254073 | 1 | 3g 9s 50c | 2g 74s 26c | 35s 24c | Auctionator |
 | Azure Stormsewn Handwraps | 55 | 277036 | 1 | 35s 73c | 2s 80c | 32s 93c | Auctionator |

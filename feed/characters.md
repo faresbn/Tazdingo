@@ -6,7 +6,7 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 |---|---|---|---|---|---|
 | Orc Warlock | 60 | 61.1 | Affliction 40, Demonology 11 | Enchanting 299/300, Tailoring 296/300, Cooking 300/300, First Aid 300/300, Fishing 1/75, Riding 75/75 | 2026-12-23 14:18:32 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-22 18:43:40 UTC |
-| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-23 07:26:13 UTC |
+| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-25 09:03:16 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
@@ -17,11 +17,11 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 873 | 33 | 137 | 45 | 463 | 2026-12-24 21:55:55 UTC |
+| Orc Warlock | 884 | 33 | 137 | 45 | 463 | 2026-12-25 09:22:11 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 149 | 2026-12-22 18:43:14 UTC |
-| Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-23 07:25:56 UTC |
+| Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-25 09:01:39 UTC |
 
-Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1378 appearances.
+Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1379 appearances.
 
 ## Orc Warlock
 
@@ -162,7 +162,7 @@ Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 105, Stamina 91, I
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-23 07:26:13 UTC on logout, build 71619.
+Horde, level 12, item level 9; recorded 2026-12-25 09:03:16 UTC on logout, build 71619.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -208,7 +208,7 @@ Talents: Assassination 0, Combat 6, Subtlety 0. Loadout code: `CAdBfBw6kaEYM3VLT
 | Powderfuse | Neutral | 525/3000 |
 | Ratchet | Neutral | 650/3000 |
 
-Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -74, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
+Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Intellect 18, Spirit 27, Armour 418. PvP: Honourable kills 0, Dishonourable kills -84, Honour points 0, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
 ## Tauren Druid
 
