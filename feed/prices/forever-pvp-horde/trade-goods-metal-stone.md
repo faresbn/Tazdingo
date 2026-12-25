@@ -26,7 +26,7 @@
 | Guardian Stone | 12809 | 4g 4s 88c | 2026-12-25 08:32 UTC | 3g 41s 98c | 3g 71s 58c | moving | 12 of 12 | 636 | -16% |
 | Heavy Grinding Stone | 3486 | 9s 48c | 2026-12-25 08:32 UTC | 9s 46c | 9s 45c | steady | 12 of 12 | 1732 | +1% |
 | Heavy Stone | 2838 | 4s 45c | 2026-12-25 08:32 UTC | 3s 12c | 3s 0c | moving | 12 of 12 | 6054 | +5% |
-| Heavy Thorium Bar | 251291 | 54s 19c | 2026-12-25 08:32 UTC | 42s 56c | 32s 62c | moving | 12 of 12 | 3774 | +55% |
+| Heavy Thorium Bar | 251291 | 54s 20c | 2026-12-25 08:32 UTC | 42s 56c | 32s 62c | moving | 12 of 12 | 3774 | +55% |
 | Heavy Thorium Ore | 248815 | 47s 82c | 2026-12-25 08:32 UTC | 36s 93c | 25s 60c | volatile | 12 of 12 | 2574 | +69% |
 | Iron Bar | 3575 | 4s 88c | 2026-12-25 08:32 UTC | 4s 34c | 4s 33c | steady | 12 of 12 | 6688 | +3% |
 | Iron Ore | 2772 | 4s 2c | 2026-12-25 08:32 UTC | 3s 85c | 3s 75c | steady | 12 of 12 | 5754 | +15% |
@@ -42,7 +42,7 @@
 | Solid Grinding Stone | 7966 | 13s 98c | 2026-12-25 08:32 UTC | 9s 71c | 8s 55c | moving | 12 of 12 | 2844 | +22% |
 | Solid Stone | 7912 | 2s 50c | 2026-12-25 08:32 UTC | 2s 1c | 1s 73c | moving | 12 of 12 | 11310 | +33% |
 | Steel Bar | 3859 | 10s 0c | 2026-12-25 08:32 UTC | 9s 88c | 9s 88c | steady | 12 of 12 | 5146 | +0% |
-| Thorium Bar | 12359 | 16s 25c | 2026-12-25 08:32 UTC | 16s 18c | 16s 8c | steady | 12 of 12 | 12951 | +6% |
+| Thorium Bar | 12359 | 16s 49c | 2026-12-25 08:32 UTC | 16s 18c | 16s 8c | steady | 12 of 12 | 12951 | +6% |
 | Thorium Ore | 10620 | 14s 99c | 2026-12-25 08:32 UTC | 15s 15c | 13s 99c | moving | 12 of 12 | 8424 | +11% |
 | Tin Bar | 3576 | 3s 24c | 2026-12-25 08:32 UTC | 2s 92c | 2s 89c | moving | 12 of 12 | 4552 | +3% |
 | Tin Ore | 2771 | 2s 95c | 2026-12-25 08:32 UTC | 2s 61c | 2s 67c | steady | 12 of 12 | 5113 | -4% |

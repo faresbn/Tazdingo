@@ -7,7 +7,7 @@
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
 | Aquamarine | 7909 | 9s 99c | 2026-12-25 08:32 UTC | 10s 96c | 10s 66c | steady | 12 of 12 | 1182 | +5% |
-| Arcane Crystal | 12363 | 10g 20s 64c | 2026-12-25 08:32 UTC | 7g 89s 58c | 7g 13s 32c | moving | 12 of 12 | 895 | +11% |
+| Arcane Crystal | 12363 | 11g 19s 98c | 2026-12-25 08:32 UTC | 7g 89s 58c | 7g 13s 32c | moving | 12 of 12 | 895 | +11% |
 | Azerothian Diamond | 12800 | 1g 18s 40c | 2026-12-25 08:32 UTC | 1g 16s 20c | 1g 16s 70c | steady | 12 of 12 | 370 | -1% |
 | Black Dye | 2325 | 9s 40c | 2026-12-25 08:32 UTC | 9s 59c | 9s 59c | moving | 12 of 12 | 678 | -2% |
 | Black Pearl | 7971 | 11s 0c | 2026-12-25 08:32 UTC | 13s 5c | 12s 82c | steady | 12 of 12 | 990 | +4% |
