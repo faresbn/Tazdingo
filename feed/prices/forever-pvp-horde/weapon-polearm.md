@@ -1,30 +1,30 @@
 # PvP Horde: Weapon: Polearm
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-23 19:07 UTC. Uploads in the 30-day window: 21.
+- **Latest scan:** 2026-12-25 05:21 UTC. Uploads in the 30-day window: 21.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Blight | 7959 | 5g 8s 0c | 2026-12-23 10:27 UTC | 5g 0s 0c | 4g 94s 0c | steady | 11 of 12 | 13 | +11% |
-| Bloodpike | 13057 | 1g 55s 98c | 2026-12-23 19:07 UTC | 1g 72s 98c | 1g 54s 49c | volatile | 12 of 12 | 15 | +18% |
-| Bonechewer | 13055 | 4g 0s 0c | 2026-12-23 19:07 UTC | 4g 35s 82c | 3g 80s 97c | moving | 12 of 12 | 15 | +20% |
-| Bronze Dory | 250603 | 2g 50s 0c | 2026-12-23 19:07 UTC | 1g 92s 50c | 1g 35s 0c | moving | 10 of 12 | 4 | +48% |
-| Eyegouger | 9480 | 17g 99s 97c | 2026-12-23 19:07 UTC | 17g 77s 48c | 22g 98s 96c | volatile | 12 of 12 | 8 | -53% |
-| Frenzied Striker | 13056 | 6g 0s 0c | 2026-12-23 19:07 UTC | 5g 37s 49c | 5g 9s 99c | steady | 12 of 12 | 22 | +7% |
-| Gargoyle's Bite | 12989 | 1g 0s 50c | 2026-12-23 19:07 UTC | 1g 9s 0c | 94s 99c | volatile | 12 of 12 | 24 | +23% |
-| Grim Reaper | 13054 | 2g 25s 0c | 2026-12-23 19:07 UTC | 2g 32s 96c | 2g 21s 0c | moving | 12 of 12 | 12 | +7% |
-| Headhunting Spear | 1522 | 1g 2s 69c | 2026-12-23 19:07 UTC | 1g 2s 44c | 1g 2s 19c | steady | 12 of 12 | 16 | +0% |
+| Blight | 7959 | 4g 70s 0c | 2026-12-25 05:21 UTC | 5g 0s 0c | 4g 70s 0c | steady | 11 of 12 | 13 | +12% |
+| Bloodpike | 13057 | 1g 34s 99c | 2026-12-25 05:21 UTC | 1g 72s 98c | 1g 48s 48c | volatile | 12 of 12 | 13 | +35% |
+| Bonechewer | 13055 | 4g 29s 0c | 2026-12-25 05:21 UTC | 4g 9s 92c | 3g 88s 40c | moving | 12 of 12 | 14 | +8% |
+| Bronze Dory | 250603 | 2g 50s 0c | 2026-12-23 19:07 UTC | 1g 92s 50c | 1g 35s 0c | moving | 9 of 12 | 3 | +48% |
+| Eyegouger | 9480 | 40g 60s 0c | 2026-12-25 05:21 UTC | 17g 77s 48c | 22g 98s 96c | volatile | 12 of 12 | 8 | -44% |
+| Frenzied Striker | 13056 | 5g 0s 0c | 2026-12-25 05:21 UTC | 5g 37s 49c | 5g 0s 0c | steady | 12 of 12 | 22 | +8% |
+| Gargoyle's Bite | 12989 | 89s 39c | 2026-12-25 05:21 UTC | 94s 94c | 89s 44c | volatile | 12 of 12 | 22 | +7% |
+| Grim Reaper | 13054 | 2g 30s 98c | 2026-12-25 05:21 UTC | 2g 35s 95c | 2g 23s 0c | moving | 12 of 12 | 13 | +8% |
+| Headhunting Spear | 1522 | 1g 2s 69c | 2026-12-25 05:21 UTC | 1g 2s 69c | 1g 2s 19c | steady | 12 of 12 | 16 | +1% |
 | Heavy Spear | 15811 | 95s 0c | 2026-12-12 | 95s 0c |  | too new | 1 of 12 | 1 |  |
-| Khoo's Point | 13058 | 2g 55s 94c | 2026-12-23 19:07 UTC | 2g 57s 47c | 2g 57s 47c | moving | 12 of 12 | 12 | -5% |
+| Khoo's Point | 13058 | 9g 19s 96c | 2026-12-25 05:21 UTC | 2g 74s 50c | 2g 74s 50c | volatile | 12 of 12 | 12 | +2% |
 | Pearl-encrusted Spear | 1406 | 2g 20s 0c | 2026-12-22 13:14 UTC | 2g 35s 0c | 2g 35s 0c | steady | 4 of 12 | 1 |  |
-| Pitchfork | 1485 | 18s 0c | 2026-12-23 19:07 UTC | 16s 98c | 14s 83c | moving | 11 of 12 | 17 | +19% |
-| Poison-tipped Bone Spear | 1726 | 3g 0s 0c | 2026-12-23 19:07 UTC | 2g 24s 34c | 1g 99s 99c | volatile | 12 of 12 | 20 | +13% |
-| Ruthless Shiv | 7758 | 24g 0s 94c | 2026-12-23 19:07 UTC | 20g 17s 49c | 15g 67s 98c | volatile | 12 of 12 | 8 | +35% |
-| Steel Spear | 250605 | 4g 95s 99c | 2026-12-23 19:07 UTC | 4g 17s 99c | 3g 47s 49c | moving | 12 of 12 | 19 | +31% |
-| Stoneraven | 13059 | 23g 50s 0c | 2026-12-23 19:07 UTC | 7g 74s 49c | 8g 4s 99c | moving | 12 of 12 | 16 | -18% |
-| The Needler | 13060 | 6g 98s 0c | 2026-12-23 19:07 UTC | 8g 5s 0c | 7g 12s 50c | moving | 12 of 12 | 14 | +13% |
-| Thorium Poleaxe | 250615 | 39g 0s 0c | 2026-12-23 19:07 UTC | 33g 19s 77c | 34g 0s 47c | steady | 12 of 12 | 20 | -5% |
-| Well-Worn Pitchfork | 281661 | 1g 30s 0c | 2026-12-23 10:27 UTC | 1g 39s 50c | 1g 39s 50c | volatile | 12 of 12 | 7 | -35% |
+| Pitchfork | 1485 | 18s 0c | 2026-12-23 19:07 UTC | 16s 98c | 15s 40c | moving | 10 of 12 | 18 | +19% |
+| Poison-tipped Bone Spear | 1726 | 1g 80s 0c | 2026-12-25 05:21 UTC | 2g 24s 34c | 1g 99s 99c | volatile | 12 of 12 | 20 | +13% |
+| Ruthless Shiv | 7758 | 22g 99s 98c | 2026-12-25 05:21 UTC | 23g 49s 98c | 18g 42s 98c | volatile | 12 of 12 | 8 | +50% |
+| Steel Spear | 250605 | 4g 80s 99c | 2026-12-25 05:21 UTC | 4g 17s 99c | 3g 80s 48c | moving | 12 of 12 | 19 | +24% |
+| Stoneraven | 13059 | 7g 80s 0c | 2026-12-25 05:21 UTC | 7g 64s 50c | 8g 4s 99c | moving | 12 of 12 | 16 | -19% |
+| The Needler | 13060 | 6g 93s 98c | 2026-12-25 05:21 UTC | 8g 5s 0c | 6g 99s 50c | moving | 12 of 12 | 12 | +16% |
+| Thorium Poleaxe | 250615 | 37g 89s 0c | 2026-12-25 05:21 UTC | 33g 19s 77c | 34g 0s 47c | steady | 12 of 12 | 16 | -3% |
+| Well-Worn Pitchfork | 281661 | 1g 70s 35c | 2026-12-25 05:21 UTC | 1g 59s 67c | 1g 59s 67c | volatile | 12 of 12 | 7 | -24% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

@@ -4,18 +4,17 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Cloak of Earth and Sky | 300 | 279270 | 1 | 165g 0s 0c | 113g 43s 78c | 51g 56s 22c | Auctionator |
+| Manaflare Gloves | 300 | 273905 | 1 | 600g 0s 0c | 305g 0s 4c | 294g 99s 96c | Auctionator |
+| Manaflare Mantle | 300 | 273906 | 1 | 499g 0s 0c | 305g 0s 4c | 193g 99s 96c | Auctionator |
+| Pauldrons of Conviction | 300 | 273926 | 1 | 494g 93s 99c | 305g 0s 4c | 189g 93s 95c | Auctionator |
+| Demonheart Spaulders | 300 | 273942 | 1 | 458g 99s 99c | 305g 0s 4c | 153g 99s 95c | Auctionator |
 | Gloves of Spell Mastery | 295 | 14146 | 1 | 384g 99s 49c | 335g 99s 58c | 48g 99s 91c | Auctionator |
 | Mantle of the Timbermaw | 290 | 19050 | 1 | 274g 74s 86c | 228g 77s 50c | 45g 97s 36c | Auctionator |
 | Belt of the Archmage | 295 | 18405 | 1 | 421g 18s 78c | 377g 8s 38c | 44g 10s 40c | Auctionator |
 | Mooncloth | 230 | 14342 | 1 | 39g 58s 80c | 1g 60s 0c | 37g 98s 80c | Auctionator |
-| Mooncloth Circlet | 280 | 14140 | 1 | 270g 25s 97c | 241g 19s 73c | 29g 6s 24c | Auctionator |
-| Mooncloth Shoulders | 275 | 14139 | 1 | 224g 65s 0c | 199g 81s 50c | 24g 83s 50c | Auctionator |
 | Fel Cape | 300 | 279269 | 1 | 135g 55s 54c | 113g 43s 78c | 22g 11s 76c | Auctionator |
 | Mooncloth Vest | 270 | 14138 | 1 | 180g 99s 98c | 160g 50s 20c | 20g 49s 78c | Auctionator |
 | Mooncloth Leggings | 245 | 14137 | 1 | 179g 50s 0c | 160g 50s 20c | 18g 99s 80c | Auctionator |
-| Demonheart Leggings | 300 | 273940 | 1 | 499g 97s 0c | 491g 18s 80c | 8g 78s 20c | Auctionator |
-| Cloak of Warding | 280 | 18413 | 1 | 49g 69s 50c | 41g 47s 90c | 8g 21s 60c | Auctionator |
 | Mooncloth Reagent Bag | 255 | 254133 | 1 | 50g 96s 82c | 44g 12s 60c | 6g 84s 22c | Auctionator |
 | Azure Stormsewn Epaulets | 175 | 277055 | 1 | 7g 6s 41c | 72s 86c | 6g 33s 55c | Auctionator |
 | Felcloth Bag | 0 | 21341 | 1 | 22g 99s 93c | 17g 44s 62c | 5g 55s 31c | Auctionator |
@@ -23,12 +22,9 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Big Bag of Enchantment | 255 | 22249 | 1 | 16g 40s 96c | 13g 13s 20c | 3g 27s 76c | Auctionator |
 | Mooncloth Bag | 255 | 14155 | 1 | 51g 9s 70c | 48g 21s 58c | 2g 88s 12c | Auctionator |
 | Robe of Winter Night | 245 | 14136 | 1 | 32g 90s 49c | 30g 3s 8c | 2g 87s 41c | Auctionator |
-| Inferno Gloves | 280 | 18408 | 1 | 11g 35s 0c | 9g 5s 20c | 2g 29s 80c | Auctionator |
 | Gilded Handwraps | 165 | 254021 | 1 | 6g 5s 45c | 4g 29s 34c | 1g 76s 11c | Auctionator |
-| Earthen Silk Shoulders | 170 | 254033 | 1 | 4g 46s 75c | 2g 97s 48c | 1g 49s 27c | Auctionator |
 | Ghostweave Vest | 225 | 14141 | 1 | 5g 95s 37c | 4g 75s 24c | 1g 20s 13c | Auctionator |
 | Silk Reagent Bag | 125 | 253973 | 1 | 5g 27s 47c | 4g 29s 6c | 98s 41c | Auctionator |
-| Stormcloth Pants | 185 | 10010 | 1 | 2g 19s 83c | 1g 30s 10c | 89s 73c | Auctionator |
 | Earthenweave Gloves | 215 | 254075 | 1 | 3g 85s 87c | 3g 11s 96c | 73s 91c | Auctionator |
 | Felblood Soul Bag | 300 | 279271 | 1 | 8g 75s 15c | 8g 5s 0c | 70s 15c | Auctionator |
 | Shadoweave Pants | 190 | 10002 | 1 | 1g 69s 56c | 1g 1s 51c | 68s 5c | Auctionator |
@@ -57,7 +53,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mageweave Reagent Bag | 190 | 254035 | 1 | 2g 63s 17c | 2g 31s 12c | 32s 5c | Auctionator |
 | Rich Purple Silk Shirt | 150 | 4335 | 1 | 95s 0c | 64s 32c | 30s 68c | Auctionator |
 | Black Swashbuckler's Shirt | 165 | 4336 | 1 | 87s 37c | 57s 90c | 29s 47c | Auctionator |
-| Icy Cloak | 165 | 4327 | 1 | 1g 44s 14c | 1g 17s 49c | 26s 65c | Auctionator |
 | Robes of Arcana | 125 | 5770 | 1 | 88s 96c | 63s 44c | 25s 52c | Auctionator |
 | Simple Black Dress | 200 | 10053 | 1 | 1g 15s 43c | 91s 78c | 23s 65c | Auctionator |
 | Black Mageweave Boots | 205 | 10026 | 1 | 1g 49s 0c | 1g 25s 53c | 23s 47c | Auctionator |

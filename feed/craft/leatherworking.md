@@ -5,7 +5,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
 | Stormshroud Gloves | 290 | 21278 | 1 | 72g 89s 87c | 32g 72s 42c | 40g 17s 45c | Auctionator |
-| Swift Flight Bracers | 290 | 18508 | 1 | 72g 78s 50c | 37g 77s 40c | 35g 1s 10c | Auctionator |
 | Golden Mantle of the Dawn | 295 | 19058 | 1 | 70g 49s 89c | 49g 10s 90c | 21g 38s 99c | Auctionator |
 | Azure Gustwoven Spaulders | 175 | 277051 | 1 | 21g 42s 99c | 1g 28s 56c | 20g 14s 43c | Auctionator |
 | Hide of the Wild | 300 | 18510 | 1 | 147g 37s 40c | 130g 78s 31c | 16g 59s 9c | Auctionator |
@@ -16,7 +15,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 18g 89s 99c | 13g 15s 0c | 5g 74s 99c | Auctionator |
 | Hivethrasher's Claws | 285 | 275613 | 1 | 14g 12s 65c | 8g 90s 88c | 5g 21s 77c | Auctionator |
 | Stormshroud Armor | 260 | 15056 | 1 | 27g 49s 50c | 22g 82s 42c | 4g 67s 8c | Auctionator |
-| Black Dragonscale Shoulders | 270 | 15051 | 1 | 39g 40s 0c | 35g 87s 24c | 3g 52s 76c | Auctionator |
 | Chimeric Gloves | 240 | 15074 | 1 | 4g 76s 0c | 2g 9s 72c | 2g 66s 28c | Auctionator |
 | Volcanic Breastplate | 260 | 15053 | 1 | 5g 51s 19c | 3g 43s 93c | 2g 7s 26c | Auctionator |
 | Gloves of the Greatfather | 165 | 17721 | 1 | 7g 16s 92c | 5g 15s 0c | 2g 1s 92c | Auctionator |
@@ -24,7 +22,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Stormshroud Pants | 250 | 15057 | 1 | 12g 99s 99c | 11g 73s 62c | 1g 26s 37c | Auctionator |
 | Warbear Woolies | 260 | 15065 | 1 | 12g 50s 24c | 11g 47s 96c | 1g 2s 28c | Auctionator |
 | Devilsaur Leggings | 290 | 15062 | 1 | 24g 71s 3c | 23g 77s 73c | 93s 30c | Auctionator |
-| Cloudy Gustwoven Hood | 175 | 277042 | 1 | 2g 49s 97c | 1g 64s 59c | 85s 38c | Auctionator |
 | Cloudy Windraveled Cover | 175 | 277044 | 1 | 2g 46s 47c | 1g 64s 59c | 81s 88c | Auctionator |
 | Barbaric Bracers | 130 | 18948 | 1 | 1g 62s 4c | 1g 1s 12c | 60s 92c | Auctionator |
 | Cloudy Gustwoven Spaulders | 175 | 277043 | 1 | 1g 85s 44c | 1g 28s 56c | 56s 88c | Auctionator |
@@ -39,7 +36,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Herbalist's Gloves | 110 | 7349 | 1 | 61s 14c | 22s 80c | 38s 34c | Auctionator |
 | Azure Gustwoven Belt | 50 | 277025 | 1 | 41s 94c | 4s 0c | 37s 94c | Auctionator |
 | Azure Gustwoven Gloves | 55 | 277024 | 1 | 42s 73c | 4s 84c | 37s 89c | Auctionator |
-| Cloudy Windraveled Armguards | 50 | 277005 | 1 | 41s 13c | 3s 26c | 37s 87c | Auctionator |
 | Azure Windraveled Strap | 50 | 277031 | 1 | 40s 65c | 4s 0c | 36s 65c | Auctionator |
 | Cloudy Gustwoven Belt | 50 | 277001 | 1 | 40s 20c | 4s 0c | 36s 20c | Auctionator |
 | Cloudy Gustwoven Bracers | 50 | 276999 | 1 | 39s 17c | 3s 26c | 35s 91c | Auctionator |

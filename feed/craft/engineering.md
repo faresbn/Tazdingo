@@ -4,14 +4,10 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Hyper Deluxe Sniper Rifle Mk XVII | 300 | 279273 | 1 | 550g 49s 43c | 356g 33s 75c | 194g 15s 68c | Auctionator |
 | Pet Bombling | 205 | 11825 | 1 | 18g 49s 22c | 4g 51s 33c | 13g 97s 89c | Auctionator |
-| Ultra-Flash Shadow Reflector | 300 | 18639 | 1 | 101g 34s 74c | 87g 54s 56c | 13g 80s 18c | Auctionator |
 | Dimensional Transporter - Mt. Hyjal | 300 | 260823 | 1 | 81g 74s 95c | 69g 31s 12c | 12g 43s 83c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 44g 93s 47c | 35g 38s 13c | 9g 55s 34c | Auctionator |
 | Gyrofreeze Ice Reflector | 260 | 18634 | 1 | 34g 52s 10c | 29g 22s 76c | 5g 29s 34c | Auctionator |
-| Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 17g 62s 2c | 12g 78s 9c | 4g 83s 93c | Auctionator |
-| EZ-Thro Mana Bomb | 300 | 260818 | 1 | 34g 69s 65c | 30g 69s 39c | 4g 0s 26c | Auctionator |
 | Alarm-O-Bot | 265 | 18645 | 1 | 8g 19s 49c | 5g 68s 71c | 2g 50s 78c | Auctionator |
 | Tranquil Mechanical Yeti | 0 | 21277 | 1 | 20g 75s 10c | 18g 37s 81c | 2g 37s 29c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 27g 54s 96c | 25g 20s 58c | 2g 34s 38c | Auctionator |
@@ -21,15 +17,11 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Lifelike Mechanical Toad | 265 | 15996 | 1 | 8g 65s 74c | 6g 71s 54c | 1g 94s 20c | Auctionator |
 | Steam Tonk Controller | 275 | 22728 | 1 | 2g 91s 16c | 99s 90c | 1g 91s 26c | Auctionator |
 | Dimensional Ripper - Everlook | 0 | 18984 | 1 | 11g 78s 91c | 10g 18s 89c | 1g 60s 2c | Auctionator |
-| Centaur Banner Deployment Device | 190 | 269900 | 1 | 4g 74s 98c | 3g 24s 0c | 1g 50s 98c | Auctionator |
 | Goblin Jumper Cables XL | 265 | 18587 | 1 | 20g 15s 12c | 18g 67s 54c | 1g 47s 58c | Auctionator |
 | Field Repair Bot 74A | 300 | 18232 | 1 | 9g 37s 61c | 8g 22s 60c | 1g 15s 1c | Auctionator |
-| EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 21g 27s 26c | 20g 24s 1c | 1g 3s 25c | Auctionator |
-| Hyper-Radiant Flame Reflector | 290 | 18638 | 1 | 57g 44s 0c | 56g 45s 64c | 98s 36c | Auctionator |
 | Gnomish Mind Control Cap | 235 | 10726 | 1 | 4g 20s 73c | 3g 23s 0c | 97s 73c | Auctionator |
 | Truesilver Transformer | 260 | 18631 | 1 | 4g 82s 36c | 3g 90s 20c | 92s 16c | Auctionator |
 | Unsanctified Grenade | 260 | 284869 | 3 | 6g 30s 99c | 5g 54s 39c | 76s 60c | Auctionator |
-| Gnomish Shrink Ray | 205 | 10716 | 1 | 1g 83s 4c | 1g 16s 67c | 66s 37c | Auctionator |
 | Goblin Rocket Boots | 130 | 7189 | 1 | 3g 22s 76c | 2g 58s 1c | 64s 75c | Auctionator |
 | Swiftfeather Arrow | 300 | 274387 | 200 | 5g 8s 0c | 4g 46s 6c | 61s 94c | Auctionator |
 | Stealthman 52 | 300 | 260827 | 1 | 1g 99s 98c | 1g 51s 98c | 48s 0c | Auctionator |
@@ -45,7 +37,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | EZ-Thro Bronze Mortar | 190 | 260802 | 1 | 1g 7s 63c | 82s 32c | 25s 31c | Auctionator |
 | Deadly Scope | 210 | 10546 | 1 | 87s 75c | 64s 98c | 22s 77c | Auctionator |
 | Sniper Scope | 240 | 10548 | 1 | 1g 30s 46c | 1g 9s 29c | 21s 17c | Auctionator |
-| Compact Critter Carrier | 225 | 260807 | 1 | 6g 15s 76c | 5g 95s 50c | 20s 26c | Auctionator |
 | SAF-T Tube | 275 | 260813 | 1 | 68s 95c | 49s 16c | 19s 79c | Auctionator |
 | SAF-T Clever Dynamite | 275 | 260814 | 1 | 1g 32s 46c | 1g 13s 25c | 19s 21c | Auctionator |
 | SAF-T Tabs | 25 | 260784 | 1 | 1g 47s 46c | 1g 29s 63c | 17s 83c | Auctionator |
@@ -62,9 +53,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Goblin Sapper Charge | 205 | 10646 | 1 | 48s 27c | 40s 50c | 7s 77c | Auctionator |
 | SAF-T Casing | 215 | 260804 | 1 | 31s 85c | 25s 2c | 6s 83c | Auctionator |
 | Thorium Shells | 285 | 15997 | 200 | 54s 0c | 48s 1c | 5s 99c | Auctionator |
-| Mithril Heavy-bore Rifle | 220 | 10510 | 1 | 1g 78s 82c | 1g 73s 31c | 5s 51c | Auctionator |
 | EZ-Thro Grenade | 200 | 260803 | 1 | 30s 16c | 24s 71c | 5s 45c | Auctionator |
-| Solid Dynamite | 175 | 10507 | 2 | 9s 78c | 6s 61c | 3s 17c | Auctionator |
 | Big Iron Bomb | 190 | 4394 | 2 | 29s 36c | 26s 32c | 3s 4c | Auctionator |
 | Iron Grenade | 175 | 4390 | 3 | 13s 17c | 10s 31c | 2s 86c | Auctionator |
 | Iron Strut | 160 | 4387 | 1 | 11s 52c | 8s 68c | 2s 84c | Auctionator |

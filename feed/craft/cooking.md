@@ -17,10 +17,10 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Raptor Rouladen | 225 | 250076 | 1 | 9s 84c | 8s 2c | 1s 82c | Auctionator |
 | Seasoned Wolf Kabob | 100 | 1017 | 3 | 4s 65c | 3s 8c | 1s 57c | Auctionator |
 | Lean Wolf Steak | 125 | 12209 | 1 | 3s 2c | 1s 59c | 1s 43c | Auctionator |
+| Gooey Spider Cake | 110 | 3666 | 1 | 1s 99c | 1s 0c | 99c | Auctionator |
 | Pincer Bites | 35 | 263512 | 1 | 2s 7c | 1s 14c | 93c | Auctionator |
 | Barbecued Buzzard Wing | 175 | 4457 | 1 | 4s 67c | 3s 78c | 89c | Auctionator |
 | Plain Ol' Paletusk | 185 | 274976 | 1 | 4s 95c | 4s 6c | 89c | Auctionator |
-| Tasty Raptor Bites | 25 | 250079 | 1 | 2s 59c | 1s 80c | 79c | Auctionator |
 | Smoked Sagefish | 80 | 21072 | 1 | 2s 58c | 1s 81c | 77c | Auctionator |
 | Slimy Smoothie | 100 | 249872 | 1 | 2s 44c | 1s 68c | 76c | Auctionator |
 | Kaldorei Spider Kabob | 10 | 5472 | 1 | 78c | 3c | 75c | Auctionator |

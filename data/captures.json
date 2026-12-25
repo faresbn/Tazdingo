@@ -945,7 +945,7 @@
       "source_sha256": "3bb717ce23a32cd3478f63e8a9a02905abcc0afdc4a4469c3e906c3c9fa225af",
       "content_sha256": "8cfe70f2e88193f5bc72ccdc5a985933c60f31987f0b773d96a2b498905812ba",
       "record_sha256": "7cbf24aefdc803fa65f1b530e212816252bb3fe6bf13ea1b6bf83d43533836af",
-      "status": "kept",
+      "status": "folded",
       "received_on": "2026-11-24",
       "full_scan_items": null,
       "scope_source": "Auctionator export"
@@ -1637,6 +1637,22 @@
       "received_on": "2026-12-24",
       "full_scan_items": null,
       "scope_source": "Auctionator export"
+    },
+    {
+      "path": "data/market/forever-pvp-horde/scans/2026-12-25T05-21-57Z.json",
+      "market_slug": "forever-pvp-horde",
+      "environment": "forever",
+      "market": "PvP Horde",
+      "scan_timestamp": 1798176117,
+      "scan_time": "2026-12-25T05:21:57Z",
+      "day": 2550,
+      "source_sha256": "957cb632cd7c694982ca89664c6f639ee6b58c925159effc5921d026ab5d4baa",
+      "content_sha256": "0dec486a449b747c97d10f6b12f42dfa542ce6a47d0f7ed088c28b01b8025ef6",
+      "record_sha256": "7e415432620128988930d5868c293eb426f4786cddf932c5ff9394805a9c0e96",
+      "status": "kept",
+      "received_on": "2026-12-25",
+      "full_scan_items": null,
+      "scope_source": "Auctionator export"
     }
   ],
   "archives": {
@@ -1695,7 +1711,8 @@
     "data/market/forever-pvp-horde/daily/2026-12-19.json": "f201f23f4ba87bc3e76c19fd7452be527471002466c0db5118cd611d429792e6",
     "data/market/forever-pvp-horde/daily/2026-12-20.json": "05cd7820b7bd74c4c44f75ddcd731c4b97dcf1232565942279fa6d8774d98ff2",
     "data/market/forever-pvp-horde/daily/2026-12-21.json": "5372bc64df1a797089b01fbfe37205803b366fd16e8b4b54682cbd0da3b783b7",
-    "data/market/forever-pvp-horde/daily/2026-12-22.json": "2002837fa4f36a62df4a21d6332230982622f147ce433d09b38b39cc2600320b"
+    "data/market/forever-pvp-horde/daily/2026-12-22.json": "2002837fa4f36a62df4a21d6332230982622f147ce433d09b38b39cc2600320b",
+    "data/market/forever-pvp-horde/daily/2026-12-23.json": "f24f34af920e018b08362c9c91337a87346204f2762e1c9f700b3eaa6a4aecda"
   },
   "default_markets": {
     "forever": [
