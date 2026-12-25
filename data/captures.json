@@ -1669,6 +1669,22 @@
       "received_on": "2026-12-25",
       "full_scan_items": null,
       "scope_source": "Auctionator export"
+    },
+    {
+      "path": "data/market/forever-pvp-horde/scans/2026-12-25T08-32-46Z-2.json",
+      "market_slug": "forever-pvp-horde",
+      "environment": "forever",
+      "market": "PvP Horde",
+      "scan_timestamp": 1798187566,
+      "scan_time": "2026-12-25T08:32:46Z",
+      "day": 2550,
+      "source_sha256": "e807910695f77f8b9fadf821044e1997b286e74f663c8049f0ad8fba914ca5df",
+      "content_sha256": "67980f56e1e282972e2ed1717ace5a69464af6283629e81e6ceb1e97cf5cfbb7",
+      "record_sha256": "cff99ea57b6d1e1b1f713245c418826351f0ca646735822395490595cef90364",
+      "status": "kept",
+      "received_on": "2026-12-25",
+      "full_scan_items": null,
+      "scope_source": "Auctionator export"
     }
   ],
   "archives": {

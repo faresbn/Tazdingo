@@ -133,7 +133,7 @@ The strongest 30 of 1175.
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 7698.
+The strongest 30 of 7699.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|

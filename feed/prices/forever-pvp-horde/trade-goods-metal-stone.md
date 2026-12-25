@@ -16,7 +16,7 @@
 | Copper Bar | 2840 | 3s 71c | 2026-12-25 08:32 UTC | 3s 32c | 3s 18c | moving | 12 of 12 | 6254 | +9% |
 | Copper Ore | 2770 | 3s 18c | 2026-12-25 08:32 UTC | 3s 4c | 2s 93c | steady | 12 of 12 | 8848 | +11% |
 | Dark Iron Bar | 11371 | 4g 10s 0c | 2026-12-25 08:32 UTC | 4g 0s 0c | 3g 99s 48c | moving | 12 of 12 | 686 | +11% |
-| Dark Iron Ore | 11370 | 43s 20c | 2026-12-25 08:32 UTC | 44s 24c | 42s 85c | moving | 12 of 12 | 3768 | +28% |
+| Dark Iron Ore | 11370 | 44s 44c | 2026-12-25 08:32 UTC | 44s 24c | 42s 85c | moving | 12 of 12 | 3768 | +28% |
 | Dense Grinding Stone | 12644 | 24s 85c | 2026-12-25 05:21 UTC | 25s 99c | 27s 86c | moving | 12 of 12 | 2767 | -23% |
 | Dense Stone | 12365 | 7s 5c | 2026-12-25 08:32 UTC | 6s 72c | 6s 93c | steady | 12 of 12 | 7230 | -8% |
 | Elemental Flux | 18567 | 17g 99s 0c | 2026-12-25 08:32 UTC | 14g 23s 38c | 14g 73s 44c | moving | 12 of 12 | 18 | -6% |
