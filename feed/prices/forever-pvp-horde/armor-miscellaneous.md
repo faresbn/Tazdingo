@@ -6,7 +6,7 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Abjurer's Crystal | 9944 | 1g 17s 14c | 2026-12-26 13:21 UTC | 1g 24s 99c | 1g 24s 99c | moving | 12 of 12 | 30 | +6% |
+| Abjurer's Crystal | 9944 | 4g 0s 0c | 2026-12-26 13:21 UTC | 1g 24s 99c | 1g 24s 99c | moving | 12 of 12 | 30 | +6% |
 | Abjurer's Crystal of Agility | 9944 | 1g 15s 0c | 2026-12-26 07:48 UTC | 1g 54s 90c | 1g 27s 50c | moving | 8 of 12 | 1 | +25% |
 | Abjurer's Crystal of Arcane Protection | 9944 | 1g 9s 99c | 2026-12-15 20:23 UTC | 1g 9s 99c |  | steady | 1 of 12 | 1 |  |
 | Abjurer's Crystal of Arcane Wrath | 9944 | 4g 0s 0c | 2026-12-26 13:21 UTC | 4g 0s 0c |  | too new | 1 of 12 | 1 |  |

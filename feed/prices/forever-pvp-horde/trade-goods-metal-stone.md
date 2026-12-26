@@ -6,7 +6,7 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Arcanite Bar | 12360 | 20g 5s 93c | 2026-12-26 13:21 UTC | 24g 38s 84c | 25g 4s 49c | steady | 12 of 12 | 518 | -7% |
+| Arcanite Bar | 12360 | 21g 44s 99c | 2026-12-26 13:21 UTC | 24g 38s 84c | 25g 4s 49c | steady | 12 of 12 | 518 | -7% |
 | Azerothium Bar | 249726 | 32s 99c | 2026-12-26 13:21 UTC | 33s 0c | 33s 0c | steady | 12 of 12 | 1600 | +0% |
 | Bauxite | 249425 | 11s 91c | 2026-12-26 13:21 UTC | 3s 70c | 4s 52c | moving | 12 of 12 | 2292 | -27% |
 | Bronze Bar | 2841 | 3s 43c | 2026-12-26 13:21 UTC | 3s 70c | 3s 46c | steady | 12 of 12 | 12274 | +12% |
@@ -20,7 +20,7 @@
 | Dense Grinding Stone | 12644 | 30s 95c | 2026-12-26 13:21 UTC | 26s 35c | 27s 38c | steady | 12 of 12 | 2330 | -5% |
 | Dense Stone | 12365 | 6s 59c | 2026-12-26 13:21 UTC | 6s 72c | 6s 81c | steady | 12 of 12 | 7779 | -6% |
 | Elemental Flux | 18567 | 13g 40s 51c | 2026-12-26 13:21 UTC | 14g 23s 38c | 14g 73s 44c | moving | 12 of 12 | 17 | -6% |
-| Enchanted Thorium Bar | 12655 | 1g 1s 70c | 2026-12-26 13:21 UTC | 1g 8s 72c | 1g 6s 36c | steady | 12 of 12 | 1622 | +11% |
+| Enchanted Thorium Bar | 12655 | 1g 3s 90c | 2026-12-26 13:21 UTC | 1g 8s 72c | 1g 6s 36c | steady | 12 of 12 | 1622 | +11% |
 | Gold Bar | 3577 | 13s 73c | 2026-12-26 13:21 UTC | 13s 71c | 13s 88c | steady | 12 of 12 | 2523 | -8% |
 | Gold Ore | 2776 | 13s 20c | 2026-12-26 13:21 UTC | 13s 31c | 13s 45c | moving | 12 of 12 | 2059 | -9% |
 | Guardian Stone | 12809 | 3g 84s 98c | 2026-12-26 13:21 UTC | 3g 41s 98c | 3g 71s 58c | moving | 12 of 12 | 636 | -12% |

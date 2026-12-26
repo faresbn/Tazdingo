@@ -874,8 +874,8 @@
 | Belt of the Gladiator | 13134 | 3g 13s 13c | 2026-12-26 13:21 UTC | 3g 43s 50c | 3g 16s 56c | moving | 12 of 12 | 18 | +15% |
 | Bindings of Elements | 16671 | 1g 89s 98c | 2026-12-26 13:21 UTC | 1g 97s 48c | 1g 93s 44c | steady | 12 of 12 | 128 | +2% |
 | Black Dragonscale Breastplate | 15050 | 39g 0s 0c | 2026-12-26 13:21 UTC | 43g 49s 0c | 35g 94s 49c | moving | 12 of 12 | 7 | +28% |
-| Black Dragonscale Helm | 252605 | 110g 0s 0c | 2026-12-26 13:21 UTC | 100g 49s 83c | 100g 49s 83c | steady | 12 of 12 | 25 | +0% |
-| Black Dragonscale Leggings | 15052 | 44g 99s 99c | 2026-12-26 13:21 UTC | 49g 99s 89c | 49g 99s 83c | moving | 11 of 12 | 7 | +2% |
+| Black Dragonscale Helm | 252605 | 110g 0s 0c | 2026-12-26 13:21 UTC | 100g 49s 83c | 100g 49s 83c | steady | 12 of 12 | 26 | +0% |
+| Black Dragonscale Leggings | 15052 | 45g 0s 0c | 2026-12-26 13:21 UTC | 49g 99s 89c | 49g 99s 83c | moving | 11 of 12 | 7 | +2% |
 | Black Dragonscale Shoulders | 15051 | 50g 89s 96c | 2026-12-26 13:21 UTC | 43g 0s 0c | 41g 50s 50c | moving | 11 of 12 | 9 | +8% |
 | Black Ogre Kickers | 1678 | 18g 99s 99c | 2026-12-25 05:21 UTC | 16g 24s 49c | 13g 29s 97c | moving | 11 of 12 | 3 | +36% |
 | Blackforge Bracers | 6426 | 50s 43c | 2026-12-26 13:21 UTC | 53s 16c | 46s 97c | moving | 12 of 12 | 20 | +16% |

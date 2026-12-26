@@ -15,7 +15,7 @@
 | Pattern: Big Voodoo Mask | 8387 | 39s 85c | 2026-12-26 13:21 UTC | 13s 22c | 15s 46c | volatile | 12 of 12 | 50 | -30% |
 | Pattern: Big Voodoo Pants | 8389 | 13s 90c | 2026-12-26 13:21 UTC | 13s 76c | 13s 99c | steady | 12 of 12 | 22 | -4% |
 | Pattern: Big Voodoo Robe | 8386 | 10s 86c | 2026-12-26 13:21 UTC | 11s 49c | 11s 50c | volatile | 12 of 12 | 32 | -11% |
-| Pattern: Black Dragonscale Breastplate | 15759 | 2g 11s 99c | 2026-12-26 13:21 UTC | 1g 19s 49c | 1g 27s 49c | volatile | 12 of 12 | 24 | -6% |
+| Pattern: Black Dragonscale Breastplate | 15759 | 2g 11s 99c | 2026-12-26 13:21 UTC | 1g 19s 49c | 1g 27s 49c | volatile | 12 of 12 | 26 | -6% |
 | Pattern: Black Dragonscale Helm | 252939 | 17g 25s 0c | 2026-12-26 13:21 UTC | 6g 13s 30c | 5g 85s 80c | moving | 12 of 12 | 76 | +5% |
 | Pattern: Black Dragonscale Leggings | 15781 | 1g 75s 0c | 2026-12-26 13:21 UTC | 2g 18s 99c | 1g 87s 0c | volatile | 12 of 12 | 23 | +24% |
 | Pattern: Black Dragonscale Shoulders | 15770 | 4g 49s 92c | 2026-12-26 13:21 UTC | 82s 93c | 82s 48c | volatile | 12 of 12 | 24 | +1% |
