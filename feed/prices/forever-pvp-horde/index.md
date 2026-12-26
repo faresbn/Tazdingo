@@ -1,7 +1,7 @@
 # PvP Horde: map
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-26 07:48 UTC. Uploads in the 30-day window: 23.
+- **Latest scan:** 2026-12-26 13:21 UTC. Uploads in the 30-day window: 24.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 Open only the file for the item's category. Each lists every item recorded in it with its latest, typical and usual price.
@@ -9,15 +9,15 @@ Open only the file for the item's category. Each lists every item recorded in it
 Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/main/<path>
 
 - `feed/prices/forever-pvp-horde/alerts.md`: deals under the usual price, below vendor price, investment watch, short supply and movers.
-- `feed/prices/forever-pvp-horde/armor-cloth.md`: Armor: Cloth, 15501 items.
+- `feed/prices/forever-pvp-horde/armor-cloth.md`: Armor: Cloth, 15507 items.
 - `feed/prices/forever-pvp-horde/armor-cosmetic.md`: Armor: Cosmetic, 3 items.
 - `feed/prices/forever-pvp-horde/armor-idol.md`: Armor: Idol, 3 items.
-- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12518 items.
+- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12522 items.
 - `feed/prices/forever-pvp-horde/armor-libram.md`: Armor: Libram, 3 items.
-- `feed/prices/forever-pvp-horde/armor-mail.md`: Armor: Mail, 11395 items.
-- `feed/prices/forever-pvp-horde/armor-miscellaneous.md`: Armor: Miscellaneous, 4574 items.
-- `feed/prices/forever-pvp-horde/armor-plate.md`: Armor: Plate, 5766 items.
-- `feed/prices/forever-pvp-horde/armor-shield.md`: Armor: Shield, 3090 items.
+- `feed/prices/forever-pvp-horde/armor-mail.md`: Armor: Mail, 11396 items.
+- `feed/prices/forever-pvp-horde/armor-miscellaneous.md`: Armor: Miscellaneous, 4576 items.
+- `feed/prices/forever-pvp-horde/armor-plate.md`: Armor: Plate, 5768 items.
+- `feed/prices/forever-pvp-horde/armor-shield.md`: Armor: Shield, 3091 items.
 - `feed/prices/forever-pvp-horde/armor-totem.md`: Armor: Totem, 2 items.
 - `feed/prices/forever-pvp-horde/consumable-bandages.md`: Consumable: Bandages, 10 items.
 - `feed/prices/forever-pvp-horde/consumable-device.md`: Consumable: Device, 27 items.

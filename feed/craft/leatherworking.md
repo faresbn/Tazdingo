@@ -5,10 +5,14 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
 | Stormshroud Gloves | 290 | 21278 | 1 | 75g 94s 43c | 31g 39s 30c | 44g 55s 13c | Auctionator |
+| Swift Flight Bracers | 290 | 18508 | 1 | 66g 59s 50c | 35g 32s 40c | 31g 27s 10c | Auctionator |
+| Golden Mantle of the Dawn | 295 | 19058 | 1 | 73g 82s 98c | 50g 20s 40c | 23g 62s 58c | Auctionator |
 | Hide of the Wild | 300 | 18510 | 1 | 149g 37s 41c | 132g 35s 56c | 17g 1s 85c | Auctionator |
 | Azure Gustwoven Spaulders | 175 | 277051 | 1 | 15g 95s 48c | 1g 27s 84c | 14g 67s 64c | Auctionator |
 | Stormshroud Shoulders | 270 | 15058 | 1 | 21g 99s 50c | 15g 14s 13c | 6g 85s 37c | Auctionator |
 | Black Dragonscale Leggings | 290 | 15052 | 1 | 49g 99s 95c | 43g 25s 14c | 6g 74s 81c | Auctionator |
+| Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 89s 50c | 13g 21s 0c | 6g 68s 50c | Auctionator |
+| Blue Dragonscale Leggings | 300 | 20295 | 1 | 29g 0s 0c | 22g 69s 36c | 6g 30s 64c | Auctionator |
 | Living Shoulders | 245 | 15061 | 1 | 29g 55s 0c | 23g 91s 0c | 5g 64s 0c | Auctionator |
 | Black Dragonscale Shoulders | 270 | 15051 | 1 | 42g 0s 0c | 36g 40s 29c | 5g 59s 71c | Auctionator |
 | Stormshroud Armor | 260 | 15056 | 1 | 27g 49s 50c | 21g 99s 87c | 5g 49s 63c | Auctionator |
@@ -25,6 +29,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Gustwoven Spaulders | 175 | 277043 | 1 | 1g 85s 44c | 1g 27s 84c | 57s 60c | Auctionator |
 | Cloudy Gustwoven Trousers | 60 | 277002 | 1 | 59s 54c | 5s 38c | 54s 16c | Auctionator |
 | Azure Windraveled Pants | 60 | 277032 | 1 | 55s 69c | 5s 38c | 50s 31c | Auctionator |
+| Warbear Harness | 250 | 15064 | 1 | 11g 99s 98c | 11g 49s 76c | 50s 22c | Auctionator |
+| Cloudy Windraveled Pants | 60 | 277008 | 1 | 53s 31c | 5s 38c | 47s 93c | Auctionator |
 | Azure Gustwoven Boots | 55 | 277027 | 1 | 50s 87c | 4s 74c | 46s 13c | Auctionator |
 | Cloudy Gustwoven Gloves | 55 | 277000 | 1 | 50s 43c | 4s 84c | 45s 59c | Auctionator |
 | Azure Gustwoven Gloves | 55 | 277024 | 1 | 47s 29c | 4s 84c | 42s 45c | Auctionator |
@@ -65,6 +71,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Camp Tent | 20 | 279978 | 1 | 5s 91c | 3s 70c | 2s 21c | Auctionator |
 | Embossed Leather Vest | 35 | 2300 | 1 | 8s 47c | 6s 32c | 2s 15c | Auctionator |
 | Tanning Rack | 125 | 279941 | 1 | 14s 13c | 13s 76c | 37c | Auctionator |
-| Centaur Hoofwarmers | 165 | 274490 | 1 | 2g 28s 99c | 1g 84s 0c | 44s 99c | Auctionator snapshot |
+| Centaur Hoofwarmers | 165 | 274490 | 1 | 2g 28s 98c | 1g 84s 0c | 44s 98c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

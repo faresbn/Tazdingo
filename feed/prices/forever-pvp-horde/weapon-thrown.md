@@ -1,12 +1,12 @@
 # PvP Horde: Weapon: Thrown
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-26 07:48 UTC. Uploads in the 30-day window: 23.
+- **Latest scan:** 2026-12-26 13:21 UTC. Uploads in the 30-day window: 24.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Ankle Slicers | 284587 | 399g 50s 0c | 2026-12-26 07:48 UTC | 362g 24s 99c | 294g 42s 94c | moving | 12 of 12 | 6 | +35% |
+| Ankle Slicers | 284587 | 330g 50s 0c | 2026-12-26 13:21 UTC | 327g 74s 99c | 294g 42s 94c | moving | 12 of 12 | 6 | +22% |
 | Balanced Knives | 285284 | 7g 90s 0c | 2026-12-26 07:48 UTC | 7g 94s 99c | 6g 0s 0c | moving | 12 of 12 | 4 | +33% |
 | Balanced Knives of Agility | 285284 | 7g 49s 99c | 2026-12-02 | 8g 99s 99c |  | moving | 0 of 12 |  |  |
 | Balanced Knives of Arcane Protection | 285284 | 8g 77s 0c | 2026-12-04 | 8g 38s 49c |  | too new | 0 of 12 |  |  |
@@ -29,19 +29,19 @@
 | Balanced Knives of the Tiger | 285284 | 25g 99s 99c | 2026-12-11 15:28 UTC | 25g 99s 99c |  | too new | 0 of 12 |  |  |
 | Balanced Knives of the Whale | 285284 | 8g 99s 98c | 2026-12-12 | 8g 99s 98c |  | too new | 0 of 12 |  |  |
 | Balanced Knives of the Wolf | 285284 | 7g 90s 0c | 2026-12-26 07:48 UTC | 7g 90s 0c |  | too new | 1 of 12 | 1 |  |
-| Balanced Throwing Dagger | 2946 | 17s 94c | 2026-12-26 07:48 UTC | 22s 99c | 23s 49c | volatile | 12 of 12 | 20 | -6% |
+| Balanced Throwing Dagger | 2946 | 17s 94c | 2026-12-26 13:21 UTC | 22s 99c | 23s 49c | volatile | 12 of 12 | 22 | -6% |
 | Boot Knife | 5379 | 80s 0c | 2026-12-23 10:27 UTC | 89s 50c | 10s 0c | volatile | 7 of 12 | 2 | +799% |
 | Carved Furbolg Tooth | 284696 | 3g 0s 0c | 2026-11-16 | 2g 0s 0c |  | moving | 0 of 12 |  |  |
 | Crude Throwing Axe | 3111 | 3s 33c | 2026-12-26 07:48 UTC | 12s 97c | 12s 98c | volatile | 12 of 12 | 24 | -13% |
 | Deadly Throwing Axe | 3137 | 1g 74s 92c | 2026-12-26 07:48 UTC | 1g 78s 54c | 1g 78s 54c | moving | 6 of 12 | 2 | +29% |
-| Excavated Dagger | 287068 | 23g 98s 0c | 2026-12-26 07:48 UTC | 27g 89s 50c | 24g 91s 50c | volatile | 12 of 12 | 6 | +64% |
-| Gleaming Throwing Axe | 15326 | 1g 50s 0c | 2026-12-26 07:48 UTC | 1g 50s 0c | 1g 19s 99c | volatile | 8 of 12 | 2 | +100% |
-| Heavy Throwing Dagger | 3108 | 2g 99s 98c | 2026-12-26 07:48 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 10 of 12 | 2 | +0% |
-| Jagged Knives | 285282 | 1g 39s 99c | 2026-12-26 07:48 UTC | 1g 11s 74c | 1g 2s 99c | volatile | 12 of 12 | 8 | +8% |
+| Excavated Dagger | 287068 | 23g 37s 0c | 2026-12-26 13:21 UTC | 27g 89s 50c | 24g 61s 0c | volatile | 12 of 12 | 6 | +64% |
+| Gleaming Throwing Axe | 15326 | 1g 50s 0c | 2026-12-26 13:21 UTC | 1g 50s 0c | 1g 19s 99c | volatile | 8 of 12 | 2 | +100% |
+| Heavy Throwing Dagger | 3108 | 2g 97s 97c | 2026-12-26 13:21 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 10 of 12 | 2 | +0% |
+| Jagged Knives | 285282 | 4g 79s 0c | 2026-12-26 13:21 UTC | 1g 11s 74c | 1g 2s 99c | volatile | 12 of 12 | 8 | +8% |
 | Jagged Knives of Agility | 285282 | 1g 9s 90c | 2026-12-06 12:49 UTC | 1g 9s 90c |  | too new | 0 of 12 |  |  |
 | Jagged Knives of Arcane Protection | 285282 | 1g 5s 99c | 2026-12-16 04:15 UTC | 2g 12s 99c |  | too new | 2 of 12 | 1 |  |
 | Jagged Knives of Defense | 285282 | 13s 0c | 2026-12-25 08:32 UTC | 68s 74c | 1g 87s 24c | volatile | 4 of 12 | 2 | -73% |
-| Jagged Knives of Fire Protection | 285282 | 1g 24s 48c | 2026-12-23 10:27 UTC | 1g 24s 48c |  | too new | 1 of 12 | 1 |  |
+| Jagged Knives of Fire Protection | 285282 | 4g 80s 99c | 2026-12-26 13:21 UTC | 3g 2s 73c |  | too new | 2 of 12 | 1 |  |
 | Jagged Knives of Frost Protection | 285282 | 2g 90s 99c | 2026-12-14 19:00 UTC | 1g 5s 99c |  | steady | 1 of 12 | 1 |  |
 | Jagged Knives of Intellect | 285282 | 50s 95c | 2026-11-24 | 50s 95c |  | too new | 0 of 12 |  |  |
 | Jagged Knives of Intellect (2) | 285282 | 1g 5s 99c | 2026-12-15 20:23 UTC | 1g 2s 98c |  | moving | 2 of 12 | 2 | +3% |
@@ -54,7 +54,7 @@
 | Jagged Knives of Strength | 285282 | 5g 45s 11c | 2026-12-23 19:07 UTC | 5g 45s 11c | 10g 0s 0c | volatile | 9 of 12 | 1 | -45% |
 | Jagged Knives of the Bandit | 285282 | 4g 50s 99c | 2026-12-23 19:07 UTC | 8g 46s 0c | 5g 99s 99c | volatile | 7 of 12 | 2 | +41% |
 | Jagged Knives of the Bear | 285282 | 3g 0s 0c | 2026-12-23 19:07 UTC | 3g 13s 33c | 3g 13s 33c | steady | 5 of 12 | 1 | +0% |
-| Jagged Knives of the Beast | 285282 | 4g 79s 99c | 2026-12-21 15:43 UTC | 6g 25s 0c | 4g 89s 99c | volatile | 6 of 12 | 2 | +106% |
+| Jagged Knives of the Beast | 285282 | 4g 79s 0c | 2026-12-26 13:21 UTC | 4g 79s 99c | 4g 79s 99c | volatile | 7 of 12 | 2 | +19% |
 | Jagged Knives of the Boar | 285282 | 99s 0c | 2026-12-23 19:07 UTC | 99s 50c |  | too new | 2 of 12 | 2 |  |
 | Jagged Knives of the Champion | 285282 | 2g 49s 99c | 2026-12-18 10:37 UTC | 2g 49s 99c |  | too new | 2 of 12 | 2 |  |
 | Jagged Knives of the Eagle | 285282 | 1g 70s 76c | 2026-12-22 13:14 UTC | 3g 0s 0c | 3g 0s 0c | volatile | 3 of 12 | 1 | +87% |
@@ -65,7 +65,7 @@
 | Jagged Knives of the Tiger | 285282 | 4g 98s 0c | 2026-12-19 21:49 UTC | 3g 94s 49c | 4g 98s 0c | moving | 3 of 12 | 1 |  |
 | Jagged Knives of the Whale | 285282 | 1g 90s 0c | 2026-12-18 10:37 UTC | 1g 90s 0c |  | steady | 1 of 12 | 1 |  |
 | Jagged Knives of the Wolf | 285282 | 1g 0s 0c | 2026-12-19 08:23 UTC | 1g 0s 0c |  | volatile | 2 of 12 | 2 |  |
-| Keen Throwing Knife | 3107 | 33s 90c | 2026-12-26 07:48 UTC | 36s 90c | 41s 95c | moving | 12 of 12 | 11 | -20% |
+| Keen Throwing Knife | 3107 | 37s 90c | 2026-12-26 13:21 UTC | 36s 90c | 41s 95c | moving | 12 of 12 | 11 | -20% |
 | Serrated Axes | 285283 | 3g 7s 0c | 2026-12-26 07:48 UTC | 3g 78s 49c | 3g 7s 0c | volatile | 9 of 12 | 2 | +83% |
 | Serrated Axes of Agility | 285283 | 3g 0s 0c | 2026-12-11 15:28 UTC | 3g 0s 0c |  | too new | 0 of 12 |  |  |
 | Serrated Axes of Arcane Protection | 285283 | 2g 12s 70c | 2026-12-06 12:49 UTC | 2g 12s 70c |  | too new | 0 of 12 |  |  |
@@ -93,12 +93,12 @@
 | Serrated Axes of the Tiger | 285283 | 2g 30s 0c | 2026-11-23 | 2g 65s 0c |  | too new | 0 of 12 |  |  |
 | Serrated Axes of the Whale | 285283 | 1g 90s 0c | 2026-12-13 | 1g 90s 0c |  | too new | 1 of 12 | 1 |  |
 | Serrated Axes of the Wolf | 285283 | 1g 42s 54c | 2026-12-09 09:37 UTC | 1g 66s 27c |  | too new | 1 of 12 | 2 |  |
-| Serrated Knife | 287063 | 1g 10s 92c | 2026-12-26 07:48 UTC | 99s 43c | 92s 99c | moving | 12 of 12 | 8 | +14% |
-| Serrated Raptor Teeth | 285100 | 3g 96s 0c | 2026-12-26 07:48 UTC | 1g 75s 0c | 1g 75s 0c | volatile | 12 of 12 | 4 | -3% |
+| Serrated Knife | 287063 | 1g 97s 85c | 2026-12-26 13:21 UTC | 99s 43c | 92s 99c | moving | 12 of 12 | 8 | +14% |
+| Serrated Raptor Teeth | 285100 | 3g 96s 0c | 2026-12-26 13:21 UTC | 1g 75s 0c | 1g 75s 0c | volatile | 12 of 12 | 4 | -3% |
 | Sharp Throwing Axe | 3135 | 39s 0c | 2026-12-26 07:48 UTC | 42s 49c | 44s 99c | volatile | 12 of 12 | 7 | -53% |
-| Skypierce Javelin | 287070 | 19g 79s 98c | 2026-12-26 07:48 UTC | 3g 90s 42c | 3g 98s 94c | volatile | 12 of 12 | 16 | -18% |
-| Small Throwing Knife | 2947 | 4s 0c | 2026-12-26 07:48 UTC | 3s 0c | 4s 62c | moving | 12 of 12 | 9 | -39% |
-| Weighted Throwing Axe | 3131 | 98s 99c | 2026-12-26 07:48 UTC | 59s 45c | 44s 47c | volatile | 12 of 12 | 14 | +197% |
+| Skypierce Javelin | 287070 | 14g 55s 95c | 2026-12-26 13:21 UTC | 3g 90s 42c | 3g 98s 94c | volatile | 12 of 12 | 16 | -18% |
+| Small Throwing Knife | 2947 | 3s 99c | 2026-12-26 13:21 UTC | 3s 0c | 4s 62c | moving | 12 of 12 | 10 | -39% |
+| Weighted Throwing Axe | 3131 | 96s 40c | 2026-12-26 13:21 UTC | 59s 45c | 44s 47c | volatile | 12 of 12 | 14 | +197% |
 | Wicked Throwing Dagger | 15327 | 5g 95s 44c | 2026-12-26 07:48 UTC | 1g 87s 50c | 1g 87s 50c | volatile | 4 of 12 | 1 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
