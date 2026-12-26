@@ -1,0 +1,10 @@
+Blackrock Depths: 27-trash-part-03.txt (3 of 3). How to read it: the logs branch's README.md.
+units E735=Hate'rel; P10=Георгий; P1=Fery; N723=Doom'rel; N736=Voidwalker Minion
+spells 408505=Maelstrom Weapon; 11675=Drain Soul; 15092=Summon Voidwalkers
+# 16:36:18 | Between fights
+0.00|UNIT_DIED|-|E735|0
+0.00|=AURA|P10|P10|408505|BUFF
+0.03|FAIL|P1|-|11675|Invalid target
+0.21|FAIL|P1|-|11675|No target
+0.23|CAST|N723|-|15092|hp23454/23454|pw17928/17928|xy1281.14,-282.15
+0.23|SPELL_SUMMON|N723|N736|15092
