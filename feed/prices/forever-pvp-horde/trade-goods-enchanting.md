@@ -21,7 +21,7 @@
 | Large Brilliant Shard | 14344 | 1g 96s 48c | 2026-12-26 13:21 UTC | 1g 91s 28c | 1g 89s 47c | steady | 12 of 12 | 2817 | +1% |
 | Large Glimmering Shard | 11084 | 63s 0c | 2026-12-26 13:21 UTC | 63s 59c | 67s 99c | moving | 12 of 12 | 3042 | -18% |
 | Large Glowing Shard | 11139 | 26s 48c | 2026-12-26 13:21 UTC | 24s 94c | 24s 98c | steady | 12 of 12 | 900 | -1% |
-| Large Radiant Shard | 11178 | 84s 80c | 2026-12-26 13:21 UTC | 88s 82c | 92s 0c | steady | 12 of 12 | 2554 | -10% |
+| Large Radiant Shard | 11178 | 89s 98c | 2026-12-26 13:21 UTC | 88s 82c | 92s 0c | steady | 12 of 12 | 2554 | -10% |
 | Lesser Astral Essence | 10998 | 8s 68c | 2026-12-26 13:21 UTC | 9s 69c | 9s 72c | moving | 12 of 12 | 1414 | -12% |
 | Lesser Eternal Essence | 16202 | 1g 5s 80c | 2026-12-26 13:21 UTC | 1g 11s 37c | 1g 8s 81c | steady | 12 of 12 | 2396 | +4% |
 | Lesser Magic Essence | 10938 | 2s 45c | 2026-12-26 13:21 UTC | 2s 18c | 2s 15c | steady | 12 of 12 | 8967 | +5% |
@@ -34,7 +34,7 @@
 | Mote of Magic | 247786 | 17c | 2026-12-26 13:21 UTC | 13c | 10c | volatile | 12 of 12 | 2312 | +44% |
 | Nexus Crystal | 20725 | 44g 49s 0c | 2026-12-26 13:21 UTC | 39g 20s 42c | 39g 97s 48c | moving | 12 of 12 | 183 | -20% |
 | Silver Rod | 6338 | 7s 77c | 2026-12-26 13:21 UTC | 9s 90c | 8s 94c | moving | 12 of 12 | 246 | +15% |
-| Small Brilliant Shard | 14343 | 77s 0c | 2026-12-26 13:21 UTC | 78s 27c | 74s 55c | moving | 12 of 12 | 1029 | +14% |
+| Small Brilliant Shard | 14343 | 81s 13c | 2026-12-26 13:21 UTC | 78s 27c | 74s 55c | moving | 12 of 12 | 1029 | +14% |
 | Small Glimmering Shard | 10978 | 4s 99c | 2026-12-26 13:21 UTC | 4s 46c | 4s 74c | moving | 12 of 12 | 2620 | -24% |
 | Small Glowing Shard | 11138 | 7s 95c | 2026-12-26 13:21 UTC | 8s 51c | 8s 72c | moving | 12 of 12 | 1510 | -4% |
 | Small Radiant Shard | 11177 | 1g 12s 55c | 2026-12-26 13:21 UTC | 1g 9s 77c | 1g 6s 49c | steady | 12 of 12 | 1558 | +6% |
