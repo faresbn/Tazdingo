@@ -4,19 +4,19 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Pet Bombling | 205 | 11825 | 1 | 16g 99s 98c | 4g 54s 58c | 12g 45s 40c | Auctionator |
 | Dimensional Transporter - Mt. Hyjal | 300 | 260823 | 1 | 81g 74s 95c | 69g 32s 99c | 12g 41s 96c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 44g 93s 47c | 35g 77s 97c | 9g 15s 50c | Auctionator |
 | Master Engineer's Goggles | 290 | 16008 | 1 | 10g 90s 41c | 4g 64s 93c | 6g 25s 48c | Auctionator |
+| Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 17g 84s 66c | 13g 4s 47c | 4g 80s 19c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 17g 74s 90c | 13g 78s 79c | 3g 96s 11c | Auctionator |
+| EZ-Thro Mana Bomb | 300 | 260818 | 1 | 34g 69s 65c | 31g 0s 32c | 3g 69s 33c | Auctionator |
 | Alarm-O-Bot | 265 | 18645 | 1 | 7g 99s 99c | 5g 60s 54c | 2g 39s 45c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 27g 54s 96c | 25g 17s 48c | 2g 37s 48c | Auctionator |
 | Tranquil Mechanical Yeti | 0 | 21277 | 1 | 20g 25s 25c | 17g 89s 83c | 2g 35s 42c | Auctionator |
+| EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 22g 82s 53c | 20g 77s 11c | 2g 5s 42c | Auctionator |
 | Steam Tonk Controller | 275 | 22728 | 1 | 3g 2s 0c | 1g 0s 17c | 2g 1s 83c | Auctionator |
 | Lifelike Mechanical Toad | 265 | 15996 | 1 | 8g 85s 21c | 6g 99s 54c | 1g 85s 67c | Auctionator |
 | Dimensional Ripper - Everlook | 0 | 18984 | 1 | 12g 39s 85c | 10g 65s 14c | 1g 74s 71c | Auctionator |
-| Centaur Banner Deployment Device | 190 | 269900 | 1 | 4g 74s 98c | 3g 25s 78c | 1g 49s 20c | Auctionator |
-| Gnomish Cloaking Device | 200 | 4397 | 1 | 6g 7s 14c | 4g 57s 95c | 1g 49s 19c | Auctionator |
 | Arcane Bomb | 300 | 16040 | 3 | 29g 55s 0c | 28g 7s 87c | 1g 47s 13c | Auctionator |
 | Unsanctified Grenade | 260 | 284869 | 3 | 6g 90s 0c | 5g 64s 87c | 1g 25s 13c | Auctionator |
 | Goblin Jumper Cables XL | 265 | 18587 | 1 | 20g 0s 17c | 18g 87s 20c | 1g 12s 97c | Auctionator |
@@ -35,6 +35,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Truesilver Transformer | 260 | 18631 | 1 | 4g 90s 87c | 4g 51s 60c | 39s 27c | Auctionator |
 | Fire Goggles | 205 | 10500 | 1 | 1g 57s 99c | 1g 23s 21c | 34s 78c | Auctionator |
 | Powerful Seaforium Charge | 275 | 18594 | 1 | 1g 98s 89c | 1g 64s 49c | 34s 40c | Auctionator |
+| Lovingly Crafted Boomstick | 120 | 4372 | 1 | 1g 0s 0c | 68s 85c | 31s 15c | Auctionator |
 | Minor Recombobulator | 140 | 4381 | 1 | 59s 99c | 31s 63c | 28s 36c | Auctionator |
 | Dark Iron Bomb | 285 | 16005 | 3 | 5g 63s 76c | 5g 37s 35c | 26s 41c | Auctionator |
 | Swiftstrike Shot | 300 | 274388 | 200 | 5g 56s 0c | 5g 29s 73c | 26s 27c | Auctionator |
@@ -47,7 +48,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | SAF-T Tube | 275 | 260813 | 1 | 69s 47c | 49s 18c | 20s 29c | Auctionator |
 | Thorium Rifle | 260 | 15995 | 1 | 3g 29s 99c | 3g 11s 16c | 18s 83c | Auctionator |
 | Craftsman's Monocle | 185 | 4393 | 1 | 72s 49c | 55s 40c | 17s 9c | Auctionator |
-| Mithril Heavy-bore Rifle | 220 | 10510 | 1 | 1g 93s 44c | 1g 78s 57c | 14s 87c | Auctionator |
 | Target Dummy | 85 | 4366 | 1 | 29s 94c | 15s 96c | 13s 98c | Auctionator |
 | Deadly Blunderbuss | 105 | 4369 | 1 | 45s 25c | 31s 80c | 13s 45c | Auctionator |
 | Accurate Scope | 180 | 4407 | 1 | 38s 77c | 25s 56c | 13s 21c | Auctionator |

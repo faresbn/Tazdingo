@@ -1,79 +1,79 @@
 # PvP Horde: Recipe: Cooking
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-25 08:32 UTC. Uploads in the 30-day window: 22.
+- **Latest scan:** 2026-12-26 07:48 UTC. Uploads in the 30-day window: 23.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Blueprint: Cookie's Feast | 273102 | 6g 50s 0c | 2026-12-25 08:32 UTC | 6g 26s 50c | 6g 10s 48c | moving | 12 of 12 | 13 | +9% |
-| Blueprint: Expert Campfire | 273101 | 27g 79s 99c | 2026-12-25 05:21 UTC | 24g 71s 0c | 24g 72s 9c | moving | 12 of 12 | 19 | +0% |
-| Blueprint: Iron Oven | 273115 | 44g 99s 99c | 2026-12-25 08:32 UTC | 40g 94s 39c | 36g 45s 45c | moving | 12 of 12 | 18 | +49% |
-| Blueprint: Journeyman Campfire | 273087 | 8g 50s 0c | 2026-12-25 08:32 UTC | 10g 55s 0c | 10g 0s 0c | moving | 12 of 12 | 24 | +6% |
-| Expert Cookbook | 16072 | 1g 19s 95c | 2026-12-25 08:32 UTC | 98s 98c | 98s 49c | steady | 12 of 12 | 126 | +4% |
-| Recipe: Baked Salmon | 13949 | 2g 33s 0c | 2026-12-25 08:32 UTC | 2g 2s 74c | 2g 4s 97c | steady | 12 of 12 | 49 | -12% |
-| Recipe: Bat Hachee | 250175 | 28s 98c | 2026-12-25 05:21 UTC | 56s 49c | 58s 99c | moving | 7 of 12 | 88 |  |
-| Recipe: Bear Bruscitti | 250178 | 3g 0s 0c | 2026-12-25 08:32 UTC | 3g 75s 0c | 4g 50s 0c | moving | 7 of 12 | 66 |  |
-| Recipe: Beer Basted Boar Ribs | 2889 | 1g 97s 95c | 2026-12-25 08:32 UTC | 1g 46s 51c | 99s 37c | volatile | 12 of 12 | 22 | +47% |
-| Recipe: Blood Sausage | 3679 | 80s 99c | 2026-12-25 08:32 UTC | 70s 39c | 83s 1c | volatile | 12 of 12 | 10 | -26% |
-| Recipe: Brilliant Smallfish | 6325 | 10s 55c | 2026-12-25 08:32 UTC | 4s 58c | 2s 47c | volatile | 12 of 12 | 104 | +92% |
-| Recipe: Bristle Whisker Catfish | 6330 | 21s 72c | 2026-12-25 08:32 UTC | 24s 52c | 20s 93c | volatile | 12 of 12 | 88 | +45% |
-| Recipe: Clam Chowder | 5528 | 1g 39s 21c | 2026-12-25 08:32 UTC | 1g 26s 99c | 1g 45s 95c | volatile | 12 of 12 | 10 | -19% |
-| Recipe: Clam Linguine | 250189 | 7g 76s 49c | 2026-12-25 08:32 UTC | 9g 58s 77c | 9g 31s 99c | moving | 7 of 12 | 30 |  |
-| Recipe: Cooked Crab Claw | 2698 | 1g 25s 96c | 2026-12-25 05:21 UTC | 95s 47c | 89s 99c | volatile | 12 of 12 | 13 | +6% |
-| Recipe: Cooked Glossy Mightfish | 13940 | 1g 89s 99c | 2026-12-25 08:32 UTC | 1g 67s 20c | 1g 67s 24c | steady | 12 of 12 | 22 | -7% |
-| Recipe: Crispy Bat Wing | 12226 | 9s 80c | 2026-12-25 08:32 UTC | 7s 95c | 6s 30c | volatile | 12 of 12 | 58 | +46% |
-| Recipe: Crispy Lizard Tail | 5488 | 7s 17c | 2026-12-25 08:32 UTC | 8s 26c | 12s 65c | volatile | 12 of 12 | 55 | -73% |
-| Recipe: Crocolisk Gumbo | 3681 | 1g 49s 65c | 2026-12-25 08:32 UTC | 1g 0s 0c | 1g 0s 0c | volatile | 12 of 12 | 18 | -8% |
-| Recipe: Crocolisk Steak | 3678 | 1g 15s 49c | 2026-12-25 05:21 UTC | 1g 19s 24c | 1g 19s 24c | volatile | 12 of 12 | 17 | -1% |
-| Recipe: Curiously Tasty Omelet | 3682 | 89s 99c | 2026-12-25 08:32 UTC | 25s 3c | 25s 25c | volatile | 12 of 12 | 27 | -33% |
-| Recipe: Dig Rat Stew | 5487 | 98s 99c | 2026-12-25 08:32 UTC | 96s 52c | 95s 36c | moving | 12 of 12 | 16 | +19% |
-| Recipe: Dragonbreath Chili | 12239 | 3g 49s 0c | 2026-12-25 08:32 UTC | 4g 80s 44c | 4g 85s 93c | moving | 12 of 12 | 52 | -6% |
-| Recipe: Egg Nog | 17201 | 4s 97c | 2026-12-25 08:32 UTC | 4s 77c | 4s 85c | moving | 9 of 12 | 161 | -14% |
-| Recipe: Filet of Redgill | 13941 | 2g 34s 94c | 2026-12-25 05:21 UTC | 2g 16s 87c | 1g 96s 19c | moving | 12 of 12 | 32 | +15% |
-| Recipe: Fillet of Frenzy | 5485 | 1g 59s 27c | 2026-12-25 08:32 UTC | 1g 82s 86c | 2g 55s 35c | volatile | 12 of 12 | 22 | -49% |
-| Recipe: Flank au Poivre | 250177 | 13g 99s 99c | 2026-12-25 08:32 UTC | 23g 81s 99c | 25g 39s 99c | moving | 7 of 12 | 23 |  |
-| Recipe: Giant Clam Scorcho | 6039 | 64s 0c | 2026-12-25 08:32 UTC | 77s 16c | 69s 68c | moving | 12 of 12 | 33 | +24% |
-| Recipe: Gingerbread Cookie | 17200 | 4s 40c | 2026-12-25 08:32 UTC | 2s 20c | 1s 18c | volatile | 9 of 12 | 293 | +86% |
-| Recipe: Gooey Spider Cake | 3683 | 1g 4s 32c | 2026-12-25 08:32 UTC | 1g 4s 29c | 1g 4s 38c | moving | 12 of 12 | 28 | +0% |
-| Recipe: Goretusk Liver Pie | 2697 | 79s 78c | 2026-12-25 08:32 UTC | 38s 51c | 97s 49c | volatile | 12 of 12 | 34 | -62% |
-| Recipe: Grilled Squid | 13942 | 1g 59s 94c | 2026-12-25 08:32 UTC | 1g 62s 48c | 1g 69s 46c | moving | 12 of 12 | 38 | -12% |
-| Recipe: Heavy Crocolisk Stew | 20075 | 49s 99c | 2026-12-25 08:32 UTC | 49s 99c | 58s 99c | volatile | 11 of 12 | 36 | -37% |
-| Recipe: Hot Smoked Bass | 13943 | 1g 74s 80c | 2026-12-25 08:32 UTC | 1g 76s 78c | 1g 76s 78c | moving | 12 of 12 | 31 | -3% |
-| Recipe: Kaldorei Spider Kabob | 5482 | 1g 66s 85c | 2026-12-25 08:32 UTC | 1g 83s 98c | 1g 83s 98c | moving | 12 of 12 | 10 | +8% |
-| Recipe: Lobster Stew | 13947 | 2g 89s 83c | 2026-12-25 08:32 UTC | 2g 3s 98c | 2g 6s 69c | steady | 12 of 12 | 26 | -2% |
-| Recipe: Loch Frenzy Delight | 6329 | 2g 17s 76c | 2026-12-25 08:32 UTC | 1g 69s 15c | 1g 39s 36c | volatile | 12 of 12 | 20 | +21% |
-| Recipe: Longjaw Mud Snapper | 6328 | 20s 95c | 2026-12-25 08:32 UTC | 12s 21c | 9s 20c | volatile | 12 of 12 | 106 | +33% |
-| Recipe: Mightfish Steak | 13948 | 2g 55s 0c | 2026-12-25 08:32 UTC | 1g 95s 12c | 2g 2s 38c | steady | 12 of 12 | 42 | -5% |
-| Recipe: Mithril Head Trout | 17062 | 30s 0c | 2026-12-25 08:32 UTC | 33s 32c | 33s 32c | moving | 12 of 12 | 70 | -5% |
-| Recipe: Monster Omelet | 16110 | 1g 19s 99c | 2026-12-25 08:32 UTC | 1g 29s 48c | 1g 45s 33c | moving | 12 of 12 | 33 | -16% |
-| Recipe: Murloc Fin Soup | 3680 | 1g 69s 28c | 2026-12-25 08:32 UTC | 1g 0s 0c | 94s 91c | volatile | 12 of 12 | 18 | +5% |
-| Recipe: Nightfin Soup | 13945 | 2g 14s 89c | 2026-12-25 05:21 UTC | 2g 7s 89c | 2g 7s 50c | steady | 12 of 12 | 26 | +0% |
-| Recipe: Pincer Bites | 263513 | 28s 98c | 2026-12-25 08:32 UTC | 19s 44c | 20s 50c | volatile | 12 of 12 | 28 | -36% |
-| Recipe: Poached Sunscale Salmon | 13946 | 2g 60s 0c | 2026-12-25 08:32 UTC | 2g 18s 55c | 2g 13s 82c | moving | 12 of 12 | 30 | +2% |
-| Recipe: Prehistoric Pulled Raptor | 250183 | 2g 0s 65c | 2026-12-25 08:32 UTC | 1g 25s 49c | 1g 32s 99c | moving | 7 of 12 | 31 |  |
-| Recipe: Rainbow Fin Albacore | 6368 | 3s 99c | 2026-12-25 08:32 UTC | 5s 42c | 6s 92c | volatile | 12 of 12 | 40 | -64% |
-| Recipe: Redridge Goulash | 2699 | 2g 0s 0c | 2026-12-25 05:21 UTC | 1g 19s 19c | 77s 18c | volatile | 12 of 12 | 12 | +63% |
-| Recipe: Roasted Kodo Meat | 5484 | 9s 99c | 2026-12-25 08:32 UTC | 9s 98c | 9s 98c | volatile | 12 of 12 | 46 | +0% |
-| Recipe: Rockscale Cod | 6369 | 49s 95c | 2026-12-25 08:32 UTC | 34s 44c | 31s 23c | volatile | 12 of 12 | 42 | +21% |
-| Recipe: Sagefish Delight | 21219 | 29s 70c | 2026-12-25 08:32 UTC | 32s 60c | 32s 60c | moving | 12 of 12 | 39 | +29% |
-| Recipe: Savory Deviate Delight | 6661 | 1g 7s 87c | 2026-12-25 08:32 UTC | 1g 26s 90c | 1g 32s 39c | moving | 12 of 12 | 128 | -7% |
-| Recipe: Savory Turtle Stew | 250176 | 5s 53c | 2026-12-25 08:32 UTC | 6s 47c | 6s 99c | moving | 7 of 12 | 180 |  |
-| Recipe: Savory Whimsyfin Delight | 251526 | 13g 99s 37c | 2026-12-25 08:32 UTC | 13g 49s 67c | 14g 48s 64c | moving | 12 of 12 | 12 | -14% |
-| Recipe: Scorpid Surprise | 5483 | 18s 96c | 2026-12-25 08:32 UTC | 24s 24c | 28s 44c | volatile | 12 of 12 | 80 | -20% |
-| Recipe: Seasoned Wolf Kabob | 2701 | 2g 0s 0c | 2026-12-25 05:21 UTC | 1g 33s 48c | 1g 33s 48c | volatile | 12 of 12 | 16 | -10% |
-| Recipe: Skywall Souffle | 263511 | 22s 0c | 2026-12-25 05:21 UTC | 16s 97c | 15s 0c | volatile | 12 of 12 | 20 | +13% |
-| Recipe: Slitherskin Mackerel | 6326 | 4s 96c | 2026-12-25 08:32 UTC | 7s 39c | 4s 90c | volatile | 12 of 12 | 138 | +75% |
-| Recipe: Smoked Bear Meat | 6892 | 12s 45c | 2026-12-25 08:32 UTC | 15s 65c | 16s 54c | volatile | 12 of 12 | 71 | -64% |
-| Recipe: Smoked Sagefish | 21099 | 4s 4c | 2026-12-25 08:32 UTC | 3s 96c | 4s 35c | moving | 12 of 12 | 56 | -19% |
-| Recipe: Soothing Turtle Bisque | 3737 | 7s 0c | 2026-12-25 05:21 UTC | 5s 50c | 5s 48c | steady | 12 of 12 | 68 | +1% |
-| Recipe: Spiced Chili Crab | 16111 | 1g 20s 80c | 2026-12-25 05:21 UTC | 1g 27s 49c | 1g 29s 27c | steady | 12 of 12 | 14 | -4% |
-| Recipe: Spotted Yellowtail | 13939 | 2g 60s 54c | 2026-12-25 08:32 UTC | 2g 7s 74c | 1g 88s 82c | moving | 12 of 12 | 29 | +16% |
-| Recipe: Strider Stew | 5486 | 50s 0c | 2026-12-25 08:32 UTC | 24s 83c | 24s 83c | volatile | 12 of 12 | 72 | -5% |
-| Recipe: Succulent Pork Ribs | 2700 | 1g 2s 85c | 2026-12-25 08:32 UTC | 1g 1s 77c | 1g 60s 39c | volatile | 12 of 12 | 16 | -47% |
-| Recipe: Swiftstrike Steak | 250180 | 5g 0s 0c | 2026-12-25 08:32 UTC | 5g 34s 50c | 5g 0s 0c | moving | 7 of 12 | 46 |  |
-| Recipe: Tasty Lion Steak | 3736 | 2g 36s 25c | 2026-12-25 08:32 UTC | 1g 25s 74c | 1g 55s 99c | volatile | 12 of 12 | 16 | -20% |
-| Recipe: Tender Wolf Steak | 18046 | 1g 43s 0c | 2026-12-25 05:21 UTC | 1g 28s 86c | 1g 29s 42c | moving | 12 of 12 | 29 | -1% |
-| Recipe: Westfall Stew | 728 | 1g 20s 20c | 2026-12-25 08:32 UTC | 89s 87c | 72s 89c | volatile | 12 of 12 | 14 | +42% |
+| Blueprint: Cookie's Feast | 273102 | 18g 50s 97c | 2026-12-26 07:48 UTC | 6g 35s 0c | 6g 10s 48c | moving | 12 of 12 | 13 | +10% |
+| Blueprint: Expert Campfire | 273101 | 24g 10s 10c | 2026-12-26 07:48 UTC | 24g 82s 55c | 24g 72s 9c | moving | 12 of 12 | 18 | +0% |
+| Blueprint: Iron Oven | 273115 | 39g 0s 0c | 2026-12-26 07:48 UTC | 41g 98s 94c | 36g 45s 45c | moving | 12 of 12 | 15 | +52% |
+| Blueprint: Journeyman Campfire | 273087 | 9g 0s 0c | 2026-12-26 07:48 UTC | 9g 50s 0c | 10g 0s 0c | moving | 12 of 12 | 23 | -5% |
+| Expert Cookbook | 16072 | 1g 14s 19c | 2026-12-26 07:48 UTC | 99s 26c | 98s 49c | steady | 12 of 12 | 126 | +4% |
+| Recipe: Baked Salmon | 13949 | 2g 29s 72c | 2026-12-26 07:48 UTC | 2g 2s 74c | 2g 4s 97c | steady | 12 of 12 | 45 | -5% |
+| Recipe: Bat Hachee | 250175 | 19s 98c | 2026-12-26 07:48 UTC | 42s 32c | 56s 49c | volatile | 8 of 12 | 71 | -36% |
+| Recipe: Bear Bruscitti | 250178 | 2g 20s 0c | 2026-12-26 07:48 UTC | 2g 98s 99c | 3g 75s 0c | volatile | 8 of 12 | 62 | -51% |
+| Recipe: Beer Basted Boar Ribs | 2889 | 29s 0c | 2026-12-26 07:48 UTC | 68s 67c | 99s 36c | volatile | 12 of 12 | 22 | -31% |
+| Recipe: Blood Sausage | 3679 | 29s 0c | 2026-12-26 07:48 UTC | 55s 8c | 83s 1c | volatile | 12 of 12 | 10 | -42% |
+| Recipe: Brilliant Smallfish | 6325 | 7s 40c | 2026-12-26 07:48 UTC | 7s 3c | 2s 47c | volatile | 12 of 12 | 112 | +235% |
+| Recipe: Bristle Whisker Catfish | 6330 | 15s 58c | 2026-12-26 07:48 UTC | 21s 75c | 20s 93c | volatile | 12 of 12 | 77 | +28% |
+| Recipe: Clam Chowder | 5528 | 29s 0c | 2026-12-26 07:48 UTC | 95s 34c | 1g 37s 97c | volatile | 12 of 12 | 10 | -35% |
+| Recipe: Clam Linguine | 250189 | 7g 50s 0c | 2026-12-26 07:48 UTC | 8g 53s 74c | 8g 65s 98c | moving | 8 of 12 | 30 | -5% |
+| Recipe: Cooked Crab Claw | 2698 | 25s 0c | 2026-12-26 07:48 UTC | 45s 49c | 89s 99c | volatile | 12 of 12 | 14 | -55% |
+| Recipe: Cooked Glossy Mightfish | 13940 | 1g 82s 89c | 2026-12-26 07:48 UTC | 1g 67s 20c | 1g 67s 24c | steady | 12 of 12 | 22 | -6% |
+| Recipe: Crispy Bat Wing | 12226 | 9s 17c | 2026-12-26 07:48 UTC | 9s 21c | 7s 91c | moving | 12 of 12 | 58 | +69% |
+| Recipe: Crispy Lizard Tail | 5488 | 79s 8c | 2026-12-26 07:48 UTC | 8s 26c | 12s 65c | volatile | 12 of 12 | 55 | -53% |
+| Recipe: Crocolisk Gumbo | 3681 | 29s 0c | 2026-12-26 07:48 UTC | 64s 50c | 1g 0s 0c | volatile | 12 of 12 | 18 | -43% |
+| Recipe: Crocolisk Steak | 3678 | 24s 99c | 2026-12-26 07:48 UTC | 72s 74c | 97s 73c | volatile | 12 of 12 | 17 | -48% |
+| Recipe: Curiously Tasty Omelet | 3682 | 14s 97c | 2026-12-26 07:48 UTC | 21s 99c | 25s 25c | volatile | 12 of 12 | 29 | -41% |
+| Recipe: Dig Rat Stew | 5487 | 2g 98s 98c | 2026-12-26 07:48 UTC | 99s 49c | 97s 81c | volatile | 12 of 12 | 15 | +13% |
+| Recipe: Dragonbreath Chili | 12239 | 4g 89s 95c | 2026-12-26 07:48 UTC | 4g 90s 41c | 4g 90s 41c | moving | 12 of 12 | 52 | -4% |
+| Recipe: Egg Nog | 17201 | 3s 30c | 2026-12-26 07:48 UTC | 4s 77c | 4s 77c | moving | 10 of 12 | 152 | +1% |
+| Recipe: Filet of Redgill | 13941 | 2g 20s 22c | 2026-12-26 07:48 UTC | 2g 27s 58c | 2g 5s 64c | moving | 12 of 12 | 27 | +18% |
+| Recipe: Fillet of Frenzy | 5485 | 24s 99c | 2026-12-26 07:48 UTC | 1g 62s 55c | 2g 55s 35c | volatile | 12 of 12 | 28 | -54% |
+| Recipe: Flank au Poivre | 250177 | 45g 98s 82c | 2026-12-26 07:48 UTC | 23g 81s 99c | 25g 39s 99c | volatile | 8 of 12 | 23 | -12% |
+| Recipe: Giant Clam Scorcho | 6039 | 62s 96c | 2026-12-26 07:48 UTC | 77s 16c | 69s 68c | moving | 12 of 12 | 32 | +19% |
+| Recipe: Gingerbread Cookie | 17200 | 2s 46c | 2026-12-26 07:48 UTC | 1s 48c | 1s 18c | volatile | 10 of 12 | 241 | +25% |
+| Recipe: Gooey Spider Cake | 3683 | 24s 99c | 2026-12-26 07:48 UTC | 1g 4s 28c | 1g 4s 35c | volatile | 12 of 12 | 28 | +0% |
+| Recipe: Goretusk Liver Pie | 2697 | 24s 99c | 2026-12-26 07:48 UTC | 27s 49c | 73s 51c | volatile | 12 of 12 | 38 | -74% |
+| Recipe: Grilled Squid | 13942 | 5g 61s 0c | 2026-12-26 07:48 UTC | 1g 78s 45c | 1g 84s 48c | moving | 12 of 12 | 35 | -3% |
+| Recipe: Heavy Crocolisk Stew | 20075 | 49s 92c | 2026-12-26 07:48 UTC | 49s 99c | 50s 98c | moving | 11 of 12 | 38 | -17% |
+| Recipe: Hot Smoked Bass | 13943 | 1g 70s 98c | 2026-12-26 07:48 UTC | 1g 76s 78c | 1g 72s 88c | moving | 12 of 12 | 30 | +9% |
+| Recipe: Kaldorei Spider Kabob | 5482 | 1g 58s 29c | 2026-12-26 07:48 UTC | 1g 83s 92c | 1g 83s 92c | moving | 12 of 12 | 10 | +8% |
+| Recipe: Lobster Stew | 13947 | 1g 90s 72c | 2026-12-26 07:48 UTC | 2g 3s 98c | 2g 6s 69c | steady | 12 of 12 | 24 | -2% |
+| Recipe: Loch Frenzy Delight | 6329 | 24s 99c | 2026-12-26 07:48 UTC | 1g 19s 35c | 1g 39s 34c | volatile | 12 of 12 | 20 | -14% |
+| Recipe: Longjaw Mud Snapper | 6328 | 11s 0c | 2026-12-26 07:48 UTC | 13s 73c | 9s 20c | volatile | 12 of 12 | 98 | +53% |
+| Recipe: Mightfish Steak | 13948 | 1g 99s 49c | 2026-12-26 07:48 UTC | 2g 2s 13c | 1g 99s 74c | steady | 12 of 12 | 40 | +2% |
+| Recipe: Mithril Head Trout | 17062 | 29s 10c | 2026-12-26 07:48 UTC | 32s 39c | 32s 39c | moving | 12 of 12 | 63 | -8% |
+| Recipe: Monster Omelet | 16110 | 3g 50s 99c | 2026-12-26 07:48 UTC | 1g 43s 97c | 1g 45s 33c | moving | 12 of 12 | 32 | -1% |
+| Recipe: Murloc Fin Soup | 3680 | 29s 99c | 2026-12-26 07:48 UTC | 69s 99c | 94s 81c | volatile | 12 of 12 | 20 | -26% |
+| Recipe: Nightfin Soup | 13945 | 2g 61s 18c | 2026-12-26 07:48 UTC | 2g 17s 82c | 2g 12s 44c | steady | 12 of 12 | 25 | +5% |
+| Recipe: Pincer Bites | 263513 | 17s 29c | 2026-12-26 07:48 UTC | 19s 44c | 20s 0c | volatile | 12 of 12 | 26 | -5% |
+| Recipe: Poached Sunscale Salmon | 13946 | 2g 66s 34c | 2026-12-26 07:48 UTC | 2g 42s 23c | 2g 19s 73c | moving | 12 of 12 | 30 | +13% |
+| Recipe: Prehistoric Pulled Raptor | 250183 | 1g 75s 0c | 2026-12-26 07:48 UTC | 1g 32s 99c | 1g 32s 99c | moving | 8 of 12 | 30 | +0% |
+| Recipe: Rainbow Fin Albacore | 6368 | 14s 90c | 2026-12-26 07:48 UTC | 6s 92c | 6s 92c | volatile | 12 of 12 | 40 | -8% |
+| Recipe: Redridge Goulash | 2699 | 24s 99c | 2026-12-26 07:48 UTC | 53s 69c | 77s 18c | volatile | 12 of 12 | 12 | -55% |
+| Recipe: Roasted Kodo Meat | 5484 | 9s 99c | 2026-12-26 07:48 UTC | 9s 99c | 9s 98c | steady | 12 of 12 | 46 | +0% |
+| Recipe: Rockscale Cod | 6369 | 31s 75c | 2026-12-26 07:48 UTC | 34s 44c | 32s 86c | volatile | 12 of 12 | 42 | +21% |
+| Recipe: Sagefish Delight | 21219 | 29s 25c | 2026-12-26 07:48 UTC | 29s 76c | 29s 76c | moving | 12 of 12 | 38 | +18% |
+| Recipe: Savory Deviate Delight | 6661 | 1g 15s 88c | 2026-12-26 07:48 UTC | 1g 23s 34c | 1g 32s 39c | moving | 12 of 12 | 115 | -10% |
+| Recipe: Savory Turtle Stew | 250176 | 5s 51c | 2026-12-26 07:48 UTC | 5s 94c | 6s 47c | moving | 8 of 12 | 158 | -27% |
+| Recipe: Savory Whimsyfin Delight | 251526 | 16g 0s 0c | 2026-12-26 07:48 UTC | 14g 7s 90c | 14g 48s 64c | moving | 12 of 12 | 11 | -7% |
+| Recipe: Scorpid Surprise | 5483 | 14s 75c | 2026-12-26 07:48 UTC | 24s 24c | 28s 44c | volatile | 12 of 12 | 80 | -20% |
+| Recipe: Seasoned Wolf Kabob | 2701 | 29s 99c | 2026-12-26 07:48 UTC | 1g 8s 71c | 1g 17s 50c | volatile | 12 of 12 | 19 | -17% |
+| Recipe: Skywall Souffle | 263511 | 15s 96c | 2026-12-26 07:48 UTC | 17s 45c | 15s 0c | moving | 12 of 12 | 20 | +16% |
+| Recipe: Slitherskin Mackerel | 6326 | 12s 0c | 2026-12-26 07:48 UTC | 9s 93c | 4s 93c | volatile | 12 of 12 | 117 | +137% |
+| Recipe: Smoked Bear Meat | 6892 | 12s 38c | 2026-12-26 07:48 UTC | 14s 77c | 16s 47c | volatile | 12 of 12 | 71 | -50% |
+| Recipe: Smoked Sagefish | 21099 | 4s 1c | 2026-12-26 07:48 UTC | 4s 2c | 4s 2c | moving | 12 of 12 | 54 | -2% |
+| Recipe: Soothing Turtle Bisque | 3737 | 5s 50c | 2026-12-26 07:48 UTC | 5s 50c | 5s 49c | steady | 12 of 12 | 68 | +1% |
+| Recipe: Spiced Chili Crab | 16111 | 2g 9s 50c | 2026-12-26 07:48 UTC | 1g 27s 49c | 1g 29s 64c | steady | 12 of 12 | 14 | -4% |
+| Recipe: Spotted Yellowtail | 13939 | 3g 0s 0c | 2026-12-26 07:48 UTC | 2g 16s 97c | 1g 97s 76c | steady | 12 of 12 | 28 | +21% |
+| Recipe: Strider Stew | 5486 | 29s 88c | 2026-12-26 07:48 UTC | 24s 83c | 24s 83c | volatile | 12 of 12 | 74 | +2% |
+| Recipe: Succulent Pork Ribs | 2700 | 24s 99c | 2026-12-26 07:48 UTC | 70s 92c | 1g 16s 82c | volatile | 12 of 12 | 20 | -56% |
+| Recipe: Swiftstrike Steak | 250180 | 4g 37s 99c | 2026-12-26 07:48 UTC | 4g 92s 49c | 4g 92s 49c | moving | 8 of 12 | 46 | -14% |
+| Recipe: Tasty Lion Steak | 3736 | 29s 0c | 2026-12-26 07:48 UTC | 1g 25s 74c | 1g 52s 49c | volatile | 12 of 12 | 16 | -19% |
+| Recipe: Tender Wolf Steak | 18046 | 1g 27s 99c | 2026-12-26 07:48 UTC | 1g 28s 42c | 1g 28s 86c | moving | 12 of 12 | 25 | -1% |
+| Recipe: Westfall Stew | 728 | 24s 99c | 2026-12-26 07:48 UTC | 54s 89c | 72s 89c | volatile | 12 of 12 | 14 | -29% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

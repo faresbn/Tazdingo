@@ -1,50 +1,50 @@
 # PvP Horde: Trade Goods: Herb
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-25 08:32 UTC. Uploads in the 30-day window: 22.
+- **Latest scan:** 2026-12-26 07:48 UTC. Uploads in the 30-day window: 23.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Arthas' Tears | 8836 | 8s 50c | 2026-12-25 08:32 UTC | 11s 0c | 13s 5c | volatile | 12 of 12 | 6526 | -75% |
-| Black Lotus | 13468 | 5g 25s 91c | 2026-12-25 08:32 UTC | 7g 17s 36c | 7g 94s 64c | volatile | 12 of 12 | 1284 | -50% |
-| Blindweed | 8839 | 20s 19c | 2026-12-25 08:32 UTC | 26s 99c | 29s 36c | volatile | 12 of 12 | 11668 | -57% |
-| Briarthorn | 2450 | 97c | 2026-12-25 08:32 UTC | 76c | 87c | moving | 12 of 12 | 11544 | -25% |
-| Bruiseweed | 2453 | 36c | 2026-12-25 08:32 UTC | 36c | 50c | volatile | 12 of 12 | 9278 | -54% |
-| Commonplace Herb Seeds | 268415 | 17c | 2026-12-25 08:32 UTC | 41c | 42c | volatile | 12 of 12 | 1372 | -31% |
-| Death Lotus | 248822 | 38s 99c | 2026-12-25 08:32 UTC | 70s 43c | 94s 44c | volatile | 12 of 12 | 1820 | -73% |
-| Demonsage | 248821 | 1g 79s 86c | 2026-12-25 08:32 UTC | 1g 93s 2c | 1g 93s 2c | moving | 12 of 12 | 2621 | -1% |
-| Dreamfoil | 13463 | 34s 40c | 2026-12-25 08:32 UTC | 41s 99c | 48s 85c | volatile | 12 of 12 | 16229 | -55% |
-| Earthroot | 2449 | 39c | 2026-12-25 08:32 UTC | 39c | 55c | volatile | 12 of 12 | 11440 | -44% |
-| Fadeleaf | 3818 | 4s 0c | 2026-12-25 08:32 UTC | 5s 36c | 7s 79c | moving | 12 of 12 | 3876 | -38% |
-| Firebloom | 4625 | 8s 65c | 2026-12-25 08:32 UTC | 9s 65c | 14s 22c | volatile | 12 of 12 | 6662 | -62% |
-| Frilled Lichen | 249399 | 75s 22c | 2026-12-25 08:32 UTC | 63s 48c | 67s 69c | moving | 12 of 12 | 1734 | -8% |
-| Ghost Mushroom | 8845 | 18s 0c | 2026-12-25 08:32 UTC | 22s 46c | 31s 63c | volatile | 11 of 12 | 6079 | -69% |
-| Golden Sansam | 13464 | 12s 41c | 2026-12-25 08:32 UTC | 10s 75c | 12s 62c | volatile | 12 of 12 | 7496 | -62% |
-| Goldthorn | 3821 | 3s 99c | 2026-12-25 08:32 UTC | 3s 8c | 3s 35c | volatile | 12 of 12 | 7962 | -68% |
-| Grave Moss | 3369 | 10s 11c | 2026-12-25 08:32 UTC | 14s 46c | 16s 86c | moving | 12 of 12 | 5356 | -33% |
-| Gromsblood | 8846 | 33s 43c | 2026-12-25 08:32 UTC | 41s 64c | 43s 27c | volatile | 12 of 12 | 9168 | -51% |
-| Icecap | 13467 | 9s 75c | 2026-12-25 08:32 UTC | 10s 59c | 13s 20c | volatile | 12 of 12 | 6416 | -47% |
-| Khadgar's Whisker | 3358 | 1s 75c | 2026-12-25 08:32 UTC | 1s 94c | 2s 63c | volatile | 12 of 12 | 5276 | -71% |
-| Kingsblood | 3356 | 1s 22c | 2026-12-25 08:32 UTC | 1s 43c | 2s 8c | volatile | 12 of 12 | 13056 | -76% |
-| Liferoot | 3357 | 1s 10c | 2026-12-25 08:32 UTC | 1s 14c | 1s 29c | volatile | 12 of 12 | 7178 | -70% |
-| Mageroyal | 785 | 28c | 2026-12-25 08:32 UTC | 30c | 35c | volatile | 12 of 12 | 15998 | -58% |
-| Marefoil | 248823 | 1g 36s 87c | 2026-12-25 08:32 UTC | 1g 60s 95c | 1g 61s 12c | volatile | 12 of 12 | 2203 | -3% |
-| Mountain Silversage | 13465 | 3s 75c | 2026-12-25 08:32 UTC | 4s 49c | 6s 47c | volatile | 12 of 12 | 16872 | -76% |
-| Peacebloom | 2447 | 27c | 2026-12-25 08:32 UTC | 14c | 17c | volatile | 12 of 12 | 23936 | -72% |
-| Plaguebloom | 13466 | 9s 22c | 2026-12-25 08:32 UTC | 11s 39c | 15s 10c | volatile | 12 of 12 | 11345 | -50% |
-| Purple Lotus | 8831 | 3s 40c | 2026-12-25 08:32 UTC | 4s 1c | 4s 78c | volatile | 12 of 12 | 5076 | -66% |
-| Rosecap | 249424 | 9s 90c | 2026-12-25 08:32 UTC | 8s 5c | 10s 44c | moving | 12 of 12 | 2572 | -38% |
-| Scarce Herb Seeds | 268418 | 2s 11c | 2026-12-25 08:32 UTC | 1s 51c | 1s 96c | volatile | 12 of 12 | 1144 | -40% |
-| Silverleaf | 765 | 11c | 2026-12-25 05:21 UTC | 11c | 14c | volatile | 12 of 12 | 26140 | -52% |
-| Stranglekelp | 3820 | 2s 96c | 2026-12-25 08:32 UTC | 2s 56c | 2s 67c | moving | 12 of 12 | 6233 | -14% |
-| Stranglevine | 249274 | 2s 93c | 2026-12-25 08:32 UTC | 2s 74c | 2s 77c | moving | 12 of 12 | 5074 | -5% |
-| Sungrass | 8838 | 7s 40c | 2026-12-25 08:32 UTC | 8s 98c | 11s 13c | volatile | 12 of 12 | 9284 | -66% |
-| Swiftthistle | 2452 | 6s 9c | 2026-12-25 08:32 UTC | 6s 40c | 8s 4c | volatile | 12 of 12 | 7494 | -46% |
-| Uncommon Herb Seeds | 268416 | 84c | 2026-12-25 08:32 UTC | 66c | 68c | volatile | 12 of 12 | 876 | -11% |
-| Unusual Herb Seeds | 268417 | 1s 78c | 2026-12-25 08:32 UTC | 1s 89c | 2s 48c | volatile | 12 of 12 | 708 | -45% |
-| Wild Steelbloom | 3355 | 1s 27c | 2026-12-25 08:32 UTC | 60c | 81c | moving | 12 of 12 | 8311 | -39% |
-| Wildvine | 8153 | 49c | 2026-12-25 08:32 UTC | 60c | 28c | volatile | 12 of 12 | 9854 | +150% |
-| Wintersbite | 3819 | 18s 87c | 2026-12-25 08:32 UTC | 21s 0c | 23s 61c | moving | 12 of 12 | 3888 | -33% |
+| Arthas' Tears | 8836 | 6s 50c | 2026-12-26 07:48 UTC | 8s 97c | 12s 62c | volatile | 12 of 12 | 6458 | -80% |
+| Black Lotus | 13468 | 5g 69s 0c | 2026-12-26 07:48 UTC | 6g 79s 63c | 7g 44s 46c | volatile | 12 of 12 | 1230 | -53% |
+| Blindweed | 8839 | 19s 77c | 2026-12-26 07:48 UTC | 26s 99c | 28s 46c | volatile | 12 of 12 | 10254 | -57% |
+| Briarthorn | 2450 | 80c | 2026-12-26 07:48 UTC | 78c | 80c | moving | 12 of 12 | 10984 | -13% |
+| Bruiseweed | 2453 | 42c | 2026-12-26 07:48 UTC | 36c | 43c | volatile | 12 of 12 | 9278 | -46% |
+| Commonplace Herb Seeds | 268415 | 20c | 2026-12-26 07:48 UTC | 37c | 40c | volatile | 12 of 12 | 1372 | -42% |
+| Death Lotus | 248822 | 39s 65c | 2026-12-26 07:48 UTC | 56s 49c | 81s 3c | volatile | 12 of 12 | 1750 | -76% |
+| Demonsage | 248821 | 1g 84s 99c | 2026-12-26 07:48 UTC | 1g 94s 52c | 1g 94s 52c | moving | 12 of 12 | 2498 | +0% |
+| Dreamfoil | 13463 | 33s 79c | 2026-12-26 07:48 UTC | 37s 75c | 46s 0c | volatile | 12 of 12 | 16938 | -59% |
+| Earthroot | 2449 | 43c | 2026-12-26 07:48 UTC | 41c | 48c | volatile | 12 of 12 | 11440 | -31% |
+| Fadeleaf | 3818 | 3s 31c | 2026-12-26 07:48 UTC | 5s 0c | 6s 64c | volatile | 12 of 12 | 4214 | -42% |
+| Firebloom | 4625 | 7s 45c | 2026-12-26 07:48 UTC | 9s 32c | 12s 69c | volatile | 12 of 12 | 6662 | -63% |
+| Frilled Lichen | 249399 | 83s 0c | 2026-12-26 07:48 UTC | 68s 99c | 67s 69c | moving | 12 of 12 | 1655 | +2% |
+| Ghost Mushroom | 8845 | 19s 16c | 2026-12-26 07:48 UTC | 21s 0c | 27s 80c | volatile | 11 of 12 | 4638 | -71% |
+| Golden Sansam | 13464 | 11s 10c | 2026-12-26 07:48 UTC | 11s 2c | 11s 81c | volatile | 12 of 12 | 5650 | -61% |
+| Goldthorn | 3821 | 3s 30c | 2026-12-26 07:48 UTC | 3s 11c | 3s 24c | volatile | 12 of 12 | 7309 | -68% |
+| Grave Moss | 3369 | 8s 99c | 2026-12-26 07:48 UTC | 12s 26c | 16s 22c | volatile | 12 of 12 | 5509 | -43% |
+| Gromsblood | 8846 | 34s 80c | 2026-12-26 07:48 UTC | 41s 64c | 42s 66c | volatile | 12 of 12 | 8445 | -51% |
+| Icecap | 13467 | 12s 43c | 2026-12-26 07:48 UTC | 10s 95c | 11s 99c | volatile | 12 of 12 | 6142 | -45% |
+| Khadgar's Whisker | 3358 | 2s 74c | 2026-12-26 07:48 UTC | 1s 94c | 2s 37c | volatile | 12 of 12 | 5972 | -71% |
+| Kingsblood | 3356 | 1s 22c | 2026-12-26 07:48 UTC | 1s 30c | 1s 83c | volatile | 12 of 12 | 13056 | -78% |
+| Liferoot | 3357 | 1s 36c | 2026-12-26 07:48 UTC | 1s 19c | 1s 29c | volatile | 12 of 12 | 7178 | -64% |
+| Mageroyal | 785 | 24c | 2026-12-26 07:48 UTC | 26c | 32c | volatile | 12 of 12 | 15998 | -40% |
+| Marefoil | 248823 | 2g 63s 91c | 2026-12-26 07:48 UTC | 1g 78s 40c | 1g 78s 1c | moving | 12 of 12 | 2037 | +7% |
+| Mountain Silversage | 13465 | 4s 14c | 2026-12-26 07:48 UTC | 4s 39c | 4s 87c | volatile | 12 of 12 | 14532 | -76% |
+| Peacebloom | 2447 | 11c | 2026-12-26 07:48 UTC | 14c | 15c | volatile | 12 of 12 | 23379 | -67% |
+| Plaguebloom | 13466 | 9s 10c | 2026-12-26 07:48 UTC | 11s 39c | 14s 16c | volatile | 12 of 12 | 11078 | -50% |
+| Purple Lotus | 8831 | 3s 40c | 2026-12-26 07:48 UTC | 3s 81c | 4s 36c | volatile | 12 of 12 | 5076 | -68% |
+| Rosecap | 249424 | 7s 64c | 2026-12-26 07:48 UTC | 8s 5c | 8s 55c | volatile | 12 of 12 | 2346 | -36% |
+| Scarce Herb Seeds | 268418 | 5s 98c | 2026-12-26 07:48 UTC | 1s 51c | 1s 96c | volatile | 12 of 12 | 1056 | -36% |
+| Silverleaf | 765 | 11c | 2026-12-26 07:48 UTC | 11c | 12c | volatile | 12 of 12 | 26140 | -42% |
+| Stranglekelp | 3820 | 3s 6c | 2026-12-26 07:48 UTC | 2s 56c | 2s 67c | moving | 12 of 12 | 6096 | -10% |
+| Stranglevine | 249274 | 5s 15c | 2026-12-26 07:48 UTC | 2s 74c | 2s 79c | moving | 12 of 12 | 5074 | -5% |
+| Sungrass | 8838 | 7s 41c | 2026-12-26 07:48 UTC | 8s 98c | 9s 98c | volatile | 12 of 12 | 9758 | -66% |
+| Swiftthistle | 2452 | 4s 86c | 2026-12-26 07:48 UTC | 5s 99c | 7s 71c | volatile | 12 of 12 | 7950 | -49% |
+| Uncommon Herb Seeds | 268416 | 39c | 2026-12-26 07:48 UTC | 51c | 68c | volatile | 12 of 12 | 876 | -44% |
+| Unusual Herb Seeds | 268417 | 1s 8c | 2026-12-26 07:48 UTC | 1s 76c | 1s 89c | volatile | 12 of 12 | 642 | -55% |
+| Wild Steelbloom | 3355 | 78c | 2026-12-26 07:48 UTC | 69c | 75c | moving | 12 of 12 | 8754 | -30% |
+| Wildvine | 8153 | 44c | 2026-12-26 07:48 UTC | 45c | 29c | volatile | 12 of 12 | 8374 | +67% |
+| Wintersbite | 3819 | 18s 21c | 2026-12-26 07:48 UTC | 20s 43c | 22s 62c | moving | 12 of 12 | 3942 | -34% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

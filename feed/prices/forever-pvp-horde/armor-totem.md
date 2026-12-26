@@ -1,12 +1,12 @@
 # PvP Horde: Armor: Totem
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-25 08:32 UTC. Uploads in the 30-day window: 22.
+- **Latest scan:** 2026-12-26 07:48 UTC. Uploads in the 30-day window: 23.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Totem of the Storm | 23199 | 95g 54s 90c | 2026-12-25 08:32 UTC | 99g 99s 99c | 105g 49s 0c | moving | 12 of 12 | 12 | -10% |
-| Totem of Urgency | 279249 | 159g 99s 99c | 2026-12-25 05:21 UTC | 161g 99s 99c | 182g 0s 0c | moving | 12 of 12 | 4 | -23% |
+| Totem of the Storm | 23199 | 105g 98s 99c | 2026-12-26 07:48 UTC | 99g 99s 99c | 104g 49s 49c | moving | 12 of 12 | 12 | -16% |
+| Totem of Urgency | 279249 | 159g 99s 99c | 2026-12-26 07:48 UTC | 159g 99s 99c | 177g 38s 0c | moving | 12 of 12 | 3 | -19% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

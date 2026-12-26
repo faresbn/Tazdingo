@@ -11,6 +11,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Jungle Stew | 175 | 12212 | 2 | 17s 60c | 14s 41c | 3s 19c | Auctionator |
 | Heavy Kodo Stew | 200 | 12215 | 2 | 27s 88c | 24s 85c | 3s 3c | Auctionator |
 | Sweetpaw Jam | 275 | 267341 | 1 | 10s 24c | 7s 42c | 2s 82c | Auctionator |
+| Goretusk Liver Pie | 50 | 724 | 1 | 6s 96c | 4s 52c | 2s 44c | Auctionator |
 | Cooked Crab Claw | 85 | 2682 | 1 | 3s 57c | 1s 14c | 2s 43c | Auctionator |
 | Mystery Stew | 175 | 12214 | 1 | 6s 69c | 4s 58c | 2s 11c | Auctionator |
 | Raptor Rouladen | 225 | 250076 | 1 | 9s 83c | 8s 2c | 1s 81c | Auctionator |
@@ -23,6 +24,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Pincer Bites | 35 | 263512 | 1 | 1s 99c | 1s 14c | 85c | Auctionator |
 | Tasty Lion Steak | 150 | 3728 | 1 | 5s 23c | 4s 38c | 85c | Auctionator |
 | Smoked Sagefish | 80 | 21072 | 1 | 2s 58c | 1s 81c | 77c | Auctionator |
+| Tasty Raptor Bites | 25 | 250079 | 1 | 2s 45c | 1s 73c | 72c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 4s 78c | 4s 6c | 72c | Auctionator |
 | Rainbow Fin Albacore | 50 | 5095 | 1 | 1s 2c | 53c | 49c | Auctionator |
 | Poached Sunscale Salmon | 250 | 13932 | 1 | 3s 12c | 3s 0c | 12c | Auctionator |

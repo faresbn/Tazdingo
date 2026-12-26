@@ -1,13 +1,13 @@
 # PvP Horde: Other
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-25 08:32 UTC. Uploads in the 30-day window: 22.
+- **Latest scan:** 2026-12-26 07:48 UTC. Uploads in the 30-day window: 23.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
 | Blackmoss Robes | 284167 | 35g 25s 15c | 2026-12-25 05:21 UTC | 35g 25s 15c |  | too new | 1 of 12 | 1 |  |
-| Bog Boots | 7095 | 17g 97s 0c | 2026-12-25 08:32 UTC | 17g 97s 0c |  | too new | 1 of 12 | 2 |  |
+| Bog Boots | 7095 | 17g 95s 97c | 2026-12-26 07:48 UTC | 17g 96s 48c |  | too new | 2 of 12 | 2 |  |
 | Brigandine Belt | 2424 | 5g 15s 4c | 2026-12-25 05:21 UTC | 5g 15s 4c |  | too new | 1 of 12 | 1 |  |
 | Brigandine Boots | 2426 | 8g 69s 84c | 2026-12-25 05:21 UTC | 8g 69s 84c |  | too new | 1 of 12 | 1 |  |
 | Brigandine Bracers | 2427 | 4g 83s 48c | 2026-12-25 05:21 UTC | 4g 83s 48c |  | too new | 1 of 12 | 1 |  |
@@ -15,28 +15,30 @@
 | Brigandine Leggings | 2425 | 10g 33s 80c | 2026-12-25 05:21 UTC | 10g 33s 80c |  | too new | 1 of 12 | 1 |  |
 | Brigandine Vest | 2423 | 10g 26s 48c | 2026-12-25 05:21 UTC | 10g 26s 48c |  | too new | 1 of 12 | 1 |  |
 | Crested Heater Shield | 2451 | 11g 73s 70c | 2026-12-25 05:21 UTC | 11g 73s 70c |  | too new | 1 of 12 | 1 |  |
-| Green Helper Box | 21301 | 90s 0c | 2026-12-25 08:32 UTC | 90s 0c |  | too new | 1 of 12 | 225 |  |
-| Item 266144 | 266144 | 130g 99s 97c | 2026-12-25 05:21 UTC | 209g 84s 32c | 370g 99s 41c | volatile | 8 of 12 | 3 | -68% |
-| Item 266145 | 266145 | 385g 0s 0c | 2026-12-25 08:32 UTC | 499g 50s 50c | 525g 1s 0c | volatile | 7 of 12 | 1 |  |
-| Item 266146 | 266146 | 685g 99s 84c | 2026-12-25 08:32 UTC | 729g 99s 85c | 729g 99s 85c | steady | 4 of 12 | 2 |  |
-| Item 266147 | 266147 | 625g 99s 97c | 2026-12-25 08:32 UTC | 599g 0s 0c | 612g 49s 98c | moving | 6 of 12 | 2 |  |
-| Item 266149 | 266149 | 148g 0s 98c | 2026-12-25 08:32 UTC | 370g 45s 49c | 540g 90s 99c | volatile | 7 of 12 | 4 |  |
-| Item 266150 | 266150 | 560g 0s 0c | 2026-12-25 08:32 UTC | 799g 99s 99c | 799g 99s 99c | moving | 7 of 12 | 2 |  |
-| Item 268605 | 268605 | 124g 98s 98c | 2026-12-25 08:32 UTC | 97g 23s 97c | 124g 98s 98c | volatile | 5 of 12 | 6 |  |
-| Item 268606 | 268606 | 84g 21s 6c | 2026-12-25 05:21 UTC | 86g 85s 83c | 86g 85s 83c | steady | 4 of 12 | 4 |  |
-| Item 268607 | 268607 | 74g 99s 78c | 2026-12-25 05:21 UTC | 88g 0s 0c | 88g 0s 0c | steady | 4 of 12 | 4 |  |
-| Item 268608 | 268608 | 88g 0s 0c | 2026-12-25 05:21 UTC | 118g 50s 0c | 118g 50s 0c | moving | 4 of 12 | 4 |  |
-| Item 268609 | 268609 | 93g 99s 99c | 2026-12-25 08:32 UTC | 86g 49s 99c | 93g 99s 98c | volatile | 5 of 12 | 5 |  |
-| Item 268610 | 268610 | 99g 99s 99c | 2026-12-25 05:21 UTC | 99g 49s 99c | 99g 49s 99c | steady | 4 of 12 | 5 |  |
-| Jingling Bell | 21308 | 4g 90s 99c | 2026-12-25 08:32 UTC | 4g 90s 99c |  | too new | 1 of 12 | 104 |  |
-| Neophyte's Robe | 6098 | 3g 70s 0c | 2026-12-25 08:32 UTC | 3g 70s 0c |  | too new | 1 of 12 | 1 |  |
+| Green Helper Box | 21301 | 11s 99c | 2026-12-26 07:48 UTC | 50s 99c |  | too new | 2 of 12 | 186 |  |
+| Item 266144 | 266144 | 120g 99s 0c | 2026-12-26 07:48 UTC | 154g 34s 84c | 250g 98s 95c | volatile | 9 of 12 | 3 | -74% |
+| Item 266145 | 266145 | 340g 0s 0c | 2026-12-26 07:48 UTC | 437g 0s 0c | 499g 50s 50c | volatile | 8 of 12 | 2 | -47% |
+| Item 266146 | 266146 | 625g 25s 25c | 2026-12-26 07:48 UTC | 699g 99s 96c | 699g 99s 96c | steady | 5 of 12 | 2 |  |
+| Item 266147 | 266147 | 425g 0s 98c | 2026-12-26 07:48 UTC | 499g 0s 0c | 599g 0s 0c | moving | 7 of 12 | 2 | -33% |
+| Item 266149 | 266149 | 120g 0s 98c | 2026-12-26 07:48 UTC | 199g 99s 99c | 370g 45s 49c | volatile | 8 of 12 | 4 | -70% |
+| Item 266150 | 266150 | 560g 1s 0c | 2026-12-26 07:48 UTC | 699g 99s 99c | 799g 99s 99c | moving | 8 of 12 | 2 | -13% |
+| Item 268605 | 268605 | 95g 93s 0c | 2026-12-26 07:48 UTC | 95g 93s 0c | 110g 45s 99c | volatile | 6 of 12 | 6 |  |
+| Item 268606 | 268606 | 91g 90s 95c | 2026-12-26 07:48 UTC | 89g 50s 60c | 89g 50s 60c | moving | 5 of 12 | 3 |  |
+| Item 268607 | 268607 | 64g 99s 77c | 2026-12-26 07:48 UTC | 88g 0s 0c | 88g 0s 0c | moving | 5 of 12 | 5 |  |
+| Item 268608 | 268608 | 79g 99s 0c | 2026-12-26 07:48 UTC | 88g 0s 0c | 88g 0s 0c | volatile | 5 of 12 | 5 |  |
+| Item 268609 | 268609 | 80g 97s 98c | 2026-12-26 07:48 UTC | 80g 97s 98c | 87g 48s 98c | volatile | 6 of 12 | 5 |  |
+| Item 268610 | 268610 | 89g 99s 98c | 2026-12-26 07:48 UTC | 99g 0s 0c | 99g 0s 0c | steady | 5 of 12 | 4 |  |
+| Jingling Bell | 21308 | 2g 99s 0c | 2026-12-26 07:48 UTC | 3g 94s 99c |  | too new | 2 of 12 | 86 |  |
+| Neophyte's Robe | 6098 | 3g 70s 0c | 2026-12-26 07:48 UTC | 3g 70s 0c |  | too new | 2 of 12 | 1 |  |
 | Ornate Buckler | 17190 | 21g 44s 16c | 2026-12-25 05:21 UTC | 21g 44s 16c |  | too new | 1 of 12 | 1 |  |
 | Platemail Belt | 8088 | 3g 20s 4c | 2026-12-25 05:21 UTC | 3g 20s 4c |  | too new | 1 of 12 | 1 |  |
 | Platemail Bracers | 8090 | 3g 22s 44c | 2026-12-25 05:21 UTC | 3g 22s 44c |  | too new | 1 of 12 | 1 |  |
-| Ratty Old Belt | 6147 | 19g 0s 0c | 2026-12-25 05:21 UTC | 19g 0s 0c |  | too new | 1 of 12 | 1 |  |
-| Red Helper Box | 21305 | 8g 99s 37c | 2026-12-25 08:32 UTC | 8g 99s 37c |  | too new | 1 of 12 | 98 |  |
-| Snowman Kit | 21309 | 3g 49s 99c | 2026-12-25 08:32 UTC | 3g 49s 99c |  | too new | 1 of 12 | 83 |  |
-| Stonesplinter Axe | 2265 | 9g 0s 0c | 2026-12-25 05:21 UTC | 9g 0s 0c |  | too new | 1 of 12 | 1 |  |
-| War Hammer | 2525 | 6g 35s 64c | 2026-12-25 05:21 UTC | 6g 35s 64c |  | too new | 1 of 12 | 1 |  |
+| Prowler Teeth | 777 | 1s 0c | 2026-12-26 07:48 UTC | 1s 0c |  | too new | 1 of 12 | 1 |  |
+| Ratty Old Belt | 6147 | 19g 0s 0c | 2026-12-26 07:48 UTC | 19g 0s 0c |  | too new | 2 of 12 | 1 |  |
+| Red Helper Box | 21305 | 2g 75s 98c | 2026-12-26 07:48 UTC | 5g 87s 67c |  | too new | 2 of 12 | 80 |  |
+| Snowman Kit | 21309 | 3g 0s 0c | 2026-12-26 07:48 UTC | 3g 24s 99c |  | too new | 2 of 12 | 68 |  |
+| Stonesplinter Axe | 2265 | 9g 0s 0c | 2026-12-26 07:48 UTC | 9g 0s 0c |  | too new | 2 of 12 | 2 |  |
+| War Hammer | 2525 | 13g 21s 33c | 2026-12-26 07:48 UTC | 9g 78s 48c |  | too new | 2 of 12 | 1 |  |
+| Wizbang's Special Brew | 11846 | 3s 78c | 2026-12-26 07:48 UTC | 3s 78c |  | too new | 1 of 12 | 79 |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
