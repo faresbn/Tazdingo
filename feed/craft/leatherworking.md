@@ -4,9 +4,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Outlaw's Collar | 300 | 279253 | 1 | 330g 38s 97c | 238g 1s 29c | 92g 37s 68c | Auctionator |
+| Tranquil Wristguards | 300 | 279256 | 1 | 107g 42s 50c | 80g 92s 59c | 26g 49s 91c | Auctionator |
 | Azure Gustwoven Spaulders | 175 | 277051 | 1 | 11g 73s 73c | 1g 26s 80c | 10g 46s 93c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 89s 98c | 13g 29s 70c | 6g 60s 28c | Auctionator |
 | Stormshroud Shoulders | 270 | 15058 | 1 | 21g 49s 50c | 15g 8s 82c | 6g 40s 68c | Auctionator |
+| Storm Gauntlets | 270 | 12632 | 1 | 60g 42s 29c | 54g 9s 76c | 6g 32s 53c | Auctionator |
 | Living Shoulders | 245 | 15061 | 1 | 30g 30s 0c | 25g 71s 0c | 4g 59s 0c | Auctionator |
 | Stormshroud Pants | 250 | 15057 | 1 | 13g 50s 0c | 11g 55s 88c | 1g 94s 12c | Auctionator |
 | Volcanic Breastplate | 260 | 15053 | 1 | 5g 51s 19c | 3g 60s 36c | 1g 90s 83c | Auctionator |
@@ -14,6 +17,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Gloves of the Greatfather | 165 | 17721 | 1 | 7g 20s 41c | 6g 8s 96c | 1g 11s 45c | Auctionator |
 | Wild Leather Armor Kit | 300 | 279258 | 1 | 10g 50s 46c | 9g 43s 54c | 1g 6s 92c | Auctionator |
 | Warbear Woolies | 260 | 15065 | 1 | 12g 78s 24c | 11g 88s 56c | 89s 68c | Auctionator |
+| Cloudy Gustwoven Hood | 175 | 277042 | 1 | 2g 47s 48c | 1g 61s 95c | 85s 53c | Auctionator |
 | Cloudy Gustwoven Spaulders | 175 | 277043 | 1 | 2g 6s 47c | 1g 26s 80c | 79s 67c | Auctionator |
 | Azure Gustwoven Trousers | 60 | 277026 | 1 | 69s 35c | 5s 17c | 64s 18c | Auctionator |
 | Barbaric Bracers | 130 | 18948 | 1 | 1g 61s 38c | 98s 84c | 62s 54c | Auctionator |

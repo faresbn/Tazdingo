@@ -20,6 +20,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Seasoned Wolf Kabob | 100 | 1017 | 3 | 4s 50c | 3s 14c | 1s 36c | Auctionator |
 | Tasty Lion Steak | 150 | 3728 | 1 | 5s 54c | 4s 38c | 1s 16c | Auctionator |
 | Barbecued Buzzard Wing | 175 | 4457 | 1 | 4s 83c | 3s 76c | 1s 7c | Auctionator |
+| Gooey Spider Cake | 110 | 3666 | 1 | 2s 0c | 1s 2c | 98c | Auctionator |
 | Kaldorei Spider Kabob | 10 | 5472 | 1 | 98c | 3c | 95c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 4s 78c | 3s 84c | 94c | Auctionator |
 | Pincer Bites | 35 | 263512 | 1 | 1s 99c | 1s 14c | 85c | Auctionator |

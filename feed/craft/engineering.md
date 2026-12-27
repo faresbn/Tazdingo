@@ -4,9 +4,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Force Reactive Disk | 300 | 18168 | 1 | 384g 94s 71c | 281g 45s 32c | 103g 49s 39c | Auctionator |
 | Arcanite Dragonling | 300 | 16022 | 1 | 274g 99s 17c | 244g 16s 44c | 30g 82s 73c | Auctionator |
 | Lil' Smoky | 205 | 11826 | 1 | 18g 99s 92c | 3g 89s 77c | 15g 10s 15c | Auctionator |
+| Ultra-Flash Shadow Reflector | 300 | 18639 | 1 | 107g 54s 48c | 93g 74s 96c | 13g 79s 52c | Auctionator |
 | Dimensional Transporter - Mt. Hyjal | 300 | 260823 | 1 | 81g 74s 95c | 68g 76s 10c | 12g 98s 85c | Auctionator |
+| Pet Bombling | 205 | 11825 | 1 | 15g 99s 67c | 4g 45s 81c | 11g 53s 86c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 44g 29s 50c | 35g 96s 95c | 8g 32s 55c | Auctionator |
 | Master Engineer's Goggles | 290 | 16008 | 1 | 10g 90s 39c | 4g 48s 58c | 6g 41s 81c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 19g 99s 50c | 14g 39s 20c | 5g 60s 30c | Auctionator |
@@ -26,6 +29,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Goblin Mortar | 205 | 10577 | 1 | 2g 12s 59c | 1g 39s 0c | 73s 59c | Auctionator |
 | Gnomish Shrink Ray | 205 | 10716 | 1 | 1g 83s 4c | 1g 15s 51c | 67s 53c | Auctionator |
 | Swiftfeather Arrow | 300 | 274387 | 200 | 5g 94s 0c | 5g 28s 17c | 65s 83c | Auctionator |
+| Thorium Rifle | 260 | 15995 | 1 | 3g 79s 48c | 3g 18s 84c | 60s 64c | Auctionator |
 | Goblin Jumper Cables XL | 265 | 18587 | 1 | 20g 0s 17c | 19g 40s 46c | 59s 71c | Auctionator |
 | EZ-Thro Bronze Mortar | 190 | 260802 | 1 | 1g 36s 43c | 79s 71c | 56s 72c | Auctionator |
 | Truesilver Transformer | 260 | 18631 | 1 | 5g 16s 56c | 4g 60s 42c | 56s 14c | Auctionator |
@@ -51,6 +55,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Moonsight Rifle | 145 | 4383 | 1 | 96s 44c | 74s 61c | 21s 83c | Auctionator |
 | Fire Goggles | 205 | 10500 | 1 | 1g 43s 48c | 1g 21s 83c | 21s 65c | Auctionator |
 | SAF-T Clever Dynamite | 275 | 260814 | 1 | 1g 42s 45c | 1g 21s 24c | 21s 21c | Auctionator |
+| Compact Critter Carrier | 225 | 260807 | 1 | 6g 33s 13c | 6g 12s 27c | 20s 86c | Auctionator |
 | SAF-T Jumbo Dynamite | 150 | 260798 | 1 | 79s 50c | 60s 97c | 18s 53c | Auctionator |
 | Dark Iron Bomb | 285 | 16005 | 3 | 5g 63s 76c | 5g 45s 98c | 17s 78c | Auctionator |
 | Craftsman's Monocle | 185 | 4393 | 1 | 69s 49c | 54s 2c | 15s 47c | Auctionator |

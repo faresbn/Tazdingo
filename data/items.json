@@ -5,7 +5,7 @@
   "data_version": "2026-12-27.a92dffb6",
   "client_build": "1.60.1.71619",
   "sha256": "3470651a80a954573c515e5c417b28d97d6946557b5e4f56f4f87712d67c66b5",
-  "fetched_on": "2026-12-27"
+  "fetched_on": "2026-12-28"
  },
  "names": {
   "25": "Worn Shortsword",
@@ -2254,6 +2254,7 @@
   "6098": "Neophyte's Robe",
   "6117": "Squire's Shirt",
   "6118": "Squire's Pants",
+  "6119": "Neophyte's Robe",
   "6120": "Recruit's Shirt",
   "6123": "Novice's Robe",
   "6124": "Novice's Pants",
@@ -6403,6 +6404,7 @@
   "18600": "Tome of Arcane Brilliance",
   "18610": "Keen Machete",
   "18611": "Gnarlpine Leggings",
+  "18612": "Bloody Chain Boots",
   "18631": "Truesilver Transformer",
   "18634": "Gyrofreeze Ice Reflector",
   "18637": "Major Recombobulator",

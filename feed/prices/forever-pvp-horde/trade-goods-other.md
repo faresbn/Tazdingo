@@ -1,96 +1,96 @@
 # PvP Horde: Trade Goods: Other
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-26 13:21 UTC. Uploads in the 30-day window: 24.
+- **Latest scan:** 2026-12-27 18:43 UTC. Uploads in the 30-day window: 25.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Aquamarine | 7909 | 12s 30c | 2026-12-26 13:21 UTC | 10s 96c | 10s 83c | steady | 12 of 12 | 923 | +3% |
-| Arcane Crystal | 12363 | 9g 50s 98c | 2026-12-26 13:21 UTC | 8g 7s 16c | 7g 52s 49c | moving | 12 of 12 | 895 | +15% |
-| Azerothian Diamond | 12800 | 1g 10s 99c | 2026-12-26 13:21 UTC | 1g 16s 20c | 1g 16s 70c | steady | 12 of 12 | 311 | -1% |
-| Black Dye | 2325 | 10s 97c | 2026-12-26 13:21 UTC | 9s 59c | 9s 94c | steady | 12 of 12 | 678 | -9% |
-| Black Pearl | 7971 | 11s 34c | 2026-12-26 13:21 UTC | 12s 11c | 12s 82c | steady | 12 of 12 | 970 | -6% |
-| Black Vitriol | 9262 | 11s 8c | 2026-12-26 13:21 UTC | 10s 30c | 10s 16c | steady | 12 of 12 | 577 | +1% |
-| Blackmouth Oil | 6370 | 19s 45c | 2026-12-26 13:21 UTC | 12s 46c | 8s 59c | volatile | 12 of 12 | 4176 | +73% |
-| Blank Parchment | 10648 | 7s 93c | 2026-12-26 07:48 UTC | 7s 45c | 8s 84c | volatile | 12 of 12 | 204 | -21% |
-| Bleach | 2324 | 97c | 2026-12-26 13:21 UTC | 31c | 28c | volatile | 12 of 12 | 3498 | +29% |
-| Blood of the Mountain | 11382 | 1g 22s 96c | 2026-12-26 13:21 UTC | 1g 17s 98c | 1g 19s 49c | moving | 12 of 12 | 192 | -7% |
-| Blue Dye | 6260 | 76c | 2026-12-26 13:21 UTC | 62c | 61c | moving | 12 of 12 | 1756 | +11% |
-| Blue Pearl | 4611 | 47s 47c | 2026-12-26 13:21 UTC | 41s 35c | 35s 84c | moving | 12 of 12 | 921 | +47% |
-| Blue Sapphire | 12361 | 9g 79s 98c | 2026-12-26 13:21 UTC | 8g 64s 99c | 6g 78s 96c | moving | 12 of 12 | 338 | +83% |
-| Cerulean Dye | 249409 | 1g 87s 99c | 2026-12-26 13:21 UTC | 1g 59s 1c | 1g 52s 97c | moving | 12 of 12 | 1416 | +7% |
-| Chef's Knife | 273636 | 50s 7c | 2026-12-26 13:21 UTC | 5s 11c | 3s 80c | volatile | 12 of 12 | 20 | +104% |
-| Citrine | 3864 | 11s 11c | 2026-12-26 13:21 UTC | 9s 1c | 8s 58c | steady | 12 of 12 | 816 | +6% |
-| Clever Poultice | 255717 | 5s 54c | 2026-12-26 13:21 UTC | 10s 84c | 13s 14c | volatile | 12 of 12 | 188 | -37% |
-| Crystal Vial | 8925 | 4s 40c | 2026-12-26 13:21 UTC | 4s 42c | 4s 44c | steady | 12 of 12 | 17582 | -7% |
-| Dark Rune | 20520 | 2g 9s 93c | 2026-12-26 13:21 UTC | 2g 1s 36c | 2g 6s 10c | moving | 12 of 12 | 1138 | -5% |
-| Empty Vial | 3371 | 7c | 2026-12-26 13:21 UTC | 7c | 7c | moving | 12 of 12 | 14356 | +0% |
-| Fel Crystal | 248819 | 17g 99s 99c | 2026-12-26 13:21 UTC | 14g 87s 98c | 11g 95s 73c | moving | 12 of 12 | 146 | +30% |
-| Fire Oil | 6371 | 1s 68c | 2026-12-26 13:21 UTC | 1s 91c | 1s 62c | volatile | 12 of 12 | 9008 | +52% |
-| Firefin Snapper | 6359 | 1s 19c | 2026-12-26 13:21 UTC | 1s 28c | 1s 0c | volatile | 12 of 12 | 9548 | +75% |
-| Fist-sized Spinneret | 878 | 59c | 2026-12-26 13:21 UTC | 56c | 56c | steady | 12 of 12 | 52 | +0% |
-| Flask of Big Mojo | 8152 | 26s 39c | 2026-12-26 13:21 UTC | 5s 10c | 5s 15c | steady | 12 of 12 | 598 | -2% |
-| Flask of Mojo | 8151 | 2s 72c | 2026-12-26 13:21 UTC | 2s 48c | 2s 50c | steady | 12 of 12 | 1715 | -2% |
-| Flint and Tinder | 4471 | 57c | 2026-12-26 13:21 UTC | 52c | 48c | volatile | 12 of 12 | 106 | +21% |
-| Ghost Dye | 9210 | 35s 83c | 2026-12-26 07:48 UTC | 40s 79c | 51s 46c | volatile | 12 of 12 | 1320 | -56% |
-| Golden Pearl | 13926 | 1g 19s 80c | 2026-12-26 13:21 UTC | 1g 15s 63c | 1g 18s 86c | steady | 12 of 12 | 644 | -8% |
-| Gray Dye | 4340 | 3s 32c | 2026-12-26 13:21 UTC | 3s 50c | 3s 58c | moving | 12 of 12 | 553 | -5% |
-| Green Dye | 2605 | 1s 33c | 2026-12-26 13:21 UTC | 1s 29c | 1s 42c | moving | 12 of 12 | 1654 | -15% |
-| Hot Spices | 2692 | 43c | 2026-12-26 13:21 UTC | 48c | 49c | moving | 12 of 12 | 8738 | -2% |
-| Huge Emerald | 12364 | 1g 11s 10c | 2026-12-26 13:21 UTC | 1g 12s 55c | 1g 9s 66c | steady | 12 of 12 | 224 | +3% |
-| Huge Venom Sac | 19441 | 15s 0c | 2026-12-26 13:21 UTC | 15s 0c | 15s 46c | steady | 12 of 12 | 532 | -5% |
-| Imbued Vial | 18256 | 53s 99c | 2026-12-26 13:21 UTC | 53s 18c | 54s 43c | steady | 12 of 12 | 283 | -7% |
-| Iridescent Pearl | 5500 | 88s 64c | 2026-12-26 13:21 UTC | 8s 12c | 7s 97c | steady | 12 of 12 | 622 | +3% |
-| Jade | 1529 | 7s 90c | 2026-12-26 13:21 UTC | 7s 82c | 7s 98c | steady | 12 of 12 | 1066 | -6% |
-| Large Fang | 5637 | 1s 14c | 2026-12-26 13:21 UTC | 1s 64c | 1s 28c | volatile | 12 of 12 | 1308 | +53% |
-| Large Opal | 12799 | 80s 0c | 2026-12-26 13:21 UTC | 73s 99c | 73s 97c | steady | 12 of 12 | 328 | +0% |
-| Large Venom Sac | 1288 | 1s 97c | 2026-12-26 13:21 UTC | 1s 88c | 1s 94c | volatile | 12 of 12 | 698 | -6% |
-| Larval Acid | 18512 | 49s 86c | 2026-12-26 13:21 UTC | 52s 83c | 49s 93c | steady | 12 of 12 | 697 | +8% |
-| Leaded Vial | 3372 | 57c | 2026-12-26 13:21 UTC | 45c | 46c | moving | 12 of 12 | 10278 | -2% |
-| Leather Tourniquet | 255721 | 1s 27c | 2026-12-26 13:21 UTC | 1s 26c | 1s 26c | steady | 12 of 12 | 137 | +0% |
-| Lesser Moonstone | 1705 | 7s 0c | 2026-12-26 13:21 UTC | 6s 98c | 7s 46c | moving | 12 of 12 | 662 | -15% |
-| Lightning Eel | 13757 | 75c | 2026-12-26 13:21 UTC | 10c | 10c | volatile | 12 of 12 | 3457 | +0% |
-| Long Elegant Feather | 4589 | 34s 88c | 2026-12-26 13:21 UTC | 28s 50c | 26s 48c | moving | 12 of 12 | 1002 | +11% |
-| Magenta Dye | 249430 | 24s 78c | 2026-12-26 13:21 UTC | 20s 66c | 20s 93c | moving | 12 of 12 | 1484 | -29% |
-| Malachite | 774 | 24c | 2026-12-26 13:21 UTC | 15c | 16c | moving | 12 of 12 | 4665 | -6% |
-| Mild Spices | 2678 | 6c | 2026-12-26 13:21 UTC | 6c | 6c | volatile | 12 of 12 | 5386 | +20% |
-| Moss Agate | 1206 | 7s 99c | 2026-12-26 13:21 UTC | 7s 99c | 8s 95c | moving | 12 of 12 | 1352 | -24% |
-| Naga Scale | 7072 | 1s 49c | 2026-12-26 13:21 UTC | 1s 49c | 1s 50c | steady | 12 of 12 | 834 | -1% |
-| Oily Blackmouth | 6358 | 7s 45c | 2026-12-26 13:21 UTC | 4s 96c | 3s 44c | volatile | 12 of 12 | 8602 | +60% |
-| Orange Dye | 6261 | 9s 52c | 2026-12-26 13:21 UTC | 9s 59c | 10s 19c | steady | 12 of 12 | 404 | -14% |
-| Pink Dye | 10290 | 9s 98c | 2026-12-26 13:21 UTC | 11s 37c | 15s 17c | volatile | 12 of 12 | 136 | -35% |
-| Potent Anti-Venom | 255715 | 2s 99c | 2026-12-26 13:21 UTC | 4s 75c | 5s 92c | volatile | 12 of 12 | 1011 | -35% |
-| Powerful Mojo | 12804 | 1g 34s 86c | 2026-12-26 13:21 UTC | 83s 57c | 64s 97c | volatile | 12 of 12 | 560 | +122% |
-| Powerful Poultice | 255719 | 1g 49s 16c | 2026-12-26 13:21 UTC | 1g 24s 84c | 1g 24s 84c | moving | 12 of 12 | 187 | +21% |
-| Purple Dye | 4342 | 21s 0c | 2026-12-26 13:21 UTC | 26s 48c | 24s 9c | moving | 12 of 12 | 274 | +10% |
-| Red Dye | 2604 | 55c | 2026-12-26 13:21 UTC | 65c | 63c | moving | 12 of 12 | 3122 | +10% |
-| Righteous Orb | 12811 | 2g 39s 85c | 2026-12-26 13:21 UTC | 2g 59s 99c | 2g 93s 95c | moving | 12 of 12 | 626 | -18% |
-| Shadowgem | 1210 | 2s 95c | 2026-12-26 13:21 UTC | 3s 62c | 3s 67c | moving | 12 of 12 | 1116 | -4% |
-| Sharp Claw | 5635 | 45c | 2026-12-26 13:21 UTC | 58c | 55c | moving | 12 of 12 | 963 | +12% |
-| Simple Poultice | 255716 | 28c | 2026-12-26 13:21 UTC | 28c | 28c | steady | 12 of 12 | 1418 | +0% |
-| Simple Wood | 4470 | 69c | 2026-12-26 13:21 UTC | 58c | 43c | moving | 12 of 12 | 5624 | +41% |
-| Small Flame Sac | 4402 | 66s 10c | 2026-12-26 13:21 UTC | 82s 74c | 75s 21c | moving | 12 of 12 | 1458 | +34% |
-| Small Lustrous Pearl | 5498 | 2s 15c | 2026-12-26 13:21 UTC | 2s 23c | 2s 13c | steady | 12 of 12 | 1052 | +10% |
-| Small Venom Sac | 1475 | 2s 58c | 2026-12-26 13:21 UTC | 1s 14c | 1s 31c | moving | 12 of 12 | 427 | -23% |
-| Soothing Spices | 3713 | 1s 75c | 2026-12-26 13:21 UTC | 1s 81c | 1s 77c | moving | 12 of 12 | 4918 | +6% |
-| Star Ruby | 7910 | 1g 18s 20c | 2026-12-26 13:21 UTC | 52s 88c | 52s 40c | steady | 12 of 12 | 712 | +2% |
-| Star Wood | 11291 | 39s 90c | 2026-12-26 13:21 UTC | 41s 18c | 43s 4c | steady | 12 of 12 | 111 | -7% |
-| Stonescale Eel | 13422 | 1s 79c | 2026-12-26 13:21 UTC | 1s 55c | 1s 55c | steady | 12 of 12 | 11612 | +1% |
-| Stonescale Oil | 13423 | 2s 0c | 2026-12-26 13:21 UTC | 1s 49c | 1s 50c | moving | 12 of 12 | 15622 | -3% |
-| Strong Flux | 3466 | 18s 30c | 2026-12-26 13:21 UTC | 18s 29c | 17s 89c | steady | 12 of 12 | 484 | +5% |
-| Sulfuric Acid | 249410 | 88s 95c | 2026-12-26 13:21 UTC | 80s 55c | 57s 83c | volatile | 12 of 12 | 1161 | +56% |
-| Superior Poultice | 255718 | 1s 32c | 2026-12-26 13:21 UTC | 1s 48c | 1s 34c | moving | 12 of 12 | 1058 | +17% |
-| Surgical Tourniquet | 255722 | 15s 95c | 2026-12-26 13:21 UTC | 16s 92c | 19s 48c | volatile | 12 of 12 | 192 | -47% |
-| Swollen Venom Sac | 255645 | 20s 91c | 2026-12-26 13:21 UTC | 21s 97c | 23s 45c | moving | 12 of 12 | 258 | -17% |
-| Thick Logs | 272941 | 17g 97s 99c | 2026-12-26 13:21 UTC | 14g 99s 49c | 14g 98s 99c | steady | 11 of 12 | 10 | +3% |
-| Tigerseye | 818 | 2s 10c | 2026-12-26 13:21 UTC | 2s 50c | 2s 8c | moving | 12 of 12 | 1259 | +56% |
-| Torbernite | 248820 | 1g 67s 0c | 2026-12-26 13:21 UTC | 1g 59s 87c | 1g 98s 98c | moving | 12 of 12 | 276 | -34% |
-| Viridian Dye | 249431 | 16s 0c | 2026-12-26 13:21 UTC | 14s 84c | 14s 8c | moving | 12 of 12 | 2962 | +25% |
-| Weak Flux | 2880 | 1s 23c | 2026-12-26 13:21 UTC | 1s 26c | 1s 14c | moving | 12 of 12 | 1610 | +18% |
-| Whimsyfin | 251524 | 19s 60c | 2026-12-26 13:21 UTC | 20s 80c | 19s 95c | moving | 12 of 12 | 1599 | +10% |
-| Wicked Claw | 8146 | 5s 10c | 2026-12-26 13:21 UTC | 5s 2c | 5s 2c | steady | 12 of 12 | 954 | -1% |
-| Woolen Tourniquet | 255720 | 79c | 2026-12-26 13:21 UTC | 1s 87c | 77c | volatile | 12 of 12 | 191 | +153% |
-| Yellow Dye | 4341 | 1s 48c | 2026-12-26 13:21 UTC | 1s 63c | 2s 66c | volatile | 12 of 12 | 494 | -58% |
+| Aquamarine | 7909 | 10s 84c | 2026-12-27 18:43 UTC | 10s 96c | 10s 88c | steady | 12 of 12 | 762 | +3% |
+| Arcane Crystal | 12363 | 9g 9s 33c | 2026-12-27 18:43 UTC | 8g 56s 55c | 7g 89s 58c | moving | 12 of 12 | 895 | +30% |
+| Azerothian Diamond | 12800 | 1g 67s 11c | 2026-12-27 18:43 UTC | 1g 16s 20c | 1g 19s 13c | steady | 12 of 12 | 311 | -3% |
+| Black Dye | 2325 | 9s 69c | 2026-12-27 18:43 UTC | 9s 59c | 9s 69c | steady | 12 of 12 | 678 | -7% |
+| Black Pearl | 7971 | 10s 59c | 2026-12-27 18:43 UTC | 11s 17c | 12s 53c | steady | 12 of 12 | 970 | -13% |
+| Black Vitriol | 9262 | 10s 0c | 2026-12-27 18:43 UTC | 10s 0c | 10s 16c | steady | 12 of 12 | 577 | -4% |
+| Blackmouth Oil | 6370 | 18s 91c | 2026-12-27 18:43 UTC | 14s 67c | 9s 41c | volatile | 12 of 12 | 3668 | +100% |
+| Blank Parchment | 10648 | 5s 0c | 2026-12-27 18:43 UTC | 6s 26c | 8s 80c | volatile | 12 of 12 | 212 | -39% |
+| Bleach | 2324 | 72c | 2026-12-27 18:43 UTC | 31c | 31c | volatile | 12 of 12 | 3580 | +0% |
+| Blood of the Mountain | 11382 | 1g 15s 0c | 2026-12-27 18:43 UTC | 1g 17s 49c | 1g 17s 49c | moving | 12 of 12 | 192 | +0% |
+| Blue Dye | 6260 | 66c | 2026-12-27 18:43 UTC | 62c | 62c | moving | 12 of 12 | 1756 | -3% |
+| Blue Pearl | 4611 | 40s 0c | 2026-12-27 18:43 UTC | 42s 98c | 35s 84c | moving | 12 of 12 | 986 | +52% |
+| Blue Sapphire | 12361 | 10g 88s 55c | 2026-12-27 18:43 UTC | 8g 90s 49c | 7g 36s 46c | moving | 12 of 12 | 338 | +66% |
+| Cerulean Dye | 249409 | 2g 50s 0c | 2026-12-27 18:43 UTC | 1g 71s 89c | 1g 52s 97c | moving | 12 of 12 | 1352 | +28% |
+| Chef's Knife | 273636 | 8s 20c | 2026-12-27 18:43 UTC | 5s 11c | 5s 11c | volatile | 12 of 12 | 24 | -1% |
+| Citrine | 3864 | 8s 54c | 2026-12-27 18:43 UTC | 9s 2c | 8s 53c | steady | 12 of 12 | 862 | +7% |
+| Clever Poultice | 255717 | 6s 45c | 2026-12-27 18:43 UTC | 8s 19c | 13s 14c | volatile | 12 of 12 | 210 | -52% |
+| Crystal Vial | 8925 | 4s 79c | 2026-12-27 18:43 UTC | 4s 44c | 4s 44c | steady | 12 of 12 | 19985 | -3% |
+| Dark Rune | 20520 | 2g 49s 0c | 2026-12-27 18:43 UTC | 2g 27s 11c | 2g 10s 11c | moving | 12 of 12 | 1254 | +10% |
+| Empty Vial | 3371 | 7c | 2026-12-27 18:43 UTC | 7c | 7c | moving | 12 of 12 | 15758 | +0% |
+| Fel Crystal | 248819 | 17g 40s 91c | 2026-12-27 18:43 UTC | 15g 71s 99c | 13g 6s 84c | moving | 12 of 12 | 146 | +43% |
+| Fire Oil | 6371 | 2s 0c | 2026-12-27 18:43 UTC | 2s 1c | 1s 67c | moving | 12 of 12 | 9088 | +48% |
+| Firefin Snapper | 6359 | 1s 18c | 2026-12-27 18:43 UTC | 1s 28c | 1s 9c | moving | 12 of 12 | 9548 | +75% |
+| Fist-sized Spinneret | 878 | 59c | 2026-12-27 18:43 UTC | 57c | 56c | steady | 12 of 12 | 52 | +2% |
+| Flask of Big Mojo | 8152 | 5s 30c | 2026-12-27 18:43 UTC | 5s 22c | 5s 15c | steady | 12 of 12 | 625 | +3% |
+| Flask of Mojo | 8151 | 2s 50c | 2026-12-27 18:43 UTC | 2s 48c | 2s 50c | steady | 12 of 12 | 1715 | -1% |
+| Flint and Tinder | 4471 | 38c | 2026-12-27 18:43 UTC | 52c | 46c | volatile | 12 of 12 | 91 | +41% |
+| Ghost Dye | 9210 | 42s 20c | 2026-12-27 18:43 UTC | 41s 52c | 48s 66c | volatile | 12 of 12 | 1320 | -47% |
+| Golden Pearl | 13926 | 1g 10s 89c | 2026-12-27 18:43 UTC | 1g 14s 91c | 1g 17s 46c | steady | 12 of 12 | 515 | -3% |
+| Gray Dye | 4340 | 3s 0c | 2026-12-27 18:43 UTC | 3s 25c | 3s 58c | moving | 12 of 12 | 600 | -26% |
+| Green Dye | 2605 | 1s 17c | 2026-12-27 18:43 UTC | 1s 29c | 1s 29c | moving | 12 of 12 | 1831 | -7% |
+| Hot Spices | 2692 | 58c | 2026-12-27 18:43 UTC | 48c | 49c | moving | 12 of 12 | 9366 | -2% |
+| Huge Emerald | 12364 | 1g 9s 54c | 2026-12-27 18:43 UTC | 1g 8s 76c | 1g 9s 51c | steady | 12 of 12 | 224 | -1% |
+| Huge Venom Sac | 19441 | 14s 88c | 2026-12-27 18:43 UTC | 15s 0c | 15s 22c | steady | 12 of 12 | 512 | -3% |
+| Imbued Vial | 18256 | 53s 80c | 2026-12-27 18:43 UTC | 53s 89c | 53s 89c | steady | 12 of 12 | 304 | -3% |
+| Iridescent Pearl | 5500 | 8s 30c | 2026-12-27 18:43 UTC | 8s 27c | 7s 97c | steady | 12 of 12 | 622 | +5% |
+| Jade | 1529 | 7s 49c | 2026-12-27 18:43 UTC | 7s 82c | 7s 94c | steady | 12 of 12 | 1066 | -4% |
+| Large Fang | 5637 | 3s 39c | 2026-12-27 18:43 UTC | 1s 64c | 1s 34c | volatile | 12 of 12 | 1308 | +53% |
+| Large Opal | 12799 | 71s 0c | 2026-12-27 18:43 UTC | 73s 71c | 73s 97c | steady | 12 of 12 | 368 | +0% |
+| Large Venom Sac | 1288 | 2s 92c | 2026-12-27 18:43 UTC | 1s 92c | 1s 96c | volatile | 12 of 12 | 744 | -4% |
+| Larval Acid | 18512 | 52s 66c | 2026-12-27 18:43 UTC | 51s 33c | 51s 33c | steady | 12 of 12 | 697 | +0% |
+| Leaded Vial | 3372 | 49c | 2026-12-27 18:43 UTC | 49c | 46c | steady | 12 of 12 | 11284 | +11% |
+| Leather Tourniquet | 255721 | 1s 25c | 2026-12-27 18:43 UTC | 1s 26c | 1s 25c | steady | 12 of 12 | 130 | +1% |
+| Lesser Moonstone | 1705 | 8s 0c | 2026-12-27 18:43 UTC | 7s 46c | 7s 50c | moving | 12 of 12 | 730 | -9% |
+| Lightning Eel | 13757 | 10c | 2026-12-27 18:43 UTC | 10c | 10c | volatile | 12 of 12 | 3457 | +0% |
+| Long Elegant Feather | 4589 | 33s 0c | 2026-12-27 18:43 UTC | 31s 50c | 26s 48c | moving | 12 of 12 | 1002 | +30% |
+| Magenta Dye | 249430 | 19s 69c | 2026-12-27 18:43 UTC | 20s 66c | 20s 80c | moving | 12 of 12 | 1464 | -16% |
+| Malachite | 774 | 17c | 2026-12-27 18:43 UTC | 15c | 16c | steady | 12 of 12 | 4840 | -6% |
+| Mild Spices | 2678 | 9c | 2026-12-27 18:43 UTC | 7c | 6c | volatile | 12 of 12 | 5386 | +40% |
+| Moss Agate | 1206 | 7s 99c | 2026-12-27 18:43 UTC | 7s 99c | 8s 75c | moving | 12 of 12 | 1477 | -24% |
+| Naga Scale | 7072 | 1s 48c | 2026-12-27 18:43 UTC | 1s 48c | 1s 50c | steady | 12 of 12 | 846 | -1% |
+| Oily Blackmouth | 6358 | 7s 40c | 2026-12-27 18:43 UTC | 6s 4c | 3s 51c | volatile | 12 of 12 | 7382 | +86% |
+| Orange Dye | 6261 | 11s 9c | 2026-12-27 18:43 UTC | 9s 98c | 10s 63c | steady | 12 of 12 | 426 | -10% |
+| Pink Dye | 10290 | 14s 99c | 2026-12-27 18:43 UTC | 11s 37c | 14s 97c | volatile | 12 of 12 | 137 | -43% |
+| Potent Anti-Venom | 255715 | 2s 10c | 2026-12-27 18:43 UTC | 3s 74c | 5s 92c | volatile | 12 of 12 | 1057 | -48% |
+| Powerful Mojo | 12804 | 83s 86c | 2026-12-27 18:43 UTC | 83s 43c | 78s 77c | moving | 12 of 12 | 620 | +72% |
+| Powerful Poultice | 255719 | 1g 37s 40c | 2026-12-27 18:43 UTC | 1g 24s 84c | 1g 24s 92c | moving | 12 of 12 | 187 | +0% |
+| Purple Dye | 4342 | 25s 65c | 2026-12-27 18:43 UTC | 24s 32c | 24s 75c | moving | 12 of 12 | 274 | -2% |
+| Red Dye | 2604 | 51c | 2026-12-27 18:43 UTC | 63c | 62c | moving | 12 of 12 | 3713 | +7% |
+| Righteous Orb | 12811 | 2g 44s 99c | 2026-12-27 18:43 UTC | 2g 47s 99c | 2g 84s 12c | steady | 12 of 12 | 626 | -18% |
+| Shadowgem | 1210 | 3s 0c | 2026-12-27 18:43 UTC | 3s 62c | 3s 52c | moving | 12 of 12 | 1116 | +3% |
+| Sharp Claw | 5635 | 95c | 2026-12-27 18:43 UTC | 67c | 55c | moving | 12 of 12 | 963 | +29% |
+| Simple Poultice | 255716 | 28c | 2026-12-27 18:43 UTC | 28c | 28c | steady | 12 of 12 | 1554 | +0% |
+| Simple Wood | 4470 | 41c | 2026-12-27 18:43 UTC | 58c | 43c | moving | 12 of 12 | 4946 | +41% |
+| Small Flame Sac | 4402 | 1g 1s 0c | 2026-12-27 18:43 UTC | 90s 49c | 81s 49c | moving | 12 of 12 | 1458 | +24% |
+| Small Lustrous Pearl | 5498 | 2s 7c | 2026-12-27 18:43 UTC | 2s 20c | 2s 13c | steady | 12 of 12 | 1058 | +8% |
+| Small Venom Sac | 1475 | 1s 14c | 2026-12-27 18:43 UTC | 1s 14c | 1s 16c | moving | 12 of 12 | 514 | -13% |
+| Soothing Spices | 3713 | 1s 85c | 2026-12-27 18:43 UTC | 1s 68c | 1s 68c | moving | 12 of 12 | 5552 | -3% |
+| Star Ruby | 7910 | 52s 97c | 2026-12-27 18:43 UTC | 52s 88c | 52s 75c | steady | 12 of 12 | 794 | +2% |
+| Star Wood | 11291 | 47s 99c | 2026-12-27 18:43 UTC | 42s 40c | 43s 4c | steady | 12 of 12 | 111 | -1% |
+| Stonescale Eel | 13422 | 1s 60c | 2026-12-27 18:43 UTC | 1s 55c | 1s 55c | steady | 12 of 12 | 11612 | +1% |
+| Stonescale Oil | 13423 | 1s 85c | 2026-12-27 18:43 UTC | 1s 49c | 1s 53c | moving | 12 of 12 | 15455 | -8% |
+| Strong Flux | 3466 | 18s 68c | 2026-12-27 18:43 UTC | 18s 29c | 18s 29c | steady | 12 of 12 | 484 | +2% |
+| Sulfuric Acid | 249410 | 1g 80s 12c | 2026-12-27 18:43 UTC | 82s 99c | 60s 67c | moving | 12 of 12 | 1161 | +57% |
+| Superior Poultice | 255718 | 1s 29c | 2026-12-27 18:43 UTC | 1s 48c | 1s 34c | moving | 12 of 12 | 988 | +18% |
+| Surgical Tourniquet | 255722 | 1g 13s 68c | 2026-12-27 18:43 UTC | 16s 92c | 19s 48c | volatile | 12 of 12 | 208 | -38% |
+| Swollen Venom Sac | 255645 | 21s 75c | 2026-12-27 18:43 UTC | 21s 37c | 22s 35c | moving | 12 of 12 | 270 | -9% |
+| Thick Logs | 272941 | 13g 98s 0c | 2026-12-27 18:43 UTC | 14g 98s 50c | 14g 98s 99c | steady | 11 of 12 | 10 | +0% |
+| Tigerseye | 818 | 2s 9c | 2026-12-27 18:43 UTC | 2s 44c | 2s 9c | moving | 12 of 12 | 1274 | +43% |
+| Torbernite | 248820 | 1g 55s 98c | 2026-12-27 18:43 UTC | 1g 55s 49c | 1g 81s 83c | moving | 12 of 12 | 256 | -25% |
+| Viridian Dye | 249431 | 14s 80c | 2026-12-27 18:43 UTC | 14s 74c | 14s 37c | moving | 12 of 12 | 3107 | +17% |
+| Weak Flux | 2880 | 98c | 2026-12-27 18:43 UTC | 1s 20c | 1s 9c | moving | 12 of 12 | 1630 | +12% |
+| Whimsyfin | 251524 | 27s 16c | 2026-12-27 18:43 UTC | 20s 80c | 20s 80c | moving | 12 of 12 | 1828 | +1% |
+| Wicked Claw | 8146 | 5s 39c | 2026-12-27 18:43 UTC | 5s 7c | 5s 7c | steady | 12 of 12 | 850 | +0% |
+| Woolen Tourniquet | 255720 | 70c | 2026-12-27 18:43 UTC | 1s 87c | 75c | volatile | 12 of 12 | 191 | +160% |
+| Yellow Dye | 4341 | 1s 40c | 2026-12-27 18:43 UTC | 1s 46c | 2s 66c | volatile | 12 of 12 | 600 | -62% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

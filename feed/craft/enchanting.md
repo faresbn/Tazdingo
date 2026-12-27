@@ -11,6 +11,8 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Idol of Swiftness | 300 | 279250 | 1 | 165g 77s 72c | 123g 78s 17c | 41g 99s 55c | Auctionator |
 | Arcane Forge | 300 | 279987 | 1 | 18g 75s 48c | 17g 2s 30c | 1g 73s 18c | Auctionator |
 | Lesser Eternal Wand | 245 | 249232 | 1 | 3g 11s 0c | 1g 82s 26c | 1g 28s 74c | Auctionator |
+| Greater Eternal Wand | 275 | 249237 | 1 | 7g 90s 99c | 7g 1s 93c | 89s 6c | Auctionator |
+| Twisted Nether Wand | 185 | 249144 | 1 | 2g 3s 0c | 1g 28s 12c | 74s 88c | Auctionator |
 | Dreambough Wand | 215 | 249234 | 1 | 1g 99s 0c | 1g 66s 45c | 32s 55c | Auctionator |
 | Enchanted Thorium | 250 | 12655 | 1 | 1g 8s 72c | 93s 85c | 14s 87c | Auctionator |
 | Arcane Salvager | 140 | 279985 | 1 | 81s 53c | 71s 21c | 10s 32c | Auctionator |
