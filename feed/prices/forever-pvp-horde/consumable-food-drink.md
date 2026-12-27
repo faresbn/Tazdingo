@@ -243,6 +243,7 @@
 | Wild Hog Shank | 3771 | 50c | 2026-12-26 13:21 UTC | 50c | 50c | steady | 12 of 12 | 384 | +0% |
 | Wild Ricecake | 16169 | 1s 0c | 2026-11-29 | 1s 0c |  | too new | 0 of 12 |  |  |
 | Winter Kimchi | 22324 | 40s 0c | 2026-12-26 13:21 UTC | 40s 0c | 40s 0c | steady | 3 of 12 | 20 |  |
+| Wizbang's Special Brew | 11846 | 3s 78c | 2026-12-26 07:48 UTC | 3s 78c |  | too new | 1 of 12 | 79 |  |
 | Zaalanarr Sharp | 252023 | 1s 0c | 2026-11-13 | 1s 0c |  | steady | 0 of 12 |  |  |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

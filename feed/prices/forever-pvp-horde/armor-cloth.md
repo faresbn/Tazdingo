@@ -1174,6 +1174,7 @@
 | Blackflame Cape | 13109 | 2g 89s 0c | 2026-12-26 13:21 UTC | 1g 98s 99c | 1g 99s 49c | moving | 12 of 12 | 15 | -1% |
 | Blackforge Cape | 6424 | 43s 78c | 2026-12-26 13:21 UTC | 44s 50c | 44s 50c | steady | 11 of 12 | 17 | +2% |
 | Blackmetal Cape | 9512 | 10g 45s 0c | 2026-12-26 13:21 UTC | 8g 78s 93c | 8g 94s 42c | volatile | 12 of 12 | 16 | -36% |
+| Blackmoss Robes | 284167 | 40g 25s 15c | 2026-12-26 13:21 UTC | 37g 75s 15c |  | too new | 2 of 12 | 2 |  |
 | Blisterbane Wrap | 12552 | 26g 99s 99c | 2026-12-26 13:21 UTC | 26g 24s 99c | 24g 24s 99c | volatile | 12 of 12 | 5 | +48% |
 | Bloodlust Cape | 14801 | 1g 40s 95c | 2026-12-26 13:21 UTC | 1g 26s 99c | 1g 21s 98c | steady | 12 of 12 | 18 | +10% |
 | Bloodspattered Cloak | 15490 | 1s 25c | 2026-12-26 07:48 UTC | 1s 21c | 1s 49c | moving | 12 of 12 | 5 | -34% |
@@ -1476,6 +1477,7 @@
 | Blue Linen Vest | 6240 | 3s 0c | 2026-12-26 13:21 UTC | 3s 0c | 3s 21c | moving | 12 of 12 | 102 | -19% |
 | Blue Overalls | 6263 | 37s 95c | 2026-12-26 13:21 UTC | 41s 4c | 38s 97c | moving | 11 of 12 | 50 | +5% |
 | Bluegill Sandals | 1560 | 2g 50s 99c | 2026-12-26 07:48 UTC | 2g 98s 48c | 2g 98s 99c | moving | 8 of 12 | 2 | +0% |
+| Bog Boots | 7095 | 17g 95s 97c | 2026-12-26 07:48 UTC | 17g 96s 48c |  | too new | 2 of 12 | 2 |  |
 | Bog Pickers | 282655 | 8g 99s 96c | 2026-12-26 13:21 UTC | 12g 99s 50c | 19g 0s 0c | volatile | 12 of 12 | 6 | -42% |
 | Bonecaster's Belt | 14304 | 1g 17s 60c | 2026-12-26 13:21 UTC | 1g 22s 48c | 1g 21s 43c | steady | 12 of 12 | 40 | +5% |
 | Bonecaster's Belt of Arcane Protection | 14304 | 1g 17s 60c | 2026-12-26 07:48 UTC | 1g 23s 64c | 1g 25s 1c | steady | 4 of 12 | 1 | -23% |
@@ -9465,6 +9467,7 @@
 | Necromancer Leggings | 2277 | 3g 0s 99c | 2026-12-26 13:21 UTC | 4g 7s 98c | 3g 90s 0c | moving | 12 of 12 | 18 | +11% |
 | Neophyte's Boots | 51 | 1g 0s 0c | 2026-12-26 13:21 UTC | 87s 49c | 1g 0s 0c | volatile | 12 of 12 | 6 | -87% |
 | Neophyte's Pants | 52 | 88s 88c | 2026-12-25 05:21 UTC | 55s 55c | 49s 48c | volatile | 10 of 12 | 4 | +12% |
+| Neophyte's Robe | 6098 | 3g 70s 0c | 2026-12-26 07:48 UTC | 3g 70s 0c |  | too new | 2 of 12 | 1 |  |
 | Neophyte's Robe | 6144 | 49s 3c | 2026-12-25 05:21 UTC | 1g 5s 25c | 1g 0s 0c | volatile | 11 of 12 | 3 | +51% |
 | Nightscape Cloak | 8195 | 1g 23s 99c | 2026-12-26 13:21 UTC | 1g 5s 19c | 1g 3s 91c | steady | 12 of 12 | 73 | +5% |
 | Nightshade Cloak | 10224 | 1g 68s 49c | 2026-12-26 13:21 UTC | 1g 69s 69c | 1g 64s 99c | steady | 12 of 12 | 74 | +5% |

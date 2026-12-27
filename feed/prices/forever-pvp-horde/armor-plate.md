@@ -4569,7 +4569,9 @@
 | Pauldrons of the Stone Guardian | 287042 | 19g 99s 99c | 2026-12-26 13:21 UTC | 16g 22s 49c | 19g 10s 26c | volatile | 12 of 12 | 8 | -39% |
 | Plated Fist of Hakoo | 13071 | 6g 0s 97c | 2026-12-26 13:21 UTC | 6g 0s 97c | 5g 94s 98c | moving | 11 of 12 | 16 | +21% |
 | Platemail Armor | 8094 | 6g 54s 96c | 2026-12-25 05:21 UTC | 6g 54s 96c |  | too new | 1 of 12 | 1 |  |
+| Platemail Belt | 8088 | 3g 20s 4c | 2026-12-25 05:21 UTC | 3g 20s 4c |  | too new | 1 of 12 | 1 |  |
 | Platemail Boots | 8089 | 4g 81s 92c | 2026-12-25 05:21 UTC | 4g 81s 92c |  | too new | 1 of 12 | 1 |  |
+| Platemail Bracers | 8090 | 3g 22s 44c | 2026-12-25 05:21 UTC | 3g 22s 44c |  | too new | 1 of 12 | 1 |  |
 | Platemail Gloves | 8091 | 3g 23s 64c | 2026-12-25 05:21 UTC | 3g 23s 64c |  | too new | 1 of 12 | 1 |  |
 | Platemail Helm | 8092 | 4g 88s 2c | 2026-12-25 05:21 UTC | 2g 99s 0c | 2g 99s 0c | moving | 5 of 12 | 1 |  |
 | Platemail Leggings | 8093 | 6g 52s 44c | 2026-12-25 05:21 UTC | 6g 52s 44c |  | too new | 1 of 12 | 1 |  |

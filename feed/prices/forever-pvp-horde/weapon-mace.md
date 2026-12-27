@@ -1219,6 +1219,7 @@
 | Viking Warhammer | 1721 | 4g 85s 0c | 2026-12-26 13:21 UTC | 3g 98s 99c | 3g 94s 0c | steady | 12 of 12 | 14 | +2% |
 | Viscous Hammer | 13045 | 15g 50s 40c | 2026-12-26 13:21 UTC | 13g 10s 0c | 10g 72s 49c | moving | 12 of 12 | 12 | +29% |
 | Volcanic Hammer | 12792 | 10g 11s 99c | 2026-12-26 13:21 UTC | 12g 34s 79c | 8g 97s 49c | moving | 10 of 12 | 10 | +38% |
+| War Hammer | 2525 | 13g 21s 33c | 2026-12-26 07:48 UTC | 9g 78s 48c |  | too new | 2 of 12 | 1 |  |
 | War Maul | 2533 | 56g 3s 40c | 2026-12-26 07:48 UTC | 40g 83s 90c |  | too new | 2 of 12 | 1 |  |
 | Weighted Sap | 1926 | 99s 0c | 2026-12-26 13:21 UTC | 99s 0c | 89s 0c | moving | 7 of 12 | 4 | +16% |
 | Wicked Blackjack | 827 | 25g 15s 0c | 2026-12-26 07:48 UTC | 1g 15s 0c | 57s 50c | volatile | 8 of 12 | 1 | +188% |

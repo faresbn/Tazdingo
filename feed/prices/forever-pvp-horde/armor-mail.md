@@ -1665,7 +1665,13 @@
 | Brigade Pauldrons of the Tiger | 9934 | 1g 86s 14c | 2026-12-23 19:07 UTC | 1g 39s 47c | 1g 60s 3c | moving | 10 of 12 | 2 | -26% |
 | Brigade Pauldrons of the Whale | 9934 | 1g 0s 0c | 2026-12-26 13:21 UTC | 68s 97c | 68s 99c | moving | 6 of 12 | 1 | -18% |
 | Brigade Pauldrons of the Wolf | 9934 | 1g 40s 0c | 2026-12-26 07:48 UTC | 1g 40s 0c | 1g 40s 0c | moving | 6 of 12 | 1 | -30% |
+| Brigandine Belt | 2424 | 5g 15s 4c | 2026-12-25 05:21 UTC | 5g 15s 4c |  | too new | 1 of 12 | 1 |  |
+| Brigandine Boots | 2426 | 8g 69s 84c | 2026-12-25 05:21 UTC | 8g 69s 84c |  | too new | 1 of 12 | 1 |  |
+| Brigandine Bracers | 2427 | 4g 83s 48c | 2026-12-25 05:21 UTC | 4g 83s 48c |  | too new | 1 of 12 | 1 |  |
 | Brigandine Gloves | 2428 | 4g 85s 28c | 2026-12-25 05:21 UTC | 4g 85s 28c |  | too new | 1 of 12 | 1 |  |
+| Brigandine Helm | 3894 | 7g 19s 64c | 2026-12-25 05:21 UTC | 7g 19s 64c |  | too new | 1 of 12 | 1 |  |
+| Brigandine Leggings | 2425 | 10g 33s 80c | 2026-12-25 05:21 UTC | 10g 33s 80c |  | too new | 1 of 12 | 1 |  |
+| Brigandine Vest | 2423 | 10g 26s 48c | 2026-12-25 05:21 UTC | 10g 26s 48c |  | too new | 1 of 12 | 1 |  |
 | Broodwatcher's Clenchers | 275619 | 21g 0s 0c | 2026-12-26 13:21 UTC | 21g 0s 0c |  | too new | 1 of 12 | 1 |  |
 | Burnished Boots | 2991 | 24s 0c | 2026-12-26 13:21 UTC | 17s 97c | 16s 98c | moving | 12 of 12 | 14 | +20% |
 | Burnished Bracers | 3211 | 5s 0c | 2026-12-26 13:21 UTC | 5s 93c | 6s 85c | moving | 12 of 12 | 40 | -19% |

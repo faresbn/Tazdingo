@@ -8147,6 +8147,7 @@
 | Ranger Wristguards of the Wolf | 7484 | 1g 42s 99c | 2026-12-23 19:07 UTC | 62s 0c | 62s 0c | steady | 3 of 12 | 1 | +16% |
 | Raptor Hide Belt | 4456 | 19s 0c | 2026-12-26 13:21 UTC | 26s 5c | 22s 0c | volatile | 12 of 12 | 29 | +54% |
 | Raptor Hide Harness | 4455 | 47s 0c | 2026-12-26 13:21 UTC | 35s 9c | 35s 0c | moving | 10 of 12 | 56 | +3% |
+| Ratty Old Belt | 6147 | 19g 0s 0c | 2026-12-26 07:48 UTC | 19g 0s 0c |  | too new | 2 of 12 | 1 |  |
 | Ravaged Leather Leggings | 282009 | 3g 58s 34c | 2026-12-11 15:28 UTC | 3g 72s 15c |  | steady | 0 of 12 |  |  |
 | Rawhide Belt | 1795 | 2s 99c | 2026-12-26 07:48 UTC | 2s 50c | 2s 48c | steady | 11 of 12 | 4 | +1% |
 | Rawhide Boots | 1796 | 6s 0c | 2026-12-26 13:21 UTC | 6s 50c | 6s 58c | moving | 12 of 12 | 6 | -1% |

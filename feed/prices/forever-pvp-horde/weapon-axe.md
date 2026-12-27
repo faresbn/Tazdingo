@@ -1139,6 +1139,7 @@
 | Stalvan's Reaper | 934 | 6g 99s 0c | 2026-12-26 13:21 UTC | 4g 24s 24c | 3g 44s 50c | volatile | 12 of 12 | 12 | +84% |
 | Steelclaw Reaver | 7761 | 7g 79s 99c | 2026-12-26 13:21 UTC | 6g 47s 0c | 5g 44s 50c | volatile | 12 of 12 | 10 | +28% |
 | Stone War Axe | 1828 | 16s 49c | 2026-12-26 13:21 UTC | 17s 0c | 16s 57c | steady | 12 of 12 | 6 | +4% |
+| Stonesplinter Axe | 2265 | 8g 99s 99c | 2026-12-26 13:21 UTC | 8g 99s 99c |  | too new | 2 of 12 | 2 |  |
 | Supercharger Battle Axe | 9486 | 8g 50s 0c | 2026-12-26 13:21 UTC | 7g 32s 48c | 7g 0s 0c | moving | 11 of 12 | 9 | +13% |
 | Tabar | 1196 | 43s 56c | 2026-12-26 13:21 UTC | 36s 77c | 50s 50c | volatile | 12 of 12 | 9 | -54% |
 | The Minotaur | 9481 | 7g 90s 89c | 2026-12-26 13:21 UTC | 7g 46s 44c | 8g 45s 94c | volatile | 12 of 12 | 6 | -51% |

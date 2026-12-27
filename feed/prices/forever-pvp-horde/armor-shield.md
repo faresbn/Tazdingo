@@ -542,6 +542,7 @@
 | Combat Shield | 4065 | 69s 90c | 2026-12-26 13:21 UTC | 53s 97c | 53s 97c | steady | 12 of 12 | 20 | +1% |
 | Cracked Buckler | 2212 | 19s 99c | 2026-12-26 07:48 UTC | 7s 75c | 7s 29c | moving | 12 of 12 | 10 | +11% |
 | Crested Buckler | 3990 | 83s 0c | 2026-12-26 13:21 UTC | 83s 0c | 83s 0c | steady | 12 of 12 | 6 | -1% |
+| Crested Heater Shield | 2451 | 11g 73s 70c | 2026-12-25 05:21 UTC | 11g 73s 70c |  | too new | 1 of 12 | 1 |  |
 | Crusader's Shield | 10195 | 1g 96s 76c | 2026-12-26 13:21 UTC | 1g 97s 60c | 1g 93s 98c | steady | 12 of 12 | 18 | +2% |
 | Crusader's Shield of Agility | 10195 | 5g 96s 77c | 2026-12-26 07:48 UTC | 5g 96s 77c | 5g 96s 77c | moving | 3 of 12 | 1 |  |
 | Crusader's Shield of Arcane Protection | 10195 | 2g 50s 0c | 2026-12-23 19:07 UTC | 2g 50s 0c | 2g 35s 98c | steady | 3 of 12 | 1 |  |
@@ -1967,6 +1968,7 @@
 | Nomad Buckler of the Tiger | 9753 | 7s 48c | 2026-12-26 13:21 UTC | 7s 99c | 49s 44c | volatile | 8 of 12 | 2 | -84% |
 | Nomad Buckler of the Whale | 9753 | 11s 0c | 2026-12-26 07:48 UTC | 19s 0c | 17s 80c | volatile | 10 of 12 | 2 | +14% |
 | Nomad Buckler of the Wolf | 9753 | 15s 0c | 2026-12-26 13:21 UTC | 15s 0c | 25s 0c | volatile | 9 of 12 | 1 | -57% |
+| Ornate Buckler | 17190 | 21g 44s 16c | 2026-12-25 05:21 UTC | 21g 44s 16c |  | too new | 1 of 12 | 1 |  |
 | Ornate Shield | 10362 | 2g 47s 89c | 2026-12-26 13:21 UTC | 2g 47s 99c | 2g 48s 0c | steady | 12 of 12 | 24 | +0% |
 | Ornate Shield of Agility | 10362 | 2g 47s 99c | 2026-12-23 10:27 UTC | 2g 47s 99c |  | too new | 2 of 12 | 2 |  |
 | Ornate Shield of Arcane Protection | 10362 | 2g 47s 90c | 2026-12-25 05:21 UTC | 2g 98s 95c | 2g 49s 89c | moving | 5 of 12 | 1 | +20% |

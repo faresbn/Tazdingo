@@ -277,6 +277,7 @@
 | Prince Magni Bronzebeard's Silver Coin | 286275 | 6g 23s 0c | 2026-12-23 10:27 UTC | 6g 30s 65c | 6g 23s 0c | volatile | 3 of 12 | 1 | +110% |
 | Prismatic Basilisk Scale | 4092 | 12s 99c | 2026-12-26 07:48 UTC | 12s 99c | 12s 97c | steady | 12 of 12 | 24 | +0% |
 | Pristine Raptor Skull | 4588 | 14s 0c | 2026-12-26 13:21 UTC | 9s 0c | 9s 0c | steady | 12 of 12 | 37 | -1% |
+| Prowler Teeth | 777 | 1s 0c | 2026-12-26 07:48 UTC | 1s 0c |  | too new | 1 of 12 | 1 |  |
 | Pumice Chunk | 229056 | 79s 0c | 2026-12-25 08:32 UTC | 77s 0c | 70s 0c | steady | 11 of 12 | 5 | +10% |
 | Punctured Dew Gland | 8429 | 9s 66c | 2026-12-26 13:21 UTC | 9s 66c | 9s 0c | moving | 11 of 12 | 25 | +14% |
 | Rabbit's Foot | 3300 | 9c | 2026-12-26 07:48 UTC | 10c | 10c | moving | 12 of 12 | 58 | +11% |
