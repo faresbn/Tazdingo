@@ -12,7 +12,7 @@
 | Dream Dust | 11176 | 27s 40c | 2026-12-27 18:43 UTC | 25s 89c | 25s 83c | steady | 11 of 11 | 9003 | +0% |
 | Golden Rod | 11128 | 25s 49c | 2026-12-27 18:43 UTC | 24s 38c | 23s 28c | moving | 11 of 11 | 225 | +11% |
 | Greater Astral Essence | 11082 | 34s 79c | 2026-12-27 18:43 UTC | 29s 44c | 29s 87c | moving | 11 of 11 | 2134 | -17% |
-| Greater Eternal Essence | 16203 | 3g 39s 99c | 2026-12-27 18:43 UTC | 3g 26s 68c | 3g 13s 37c | steady | 11 of 11 | 2837 | +4% |
+| Greater Eternal Essence | 16203 | 3g 49s 49c | 2026-12-27 18:43 UTC | 3g 26s 68c | 3g 13s 37c | steady | 11 of 11 | 2837 | +4% |
 | Greater Magic Essence | 10939 | 5s 86c | 2026-12-27 18:43 UTC | 5s 68c | 5s 50c | steady | 11 of 11 | 3551 | +5% |
 | Greater Mystic Essence | 11135 | 18s 58c | 2026-12-27 18:43 UTC | 18s 98c | 19s 39c | steady | 11 of 11 | 1154 | -5% |
 | Greater Nether Essence | 11175 | 1g 97s 88c | 2026-12-27 18:43 UTC | 1g 72s 40c | 1g 72s 0c | steady | 11 of 11 | 2242 | +0% |

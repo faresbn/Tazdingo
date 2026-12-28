@@ -15,7 +15,7 @@
 | Essence of Air | 7082 | 38s 0c | 2026-12-27 18:43 UTC | 37s 50c | 40s 54c | moving | 11 of 11 | 2244 | -38% |
 | Essence of Earth | 7076 | 1g 30s 0c | 2026-12-27 18:43 UTC | 1g 8s 89c | 1g 1s 55c | moving | 11 of 11 | 1067 | +15% |
 | Essence of Fire | 7078 | 68s 97c | 2026-12-27 18:43 UTC | 52s 38c | 43s 0c | moving | 11 of 11 | 2167 | +31% |
-| Essence of Undeath | 12808 | 76s 38c | 2026-12-27 18:43 UTC | 73s 39c | 70s 75c | moving | 11 of 11 | 943 | +1% |
+| Essence of Undeath | 12808 | 76s 38c | 2026-12-27 18:43 UTC | 73s 14c | 70s 75c | moving | 11 of 11 | 943 | +0% |
 | Essence of Water | 7080 | 3g 47s 82c | 2026-12-27 18:43 UTC | 3g 48s 91c | 3g 58s 0c | steady | 11 of 11 | 1088 | -4% |
 | Globe of Water | 7079 | 4s 0c | 2026-12-27 18:43 UTC | 4s 1c | 4s 0c | steady | 11 of 11 | 1128 | +0% |
 | Heart of Fire | 7077 | 82s 0c | 2026-12-27 18:43 UTC | 82s 4c | 72s 95c | moving | 11 of 11 | 864 | +35% |
