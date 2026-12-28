@@ -80,7 +80,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Black Mageweave Headband | 205 | 10024 | 1 | 1g 6s 48c | 1g 1s 11c | 5s 37c | Auctionator |
 | Azure Silk Gloves | 120 | 4319 | 1 | 45s 83c | 41s 1c | 4s 82c | Auctionator |
 | Stormcloth Shoulders | 200 | 10038 | 1 | 1g 90s 28c | 1g 85s 91c | 4s 37c | Auctionator |
-| Green Linen Bracers | 60 | 4308 | 1 | 7s 8c | 3s 6c | 4s 2c | Auctionator |
+| Green Linen Bracers | 35 | 4308 | 1 | 7s 8c | 3s 6c | 4s 2c | Auctionator |
 | Woolen Reagent Bag | 70 | 253667 | 1 | 1g 99s 49c | 1g 95s 51c | 3s 98c | Auctionator |
 | Linen Reagent Bag | 5 | 253664 | 1 | 8s 29c | 4s 32c | 3s 97c | Auctionator |
 | Bolt of Runecloth | 210 | 14048 | 1 | 27s 75c | 23s 80c | 3s 95c | Auctionator |
@@ -90,14 +90,14 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Red Linen Shirt | 25 | 2575 | 1 | 4s 45c | 1s 84c | 2s 61c | Auctionator |
 | Dark Silk Shirt | 120 | 4333 | 1 | 27s 92c | 25s 34c | 2s 58c | Auctionator |
 | Brown Linen Robe | 25 | 6238 | 1 | 4s 0c | 1s 96c | 2s 4c | Auctionator |
-| Linen Boots | 65 | 2569 | 1 | 4s 64c | 2s 67c | 1s 97c | Auctionator |
-| Barbaric Linen Vest | 65 | 2578 | 1 | 5s 75c | 4s 19c | 1s 56c | Auctionator |
+| Linen Boots | 40 | 2569 | 1 | 4s 64c | 2s 67c | 1s 97c | Auctionator |
+| Barbaric Linen Vest | 40 | 2578 | 1 | 5s 75c | 4s 19c | 1s 56c | Auctionator |
 | Bolt of Mageweave | 140 | 4339 | 1 | 20s 37c | 18s 95c | 1s 42c | Auctionator |
 | Black Mageweave Shoulders | 205 | 10027 | 1 | 1g 2s 50c | 1g 1s 11c | 1s 39c | Auctionator |
 | Bolt of Silk Cloth | 100 | 4305 | 1 | 8s 67c | 7s 56c | 1s 11c | Auctionator |
 | Enchanter's Cowl | 130 | 4322 | 1 | 44s 6c | 42s 99c | 1s 7c | Auctionator |
 | Bolt of Woolen Cloth | 55 | 2997 | 1 | 7s 54c | 6s 54c | 1s 0c | Auctionator |
-| Reinforced Linen Cape | 60 | 2580 | 1 | 2s 28c | 1s 54c | 74c | Auctionator |
+| Reinforced Linen Cape | 35 | 2580 | 1 | 2s 28c | 1s 54c | 74c | Auctionator |
 | Linen Cloak | 1 | 2570 | 1 | 1s 24c | 72c | 52c | Auctionator |
 | Blue Linen Vest | 35 | 6240 | 1 | 2s 88c | 2s 46c | 42c | Auctionator |
 | Bolt of Linen Cloth | 1 | 2996 | 1 | 62c | 36c | 26c | Auctionator |
