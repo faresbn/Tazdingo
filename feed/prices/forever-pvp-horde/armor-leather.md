@@ -2398,7 +2398,7 @@
 | Feathered Breastplate | 8349 | 4g 89s 92c | 2026-12-27 18:43 UTC | 4g 90s 35c | 4g 89s 92c | moving | 11 of 11 | 28 | -11% |
 | Feathered Headdress | 3011 | 2g 99s 99c | 2026-12-27 18:43 UTC | 3g 43s 0c | 1g 99s 99c | volatile | 6 of 11 | 1 | +243% |
 | Feathermoon Headdress | 13113 | 4g 99s 69c | 2026-12-27 18:43 UTC | 5g 91s 22c | 5g 48s 6c | moving | 11 of 11 | 12 | +13% |
-| Feet of the Lynx | 1121 | 9g 88s 99c | 2026-12-27 18:43 UTC | 9g 14s 70c | 8g 90s 0c | moving | 11 of 11 | 21 | +24% |
+| Feet of the Lynx | 1121 | 9g 88s 99c | 2026-12-27 18:43 UTC | 9g 14s 69c | 8g 90s 0c | moving | 11 of 11 | 21 | +24% |
 | Feral Bindings | 15306 | 7s 99c | 2026-12-27 18:43 UTC | 7s 98c | 9s 0c | moving | 11 of 11 | 50 | -16% |
 | Feral Bindings of Agility | 15306 | 1g 14s 0c | 2026-12-27 18:43 UTC | 1g 5s 49c | 1g 14s 0c | moving | 11 of 11 | 4 | -25% |
 | Feral Bindings of Arcane Protection | 15306 | 15s 0c | 2026-12-27 18:43 UTC | 7s 98c | 9s 99c | moving | 5 of 11 | 3 | -27% |

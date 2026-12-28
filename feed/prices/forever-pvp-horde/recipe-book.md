@@ -23,7 +23,7 @@
 | Libram of Protection | 18334 | 24c | 2026-12-27 18:43 UTC | 3s 41c | 4s 49c | volatile | 11 of 11 | 138 | +10% |
 | Libram of Rapidity | 18332 | 10g 0s 0c | 2026-12-27 18:43 UTC | 8g 94s 43c | 1g 89s 86c | volatile | 11 of 11 | 209 | +656% |
 | Libram of Resilience | 11736 | 1s 9c | 2026-12-27 18:43 UTC | 14s 57c | 13s 0c | volatile | 11 of 11 | 123 | +13% |
-| Libram of Rumination | 11732 | 2c | 2026-12-27 18:43 UTC | 7s 79c | 1s 0c | volatile | 11 of 11 | 115 | +679% |
+| Libram of Rumination | 11732 | 40s 89c | 2026-12-27 18:43 UTC | 27s 73c | 1s 0c | volatile | 11 of 11 | 115 | +2673% |
 | Libram of Tenacity | 11734 | 99c | 2026-12-27 18:43 UTC | 99c | 1s 0c | volatile | 11 of 11 | 77 | -44% |
 | Libram of Voracity | 11737 | 77g 0s 50c | 2026-12-27 18:43 UTC | 69g 93s 99c | 61g 0s 90c | moving | 11 of 11 | 71 | +54% |
 | Tome of Arcane Brilliance | 18600 | 1g 20s 0c | 2026-12-27 18:43 UTC | 1g 19s 93c | 1g 19s 91c | steady | 11 of 11 | 142 | +0% |

@@ -12,7 +12,7 @@ At least 20% under the usual price. Exceptional ones are at least 30% under and 
 
 | Item | ID | Latest | Usual | Under usual | Exceptional | Confidence | Recorded at |
 |---|---|---|---|---|---|---|---|
-| Waylaid Crate: Flowering Artisan Herbs | 248696 | 68c | 1s 10c | 38% |  | high | 2026-12-27 18:43 UTC |
+| Waylaid Crate: Flowering Artisan Herbs | 248696 | 69c | 1s 10c | 37% |  | high | 2026-12-27 18:43 UTC |
 
 ## Recorded below what a vendor pays
 

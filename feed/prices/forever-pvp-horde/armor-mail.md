@@ -8882,7 +8882,7 @@
 | Scarlet Chestpiece | 10328 | 47g 50s 99c | 2026-12-27 18:43 UTC | 49g 25s 48c | 50g 99s 98c | moving | 11 of 11 | 8 | -15% |
 | Scarlet Gauntlets | 10331 | 4g 0s 0c | 2026-12-27 18:43 UTC | 2g 94s 99c | 2g 25s 99c | volatile | 11 of 11 | 27 | +69% |
 | Scarlet Wristguards | 10333 | 45s 99c | 2026-12-27 18:43 UTC | 52s 49c | 47s 0c | moving | 11 of 11 | 38 | +14% |
-| Sentry's Armsplints | 15532 | 23s 33c | 2026-12-27 18:43 UTC | 18s 79c | 18s 77c | steady | 11 of 11 | 34 | -2% |
+| Sentry's Armsplints | 15532 | 23s 33c | 2026-12-27 18:43 UTC | 19s 24c | 18s 77c | steady | 11 of 11 | 34 | +3% |
 | Sentry's Armsplints of Agility | 15532 | 24s 33c | 2026-12-27 18:43 UTC | 24s 33c | 19s 88c | moving | 8 of 11 | 2 | +23% |
 | Sentry's Armsplints of Arcane Protection | 15532 | 24s 33c | 2026-12-27 18:43 UTC | 19s 50c | 19s 0c | steady | 5 of 11 | 1 |  |
 | Sentry's Armsplints of Defense | 15532 | 25s 0c | 2026-12-19 21:49 UTC | 23s 65c | 25s 0c | moving | 5 of 11 | 2 | -15% |
@@ -8917,7 +8917,7 @@
 | Sentry's Armsplints of the Prophet | 15532 | 25s 49c | 2026-12-27 18:43 UTC | 34s 43c |  | too new | 2 of 11 | 1 |  |
 | Sentry's Armsplints of the Tiger | 15532 | 24s 25c | 2026-12-27 18:43 UTC | 50s 29c | 69s 0c | volatile | 11 of 11 | 5 | -45% |
 | Sentry's Armsplints of the Whale | 15532 | 23s 33c | 2026-12-27 18:43 UTC | 19s 0c | 21s 16c | steady | 4 of 11 | 2 |  |
-| Sentry's Armsplints of the Wolf | 15532 | 23s 33c | 2026-12-27 18:43 UTC | 23s 33c | 19s 78c | steady | 5 of 11 | 2 | +18% |
+| Sentry's Armsplints of the Wolf | 15532 | 23s 33c | 2026-12-27 18:43 UTC | 21s 41c | 19s 78c | steady | 5 of 11 | 2 | +8% |
 | Sentry's Gloves | 15527 | 23s 28c | 2026-12-27 18:43 UTC | 18s 67c | 18s 75c | moving | 11 of 11 | 31 | -23% |
 | Sentry's Gloves of Agility | 15527 | 50s 0c | 2026-12-27 18:43 UTC | 1g 16s 95c | 41s 50c | volatile | 10 of 11 | 1 | +258% |
 | Sentry's Gloves of Arcane Protection | 15527 | 28s 30c | 2026-12-27 18:43 UTC | 23s 50c | 25s 0c | moving | 9 of 11 | 1 | -23% |

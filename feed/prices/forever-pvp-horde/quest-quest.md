@@ -13,7 +13,7 @@
 | Basilisk Brain | 8394 | 1g 53s 63c | 2026-12-27 18:43 UTC | 87s 99c | 81s 0c | moving | 11 of 11 | 907 | +13% |
 | Beasts Deck | 19228 | 113g 0s 0c | 2026-12-27 18:43 UTC | 91g 44s 99c | 79g 0s 0c | moving | 11 of 11 | 17 | +22% |
 | Belamoore's Research Journal | 3711 | 1c | 2026-12-27 18:43 UTC | 1c | 1c | steady | 11 of 11 | 70 | +0% |
-| Black Diamond | 11754 | 74c | 2026-12-27 18:43 UTC | 17c | 12c | volatile | 11 of 11 | 12687 | -6% |
+| Black Diamond | 11754 | 74c | 2026-12-27 18:43 UTC | 18c | 12c | volatile | 11 of 11 | 12687 | +12% |
 | Blasted Boar Lung | 8392 | 47s 95c | 2026-12-27 18:43 UTC | 48s 97c | 47s 95c | moving | 11 of 11 | 1346 | +13% |
 | Blood Shard | 5075 | 25c | 2026-12-27 18:43 UTC | 25c | 25c | steady | 11 of 11 | 3035 | +4% |
 | Blue Power Crystal | 11184 | 6s 98c | 2026-12-27 18:43 UTC | 6s 58c | 6s 50c | moving | 11 of 11 | 5487 | +1% |

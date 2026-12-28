@@ -293,7 +293,7 @@
 | Waylaid Crate: Expert Ore | 248692 | 1c | 2026-12-27 18:43 UTC | 1c | 1c | volatile | 11 of 11 | 5125 | -80% |
 | Waylaid Crate: Expert Parts | 248710 | 29s 43c | 2026-12-27 18:43 UTC | 39s 64c | 44s 95c | moving | 11 of 11 | 620 | -26% |
 | Waylaid Crate: Expert Textiles | 248693 | 50c | 2026-12-27 18:43 UTC | 96c | 1s 13c | volatile | 11 of 11 | 2016 | -23% |
-| Waylaid Crate: Flowering Artisan Herbs | 248696 | 68c | 2026-12-27 18:43 UTC | 1s 56c | 1s 10c | volatile | 11 of 11 | 2665 | +174% |
+| Waylaid Crate: Flowering Artisan Herbs | 248696 | 69c | 2026-12-27 18:43 UTC | 1s 56c | 1s 10c | volatile | 11 of 11 | 2665 | +174% |
 | Waylaid Crate: Flowering Expert Herbs | 248691 | 10c | 2026-12-27 18:43 UTC | 5c | 5c | volatile | 11 of 11 | 2322 | -17% |
 | Waylaid Crate: Journeyman Curiosities | 248689 | 8c | 2026-12-27 18:43 UTC | 8c | 16c | volatile | 11 of 11 | 5505 | -84% |
 | Waylaid Crate: Journeyman Fabrics | 248705 | 62s 39c | 2026-12-27 18:43 UTC | 62s 70c | 63s 99c | moving | 11 of 11 | 371 | -3% |
