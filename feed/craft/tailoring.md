@@ -51,7 +51,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Shadoweave Mask | 200 | 10025 | 1 | 1g 98s 98c | 1g 60s 58c | 38s 40c | Auctionator |
 | Azure Stormsewn Handwraps | 55 | 277036 | 1 | 35s 66c | 2s 88c | 32s 78c | Auctionator |
 | Rich Purple Silk Shirt | 150 | 4335 | 1 | 96s 42c | 64s 68c | 31s 74c | Auctionator |
-| Earthen Silk Slippers | 145 | 254013 | 1 | 2g 19s 60c | 1g 88s 91c | 30s 69c | Auctionator |
 | Robes of Arcana | 125 | 5770 | 1 | 90s 46c | 60s 56c | 29s 90c | Auctionator |
 | Earthen Silk Belt | 160 | 7061 | 1 | 6g 69s 50c | 6g 39s 96c | 29s 54c | Auctionator |
 | Cloudy Stormsewn Handwraps | 55 | 277012 | 1 | 26s 71c | 2s 88c | 23s 83c | Auctionator |
@@ -104,6 +103,5 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Bolt of Linen Cloth | 1 | 2996 | 1 | 62c | 36c | 26c | Auctionator |
 | Swarmtender's Footpads | 295 | 275609 | 1 | 29g 99s 99c | 15g 63s 75c | 14g 36s 24c | Auctionator snapshot |
 | Cindercloth Vest | 215 | 14042 | 1 | 6g 89s 99c | 4g 34s 87c | 2g 55s 12c | Auctionator snapshot |
-| Earthen Leggings | 140 | 253999 | 1 | 1g 99s 99c | 1g 76s 91c | 23s 8c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

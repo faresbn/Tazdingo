@@ -40,7 +40,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Mithril Stiletto | 210 | 250611 | 1 | 3g 77s 99c | 2g 38s 95c | 1g 39s 4c | Auctionator |
 | Truesilver Gauntlets | 220 | 7938 | 1 | 4g 94s 99c | 3g 57s 44c | 1g 37s 55c | Auctionator |
 | Golden Scale Gauntlets | 180 | 9366 | 1 | 3g 34s 45c | 2g 2s 66c | 1g 31s 79c | Auctionator |
-| Sterling Silver Leggings | 105 | 250484 | 1 | 2g 8s 99c | 82s 9c | 1g 26s 90c | Auctionator |
 | Thorium Poleaxe | 260 | 250615 | 1 | 35g 32s 27c | 34g 8s 4c | 1g 24s 23c | Auctionator |
 | Shining Mithril Boots | 200 | 250542 | 1 | 2g 92s 98c | 1g 68s 83c | 1g 24s 15c | Auctionator |
 | Steel Spear | 160 | 250605 | 1 | 4g 26s 68c | 3g 37s 12c | 89s 56c | Auctionator |

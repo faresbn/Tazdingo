@@ -20,7 +20,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Crocolisk Gumbo | 120 | 3664 | 1 | 3s 52c | 1s 71c | 1s 81c | Auctionator |
 | Raptor Rouladen | 225 | 250076 | 1 | 9s 66c | 8s 14c | 1s 52c | Auctionator |
 | Tasty Lion Steak | 150 | 3728 | 1 | 5s 82c | 4s 50c | 1s 32c | Auctionator |
-| Lean Wolf Steak | 125 | 12209 | 1 | 2s 96c | 1s 67c | 1s 29c | Auctionator |
 | Seasoned Wolf Kabob | 100 | 1017 | 3 | 4s 50c | 3s 24c | 1s 26c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 4s 93c | 3s 69c | 1s 24c | Auctionator |
 | Barbecued Buzzard Wing | 175 | 4457 | 1 | 5s 3c | 3s 84c | 1s 19c | Auctionator |

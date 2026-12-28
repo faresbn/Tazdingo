@@ -6,9 +6,9 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Big Iron Fishing Pole | 6367 | 17g 60s 99c | 2026-12-27 18:43 UTC | 14g 30s 0c | 14g 25s 0c | moving | 11 of 12 | 23 | +4% |
-| Fishing Pole | 6256 | 36c | 2026-12-27 18:43 UTC | 42c | 41c | volatile | 12 of 12 | 20 | +2% |
-| Ravaged Fishing Pole | 285094 | 16g 69s 0c | 2026-12-27 18:43 UTC | 6g 77s 47c | 6g 4s 96c | moving | 12 of 12 | 5 | +27% |
-| Strong Fishing Pole | 6365 | 30s 39c | 2026-12-27 18:43 UTC | 20s 9c | 15s 53c | volatile | 12 of 12 | 35 | +39% |
+| Big Iron Fishing Pole | 6367 | 17g 60s 99c | 2026-12-27 18:43 UTC | 14g 30s 0c | 14g 22s 50c | moving | 10 of 11 | 22 | +4% |
+| Fishing Pole | 6256 | 36c | 2026-12-27 18:43 UTC | 42c | 44c | volatile | 11 of 11 | 20 | +2% |
+| Ravaged Fishing Pole | 285094 | 16g 69s 0c | 2026-12-27 18:43 UTC | 6g 77s 47c | 6g 54s 96c | moving | 11 of 11 | 5 | +27% |
+| Strong Fishing Pole | 6365 | 30s 39c | 2026-12-27 18:43 UTC | 20s 9c | 15s 39c | volatile | 11 of 11 | 32 | +39% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

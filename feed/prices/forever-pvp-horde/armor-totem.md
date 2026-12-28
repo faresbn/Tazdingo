@@ -6,7 +6,7 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Totem of the Storm | 23199 | 130g 74s 90c | 2026-12-27 18:43 UTC | 99g 99s 99c | 103g 0s 0c | moving | 12 of 12 | 12 | -10% |
-| Totem of Urgency | 279249 | 175g 0s 0c | 2026-12-27 18:43 UTC | 167g 49s 99c | 175g 38s 0c | moving | 12 of 12 | 4 | -11% |
+| Totem of the Storm | 23199 | 130g 74s 90c | 2026-12-27 18:43 UTC | 99g 99s 99c | 103g 0s 0c | moving | 11 of 11 | 13 | -10% |
+| Totem of Urgency | 279249 | 175g 0s 0c | 2026-12-27 18:43 UTC | 167g 49s 99c | 175g 0s 0c | moving | 11 of 11 | 4 | -11% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

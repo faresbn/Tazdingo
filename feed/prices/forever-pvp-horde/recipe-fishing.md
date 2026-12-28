@@ -6,8 +6,8 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Blueprint: Fishing Hut | 273119 | 30g 99s 99c | 2026-12-27 18:43 UTC | 35g 0s 0c | 35g 0s 0c | moving | 12 of 12 | 16 | -1% |
-| Blueprint: Fishing Rack | 273141 | 13g 0s 0c | 2026-12-27 18:43 UTC | 12g 35s 37c | 12g 45s 71c | moving | 12 of 12 | 30 | -10% |
-| Expert Fishing - The Bass and You | 16083 | 1g 9s 97c | 2026-12-27 18:43 UTC | 99s 99c | 1g 0s 15c | steady | 12 of 12 | 76 | -5% |
+| Blueprint: Fishing Hut | 273119 | 30g 99s 99c | 2026-12-27 18:43 UTC | 35g 0s 0c | 34g 0s 0c | moving | 11 of 11 | 16 | -1% |
+| Blueprint: Fishing Rack | 273141 | 13g 0s 0c | 2026-12-27 18:43 UTC | 12g 35s 37c | 12g 35s 44c | moving | 11 of 11 | 27 | -10% |
+| Expert Fishing - The Bass and You | 16083 | 1g 9s 97c | 2026-12-27 18:43 UTC | 99s 99c | 1g 0s 0c | steady | 11 of 11 | 76 | -5% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

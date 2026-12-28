@@ -2,9 +2,9 @@
  "source": {
   "credit": "Data from ForeverDB.net (https://foreverdb.net)",
   "file": "Data/SearchNames.lua",
-  "data_version": "2026-12-27.a92dffb6",
+  "data_version": "2026-12-28.b1f9e56a",
   "client_build": "1.60.1.71619",
-  "sha256": "3470651a80a954573c515e5c417b28d97d6946557b5e4f56f4f87712d67c66b5",
+  "sha256": "1a26a39b0e2fa7db1dd852d6efce47c4d6990beb94fc1076febb4d020bda73fe",
   "fetched_on": "2026-12-28"
  },
  "names": {
