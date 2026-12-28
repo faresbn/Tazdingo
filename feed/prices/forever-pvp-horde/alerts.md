@@ -39,7 +39,7 @@ At least 20% over usual with at most half the units usually listed, on the last 
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 39.
+The strongest 30 of 41.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|

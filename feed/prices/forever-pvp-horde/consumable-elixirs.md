@@ -53,7 +53,7 @@
 | Elixir of Strength | 250349 | 14s 0c | 2026-12-27 18:43 UTC | 11s 49c | 12s 99c | moving | 11 of 11 | 1208 | -32% |
 | Elixir of the Grizzly | 250351 | 1g 20s 93c | 2026-12-27 18:43 UTC | 1g 18s 42c | 1g 32s 0c | volatile | 11 of 11 | 1461 | -41% |
 | Elixir of the Mongoose | 13452 | 44s 29c | 2026-12-27 18:43 UTC | 44s 81c | 49s 53c | volatile | 11 of 11 | 5122 | -45% |
-| Elixir of the Owl | 250337 | 1g 73s 80c | 2026-12-27 18:43 UTC | 1g 49s 61c | 1g 53s 54c | volatile | 11 of 11 | 1458 | -42% |
+| Elixir of the Owl | 250337 | 1g 73s 80c | 2026-12-27 18:43 UTC | 1g 49s 61c | 1g 53s 54c | moving | 11 of 11 | 1458 | -12% |
 | Elixir of the Phalanx | 250329 | 69s 77c | 2026-12-27 18:43 UTC | 59s 35c | 59s 83c | volatile | 11 of 11 | 3069 | -40% |
 | Elixir of the Sages | 13447 | 89s 98c | 2026-12-27 18:43 UTC | 53s 23c | 54s 48c | volatile | 11 of 11 | 910 | -29% |
 | Elixir of the Whale | 250348 | 1g 48s 58c | 2026-12-27 18:43 UTC | 1g 42s 97c | 1g 44s 96c | volatile | 11 of 11 | 971 | -39% |
