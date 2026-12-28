@@ -24,7 +24,7 @@
 | Recipe: Elixir of Minor Agility | 2553 | 20s 0c | 2026-12-27 18:43 UTC | 21s 83c | 23s 48c | volatile | 10 of 11 | 22 | -13% |
 | Recipe: Elixir of Minor Spirit | 250380 | 30s 99c | 2026-12-27 18:43 UTC | 18s 21c | 19s 99c | volatile | 11 of 11 | 21 | +7% |
 | Recipe: Elixir of Ogre's Strength | 6211 | 65s 0c | 2026-12-27 18:43 UTC | 89s 45c | 71s 80c | volatile | 11 of 11 | 31 | +133% |
-| Recipe: Elixir of Shadow Power | 9301 | 1g 21s 85c | 2026-12-27 18:43 UTC | 1g 15s 41c | 1g 20s 0c | steady | 11 of 11 | 38 | -6% |
+| Recipe: Elixir of Shadow Power | 9301 | 1g 21s 85c | 2026-12-27 18:43 UTC | 1g 17s 43c | 1g 20s 0c | steady | 11 of 11 | 38 | -3% |
 | Recipe: Elixir of Spirit | 250382 | 30s 98c | 2026-12-27 18:43 UTC | 47s 69c | 33s 0c | moving | 11 of 11 | 20 | +45% |
 | Recipe: Elixir of Strength | 250385 | 39g 50s 99c | 2026-12-27 18:43 UTC | 48g 99s 35c | 45g 98s 0c | moving | 11 of 11 | 10 | +15% |
 | Recipe: Elixir of Superior Defense | 13478 | 1g 60s 0c | 2026-12-27 18:43 UTC | 1g 53s 47c | 1g 60s 0c | moving | 11 of 11 | 42 | -19% |
@@ -39,7 +39,7 @@
 | Recipe: Gift of Arthas | 9296 | 37s 98c | 2026-12-27 18:43 UTC | 50s 38c | 54s 0c | volatile | 11 of 11 | 56 | -32% |
 | Recipe: Goblin Rocket Fuel | 10644 | 18s 0c | 2026-12-27 18:43 UTC | 26s 27c | 25s 0c | moving | 11 of 11 | 168 | -4% |
 | Recipe: Great Rage Potion | 5643 | 49s 99c | 2026-12-27 18:43 UTC | 64s 88c | 59s 9c | volatile | 11 of 11 | 69 | +4% |
-| Recipe: Greater Arcane Elixir | 13493 | 190g 77s 0c | 2026-12-27 18:43 UTC | 182g 94s 98c | 183g 0s 0c | steady | 11 of 11 | 13 | -2% |
+| Recipe: Greater Arcane Elixir | 13493 | 190g 77s 0c | 2026-12-27 18:43 UTC | 176g 10s 9c | 183g 0s 0c | steady | 11 of 11 | 13 | -6% |
 | Recipe: Greater Arcane Protection Potion | 13497 | 5g 86s 99c | 2026-12-27 18:43 UTC | 7g 66s 63c | 8g 33s 30c | volatile | 11 of 11 | 28 | -23% |
 | Recipe: Greater Fire Protection Potion | 13494 | 13g 5s 0c | 2026-12-27 18:43 UTC | 12g 77s 36c | 13g 75s 50c | moving | 11 of 11 | 24 | -25% |
 | Recipe: Greater Frost Protection Potion | 13495 | 1g 50s 55c | 2026-12-27 18:43 UTC | 1g 30s 75c | 1g 50s 96c | moving | 11 of 11 | 44 | -33% |

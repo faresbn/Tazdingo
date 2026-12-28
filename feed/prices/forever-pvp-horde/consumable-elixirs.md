@@ -48,7 +48,7 @@
 | Elixir of Nature Power | 250343 | 91s 67c | 2026-12-27 18:43 UTC | 62s 80c | 63s 62c | volatile | 11 of 11 | 1130 | -40% |
 | Elixir of Ogre Strength | 3391 | 4s 83c | 2026-12-27 18:43 UTC | 4s 41c | 5s 0c | volatile | 11 of 11 | 3888 | -48% |
 | Elixir of Sages | 250338 | 1g 99s 46c | 2026-12-27 18:43 UTC | 1g 70s 67c | 1g 80s 87c | volatile | 11 of 11 | 922 | -42% |
-| Elixir of Shadow Power | 9264 | 56s 89c | 2026-12-27 18:43 UTC | 55s 94c | 61s 80c | volatile | 11 of 11 | 2920 | -58% |
+| Elixir of Shadow Power | 9264 | 64s 65c | 2026-12-27 18:43 UTC | 55s 94c | 61s 80c | moving | 11 of 11 | 2920 | -26% |
 | Elixir of Spirit | 250346 | 8s 50c | 2026-12-27 18:43 UTC | 10s 15c | 11s 12c | volatile | 11 of 11 | 810 | -55% |
 | Elixir of Strength | 250349 | 14s 0c | 2026-12-27 18:43 UTC | 11s 49c | 12s 99c | moving | 11 of 11 | 1208 | -32% |
 | Elixir of the Grizzly | 250351 | 1g 20s 93c | 2026-12-27 18:43 UTC | 1g 18s 42c | 1g 32s 0c | volatile | 11 of 11 | 1461 | -41% |
@@ -60,7 +60,7 @@
 | Elixir of Wicked Regeneration | 250336 | 99s 9c | 2026-12-27 18:43 UTC | 96s 42c | 98s 92c | volatile | 11 of 11 | 810 | -33% |
 | Elixir of Wisdom | 3383 | 1s 0c | 2026-12-27 18:43 UTC | 1s 0c | 1s 0c | steady | 11 of 11 | 2199 | +0% |
 | Gift of Arthas | 9088 | 53s 70c | 2026-12-27 18:43 UTC | 49s 74c | 50s 81c | volatile | 11 of 11 | 1620 | -48% |
-| Greater Arcane Elixir | 13454 | 1g 4s 65c | 2026-12-27 18:43 UTC | 1g 2s 11c | 1g 3s 99c | volatile | 11 of 11 | 2391 | -43% |
+| Greater Arcane Elixir | 13454 | 1g 4s 65c | 2026-12-27 18:43 UTC | 1g 0s 50c | 1g 3s 99c | moving | 11 of 11 | 2391 | -19% |
 | Greater Cleric's Elixir | 250333 | 38s 86c | 2026-12-27 18:43 UTC | 37s 6c | 41s 88c | volatile | 11 of 11 | 3123 | -55% |
 | Greater Mageblood Elixir | 250341 | 81s 91c | 2026-12-27 18:43 UTC | 80s 85c | 81s 0c | volatile | 11 of 11 | 3035 | -46% |
 | Lesser Arcane Elixir | 250342 | 6s 97c | 2026-12-27 18:43 UTC | 8s 94c | 10s 17c | volatile | 11 of 11 | 2071 | -70% |

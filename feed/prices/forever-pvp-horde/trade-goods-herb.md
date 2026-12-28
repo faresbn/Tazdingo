@@ -33,7 +33,7 @@
 | Mountain Silversage | 13465 | 4s 80c | 2026-12-27 18:43 UTC | 4s 23c | 4s 53c | volatile | 11 of 11 | 18407 | -35% |
 | Peacebloom | 2447 | 1s 0c | 2026-12-27 18:43 UTC | 15c | 15c | volatile | 11 of 11 | 23198 | -35% |
 | Plaguebloom | 13466 | 11s 77c | 2026-12-27 18:43 UTC | 11s 86c | 11s 95c | volatile | 11 of 11 | 11728 | -41% |
-| Purple Lotus | 8831 | 8s 20c | 2026-12-27 18:43 UTC | 3s 94c | 4s 14c | volatile | 11 of 11 | 5481 | -18% |
+| Purple Lotus | 8831 | 8s 20c | 2026-12-27 18:43 UTC | 3s 94c | 4s 14c | moving | 11 of 11 | 5481 | -18% |
 | Rosecap | 249424 | 8s 19c | 2026-12-27 18:43 UTC | 8s 5c | 8s 4c | volatile | 11 of 11 | 2214 | -20% |
 | Scarce Herb Seeds | 268418 | 9s 99c | 2026-12-27 18:43 UTC | 1s 59c | 1s 94c | volatile | 11 of 11 | 994 | -33% |
 | Silverleaf | 765 | 10c | 2026-12-27 18:43 UTC | 10c | 11c | volatile | 11 of 11 | 29070 | -41% |
