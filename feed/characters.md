@@ -17,11 +17,11 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 893 | 33 | 137 | 45 | 463 | 2026-12-26 14:56:00 UTC |
+| Orc Warlock | 911 | 33 | 140 | 45 | 463 | 2026-12-27 22:04:15 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 149 | 2026-12-22 18:43:14 UTC |
 | Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-26 13:19:24 UTC |
 
-Account-wide collections: 3 mounts, 5 pets, 1 toys, 0 titles, 1385 appearances.
+Account-wide collections: 4 mounts, 5 pets, 1 toys, 0 titles, 1412 appearances.
 
 ## Orc Warlock
 
