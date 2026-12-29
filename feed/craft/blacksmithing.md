@@ -4,30 +4,28 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Justice Sabatons | 300 | 273919 | 1 | 498g 0s 0c | 305g 89s 46c | 192g 10s 54c | Auctionator |
+| Greaves of Glory | 300 | 273947 | 1 | 450g 99s 97c | 305g 89s 46c | 145g 10s 51c | Auctionator |
 | Justice Greaves | 300 | 273911 | 1 | 450g 0s 0c | 305g 89s 46c | 144g 10s 54c | Auctionator |
-| Enchanted Thorium Breastplate | 300 | 12618 | 1 | 345g 58s 90c | 227g 77s 56c | 117g 81s 34c | Auctionator |
-| Heartseeker | 300 | 12783 | 1 | 349g 99s 99c | 250g 80s 24c | 99g 19s 75c | Auctionator |
+| Justice Pauldrons | 300 | 273918 | 1 | 425g 0s 0c | 305g 89s 46c | 119g 10s 54c | Auctionator |
+| Pauldrons of Glory | 300 | 273950 | 1 | 419g 0s 0c | 305g 89s 46c | 113g 10s 54c | Auctionator |
+| Justice Spaulders | 300 | 273910 | 1 | 399g 49s 99c | 305g 89s 46c | 93g 60s 53c | Auctionator |
 | Shoulders of Glory | 300 | 273946 | 1 | 399g 49s 99c | 305g 89s 46c | 93g 60s 53c | Auctionator |
+| Legguards of Glory | 300 | 273948 | 1 | 595g 98s 99c | 513g 73s 12c | 82g 25s 87c | Auctionator |
+| Justice Legguards | 300 | 273916 | 1 | 575g 99s 99c | 513g 73s 12c | 62g 26s 87c | Auctionator |
 | Greenhammer | 300 | 279261 | 1 | 259g 99s 99c | 198g 0s 72c | 61g 99s 27c | Auctionator |
 | Stalwart Helm | 300 | 250599 | 1 | 444g 0s 0c | 383g 39s 58c | 60g 60s 42c | Auctionator |
-| Enchanted Thorium Helm | 300 | 12620 | 1 | 220g 0s 0c | 160g 77s 80c | 59g 22s 20c | Auctionator |
 | Sageblade | 300 | 22383 | 1 | 439g 42s 65c | 380g 80s 70c | 58g 61s 95c | Auctionator |
 | Lionheart Helm | 300 | 12640 | 1 | 435g 95s 71c | 377g 89s 28c | 58g 6s 43c | Auctionator |
 | Forest Defender's Axe | 300 | 279260 | 1 | 417g 55s 47c | 360g 4s 56c | 57g 50s 91c | Auctionator |
 | Depleted Thorium Sabatons | 300 | 279263 | 1 | 250g 99s 92c | 195g 96s 84c | 55g 3s 8c | Auctionator |
-| Heavy Thorium Gauntlets | 300 | 279264 | 1 | 249g 99s 0c | 196g 98s 78c | 53g 0s 22c | Auctionator |
 | Evergreen Shield | 300 | 279262 | 1 | 239g 98s 84c | 194g 94s 90c | 45g 3s 94c | Auctionator |
-| Masterwork Stormhammer | 300 | 12794 | 1 | 69g 95s 88c | 43g 52s 48c | 26g 43s 40c | Auctionator |
 | Ironwood Blade | 300 | 279259 | 1 | 222g 88s 88c | 196g 98s 78c | 25g 90s 10c | Auctionator |
 | Gloves of the Dawn | 300 | 19057 | 1 | 70g 44s 99c | 49g 7s 77c | 21g 37s 22c | Auctionator |
 | Darkrune Gauntlets | 300 | 20549 | 1 | 26g 98s 27c | 15g 76s 42c | 11g 21s 85c | Auctionator |
 | Arcanite Rod | 250 | 16206 | 1 | 74g 99s 98c | 67g 43s 82c | 7g 56s 16c | Auctionator |
 | Whitesoul Helm | 290 | 12633 | 1 | 18g 11s 66c | 11g 83s 60c | 6g 28s 6c | Auctionator |
 | Blazing Rapier | 255 | 12777 | 1 | 23g 78s 0c | 19g 3s 2c | 4g 74s 98c | Auctionator |
-| Enchanted Battlehammer | 255 | 12776 | 1 | 18g 99s 99c | 16g 2s 94c | 2g 97s 5c | Auctionator |
 | Darkrune Breastplate | 300 | 20550 | 1 | 28g 29s 97c | 25g 60s 70c | 2g 69s 27c | Auctionator |
-| Hard Gold Bracers | 160 | 250535 | 1 | 3g 68s 0c | 1g 12s 37c | 2g 55s 63c | Auctionator |
 | Shining Mithril Pauldrons | 195 | 250541 | 1 | 4g 20s 0c | 1g 66s 31c | 2g 53s 69c | Auctionator |
 | Thorium Poleaxe | 260 | 250615 | 1 | 36g 75s 0c | 34g 29s 22c | 2g 45s 78c | Auctionator |
 | Phantom Blade | 245 | 7961 | 1 | 8g 99s 96c | 6g 58s 54c | 2g 41s 42c | Auctionator |
@@ -37,14 +35,13 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Sterling Silver Shoulders | 110 | 250486 | 1 | 2g 13s 99c | 49s 72c | 1g 64s 27c | Auctionator |
 | Mithril Shortsword | 180 | 250607 | 1 | 3g 46s 0c | 1g 91s 12c | 1g 54s 88c | Auctionator |
 | Truesilver Breastplate | 240 | 7939 | 1 | 9g 99s 97c | 8g 51s 36c | 1g 48s 61c | Auctionator |
-| Steel Spear | 160 | 250605 | 1 | 4g 80s 99c | 3g 35s 55c | 1g 45s 44c | Auctionator |
-| Mithril Stiletto | 210 | 250611 | 1 | 3g 80s 99c | 2g 35s 56c | 1g 45s 43c | Auctionator |
 | Truesilver Gauntlets | 220 | 7938 | 1 | 4g 93s 0c | 3g 52s 55c | 1g 40s 45c | Auctionator |
+| Sterling Silver Gauntlet | 105 | 250485 | 1 | 1g 84s 4c | 49s 72c | 1g 34s 32c | Auctionator |
 | Golden Scale Gauntlets | 180 | 9366 | 1 | 3g 20s 0c | 2g 3s 36c | 1g 16s 64c | Auctionator |
 | Shining Mithril Boots | 200 | 250542 | 1 | 2g 79s 99c | 1g 68s 3c | 1g 11s 96c | Auctionator |
 | Sterling Silver Breastplate | 125 | 250487 | 1 | 1g 99s 98c | 95s 76c | 1g 4s 22c | Auctionator |
 | Hard Gold Pauldrons | 175 | 250539 | 1 | 2g 25s 89c | 1g 49s 82c | 76s 7c | Auctionator |
-| Cloudy Skyforged Chainmail | 60 | 276992 | 1 | 99s 89c | 26s 20c | 73s 69c | Auctionator |
+| Cloudy Skyforged Legguards | 60 | 276996 | 1 | 98s 66c | 26s 20c | 72s 46c | Auctionator |
 | Shining Mithril Helm | 215 | 250543 | 1 | 3g 49s 99c | 2g 80s 50c | 69s 49c | Auctionator |
 | Ornate Mithril Breastplate | 0 | 7935 | 1 | 4g 49s 0c | 3g 80s 40c | 68s 60c | Auctionator |
 | Brass Knuckles | 80 | 250602 | 1 | 99s 75c | 34s 66c | 65s 9c | Auctionator |
@@ -54,7 +51,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Blessed Plate Pauldrons | 240 | 250586 | 1 | 13g 99s 0c | 13g 38s 60c | 60s 40c | Auctionator |
 | Massive Iron Axe | 160 | 3855 | 1 | 2g 49s 4c | 1g 88s 80c | 60s 24c | Auctionator |
 | Cloudy Skyforged Gauntlets | 55 | 276994 | 1 | 79s 86c | 22s 5c | 57s 81c | Auctionator |
-| Blessed Plate Helm | 275 | 250593 | 1 | 23g 33s 0c | 22g 75s 40c | 57s 60c | Auctionator |
 | Cloudy Skyforged Chain | 50 | 276995 | 1 | 75s 94c | 18s 90c | 57s 4c | Auctionator |
 | Azure Skyforged Greaves | 55 | 277021 | 1 | 78s 93c | 22s 5c | 56s 88c | Auctionator |
 | Azure Skyforged Chain | 50 | 277019 | 1 | 74s 96c | 18s 90c | 56s 6c | Auctionator |
@@ -98,6 +94,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Shining Silver Breastplate | 120 | 2870 | 1 | 1g 57s 0c | 1g 43s 72c | 13s 28c | Auctionator |
 | Bronze Battle Axe | 110 | 7958 | 1 | 86s 24c | 74s 54c | 11s 70c | Auctionator |
 | Pearl-handled Dagger | 85 | 5540 | 1 | 64s 72c | 53s 40c | 11s 32c | Auctionator |
+| Thick War Axe | 45 | 3489 | 1 | 57s 98c | 47s 12c | 10s 86c | Auctionator |
 | Big Bronze Knife | 80 | 3848 | 1 | 39s 93c | 30s 18c | 9s 75c | Auctionator |
 | Truesilver Rod | 180 | 11144 | 1 | 37s 0c | 28s 49c | 8s 51c | Auctionator |
 | Bronze Greatsword | 105 | 7957 | 1 | 93s 48c | 87s 32c | 6s 16c | Auctionator |
@@ -117,13 +114,11 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Solid Grinding Stone | 175 | 7966 | 1 | 9s 22c | 8s 16c | 1s 6c | Auctionator |
 | Solid Sharpening Stone | 175 | 7964 | 1 | 3s 6c | 2s 4c | 1s 2c | Auctionator |
 | Coarse Sharpening Stone | 40 | 2863 | 1 | 2s 14c | 1s 13c | 1s 1c | Auctionator |
-| Copper Claymore | 25 | 7955 | 1 | 35s 27c | 34s 30c | 97c | Auctionator |
 | Golden Iron Destroyer | 145 | 3852 | 1 | 1g 86s 88c | 1g 86s 12c | 76c | Auctionator |
 | Copper Shortsword | 25 | 2847 | 1 | 20s 92c | 20s 26c | 66c | Auctionator |
 | Steel Breastplate | 200 | 7963 | 1 | 1g 90s 48c | 1g 89s 84c | 64c | Auctionator |
 | Heavy Grinding Stone | 100 | 3486 | 1 | 10s 0c | 9s 45c | 55c | Auctionator |
 | Solid Weightstone | 175 | 7965 | 1 | 2s 34c | 2s 4c | 30c | Auctionator |
 | Coarse Weightstone | 40 | 3240 | 1 | 1s 42c | 1s 13c | 29c | Auctionator |
-| Searing Golden Blade | 165 | 12260 | 1 | 3g 94s 0c | 2g 16s 80c | 1g 77s 20c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

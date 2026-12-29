@@ -26,6 +26,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Skywall Souffle | 25 | 263509 | 1 | 3s 95c | 2s 55c | 1s 40c | Auctionator |
 | Seasoned Wolf Kabob | 100 | 1017 | 3 | 4s 50c | 3s 18c | 1s 32c | Auctionator |
 | Giant Clam Scorcho | 175 | 6038 | 1 | 7s 62c | 6s 33c | 1s 29c | Auctionator |
+| Lean Wolf Steak | 125 | 12209 | 1 | 2s 92c | 1s 64c | 1s 28c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 4s 97c | 3s 69c | 1s 28c | Auctionator |
 | Jungle Stew | 175 | 12212 | 2 | 15s 88c | 14s 75c | 1s 13c | Auctionator |
 | Barbecued Buzzard Wing | 175 | 4457 | 1 | 4s 87c | 3s 82c | 1s 5c | Auctionator |
@@ -43,6 +44,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Sagefish Delight | 175 | 21217 | 1 | 4s 0c | 3s 70c | 30c | Auctionator |
 | Plain Ol' Paletusk | 185 | 274976 | 1 | 3s 91c | 3s 74c | 17c | Auctionator |
 | Cooked Glossy Mightfish | 225 | 13927 | 1 | 2s 68c | 2s 56c | 12c | Auctionator |
-| Gooey Spider Cake | 110 | 3666 | 1 | 6s 0c | 1s 4c | 4s 96c | Auctionator snapshot |
+| Gooey Spider Cake | 110 | 3666 | 1 | 4s 47c | 1s 4c | 3s 43c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

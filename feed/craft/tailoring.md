@@ -4,19 +4,15 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
-| Pauldrons of Conviction | 300 | 273926 | 1 | 423g 99s 99c | 323g 92s 50c | 100g 7s 49c | Auctionator |
-| Mooncloth Circlet | 280 | 14140 | 1 | 325g 0s 0c | 230g 19s 4c | 94g 80s 96c | Auctionator |
+| Manaflare Boots | 300 | 273907 | 1 | 450g 89s 0c | 323g 92s 50c | 126g 96s 50c | Auctionator |
+| Demonheart Boots | 300 | 273943 | 1 | 445g 0s 0c | 323g 92s 50c | 121g 7s 50c | Auctionator |
+| Manaflare Gloves | 300 | 273905 | 1 | 430g 0s 0c | 323g 92s 50c | 106g 7s 50c | Auctionator |
 | Demonheart Spaulders | 300 | 273942 | 1 | 415g 98s 99c | 323g 92s 50c | 92g 6s 49c | Auctionator |
-| Manaflare Mantle | 300 | 273906 | 1 | 375g 99s 99c | 323g 92s 50c | 52g 7s 49c | Auctionator |
 | Mantle of the Timbermaw | 290 | 19050 | 1 | 275g 99s 79c | 225g 77s 28c | 50g 22s 51c | Auctionator |
-| Mooncloth Leggings | 245 | 14137 | 1 | 198g 94s 99c | 153g 15s 96c | 45g 79s 3c | Auctionator |
-| Gloves of Spell Mastery | 295 | 14146 | 1 | 365g 99s 96c | 320g 70s 22c | 45g 29s 74c | Auctionator |
-| Belt of the Archmage | 295 | 18405 | 1 | 405g 11s 12c | 361g 40s 74c | 43g 70s 38c | Auctionator |
-| Cloak of Earth and Sky | 300 | 279270 | 1 | 159g 77s 97c | 119g 13s 28c | 40g 64s 69c | Auctionator |
 | Mooncloth | 230 | 14342 | 1 | 37g 75s 0c | 1g 60s 0c | 36g 15s 0c | Auctionator |
+| Argent Shoulders | 290 | 19059 | 1 | 219g 99s 99c | 197g 93s 88c | 22g 6s 11c | Auctionator |
 | Demonheart Leggings | 300 | 273940 | 1 | 545g 0s 0c | 523g 33s 42c | 21g 66s 58c | Auctionator |
 | Fel Cape | 300 | 279269 | 1 | 135g 0s 0c | 119g 13s 28c | 15g 86s 72c | Auctionator |
-| Mooncloth Shoulders | 275 | 14139 | 1 | 205g 49s 7c | 190g 63s 30c | 14g 85s 77c | Auctionator |
 | Felcloth Bag | 0 | 21341 | 1 | 26g 94s 99c | 18g 6s 0c | 8g 88s 99c | Auctionator |
 | Mooncloth Reagent Bag | 255 | 254133 | 1 | 49g 99s 93c | 42g 85s 81c | 7g 14s 12c | Auctionator |
 | Cloak of Warding | 280 | 18413 | 1 | 48g 54s 0c | 41g 93s 6c | 6g 60s 94c | Auctionator |
@@ -36,14 +32,11 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Star Belt | 165 | 4329 | 1 | 1g 97s 99c | 1g 20s 12c | 77s 87c | Auctionator |
 | Stormcloth Boots | 205 | 10039 | 1 | 2g 99s 98c | 2g 29s 32c | 70s 66c | Auctionator |
 | Black Mageweave Boots | 205 | 10026 | 1 | 1g 89s 97c | 1g 24s 66c | 65s 31c | Auctionator |
-| Cindercloth Robe | 190 | 10042 | 1 | 3g 67s 95c | 3g 5s 10c | 62s 85c | Auctionator |
 | Mageweave Reagent Bag | 190 | 254035 | 1 | 3g 39s 98c | 2g 83s 71c | 56s 27c | Auctionator |
 | Azure Stormsewn Cuffs | 50 | 277035 | 1 | 55s 88c | 2s 7c | 53s 81c | Auctionator |
 | Cloudy Stormsewn Cuffs | 50 | 277011 | 1 | 55s 88c | 2s 7c | 53s 81c | Auctionator |
-| Cloudy Stormsewn Vest | 60 | 277010 | 1 | 56s 93c | 3s 15c | 53s 78c | Auctionator |
 | Azure Stormsewn Cord | 50 | 277037 | 1 | 55s 24c | 2s 7c | 53s 17c | Auctionator |
 | Earthenweave Gloves | 215 | 254075 | 1 | 3g 77s 99c | 3g 25s 86c | 52s 13c | Auctionator |
-| Azure Stormsewn Vest | 60 | 277034 | 1 | 54s 92c | 3s 15c | 51s 77c | Auctionator |
 | Cloudy Stormsewn Leggings | 60 | 277014 | 1 | 54s 38c | 3s 15c | 51s 23c | Auctionator |
 | Shadoweave Pants | 190 | 10002 | 1 | 1g 49s 99c | 1g 0s 62c | 49s 37c | Auctionator |
 | Shadoweave Shoulders | 210 | 10028 | 1 | 2g 29s 95c | 1g 81s 2c | 48s 93c | Auctionator |
@@ -66,7 +59,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Cloudy Stormsewn Handwraps | 55 | 277012 | 1 | 28s 25c | 2s 76c | 25s 49c | Auctionator |
 | Loom | 300 | 279959 | 1 | 1g 85s 88c | 1g 63s 16c | 22s 72c | Auctionator |
 | Soul Pouch | 215 | 21340 | 1 | 3g 24s 98c | 3g 3s 94c | 21s 4c | Auctionator |
-| Colorful Kilt | 70 | 10048 | 1 | 59s 99c | 39s 25c | 20s 74c | Auctionator |
 | Heavy Woolen Cloak | 80 | 4311 | 1 | 48s 87c | 28s 43c | 20s 44c | Auctionator |
 | Azure Silk Gloves | 120 | 4319 | 1 | 57s 91c | 40s 95c | 16s 96c | Auctionator |
 | Spider Silk Slippers | 115 | 4321 | 1 | 55s 87c | 39s 85c | 16s 2c | Auctionator |
@@ -112,6 +104,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | White Linen Shirt | 1 | 2576 | 1 | 1s 20c | 94c | 26c | Auctionator |
 | Bolt of Linen Cloth | 1 | 2996 | 1 | 59c | 36c | 23c | Auctionator |
 | Swarmtender's Footpads | 295 | 275609 | 1 | 29g 99s 99c | 15g 58s 76c | 14g 41s 23c | Auctionator snapshot |
-| Cindercloth Vest | 215 | 14042 | 1 | 6g 89s 99c | 4g 34s 30c | 2g 55s 69c | Auctionator snapshot |
+| Cindercloth Vest | 215 | 14042 | 1 | 5g 0s 96c | 4g 34s 30c | 66s 66c | Auctionator snapshot |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

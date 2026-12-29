@@ -43,7 +43,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Greater Frost Protection Potion | 290 | 13456 | 1 | 39s 94c | 36s 90c | 3s 4c | Auctionator |
 | Elixir of Minor Agility | 50 | 2457 | 1 | 8s 40c | 5s 46c | 2s 94c | Auctionator |
 | Elixir of Giant Growth | 90 | 6662 | 1 | 11s 49c | 9s 0c | 2s 49c | Auctionator |
-| Potion of Predatory Senses | 195 | 250327 | 1 | 18s 20c | 16s 8c | 2s 12c | Auctionator |
 | Fermenter | 140 | 279970 | 1 | 9s 83c | 8s 6c | 1s 77c | Auctionator |
 | Ghost Dye | 245 | 9210 | 2 | 81s 68c | 80s 0c | 1s 68c | Auctionator |
 | Minor Frenzy Potion | 40 | 250938 | 1 | 2s 94c | 1s 40c | 1s 54c | Auctionator |

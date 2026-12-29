@@ -10,7 +10,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Azure Gustwoven Spaulders | 175 | 277051 | 1 | 11g 0s 0c | 1g 26s 10c | 9g 73s 90c | Auctionator |
 | Stormshroud Shoulders | 270 | 15058 | 1 | 22g 0s 0c | 14g 84s 46c | 7g 15s 54c | Auctionator |
 | Red Dragonscale Breastplate | 290 | 15047 | 1 | 19g 80s 0c | 13g 38s 40c | 6g 41s 60c | Auctionator |
-| Storm Gauntlets | 270 | 12632 | 1 | 60g 84s 59c | 55g 1s 28c | 5g 83s 31c | Auctionator |
 | Wild Leather Armor Kit | 300 | 279258 | 1 | 13g 98s 97c | 9g 60s 48c | 4g 38s 49c | Auctionator |
 | Warbear Woolies | 260 | 15065 | 1 | 14g 59s 98c | 12g 71s 72c | 1g 88s 26c | Auctionator |
 | Volcanic Breastplate | 260 | 15053 | 1 | 5g 55s 0c | 3g 72s 28c | 1g 82s 72c | Auctionator |
@@ -20,14 +19,12 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Gloves of the Greatfather | 165 | 17721 | 1 | 7g 15s 0c | 6g 14s 92c | 1g 0s 8c | Auctionator |
 | Cloudy Gustwoven Hood | 175 | 277042 | 1 | 2g 45s 0c | 1g 60s 90c | 84s 10c | Auctionator |
 | Moonglow Vest | 65 | 6709 | 1 | 82s 14c | 9s 14c | 73s 0c | Auctionator |
-| Gauntlets of the Sea | 225 | 8346 | 1 | 4g 45s 97c | 3g 74s 79c | 71s 18c | Auctionator |
 | Azure Gustwoven Trousers | 60 | 277026 | 1 | 67s 16c | 5s 38c | 61s 78c | Auctionator |
 | Barbaric Bracers | 130 | 18948 | 1 | 1g 57s 36c | 97s 54c | 59s 82c | Auctionator |
 | Cloudy Gustwoven Trousers | 60 | 277002 | 1 | 59s 28c | 5s 38c | 53s 90c | Auctionator |
 | Red Whelp Gloves | 95 | 7284 | 1 | 1g 80s 95c | 1g 29s 0c | 51s 95c | Auctionator |
 | Cloudy Windraveled Jerkin | 60 | 277004 | 1 | 59s 11c | 7s 49c | 51s 62c | Auctionator |
 | Azure Gustwoven Harness | 60 | 277022 | 1 | 59s 8c | 7s 49c | 51s 59c | Auctionator |
-| Murloc Scale Belt | 65 | 5780 | 1 | 65s 0c | 13s 44c | 51s 56c | Auctionator |
 | Azure Windraveled Pants | 60 | 277032 | 1 | 55s 44c | 5s 38c | 50s 6c | Auctionator |
 | Azure Gustwoven Boots | 55 | 277027 | 1 | 53s 96c | 4s 74c | 49s 22c | Auctionator |
 | Cloudy Gustwoven Harness | 60 | 276998 | 1 | 55s 54c | 7s 49c | 48s 5c | Auctionator |

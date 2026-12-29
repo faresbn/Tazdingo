@@ -4,21 +4,17 @@ Estimated listing margins compare the product’s asking value with its reagent 
 
 | Recipe | Skill | Item ID | Makes | Sells for | Costs | Margin | Price from |
 |---|---|---|---|---|---|---|---|
+| Hyper Deluxe Sniper Rifle Mk XVII | 300 | 279273 | 1 | 485g 97s 92c | 385g 98s 50c | 99g 99s 42c | Auctionator |
 | Force Reactive Disk | 300 | 18168 | 1 | 350g 0s 0c | 270g 76s 84c | 79g 23s 16c | Auctionator |
-| Arcanite Dragonling | 300 | 16022 | 1 | 269g 98s 55c | 236g 2s 72c | 33g 95s 83c | Auctionator |
-| Ultra-Flash Shadow Reflector | 300 | 18639 | 1 | 115g 99s 98c | 96g 45s 92c | 19g 54s 6c | Auctionator |
 | Lil' Smoky | 205 | 11826 | 1 | 16g 37s 68c | 3g 85s 73c | 12g 51s 95c | Auctionator |
-| Dimensional Transporter - Mt. Hyjal | 300 | 260823 | 1 | 79g 55s 60c | 67g 93s 69c | 11g 61s 91c | Auctionator |
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 43g 69s 0c | 35g 96s 88c | 7g 72s 12c | Auctionator |
 | Pet Bombling | 205 | 11825 | 1 | 11g 99s 7c | 4g 44s 38c | 7g 54s 69c | Auctionator |
 | Master Engineer's Goggles | 290 | 16008 | 1 | 11g 77s 87c | 4g 35s 6c | 7g 42s 81c | Auctionator |
-| EZ and SAF Field Transporter: Mt. Hyjal | 300 | 260821 | 1 | 89g 96s 97c | 83g 38s 99c | 6g 57s 98c | Auctionator |
 | SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 20g 0s 0c | 14g 66s 95c | 5g 33s 5c | Auctionator |
 | Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 17g 95s 65c | 13g 96s 12c | 3g 99s 53c | Auctionator |
 | Gyrofreeze Ice Reflector | 260 | 18634 | 1 | 37g 99s 99c | 34g 26s 86c | 3g 73s 13c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 26g 40s 0c | 23g 17s 83c | 3g 22s 17c | Auctionator |
 | Steam Tonk Controller | 275 | 22728 | 1 | 3g 69s 99c | 1g 4s 68c | 2g 65s 31c | Auctionator |
-| Goblin Jumper Cables XL | 265 | 18587 | 1 | 22g 16s 11c | 19g 89s 10c | 2g 27s 1c | Auctionator |
 | Lifelike Mechanical Toad | 265 | 15996 | 1 | 9g 90s 85c | 7g 78s 43c | 2g 12s 42c | Auctionator |
 | Alarm-O-Bot | 265 | 18645 | 1 | 7g 50s 0c | 5g 55s 32c | 1g 94s 68c | Auctionator |
 | EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 22g 71s 4c | 20g 95s 56c | 1g 75s 48c | Auctionator |
@@ -27,7 +23,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Arcane Bomb | 300 | 16040 | 3 | 28g 29s 0c | 26g 93s 28c | 1g 35s 72c | Auctionator |
 | Centaur Banner Deployment Device | 190 | 269900 | 1 | 4g 49s 99c | 3g 25s 10c | 1g 24s 89c | Auctionator |
 | Field Repair Bot 74A | 300 | 18232 | 1 | 9g 65s 25c | 8g 60s 10c | 1g 5s 15c | Auctionator |
-| Unsanctified Grenade | 260 | 284869 | 3 | 7g 20s 0c | 6g 20s 47c | 99s 53c | Auctionator |
 | Goblin Mortar | 205 | 10577 | 1 | 2g 24s 74c | 1g 44s 8c | 80s 66c | Auctionator |
 | Truesilver Transformer | 260 | 18631 | 1 | 5g 43s 93c | 4g 67s 59c | 76s 34c | Auctionator |
 | EZ-Thro Bronze Mortar | 190 | 260802 | 1 | 1g 48s 98c | 77s 33c | 71s 65c | Auctionator |
@@ -37,6 +32,7 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Gnomish Shrink Ray | 205 | 10716 | 1 | 1g 77s 21c | 1g 18s 3c | 59s 18c | Auctionator |
 | Swiftfeather Arrow | 300 | 274387 | 200 | 6g 26s 0c | 5g 66s 91c | 59s 9c | Auctionator |
 | Mechanical Dragonling | 200 | 4396 | 1 | 5g 44s 42c | 4g 87s 27c | 57s 15c | Auctionator |
+| Major Recombobulator | 275 | 18637 | 1 | 7g 99s 99c | 7g 50s 99c | 49s 0c | Auctionator |
 | Anarchist's Workbench | 300 | 279989 | 1 | 1g 78s 58c | 1g 29s 74c | 48s 84c | Auctionator |
 | Lovingly Crafted Boomstick | 120 | 4372 | 1 | 1g 11s 0c | 67s 78c | 43s 22c | Auctionator |
 | Mithril Heavy-bore Rifle | 220 | 10510 | 1 | 2g 15s 25c | 1g 72s 88c | 42s 37c | Auctionator |
