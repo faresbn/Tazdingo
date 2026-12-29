@@ -10,7 +10,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | SAF-T Ultra Precision Scope | 300 | 279272 | 1 | 43g 69s 0c | 35g 96s 88c | 7g 72s 12c | Auctionator |
 | Pet Bombling | 205 | 11825 | 1 | 11g 99s 7c | 4g 44s 38c | 7g 54s 69c | Auctionator |
 | Master Engineer's Goggles | 290 | 16008 | 1 | 11g 77s 87c | 4g 35s 6c | 7g 42s 81c | Auctionator |
-| SAF-T Emergency Ripper: Everlook | 300 | 260820 | 1 | 20g 0s 0c | 14g 66s 95c | 5g 33s 5c | Auctionator |
 | Ultrasafe Transporter - Gadgetzan | 0 | 18986 | 1 | 17g 95s 65c | 13g 96s 12c | 3g 99s 53c | Auctionator |
 | Gyrofreeze Ice Reflector | 260 | 18634 | 1 | 37g 99s 99c | 34g 26s 86c | 3g 73s 13c | Auctionator |
 | Delicate Arcanite Converter | 285 | 16006 | 1 | 26g 40s 0c | 23g 17s 83c | 3g 22s 17c | Auctionator |
@@ -18,7 +17,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Lifelike Mechanical Toad | 265 | 15996 | 1 | 9g 90s 85c | 7g 78s 43c | 2g 12s 42c | Auctionator |
 | Alarm-O-Bot | 265 | 18645 | 1 | 7g 50s 0c | 5g 55s 32c | 1g 94s 68c | Auctionator |
 | EZ-Thro Field Transporter: Gadgetzan | 300 | 260819 | 1 | 22g 71s 4c | 20g 95s 56c | 1g 75s 48c | Auctionator |
-| Dimensional Ripper - Everlook | 0 | 18984 | 1 | 12g 99s 99c | 11g 36s 74c | 1g 63s 25c | Auctionator |
 | Mithril Mechanical Dragonling | 250 | 10576 | 1 | 10g 39s 0c | 8g 91s 84c | 1g 47s 16c | Auctionator |
 | Arcane Bomb | 300 | 16040 | 3 | 28g 29s 0c | 26g 93s 28c | 1g 35s 72c | Auctionator |
 | Centaur Banner Deployment Device | 190 | 269900 | 1 | 4g 49s 99c | 3g 25s 10c | 1g 24s 89c | Auctionator |

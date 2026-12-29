@@ -24,7 +24,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Darkrune Gauntlets | 300 | 20549 | 1 | 26g 98s 27c | 15g 76s 42c | 11g 21s 85c | Auctionator |
 | Arcanite Rod | 250 | 16206 | 1 | 74g 99s 98c | 67g 43s 82c | 7g 56s 16c | Auctionator |
 | Whitesoul Helm | 290 | 12633 | 1 | 18g 11s 66c | 11g 83s 60c | 6g 28s 6c | Auctionator |
-| Blazing Rapier | 255 | 12777 | 1 | 23g 78s 0c | 19g 3s 2c | 4g 74s 98c | Auctionator |
 | Darkrune Breastplate | 300 | 20550 | 1 | 28g 29s 97c | 25g 60s 70c | 2g 69s 27c | Auctionator |
 | Shining Mithril Pauldrons | 195 | 250541 | 1 | 4g 20s 0c | 1g 66s 31c | 2g 53s 69c | Auctionator |
 | Thorium Poleaxe | 260 | 250615 | 1 | 36g 75s 0c | 34g 29s 22c | 2g 45s 78c | Auctionator |
@@ -85,7 +84,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Barbaric Iron Shoulders | 135 | 7913 | 1 | 82s 64c | 65s 16c | 17s 48c | Auctionator |
 | Heavy Copper Maul | 40 | 6214 | 1 | 57s 96c | 41s 28c | 16s 68c | Auctionator |
 | Huge Thorium Battleaxe | 255 | 12775 | 1 | 9g 45s 86c | 9g 29s 20c | 16s 66c | Auctionator |
-| Copper Chain Vest | 30 | 3471 | 1 | 41s 50c | 25s 47c | 16s 3c | Auctionator |
 | Heavy Mithril Axe | 185 | 7941 | 1 | 1g 99s 99c | 1g 83s 98c | 16s 1c | Auctionator |
 | Steel Weapon Chain | 165 | 6041 | 1 | 1g 39s 3c | 1g 23s 92c | 15s 11c | Auctionator |
 | Inlaid Mithril Cylinder | 200 | 9060 | 1 | 1g 2s 98c | 87s 92c | 15s 6c | Auctionator |

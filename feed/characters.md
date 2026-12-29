@@ -4,7 +4,7 @@ The account's own characters, each as an addon (OneForAll or ForeverDB, whicheve
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 60 | not recorded | Affliction 35, Demonology 11, Destruction 5 | Tailoring 297/300, Enchanting 300/300, First Aid 300/300, Fishing 1/75, Cooking 300/300 | 2026-12-29 13:57:34 UTC |
+| Orc Warlock | 60 | not recorded | Affliction 35, Demonology 11, Destruction 5 | Tailoring 297/300, Enchanting 300/300, First Aid 300/300, Fishing 1/75, Cooking 300/300 | 2026-12-29 18:53:33 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, First Aid 140/225, Fishing 1/75, Cooking 90/150 | 2026-12-22 18:43:40 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, First Aid 64/150, Cooking 10/75 | 2026-12-29 14:07:23 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
@@ -17,7 +17,7 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 935 | 34 | 145 | 46 | 471 | 2026-12-29 13:51:56 UTC |
+| Orc Warlock | 940 | 34 | 147 | 46 | 471 | 2026-12-29 18:37:25 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 149 | 2026-12-22 18:43:14 UTC |
 | Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-29 13:58:13 UTC |
 
@@ -25,7 +25,7 @@ Account-wide collections: 4 mounts, 7 pets, 1 toys, 0 titles, 1434 appearances.
 
 ## Orc Warlock
 
-Horde, level 60, item level not recorded; recorded 2026-12-29 13:57:34 UTC by OneForAll.
+Horde, level 60, item level not recorded; recorded 2026-12-29 18:53:33 UTC by OneForAll.
 
 | Slot | Item | Item ID | Item level | Enchant ID |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Horde, level 60, item level not recorded; recorded 2026-12-29 13:57:34 UTC by On
 | Chest | Robe of the Void | 14153 | 62 | 913 |
 | Waist | Item 272393 | 272393 | not recorded | none |
 | Legs | Trousers of the Ebon Giant | 280066 | 61 | 8489 |
-| Feet | Omnicast Boots | 11822 | 59 | 929 |
+| Feet | Omnicast Boots | 11822 | 59 | 8489 |
 | Wrist | Sublime Wristguards | 18497 | 60 | 7665 |
 | Hands | Felcloth Gloves | 18407 | 62 | 8489 |
 | Finger | Eye of Orgrimmar | 12545 | 60 | none |
@@ -79,7 +79,7 @@ Stats, weapon and other skills, PvP and collections below are older: 2026-12-23 
 | Powderfuse | Friendly | 2536/6000 |
 | Ratchet | Friendly | 2010/6000 |
 | Argent Dawn | Honored | 4185/12000 |
-| Barkskin Burrow | Unfriendly | 2686/3000 |
+| Barkskin Burrow | Neutral | 918/3000 |
 | Bloodsail Buccaneers | Hated | 29875/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
 | Cenarion Circle | Neutral | 1194/3000 |
@@ -89,7 +89,7 @@ Stats, weapon and other skills, PvP and collections below are older: 2026-12-23 
 | Guardians of Hyjal | Friendly | 1873/6000 |
 | Magram Clan Centaur | Neutral | 1800/3000 |
 | Shen'dralar | Neutral | 440/3000 |
-| The Watchers | Neutral | 2505/3000 |
+| The Watchers | Friendly | 5476/6000 |
 | Thorium Brotherhood | Neutral | 500/3000 |
 | Timbermaw Hold | Friendly | 2904/6000 |
 

@@ -12,7 +12,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Arcane Forge | 300 | 279987 | 1 | 18g 50s 97c | 17g 20s 50c | 1g 30s 47c | Auctionator |
 | Lesser Eternal Wand | 245 | 249232 | 1 | 2g 70s 0c | 1g 82s 81c | 87s 19c | Auctionator |
 | Dreambough Wand | 215 | 249234 | 1 | 2g 48s 50c | 1g 67s 16c | 81s 34c | Auctionator |
-| Greater Eternal Wand | 275 | 249237 | 1 | 7g 90s 49c | 7g 26s 73c | 63s 76c | Auctionator |
 | Twisted Nether Wand | 185 | 249144 | 1 | 1g 90s 0c | 1g 28s 45c | 61s 55c | Auctionator |
 | Enchanted Thorium | 250 | 12655 | 1 | 1g 7s 47c | 93s 85c | 13s 62c | Auctionator |
 | Arcane Salvager | 140 | 279985 | 1 | 81s 23c | 71s 64c | 9s 59c | Auctionator |

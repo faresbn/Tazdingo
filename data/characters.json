@@ -14,7 +14,7 @@
    "faction": "Horde",
    "level": 60,
    "item_level": null,
-   "recorded_at": "2026-12-29T13:57:34Z",
+   "recorded_at": "2026-12-29T18:53:33Z",
    "recorded_by": "OneForAll",
    "recorded_on": null,
    "build": null,
@@ -68,7 +68,7 @@
      "item": 11822,
      "name": "Omnicast Boots",
      "item_level": 59,
-     "enchant": 929
+     "enchant": 8489
     },
     {
      "slot": "Wrist",
@@ -275,8 +275,8 @@
     },
     {
      "name": "Barkskin Burrow",
-     "standing": "Unfriendly",
-     "progress": 2686,
+     "standing": "Neutral",
+     "progress": 918,
      "needed": 3000
     },
     {
@@ -335,9 +335,9 @@
     },
     {
      "name": "The Watchers",
-     "standing": "Neutral",
-     "progress": 2505,
-     "needed": 3000
+     "standing": "Friendly",
+     "progress": 5476,
+     "needed": 6000
     },
     {
      "name": "Thorium Brotherhood",
@@ -375,7 +375,7 @@
    },
    "snapshot_at": "2026-12-23T14:18:32Z",
    "allthethings": {
-    "last_played": "2026-12-29T13:51:56Z",
+    "last_played": "2026-12-29T18:37:25Z",
     "quests": [
      23,
      24,
@@ -996,8 +996,11 @@
      93786,
      93787,
      93788,
+     93825,
+     93826,
      93831,
      93848,
+     93925,
      93952,
      93976,
      94275,
@@ -1007,6 +1010,7 @@
      94480,
      94481,
      94483,
+     94504,
      94532,
      94533,
      94535,
@@ -1240,6 +1244,7 @@
      97246,
      97249,
      97250,
+     97267,
      97275,
      97279,
      97287,
@@ -1443,10 +1448,12 @@
      2241,
      2243,
      2244,
+     2245,
      2246,
      2247,
      2249,
      2250,
+     2251,
      2253,
      2255,
      2256,

@@ -76,7 +76,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Camp Tent | 20 | 279978 | 1 | 4s 99c | 3s 70c | 1s 29c | Auctionator |
 | Embossed Leather Vest | 35 | 2300 | 1 | 7s 50c | 6s 32c | 1s 18c | Auctionator |
 | Cured Light Hide | 30 | 4231 | 1 | 2s 11c | 1s 29c | 82c | Auctionator |
-| Handstitched Leather Bracers | 1 | 7277 | 1 | 2s 24c | 1s 78c | 46c | Auctionator |
 | Fine Leather Tunic | 60 | 4243 | 1 | 11s 33c | 11s 17c | 16c | Auctionator |
 | Tanning Rack | 125 | 279941 | 1 | 13s 82c | 13s 76c | 6c | Auctionator |
 | Light Leather | 1 | 2318 | 1 | 74c | 69c | 5c | Auctionator |

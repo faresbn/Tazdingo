@@ -15,7 +15,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Bear Brisket | 175 | 250074 | 1 | 11s 58c | 9s 18c | 2s 40c | Auctionator |
 | Mystery Stew | 175 | 12214 | 1 | 6s 50c | 4s 22c | 2s 28c | Auctionator |
 | Succulent Pork Ribs | 110 | 2685 | 1 | 8s 37c | 6s 18c | 2s 19c | Auctionator |
-| Goretusk Liver Pie | 50 | 724 | 1 | 7s 7c | 4s 95c | 2s 12c | Auctionator |
 | Slimy Smoothie | 100 | 249872 | 1 | 3s 66c | 1s 63c | 2s 3c | Auctionator |
 | Roasted Kodo Meat | 35 | 5474 | 2 | 2s 36c | 37c | 1s 99c | Auctionator |
 | Crocolisk Gumbo | 120 | 3664 | 1 | 3s 35c | 1s 73c | 1s 62c | Auctionator |
@@ -25,7 +24,6 @@ Estimated listing margins compare the product’s asking value with its reagent 
 | Tasty Lion Steak | 150 | 3728 | 1 | 5s 85c | 4s 42c | 1s 43c | Auctionator |
 | Skywall Souffle | 25 | 263509 | 1 | 3s 95c | 2s 55c | 1s 40c | Auctionator |
 | Seasoned Wolf Kabob | 100 | 1017 | 3 | 4s 50c | 3s 18c | 1s 32c | Auctionator |
-| Giant Clam Scorcho | 175 | 6038 | 1 | 7s 62c | 6s 33c | 1s 29c | Auctionator |
 | Lean Wolf Steak | 125 | 12209 | 1 | 2s 92c | 1s 64c | 1s 28c | Auctionator |
 | Hot Wolf Ribs | 175 | 13851 | 1 | 4s 97c | 3s 69c | 1s 28c | Auctionator |
 | Jungle Stew | 175 | 12212 | 2 | 15s 88c | 14s 75c | 1s 13c | Auctionator |
