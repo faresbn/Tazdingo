@@ -22,7 +22,7 @@ Every path below is in the public repository: https://raw.githubusercontent.com/
 - **Auction House prices:** each time the game saves Auctionator's file (a `/reload` or logout after a scan), the scan is imported and published within minutes. A save with no new scan adds nothing. Times quoted are when the scan was made, not when it was imported.
 - **ForeverDB data** (recipes, trainers, abilities, vendor and other players' prices, item names): refreshed three times a day. When the game build changes, the full refresh takes a couple of hours.
 - **Blizzard's posts:** collected every two hours.
-- **Combat logs:** with the ForeverDB refresh, each finished combat log is filed on the `logs` branch: the last 14 days or 10 logs per character, whichever is more.
+- **Combat logs:** within about 40 minutes of the end of play, each finished combat log is filed on the `logs` branch: the last 14 days or 10 logs per character, whichever is more.
 - **Characters:** with the ForeverDB refresh, the account's own characters are read from ForeverDB's addon file (`feed/characters.md`), under labels, not names. Each is as of that character's last logout or reload.
 
 ## How to answer
