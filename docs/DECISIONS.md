@@ -62,6 +62,9 @@ Fares asked for avoidable failures to be found and for bloat to be eliminated an
 Decided by Fares on 29 December, after the Hyjal Summit raid of the night before waited 15 hours behind a failed ForeverDB download.
 - **Each upload is a task of its own, in this order: combat logs, character status (gear, talents, profession levels), Auction House prices, character details (quests, performance), ForeverDB last** ("the ForeverDB download is a separate task entirely and is the lowest priority of the upload tasks"). One failing never stops the next.
 - **Combat logs upload by themselves,** checked every 10 minutes: once the game is closed, or after 30 minutes without a new line while it's open. They need nothing from ForeverDB and don't wait for an import.
+- **Character status comes from the OneForAll addon and uploads with the combat logs** ("Yes, build it"): level, gear with enchant numbers, talent points per tree, professions and reputations, as `characters.md` on the `logs` branch within about 10 minutes of a `/reload` or logout. It goes there, not to `main`, because a push to `main` waits for about 15 minutes of website checks. Whichever addon saved a character last wins, and each part of the page says when it was recorded. ForeverDB's addon had stopped recording one character on 23 December.
+- **The same labels and the same exception as ForeverDB.lua:** only characters ForeverDB has labelled; names, IDs, realms, places, bags and bank aren't copied, and OneForAll.lua isn't committed.
+- **Character details have their own job and their own publish**, before the ForeverDB download, so when both change the checks run twice.
 - **A health check whose commands were refused doesn't count as the day's check.** It keeps the evidence and tries again at the next time.
 
 ## Combat logs, compact and at every level (23 December)

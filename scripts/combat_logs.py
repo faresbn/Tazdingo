@@ -21,8 +21,13 @@ level 60 included (since 23 December). Game logs are deleted from the game's fol
 only once the pushed branch has everything they wrote. Characters are named by the same labels as
 data/characters.json (scripts/characters.py), read from ForeverDB.lua.
 
-Run on the player's Mac (the 8-hourly watcher runs it). Usage:
-    python3 scripts/combat_logs.py <_forever_/Logs folder> <ForeverDB.lua> --out <logs branch clone> [--no-push]
+With --characters it also writes characters.md on the branch: each character's status (level, gear, talents,
+professions, reputations) as scripts/characters.py reads it, so it's published minutes after the game saves,
+without waiting for the website's checks.
+
+Run on the player's Mac (the watcher runs it). Usage:
+    python3 scripts/combat_logs.py <_forever_/Logs folder> <ForeverDB.lua> --out <logs branch clone>
+        [--characters [--oneforall <OneForAll.lua>]] [--no-push]
 """
 from __future__ import annotations
 
@@ -498,8 +503,7 @@ GUIDE = """# Combat logs: start here
 
 What's here, for reading and discussing performance. Everything is from the game's own combat log (advanced logging),
 filed automatically from the player's own computer. Times are the game's clock (the player's local time). Characters
-are named by labels (race and class, never names), as in `characters.md` on this branch, or, on the owner's `logs`
-branch, `feed/characters.md` in main.
+are named by labels (race and class, never names), as in `characters.md` on this branch.
 
 This is the repository's `{branch}` branch. Every path below is relative to it:
 https://raw.githubusercontent.com/faresbn/Tazdingo/{branch}/<path> (browse: https://github.com/faresbn/Tazdingo/tree/{branch}).
@@ -590,7 +594,9 @@ def write_indexes(out: Path, record: dict, branch: str = BRANCH) -> None:
         size = f"{e.get('stored', e['bytes']) / 1e6:.1f} MB" if e["kind"] == "instance" else "summary"
         catalog.append(f"| {e['date']} {e['start']} | {e['character']} | {what} | {size} | `{slug(e['character'])}/{e['date']}/index.md` |")
     note = ("\n**`characters.md`** has this player's characters (level, gear, talents, professions, reputations), as the game "
-            "last saved them: read it first for questions about a character.\n" if (out / "characters.md").is_file() else "")
+            "last saved them, updated within minutes of a save: read it first for questions about a character."
+            + (" Quests, flight paths and collections, updated three times a day, are in main: "
+               "https://raw.githubusercontent.com/faresbn/Tazdingo/main/feed/characters.md" if branch == BRANCH else "") + "\n" if (out / "characters.md").is_file() else "")
     (out / "README.md").write_text(GUIDE.replace("{format}", FORMAT).replace("{branch}", branch).replace("{characters}", note) + "\n".join(catalog) + "\n",
                                    encoding="utf-8")
 
@@ -648,7 +654,7 @@ def foreverdb_labels(foreverdb: Path | None) -> dict[str, str]:
 
 
 def refresh(game_logs: Path, foreverdb: Path | None, out: Path, now: float | None = None, settled: int = SETTLED,
-            branch: str = BRANCH, with_characters: bool = False) -> dict:
+            branch: str = BRANCH, with_characters: bool = False, oneforall: Path | None = None) -> dict:
     """File every settled game log into out, apply retention and rewrite the indexes (no git). settled=0 files a log
     still being written too; when it grows, the next run files it again and replaces what it wrote."""
     now = now or time.time()
@@ -678,10 +684,15 @@ def refresh(game_logs: Path, foreverdb: Path | None, out: Path, now: float | Non
     report["unchecked"] = [e["file"] for s in record["sources"].values() for e in s.get("written", [])
                            if e.get("unchecked") and not e.get("expired")]
     state_path.write_text(json.dumps(record, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
-    if with_characters and foreverdb and foreverdb.is_file():   # a second player's characters live on their own branch
-        from characters import extract
-        from feed import characters as characters_page
-        (out / "characters.md").write_text(characters_page(extract(foreverdb.read_bytes())), encoding="utf-8")
+    if with_characters and foreverdb and foreverdb.is_file():
+        import characters
+        import feed
+        try:
+            page = feed.characters(characters.read(foreverdb, None, oneforall if oneforall and oneforall.is_file() else None))
+            (out / "characters.md").write_text(page, encoding="utf-8")
+            report["characters"] = "written"
+        except ValueError as error:   # the logs still go through, with the last page that could be written
+            report["characters"] = f"not read: {error}"
     write_indexes(out, record, branch)
     return report
 
@@ -712,10 +723,11 @@ def prune(game_logs: Path, out: Path, now: float | None = None, branch: str = BR
 
 
 def run(game_logs: Path, foreverdb: Path | None, out: Path, repo: Path = ROOT, settled: int = SETTLED,
-        branch: str = BRANCH, with_characters: bool = False) -> dict:
-    """The 8-hourly job: update the logs branch's clone, file, publish (force-push), then prune the game's folder."""
+        branch: str = BRANCH, with_characters: bool = False, oneforall: Path | None = None) -> dict:
+    """The watcher's job: update the logs branch's clone, file, publish (force-push), then prune the game's folder."""
     checkout(out, repo, branch)
-    report = refresh(game_logs, foreverdb, out, settled=settled, branch=branch, with_characters=with_characters)
+    report = refresh(game_logs, foreverdb, out, settled=settled, branch=branch, with_characters=with_characters,
+                     oneforall=oneforall)
     report["published"] = publish(out, branch)
     report["deleted from the game folder"] = prune(game_logs, out, branch=branch)
     return report
@@ -730,12 +742,13 @@ if __name__ == "__main__":
     parser.add_argument("--now", action="store_true", help="also file a log the game is still writing (it's refiled as it grows)")
     parser.add_argument("--branch", default=BRANCH, help="the player's branch: logs (the owner), logs-<GitHub username> for a co-player")
     parser.add_argument("--characters", action="store_true",
-                        help="also write characters.md on the branch from ForeverDB.lua (a co-player: main holds the owner's)")
+                        help="also write characters.md on the branch: each character's level, gear, talents and professions")
+    parser.add_argument("--oneforall", type=Path, help="OneForAll.lua, for --characters: used where it's newer than ForeverDB.lua")
     args = parser.parse_args()
     if not re.fullmatch(r"logs(-[a-z0-9-]+)?", args.branch) or args.branch in ("main",):
         raise SystemExit("--branch must be logs or logs-<github username>: this script force-pushes it")
     settled = 0 if args.now else SETTLED
-    options = {"settled": settled, "branch": args.branch, "with_characters": args.characters}
+    options = {"settled": settled, "branch": args.branch, "with_characters": args.characters, "oneforall": args.oneforall}
     if args.no_push:
         print(json.dumps(refresh(args.logs, args.foreverdb, args.out, **options), indent=2))
     else:

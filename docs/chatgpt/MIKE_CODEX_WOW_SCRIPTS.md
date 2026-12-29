@@ -16,8 +16,8 @@ A watcher script in the game's SavedVariables folder, run by macOS (launchd). Sc
 | When | What it does |
 |---|---|
 | Every save of `Auctionator.lua` | Imports the scan (`scripts/ingest.py --push`: a scan record, tests, build, commit, push) and confirms the website published it |
-| 06:00, 14:00, 22:00 | Refreshes ForeverDB's public data (its API every 56 hours); reads the account's own characters from `ForeverDB.lua` (`scripts/characters.py`, labels such as "Orc Warlock", never names) |
-| Every 10 minutes | Files each finished combat log on the repository's `logs` branch (`scripts/combat_logs.py`): once the game is closed, or after 30 quiet minutes |
+| 06:00, 14:00, 22:00 | Reads the account's own characters' details from the addons' files (`scripts/characters.py`, labels such as "Orc Warlock", never names); then refreshes ForeverDB's public data (its API every 56 hours) |
+| Every 10 minutes | Files each finished combat log on the repository's `logs` branch (`scripts/combat_logs.py`): once the game is closed, or after 30 quiet minutes. With them, after each save, the characters' level, gear, talents and professions from the OneForAll addon |
 | Before every job | Clears iCloud's duplicate "name 2.ext" files (`scripts/icloud_janitor.py`) |
 
 It sends macOS notifications when a job finishes or fails. Fares's Mac writes to GitHub with his own account.

@@ -136,11 +136,11 @@ def characters(record: dict) -> str:
     """feed/characters.md: the account's own characters, from data/characters.json (scripts/characters.py)."""
     chars = record["characters"]
     parts = ["# Characters: progression", "",
-             "The account's own characters, each as ForeverDB's addon saved it when the character last logged out or "
-             "reloaded. A character played since then is further along. Labels, not names. Levels, gear and skills are "
+             "The account's own characters, each as an addon (OneForAll or ForeverDB, whichever saved it last) recorded it "
+             "when the character last logged out or reloaded. A character played since then is further along. Labels, not names. Levels, gear and skills are "
              "facts from the game; anything else (what to do next) is advice to work out from them.", "",
              table(["Character", "Level", "Item level", "Talents", "Professions", "Recorded"],
-                   [[c["label"], c["level"], c["item_level"],
+                   [[c["label"], c["level"], c["item_level"] or "not recorded",
                      ", ".join(f"{k} {v}" for k, v in c["talents"]["points"].items() if v) or "none",
                      ", ".join(f"{p['name']} {p['skill']}/{p['max']}" for p in c["professions"]) or "none",
                      (c["recorded_at"] or "unknown").replace("T", " ").replace("Z", " UTC")] for c in chars])]
@@ -157,13 +157,20 @@ def characters(record: dict) -> str:
             parts += ["", "Account-wide collections: " + ", ".join(f"{len(v)} {k}" for k, v in account.items()) + "."]
     for c in chars:
         parts += ["", f"## {c['label']}", "",
-                  f"{c['faction']}, level {c['level']}, item level {c['item_level']}; recorded "
-                  f"{(c['recorded_at'] or 'unknown').replace('T', ' ').replace('Z', ' UTC')} on {c['recorded_on'] or 'save'}, build {c['build']}."]
+                  f"{c['faction']}, level {c['level']}, item level {c['item_level'] or 'not recorded'}; recorded "
+                  f"{(c['recorded_at'] or 'unknown').replace('T', ' ').replace('Z', ' UTC')} by {c.get('recorded_by', 'ForeverDB')}"
+                  + (f" on {c['recorded_on']}" if c["recorded_on"] else "") + (f", build {c['build']}" if c["build"] else "") + "."]
         if c["gear"]:
-            parts += ["", table(["Slot", "Item", "Item ID", "Item level"], [[g["slot"], g["name"], g["item"], g["item_level"]] for g in c["gear"]])]
+            enchants = c.get("recorded_by") == "OneForAll"   # ForeverDB's snapshot doesn't say which items are enchanted
+            parts += ["", table(["Slot", "Item", "Item ID", "Item level", *(["Enchant ID"] if enchants else [])],
+                                [[g["slot"], g["name"], g["item"], g["item_level"] or "not recorded", *([g.get("enchant", "none")] if enchants else [])]
+                                 for g in c["gear"]])]
         points = ", ".join(f"{k} {v}" for k, v in c["talents"]["points"].items())
         if points:
             parts += ["", f"Talents: {points}" + (f". Loadout code: `{c['talents']['loadout']}`" if c["talents"].get("loadout") else "") + "."]
+        if c.get("snapshot_at") and c["snapshot_at"] != c["recorded_at"]:
+            parts += ["", "Stats, weapon and other skills, PvP and collections below are older: "
+                          f"{c['snapshot_at'].replace('T', ' ').replace('Z', ' UTC')}, the last time ForeverDB recorded them."]
         if c["professions"] or c["skills"]:
             parts += ["", table(["Skill", "Kind", "Skill level", "Max"],
                                 [[p["name"], "Profession", p["skill"], p["max"]] for p in c["professions"]]
@@ -263,7 +270,9 @@ def write(feed: Path, root: Path, markets: list[dict], ctx: dict, money) -> list
         f"- [Farm drops by level]({SITE}prices/farm/): mob loot for levelling characters, with no gathering skill required.",
         f"- {link('feed/guides.md')}: every class, spec, profession, world and More page, with its path and version.",
         *([f"- {link('feed/characters.md')}: the account's own characters (level, gear, talents, professions, reputations), "
-           f"as last saved in the game."] if chars else []),
+           f"as last saved in the game, with quests, flight paths and collections; updated three times a day. Their level, gear, "
+           "talents, professions and reputations minutes after each save: "
+           "https://raw.githubusercontent.com/faresbn/Tazdingo/logs/characters.md (compare the recorded times, use the newer)."] if chars else []),
         "- Combat logs, on the repository's `logs` branch: https://raw.githubusercontent.com/faresbn/Tazdingo/logs/README.md "
         "is the guide and the list. Each dungeon and raid run has a report (damage, healing and tanking for every player, boss and "
         "trash apart) and a file per boss fight or stretch of trash with every event; open world is a summary of our own "
@@ -283,8 +292,9 @@ def write(feed: Path, root: Path, markets: list[dict], ctx: dict, money) -> list
         "- **Blizzard's posts:** collected every two hours.",
         "- **Combat logs:** within about 40 minutes of the end of play, each finished combat log is filed on the `logs` branch: the last "
         "14 days or 10 logs per character, whichever is more.",
-        "- **Characters:** with the ForeverDB refresh, the account's own characters are read from ForeverDB's addon file "
-        "(`feed/characters.md`), under labels, not names. Each is as of that character's last logout or reload.", "",
+        "- **Characters:** within about 10 minutes of each logout or reload, each character's level, gear, talents, professions "
+        "and reputations go to `characters.md` on the `logs` branch, under labels, not names. Three times a day "
+        "`feed/characters.md` gets the same with completed quests, flight paths, collections and stats.", "",
         "## How to answer", "",
         "- **Prices:** open the market's map, then only the category file the item belongs to, or `alerts.md` for bargains, "
         "investments and movers. Quote the latest, typical or usual price with its scan time and steadiness. They're asking prices, "

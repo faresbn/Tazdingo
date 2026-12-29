@@ -244,7 +244,7 @@ class CombatLogs(unittest.TestCase):
         fdb = Path(self.tmp.name) / "ForeverDB.lua"
         fdb.write_text("x")
         page = {"characters": [{"label": "Orc Warlock"}]}
-        with unittest.mock.patch("characters.extract", lambda raw: page), \
+        with unittest.mock.patch("characters.read", lambda *paths: page), \
              unittest.mock.patch("feed.characters", lambda record: "# Characters: progression\n\nOrc Warlock\n"):
             combat_logs.run(self.game, fdb, self.out, repo, branch="logs-someone", with_characters=True)
         files = git(remote, "ls-tree", "-r", "--name-only", "logs-someone")
@@ -254,6 +254,26 @@ class CombatLogs(unittest.TestCase):
         self.assertIn("raw.githubusercontent.com/faresbn/Tazdingo/logs-someone/", guide)
         self.assertIn("`characters.md`", guide)
         self.assertNotIn("logs", git(remote, "branch", "--list", "logs"), "the owner's branch is untouched")
+
+    def test_character_status_is_published_with_no_new_log(self):
+        remote, repo = self.setup_remote()
+        fdb, ofa = Path(self.tmp.name) / "ForeverDB.lua", Path(self.tmp.name) / "OneForAll.lua"
+        fdb.write_text("x")
+        for level in (29, 30):
+            ofa.write_text(str(level))
+            with unittest.mock.patch("characters.read", lambda foreverdb, att, oneforall: oneforall.read_text()), \
+                 unittest.mock.patch("feed.characters", lambda record: f"level {record}\n"):
+                report = combat_logs.run(self.game, fdb, self.out, repo, with_characters=True, oneforall=ofa)
+            self.assertNotEqual(report["published"], "unchanged")
+            self.assertEqual(git(remote, "show", "logs:characters.md"), f"level {level}")
+
+    def test_unreadable_characters_never_stop_the_logs(self):
+        remote, repo = self.setup_remote()
+        fdb = Path(self.tmp.name) / "ForeverDB.lua"
+        fdb.write_text("x")   # not a ForeverDB file: characters.read refuses it
+        report = combat_logs.run(self.game, fdb, self.out, repo, with_characters=True)
+        self.assertIn("not read", report["characters"])
+        self.assertIn(f"{RUN}/report.md", git(remote, "ls-tree", "-r", "--name-only", "logs"))
 
     def test_old_game_logs_go_only_once_pushed(self):
         remote, repo = self.setup_remote()

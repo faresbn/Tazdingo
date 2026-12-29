@@ -77,7 +77,7 @@ def download_names() -> tuple[dict[int, str], dict]:
 
 def wanted_ids(root: Path = ROOT) -> set[int]:
     """Every item in our captures and scan records, in the ForeverDB tables (recipes, crates, camp items),
-    and in ForeverDB item links in the notes."""
+    worn by the account's characters, and in ForeverDB item links in the notes."""
     ids = set()
     config = json.loads((root / "data/captures.json").read_text())
     for receipt in config["captures"]:
@@ -101,6 +101,9 @@ def wanted_ids(root: Path = ROOT) -> set[int]:
         for kit in fdb.get("camp", []):
             ids.add(kit["item"])
             ids.update(i for i, _ in kit["reagents"])
+    chars_path = root / "data/characters.json"
+    if chars_path.exists():   # what the account's characters wear (scripts/characters.py)
+        ids.update(g["item"] for c in json.loads(chars_path.read_text())["characters"] for g in c["gear"])
     for note in (root / "content").rglob("*.md"):
         ids.update(int(i) for i in re.findall(r"foreverdb\.net/item/(\d+)", note.read_text()))
     return ids
