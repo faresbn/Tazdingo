@@ -270,6 +270,7 @@ class CombatLogs(unittest.TestCase):
     def test_an_upload_sends_only_what_changed(self):
         remote, repo = self.setup_remote()
         git(remote, "config", "receive.unpackLimit", "1")   # keep each upload as the pack that was sent
+        git(remote, "config", "receive.autogc", "false")
         combat_logs.run(self.game, None, self.out, repo)
         (self.out / "big.bin").write_bytes(os.urandom(300_000))   # stands in for the logs already on the branch
         combat_logs.publish(self.out)
