@@ -12,7 +12,7 @@ Paths are in the repository: https://raw.githubusercontent.com/faresbn/Tazdingo/
 - `feed/prices/forever-pvp-horde/armor-cloth.md`: Armor: Cloth, 15517 items.
 - `feed/prices/forever-pvp-horde/armor-cosmetic.md`: Armor: Cosmetic, 3 items.
 - `feed/prices/forever-pvp-horde/armor-idol.md`: Armor: Idol, 3 items.
-- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12525 items.
+- `feed/prices/forever-pvp-horde/armor-leather.md`: Armor: Leather, 12526 items.
 - `feed/prices/forever-pvp-horde/armor-libram.md`: Armor: Libram, 3 items.
 - `feed/prices/forever-pvp-horde/armor-mail.md`: Armor: Mail, 11411 items.
 - `feed/prices/forever-pvp-horde/armor-miscellaneous.md`: Armor: Miscellaneous, 4581 items.

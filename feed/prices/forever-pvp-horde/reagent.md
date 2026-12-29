@@ -6,6 +6,6 @@
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Ankh | 17030 | 20s 64c | 2026-12-27 18:43 UTC | 18s 69c | 19s 44c | steady | 11 of 11 | 282 | -4% |
+| Ankh | 17030 | 20s 64c | 2026-12-27 18:43 UTC | 18s 69c | 19s 21c | steady | 10 of 10 | 284 | -4% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

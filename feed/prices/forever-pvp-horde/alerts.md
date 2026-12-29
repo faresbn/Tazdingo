@@ -12,7 +12,22 @@ At least 20% under the usual price. Exceptional ones are at least 30% under and 
 
 | Item | ID | Latest | Usual | Under usual | Exceptional | Confidence | Recorded at |
 |---|---|---|---|---|---|---|---|
-| Waylaid Crate: Flowering Artisan Herbs | 248696 | 69c | 1s 10c | 37% |  | high | 2026-12-27 18:43 UTC |
+| Impenetrable Bindings of Fire Protection | 15659 | 1g 24s 99c | 6g 0s 0c | 79% | yes | medium | 2026-12-27 18:43 UTC |
+| Swashbuckler's Shoulderpads of Fire Protection | 10189 | 1g 43s 56c | 3g 40s 16c | 58% | yes | medium | 2026-12-27 18:43 UTC |
+| Twilight Cape of Fire Protection | 7436 | 1g 23s 0c | 2g 41s 62c | 49% | yes | medium | 2026-12-27 18:43 UTC |
+| Master's Hat of Fire Protection | 10250 | 3g 50s 0c | 19g 69s 67c | 82% |  | medium | 2026-12-27 18:43 UTC |
+| Recipe: Flask of Supreme Power | 13521 | 50g 0s 0c | 64g 65s 47c | 23% |  | high | 2026-12-27 18:43 UTC |
+| Elegant Circlet of Fire Protection | 10219 | 1g 97s 69c | 7g 0s 0c | 72% |  | medium | 2026-12-27 18:43 UTC |
+| Jade Breastplate of Fire Protection | 14915 | 4g 66s 85c | 7g 51s 0c | 38% |  | medium | 2026-12-27 18:43 UTC |
+| Adventurer's Cape of Fire Protection | 10258 | 1g 91s 0c | 4g 50s 0c | 58% |  | medium | 2026-12-27 18:43 UTC |
+| High Councillor's Sash of Fire Protection | 10144 | 1g 90s 0c | 2g 50s 0c | 24% |  | medium | 2026-12-27 18:43 UTC |
+| Brutish Belt of Fire Protection | 14906 | 59s 50c | 1g 2s 83c | 42% |  | medium | 2026-12-27 18:43 UTC |
+| Revenant Gauntlets of the Prophet | 10129 | 1g 10s 0c | 1g 51s 0c | 27% |  | medium | 2026-12-27 18:43 UTC |
+| Lunar Bindings of Fire Protection | 14248 | 68s 0c | 1g 6s 35c | 36% |  | medium | 2026-12-27 18:43 UTC |
+| Phalanx Cloak of Fire Protection | 7419 | 27s 98c | 46s 50c | 40% |  | medium | 2026-12-27 18:43 UTC |
+| Grunt's Belt of Fire Protection | 15510 | 7s 99c | 13s 90c | 43% |  | medium | 2026-12-27 18:43 UTC |
+| Bandit Pants of Fire Protection | 9781 | 17s 95c | 22s 50c | 20% |  | medium | 2026-12-27 18:43 UTC |
+| Disciple's Pants of Fire Protection | 6267 | 4s 88c | 9s 31c | 48% |  | medium | 2026-12-27 18:43 UTC |
 
 ## Recorded below what a vendor pays
 
@@ -24,7 +39,9 @@ None at the latest scan.
 
 Steady or moving items, listed most days, recorded at or under their cheaper days. The margin is an estimate after the 5% Auction House cut.
 
-None at the latest scan.
+| Item | ID | Latest | Usual | Estimated margin a unit | Steadiness | Recorded at |
+|---|---|---|---|---|---|---|
+| Recipe: Flask of Supreme Power | 13521 | 50g 0s 0c | 64g 65s 47c | 11g 42s 19c | moving | 2026-12-27 18:43 UTC |
 
 ## Short supply
 
@@ -32,47 +49,48 @@ At least 20% over usual with at most half the units usually listed, on the last 
 
 | Item | ID | Latest | Usual | Units vs usual | Recorded at |
 |---|---|---|---|---|---|
-| Formula: Enchant Gloves - Riding Skill | 11226 | 19g 90s 98c | 16g 48s 99c | 29% | 2026-12-27 18:43 UTC |
-| Formula: Minor Wizard Oil | 20758 | 9s 99c | 5s 75c | 41% | 2026-12-27 18:43 UTC |
+| Sweetpaw Jam | 267341 | 18s 50c | 9s 95c | 30% | 2026-12-27 18:43 UTC |
+| Conjurer's Shoes of Fire Protection | 9845 | 32s 0c | 24s 0c | 50% | 2026-12-27 18:43 UTC |
+| Greenweave Gloves of Fire Protection | 9771 | 78s 85c | 9s 94c | 50% | 2026-12-27 18:43 UTC |
 
 ## Rising since the last full day
 
 The latest recorded price against the last full day's lowest.
 
-The strongest 30 of 41.
+The strongest 30 of 252.
 
 | Item | ID | Latest | Change | Recorded at |
 |---|---|---|---|---|
-| Formula: Enchant Boots - Minor Agility | 6377 | 70s 0c | +989% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Weapon - Minor Beastslayer | 6348 | 15s 90c | +623% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Shield - Frost Resistance | 11224 | 19g 88s 88c | +497% | 2026-12-27 18:43 UTC |
-| Formula: Enchant 2H Weapon - Major Intellect | 16249 | 33g 0s 70c | +455% | 2026-12-27 18:43 UTC |
-| Arcane Remnant Leggings | 286990 | 9g 99s 94c | +400% | 2026-12-27 18:43 UTC |
-| Gem-studded Leather Belt | 4262 | 1g 99s 98c | +392% | 2026-12-27 18:43 UTC |
-| Formula: Enchant 2H Weapon - Major Spirit | 16255 | 3g 41s 92c | +327% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Bracer - Greater Stamina | 11225 | 64s 89c | +260% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Bracer - Superior Spirit | 16218 | 2g 44s 93c | +248% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Bracer - Minor Spirit | 6344 | 20s 99c | +191% | 2026-12-27 18:43 UTC |
-| Formula: Minor Wizard Oil | 20758 | 9s 99c | +185% | 2026-12-27 18:43 UTC |
-| Roused Nature Footwraps | 286991 | 12g 97s 0c | +136% | 2026-12-27 18:43 UTC |
-| Formula: Lesser Wizard Oil | 20753 | 1g 19s 98c | +117% | 2026-12-27 18:43 UTC |
-| Swampwalker Boots | 2276 | 15g 0s 0c | +114% | 2026-12-27 18:43 UTC |
-| Gloves of the Fang | 10413 | 5g 0s 97c | +98% | 2026-12-27 18:43 UTC |
-| Stonemason Trousers | 1934 | 9g 99s 97c | +94% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Weapon - Superior Striking | 16250 | 11g 39s 45c | +90% | 2026-12-27 18:43 UTC |
-| Enduring Cap | 3020 | 4g 94s 0c | +87% | 2026-12-27 18:43 UTC |
-| Starsight Tunic | 12988 | 1g 44s 0c | +82% | 2026-12-27 18:43 UTC |
-| Purple Lotus | 8831 | 8s 20c | +72% | 2026-12-27 18:43 UTC |
-| Wolffear Harness | 13110 | 16g 99s 99c | +70% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Shield - Superior Spirit | 16222 | 29g 8s 3c | +66% | 2026-12-27 18:43 UTC |
-| Thicket Bindings | 286985 | 18g 0s 0c | +64% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Gloves - Advanced Herbalism | 11205 | 5g 74s 97c | +62% | 2026-12-27 18:43 UTC |
-| Wolfclaw Gloves | 1978 | 12g 90s 98c | +62% | 2026-12-27 18:43 UTC |
-| Mountain Silversage | 13465 | 4s 80c | +59% | 2026-12-27 18:43 UTC |
-| Formula: Enchant Weapon - Lesser Elemental Slayer | 11165 | 29s 99c | +49% | 2026-12-27 18:43 UTC |
-| Unearthed Bands of the Hierophant | 9428 | 21g 99s 99c | +48% | 2026-12-27 18:43 UTC |
-| Harbinger Boots | 7754 | 2g 50s 99c | +39% | 2026-12-27 18:43 UTC |
-| Blueprint: Arcane Forge | 273116 | 59g 0s 0c | +34% | 2026-12-27 18:43 UTC |
+| Peerless Shoulders | 15432 | 999g 0s 0c | +56986% | 2026-12-27 18:43 UTC |
+| Native Branch | 15970 | 3g 99s 0c | +5909% | 2026-12-27 18:43 UTC |
+| Huntsman's Cape | 9890 | 15g 29s 44c | +5044% | 2026-12-27 18:43 UTC |
+| Fortified Bracers | 9811 | 4g 7s 99c | +4076% | 2026-12-27 18:43 UTC |
+| Fortified Bracers of Fire Protection | 9811 | 4g 7s 99c | +3980% | 2026-12-27 18:43 UTC |
+| Sorcerer Cloak | 9877 | 10g 27s 49c | +3640% | 2026-12-27 18:43 UTC |
+| Royal Headband | 9915 | 19g 84s 75c | +3445% | 2026-12-27 18:43 UTC |
+| Native Branch of Fire Protection | 15970 | 3g 99s 0c | +2750% | 2026-12-27 18:43 UTC |
+| Buccaneer's Cord | 14173 | 1g 57s 0c | +2412% | 2026-12-27 18:43 UTC |
+| Buccaneer's Cord of Fire Protection | 14173 | 1g 57s 0c | +2315% | 2026-12-27 18:43 UTC |
+| Revenant Deflector | 10093 | 37g 80s 60c | +1895% | 2026-12-27 18:43 UTC |
+| Scaled Leather Gloves | 9832 | 2g 99s 99c | +1675% | 2026-12-27 18:43 UTC |
+| Willow Vest | 6536 | 84s 66c | +1593% | 2026-12-27 18:43 UTC |
+| Jungle Necklace | 12046 | 28g 63s 0c | +1538% | 2026-12-27 18:43 UTC |
+| Jungle Necklace of Fire Protection | 12046 | 28g 63s 0c | +1510% | 2026-12-27 18:43 UTC |
+| Templar Gauntlets | 10165 | 15g 24s 0c | +1214% | 2026-12-27 18:43 UTC |
+| Defender Bracers | 6574 | 95s 50c | +1175% | 2026-12-27 18:43 UTC |
+| High Chief's Crown | 14961 | 15g 28s 95c | +1174% | 2026-12-27 18:43 UTC |
+| Charger's Pants | 15477 | 75s 0c | +1150% | 2026-12-27 18:43 UTC |
+| Knight's Headguard | 7456 | 4g 96s 68c | +1093% | 2026-12-27 18:43 UTC |
+| Dervish Buckler | 6598 | 2g 91s 12c | +1081% | 2026-12-27 18:43 UTC |
+| Bloodspattered Surcoat | 15488 | 1g 16s 4c | +1060% | 2026-12-27 18:43 UTC |
+| Spiked Chain Belt | 15515 | 1g 0s 99c | +998% | 2026-12-27 18:43 UTC |
+| Spiked Chain Belt of Fire Protection | 15515 | 1g 0s 99c | +974% | 2026-12-27 18:43 UTC |
+| Greenweave Gloves | 9771 | 78s 85c | +894% | 2026-12-27 18:43 UTC |
+| Cadet Vest | 9765 | 1g 14s 96c | +860% | 2026-12-27 18:43 UTC |
+| Emerald Breastplate | 10275 | 15g 90s 95c | +832% | 2026-12-27 18:43 UTC |
+| Sorcerer Bracelets | 9879 | 2g 35s 68c | +817% | 2026-12-27 18:43 UTC |
+| Outrunner's Cuffs | 15499 | 44s 0c | +782% | 2026-12-27 18:43 UTC |
+| Aboriginal Vest | 14121 | 50s 49c | +741% | 2026-12-27 18:43 UTC |
 
 ## Falling since the last full day
 
