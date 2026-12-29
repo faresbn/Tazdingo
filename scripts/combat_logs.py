@@ -643,7 +643,9 @@ def publish(out: Path, branch: str = BRANCH) -> str:
     git(out, "push", "-q", "--force", "origin", f"{branch}:{branch}")
     git(out, "update-ref", f"refs/remotes/origin/{branch}", "HEAD")
     git(out, "reflog", "expire", "--expire=now", "--all", check=False)
-    git(out, "gc", "-q", "--prune=now", check=False)
+    # The bitmap lets the next push see that GitHub already has the files: the new commit has no parent to tell it so,
+    # and without one every push sent the whole branch again (72 MB for a 10 KB page, 29 December).
+    git(out, "-c", "repack.writeBitmaps=true", "gc", "-q", "--prune=now", check=False)
     return git(out, "rev-parse", "--short", "HEAD").stdout.strip()
 
 

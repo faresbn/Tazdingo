@@ -267,6 +267,19 @@ class CombatLogs(unittest.TestCase):
             self.assertNotEqual(report["published"], "unchanged")
             self.assertEqual(git(remote, "show", "logs:characters.md"), f"level {level}")
 
+    def test_an_upload_sends_only_what_changed(self):
+        remote, repo = self.setup_remote()
+        git(remote, "config", "receive.unpackLimit", "1")   # keep each upload as the pack that was sent
+        combat_logs.run(self.game, None, self.out, repo)
+        (self.out / "big.bin").write_bytes(os.urandom(300_000))   # stands in for the logs already on the branch
+        combat_logs.publish(self.out)
+        size = lambda: sum(p.stat().st_size for p in (remote / "objects/pack").glob("*.pack"))
+        before = size()
+        (self.out / "characters.md").write_text("level 30\n")
+        combat_logs.publish(self.out)
+        self.assertLess(size() - before, 20_000, "the new page, not the whole branch again")
+        self.assertEqual(git(remote, "rev-list", "--count", "logs"), "1")
+
     def test_unreadable_characters_never_stop_the_logs(self):
         remote, repo = self.setup_remote()
         fdb = Path(self.tmp.name) / "ForeverDB.lua"
