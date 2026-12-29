@@ -3,6 +3,7 @@
   "addon": "ForeverDB",
   "table": "ForeverDB_DB.armory",
   "note": "Each character's snapshot from when it last logged out or reloaded. Labels, not names.",
+  "oneforall": "OneForAll.lua (OneForAllDB.chars): level, gear, talent points, professions and reputations of each character it saved last (recorded_by).",
   "allthethings": "AllTheThings.lua (ATTCharacterData, ATTAccountWideData): IDs of quests completed, flight paths, areas explored, achievements and spells per character; mounts, pets, toys, titles and appearances for the account. The game's own IDs."
  },
  "characters": [
@@ -12,22 +13,23 @@
    "race": "Orc",
    "faction": "Horde",
    "level": 60,
-   "item_level": 61.1,
-   "recorded_at": "2026-12-23T14:18:32Z",
-   "recorded_on": "logout",
-   "build": "71619",
+   "item_level": null,
+   "recorded_at": "2026-12-29T13:57:34Z",
+   "recorded_by": "OneForAll",
+   "recorded_on": null,
+   "build": null,
    "gear": [
     {
      "slot": "Head",
-     "item": 14111,
-     "name": "Felcloth Hood",
-     "item_level": 58
+     "item": 22267,
+     "name": "Item 22267",
+     "item_level": null
     },
     {
      "slot": "Neck",
-     "item": 279833,
-     "name": "Courier's Clasp",
-     "item_level": 55
+     "item": 278546,
+     "name": "Item 278546",
+     "item_level": null
     },
     {
      "slot": "Shoulder",
@@ -45,37 +47,42 @@
      "slot": "Chest",
      "item": 14153,
      "name": "Robe of the Void",
-     "item_level": 62
+     "item_level": 62,
+     "enchant": 913
     },
     {
      "slot": "Waist",
-     "item": 16702,
-     "name": "Dreadmist Belt",
-     "item_level": 58
+     "item": 272393,
+     "name": "Item 272393",
+     "item_level": null
     },
     {
      "slot": "Legs",
      "item": 280066,
      "name": "Trousers of the Ebon Giant",
-     "item_level": 61
+     "item_level": 61,
+     "enchant": 8489
     },
     {
      "slot": "Feet",
      "item": 11822,
      "name": "Omnicast Boots",
-     "item_level": 59
+     "item_level": 59,
+     "enchant": 929
     },
     {
      "slot": "Wrist",
      "item": 18497,
      "name": "Sublime Wristguards",
-     "item_level": 60
+     "item_level": 60,
+     "enchant": 7665
     },
     {
      "slot": "Hands",
      "item": 18407,
      "name": "Felcloth Gloves",
-     "item_level": 62
+     "item_level": 62,
+     "enchant": 8489
     },
     {
      "slot": "Finger",
@@ -91,9 +98,9 @@
     },
     {
      "slot": "Trinket",
-     "item": 13968,
-     "name": "Eye of the Beast",
-     "item_level": 63
+     "item": 12930,
+     "name": "Item 12930",
+     "item_level": null
     },
     {
      "slot": "Trinket",
@@ -105,42 +112,37 @@
      "slot": "Back",
      "item": 272411,
      "name": "Arcanoweave Cloak",
-     "item_level": 65
+     "item_level": 65,
+     "enchant": 1888
     },
     {
      "slot": "Main hand",
-     "item": 280023,
-     "name": "Nanaya's Control Spire",
-     "item_level": 63
+     "item": 22335,
+     "name": "Item 22335",
+     "item_level": null
     },
     {
      "slot": "Ranged",
-     "item": 287036,
-     "name": "Satyr's Touch",
-     "item_level": 59
+     "item": 13938,
+     "name": "Item 13938",
+     "item_level": null
     }
    ],
    "talents": {
     "points": {
-     "Affliction": 40,
+     "Affliction": 35,
      "Demonology": 11,
-     "Destruction": 0
-    },
-    "loadout": "CIdBa0K/6fjlwoPQnhZ43PxtUAAAAwYGMmZGj5Cm5BMzM"
+     "Destruction": 5
+    }
    },
    "professions": [
     {
-     "name": "Enchanting",
-     "skill": 299,
-     "max": 300
-    },
-    {
      "name": "Tailoring",
-     "skill": 296,
+     "skill": 297,
      "max": 300
     },
     {
-     "name": "Cooking",
+     "name": "Enchanting",
      "skill": 300,
      "max": 300
     },
@@ -155,9 +157,9 @@
      "max": 75
     },
     {
-     "name": "Riding",
-     "skill": 75,
-     "max": 75
+     "name": "Cooking",
+     "skill": 300,
+     "max": 300
     }
    ],
    "skills": [
@@ -214,73 +216,67 @@
     {
      "name": "Darkspear Trolls",
      "standing": "Honored",
-     "progress": 4671,
+     "progress": 4864,
      "needed": 12000
     },
     {
      "name": "Orgrimmar",
      "standing": "Honored",
-     "progress": 9359,
+     "progress": 9469,
      "needed": 12000
     },
     {
      "name": "Thunder Bluff",
      "standing": "Honored",
-     "progress": 3144,
+     "progress": 3502,
      "needed": 12000
     },
     {
      "name": "Undercity",
      "standing": "Honored",
-     "progress": 3612,
+     "progress": 3722,
      "needed": 12000
-    },
-    {
-     "name": "Darkspear Raiders",
-     "standing": "Neutral",
-     "progress": 0,
-     "needed": 3000
     },
     {
      "name": "Booty Bay",
      "standing": "Friendly",
-     "progress": 2044,
+     "progress": 2099,
      "needed": 6000
     },
     {
      "name": "Everlook",
      "standing": "Friendly",
-     "progress": 1566,
+     "progress": 1676,
      "needed": 6000
     },
     {
      "name": "Gadgetzan",
      "standing": "Friendly",
-     "progress": 2526,
+     "progress": 2581,
      "needed": 6000
     },
     {
      "name": "Powderfuse",
      "standing": "Friendly",
-     "progress": 2481,
+     "progress": 2536,
      "needed": 6000
     },
     {
      "name": "Ratchet",
      "standing": "Friendly",
-     "progress": 1955,
+     "progress": 2010,
      "needed": 6000
     },
     {
      "name": "Argent Dawn",
      "standing": "Honored",
-     "progress": 778,
+     "progress": 4185,
      "needed": 12000
     },
     {
      "name": "Barkskin Burrow",
-     "standing": "Hostile",
-     "progress": 2870,
+     "standing": "Unfriendly",
+     "progress": 2686,
      "needed": 3000
     },
     {
@@ -298,7 +294,7 @@
     {
      "name": "Cenarion Circle",
      "standing": "Neutral",
-     "progress": 300,
+     "progress": 1194,
      "needed": 3000
     },
     {
@@ -309,15 +305,21 @@
     },
     {
      "name": "Earthen Ring",
-     "standing": "Friendly",
-     "progress": 4105,
-     "needed": 6000
+     "standing": "Honored",
+     "progress": 85,
+     "needed": 12000
     },
     {
      "name": "Gelkis Clan Centaur",
      "standing": "Neutral",
      "progress": 2040,
      "needed": 3000
+    },
+    {
+     "name": "Guardians of Hyjal",
+     "standing": "Friendly",
+     "progress": 1873,
+     "needed": 6000
     },
     {
      "name": "Magram Clan Centaur",
@@ -346,14 +348,8 @@
     {
      "name": "Timbermaw Hold",
      "standing": "Friendly",
-     "progress": 2508,
+     "progress": 2904,
      "needed": 6000
-    },
-    {
-     "name": "Windshapers",
-     "standing": "Neutral",
-     "progress": 0,
-     "needed": 3000
     }
    ],
    "stats": {
@@ -377,6 +373,7 @@
     "pets": 5,
     "titles": 0
    },
+   "snapshot_at": "2026-12-23T14:18:32Z",
    "allthethings": {
     "last_played": "2026-12-29T13:51:56Z",
     "quests": [
@@ -2030,8 +2027,9 @@
    "level": 33,
    "item_level": 32.8,
    "recorded_at": "2026-12-22T18:43:40Z",
-   "recorded_on": "logout",
-   "build": "71542",
+   "recorded_by": "OneForAll",
+   "recorded_on": null,
+   "build": null,
    "gear": [
     {
      "slot": "Head",
@@ -2061,7 +2059,8 @@
      "slot": "Chest",
      "item": 273026,
      "name": "Garb of Florid Feathers",
-     "item_level": 31
+     "item_level": 31,
+     "enchant": 908
     },
     {
      "slot": "Waist",
@@ -2073,25 +2072,29 @@
      "slot": "Legs",
      "item": 6690,
      "name": "Ferine Leggings",
-     "item_level": 34
+     "item_level": 34,
+     "enchant": 8487
     },
     {
      "slot": "Feet",
      "item": 15350,
      "name": "Headhunter's Slippers of the Tiger",
-     "item_level": 34
+     "item_level": 34,
+     "enchant": 8204
     },
     {
      "slot": "Wrist",
      "item": 18948,
      "name": "Barbaric Bracers",
-     "item_level": 32
+     "item_level": 32,
+     "enchant": 1887
     },
     {
      "slot": "Hands",
      "item": 9861,
      "name": "Archer's Gloves of the Tiger",
-     "item_level": 35
+     "item_level": 35,
+     "enchant": 1887
     },
     {
      "slot": "Finger",
@@ -2121,13 +2124,15 @@
      "slot": "Back",
      "item": 6314,
      "name": "Wolfmaster Cape",
-     "item_level": 27
+     "item_level": 27,
+     "enchant": 849
     },
     {
      "slot": "Main hand",
      "item": 271766,
      "name": "Heavehammer",
-     "item_level": 33
+     "item_level": 33,
+     "enchant": 2563
     },
     {
      "slot": "Ranged",
@@ -2156,11 +2161,6 @@
      "max": 300
     },
     {
-     "name": "Cooking",
-     "skill": 90,
-     "max": 150
-    },
-    {
      "name": "First Aid",
      "skill": 140,
      "max": 225
@@ -2169,6 +2169,11 @@
      "name": "Fishing",
      "skill": 1,
      "max": 75
+    },
+    {
+     "name": "Cooking",
+     "skill": 90,
+     "max": 150
     }
    ],
    "skills": [
@@ -2352,6 +2357,7 @@
     "pets": 5,
     "titles": 0
    },
+   "snapshot_at": "2026-12-22T18:43:40Z",
    "allthethings": {
     "last_played": "2026-12-22T18:43:14Z",
     "quests": [
@@ -3016,9 +3022,10 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-29T13:58:10Z",
-   "recorded_on": "logout",
-   "build": "71619",
+   "recorded_at": "2026-12-29T14:07:23Z",
+   "recorded_by": "OneForAll",
+   "recorded_on": null,
+   "build": null,
    "gear": [
     {
      "slot": "Chest",
@@ -3048,7 +3055,8 @@
      "slot": "Wrist",
      "item": 281271,
      "name": "Puk's Friendship Bracelet",
-     "item_level": 10
+     "item_level": 10,
+     "enchant": 41
     },
     {
      "slot": "Hands",
@@ -3107,14 +3115,14 @@
      "max": 75
     },
     {
-     "name": "Cooking",
-     "skill": 10,
-     "max": 75
-    },
-    {
      "name": "First Aid",
      "skill": 64,
      "max": 150
+    },
+    {
+     "name": "Cooking",
+     "skill": 10,
+     "max": 75
     }
    ],
    "skills": [
@@ -3250,6 +3258,7 @@
     "pets": 7,
     "titles": 0
    },
+   "snapshot_at": "2026-12-29T13:58:10Z",
    "allthethings": {
     "last_played": "2026-12-29T13:58:13Z",
     "quests": [
@@ -3444,6 +3453,7 @@
    "level": 3,
    "item_level": 0.3,
    "recorded_at": "2026-11-07T20:40:17Z",
+   "recorded_by": "ForeverDB",
    "recorded_on": "logout",
    "build": "70862",
    "gear": [
@@ -3621,6 +3631,7 @@
    "level": 1,
    "item_level": 0,
    "recorded_at": "2026-11-05T18:39:27Z",
+   "recorded_by": "ForeverDB",
    "recorded_on": "logout",
    "build": "70790",
    "gear": [
@@ -3764,6 +3775,7 @@
    "level": 1,
    "item_level": 0,
    "recorded_at": "2026-11-05T18:57:57Z",
+   "recorded_by": "ForeverDB",
    "recorded_on": "logout",
    "build": "70790",
    "gear": [
