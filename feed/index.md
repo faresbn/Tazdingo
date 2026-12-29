@@ -13,7 +13,7 @@ Every path below is in the public repository: https://raw.githubusercontent.com/
 - `feed/craft/index.md`: what to craft, by profession, with estimated margins.
 - [Farm drops by level](https://faresbn.github.io/Tazdingo/prices/farm/): mob loot for levelling characters, with no gathering skill required.
 - `feed/guides.md`: every class, spec, profession, world and More page, with its path and version.
-- `feed/characters.md`: the account's own characters (level, gear, talents, professions, reputations), as last saved in the game.
+- `feed/characters.md`: the account's own characters (level, gear, talents, professions, reputations), as last saved in the game, with quests, flight paths and collections; updated three times a day. Their level, gear, talents, professions and reputations minutes after each save: https://raw.githubusercontent.com/faresbn/Tazdingo/logs/characters.md (compare the recorded times, use the newer).
 - Combat logs, on the repository's `logs` branch: https://raw.githubusercontent.com/faresbn/Tazdingo/logs/README.md is the guide and the list. Each dungeon and raid run has a report (damage, healing and tanking for every player, boss and trash apart) and a file per boss fight or stretch of trash with every event; open world is a summary of our own characters. Read the guide first.
 - Auctionator's original files for Tuesdays and Fridays, on the `originals` branch: https://raw.githubusercontent.com/faresbn/Tazdingo/originals/README.md (large; their prices are in the files above).
 
@@ -23,7 +23,7 @@ Every path below is in the public repository: https://raw.githubusercontent.com/
 - **ForeverDB data** (recipes, trainers, abilities, vendor and other players' prices, item names): refreshed three times a day. When the game build changes, the full refresh takes a couple of hours.
 - **Blizzard's posts:** collected every two hours.
 - **Combat logs:** within about 40 minutes of the end of play, each finished combat log is filed on the `logs` branch: the last 14 days or 10 logs per character, whichever is more.
-- **Characters:** with the ForeverDB refresh, the account's own characters are read from ForeverDB's addon file (`feed/characters.md`), under labels, not names. Each is as of that character's last logout or reload.
+- **Characters:** within about 10 minutes of each logout or reload, each character's level, gear, talents, professions and reputations go to `characters.md` on the `logs` branch, under labels, not names. Three times a day `feed/characters.md` gets the same with completed quests, flight paths, collections and stats.
 
 ## How to answer
 

@@ -1,6 +1,6 @@
 # Characters: progression
 
-The account's own characters, each as ForeverDB's addon saved it when the character last logged out or reloaded. A character played since then is further along. Labels, not names. Levels, gear and skills are facts from the game; anything else (what to do next) is advice to work out from them.
+The account's own characters, each as an addon (OneForAll or ForeverDB, whichever saved it last) recorded it when the character last logged out or reloaded. A character played since then is further along. Labels, not names. Levels, gear and skills are facts from the game; anything else (what to do next) is advice to work out from them.
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
@@ -8,8 +8,8 @@ The account's own characters, each as ForeverDB's addon saved it when the charac
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, Cooking 90/150, First Aid 140/225, Fishing 1/75 | 2026-12-22 18:43:40 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, Cooking 10/75, First Aid 64/150 | 2026-12-29 13:58:10 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
-| Troll Mage | 1 | 0 | none | none | 2026-11-05 18:39:27 UTC |
-| Undead Paladin | 1 | 0 | none | none | 2026-11-05 18:57:57 UTC |
+| Troll Mage | 1 | not recorded | none | none | 2026-11-05 18:39:27 UTC |
+| Undead Paladin | 1 | not recorded | none | none | 2026-11-05 18:57:57 UTC |
 
 ## Completion (AllTheThings)
 
@@ -25,7 +25,7 @@ Account-wide collections: 4 mounts, 7 pets, 1 toys, 0 titles, 1434 appearances.
 
 ## Orc Warlock
 
-Horde, level 60, item level 61.1; recorded 2026-12-23 14:18:32 UTC on logout, build 71619.
+Horde, level 60, item level 61.1; recorded 2026-12-23 14:18:32 UTC by ForeverDB on logout, build 71619.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Stats: Health 4704, Mana or energy 5535, Strength 64, Agility 63, Stamina 218, I
 
 ## Windshaper Skyborne Shaman
 
-Horde, level 33, item level 32.8; recorded 2026-12-22 18:43:40 UTC on logout, build 71542.
+Horde, level 33, item level 32.8; recorded 2026-12-22 18:43:40 UTC by ForeverDB on logout, build 71542.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -162,7 +162,7 @@ Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 105, Stamina 91, I
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-29 13:58:10 UTC on logout, build 71619.
+Horde, level 12, item level 9; recorded 2026-12-29 13:58:10 UTC by ForeverDB on logout, build 71619.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -212,7 +212,7 @@ Stats: Health 807, Mana or energy 100, Strength 30, Agility 55, Stamina 43, Inte
 
 ## Tauren Druid
 
-Horde, level 3, item level 0.3; recorded 2026-11-07 20:40:17 UTC on logout, build 70862.
+Horde, level 3, item level 0.3; recorded 2026-11-07 20:40:17 UTC by ForeverDB on logout, build 70862.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -251,7 +251,7 @@ Stats: Health 149, Mana or energy 119, Strength 28, Agility 17, Stamina 24, Inte
 
 ## Troll Mage
 
-Horde, level 1, item level 0; recorded 2026-11-05 18:39:27 UTC on logout, build 70790.
+Horde, level 1, item level not recorded; recorded 2026-11-05 18:39:27 UTC by ForeverDB on logout, build 70790.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
@@ -284,7 +284,7 @@ Stats: Health 62, Mana or energy 119, Strength 21, Agility 22, Stamina 21, Intel
 
 ## Undead Paladin
 
-Horde, level 1, item level 0; recorded 2026-11-05 18:57:57 UTC on logout, build 70790.
+Horde, level 1, item level not recorded; recorded 2026-11-05 18:57:57 UTC by ForeverDB on logout, build 70790.
 
 | Slot | Item | Item ID | Item level |
 |---|---|---|---|
