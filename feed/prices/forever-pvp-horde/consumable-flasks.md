@@ -13,7 +13,7 @@
 | Flask of Natural Precision | 274275 | 33g 30s 78c | 2026-12-29 14:01 UTC | 30g 47s 98c | 30g 47s 98c | moving | 11 of 11 | 181 | -1% |
 | Flask of Natural Swiftness | 274276 | 42g 65s 96c | 2026-12-29 14:01 UTC | 34g 98s 96c | 34g 98s 96c | steady | 11 of 11 | 75 | +1% |
 | Flask of Petrification | 13506 | 9g 95s 89c | 2026-12-29 14:01 UTC | 7g 27s 25c | 8g 2s 93c | moving | 11 of 11 | 68 | -15% |
-| Flask of Supreme Power | 13512 | 15g 89s 99c | 2026-12-29 14:01 UTC | 15g 40s 76c | 17g 67s 78c | moving | 11 of 11 | 922 | -15% |
+| Flask of Supreme Power | 13512 | 15g 99s 99c | 2026-12-29 14:01 UTC | 15g 40s 76c | 17g 67s 78c | moving | 11 of 11 | 922 | -15% |
 | Flask of the Titans | 13510 | 15g 95s 48c | 2026-12-29 14:01 UTC | 15g 95s 48c | 17g 0s 0c | steady | 11 of 11 | 447 | -10% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

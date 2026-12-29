@@ -5656,7 +5656,7 @@
 | Nightshade Helmet of the Tiger | 10226 | 3g 9s 99c | 2026-12-29 14:01 UTC | 6g 95s 92c | 5g 52s 0c | volatile | 11 of 11 | 9 | +28% |
 | Nightshade Helmet of the Whale | 10226 | 3g 19s 88c | 2026-12-29 14:01 UTC | 2g 99s 43c | 2g 74s 89c | moving | 8 of 11 | 1 | +19% |
 | Nightshade Helmet of the Wolf | 10226 | 3g 15s 88c | 2026-12-29 14:01 UTC | 2g 76s 30c | 2g 74s 99c | steady | 7 of 11 | 2 | +7% |
-| Nightshade Leggings | 10227 | 3g 27s 90c | 2026-12-29 14:01 UTC | 2g 75s 0c | 2g 75s 0c | steady | 11 of 11 | 29 | +0% |
+| Nightshade Leggings | 10227 | 4g 99s 99c | 2026-12-29 14:01 UTC | 2g 75s 0c | 2g 75s 0c | steady | 11 of 11 | 29 | +0% |
 | Nightshade Leggings of Agility | 10227 | 4g 55s 19c | 2026-12-29 14:01 UTC | 4g 63s 47c | 5g 66s 57c | moving | 4 of 11 | 2 |  |
 | Nightshade Leggings of Arcane Protection | 10227 | 2g 78s 96c | 2026-12-23 19:07 UTC | 2g 90s 82c | 2g 90s 82c | steady | 4 of 11 | 1 |  |
 | Nightshade Leggings of Arcane Wrath | 10227 | 10g 78s 0c | 2026-12-27 18:43 UTC | 10g 79s 0c | 7g 90s 50c | volatile | 8 of 11 | 2 | +115% |
@@ -5682,7 +5682,7 @@
 | Nightshade Leggings of the Champion | 10227 | 3g 88s 88c | 2026-12-27 18:43 UTC | 3g 88s 88c | 3g 31s 94c | moving | 6 of 11 | 1 | +44% |
 | Nightshade Leggings of the Channeler | 10227 | 2g 56s 97c | 2026-12-15 20:23 UTC | 3g 5s 97c |  | steady | 0 of 11 |  |  |
 | Nightshade Leggings of the Eagle | 10227 | 3g 27s 90c | 2026-12-29 14:01 UTC | 2g 99s 95c | 2g 72s 0c | steady | 3 of 11 | 1 |  |
-| Nightshade Leggings of the Elder | 10227 | 13g 99s 99c | 2026-12-26 13:21 UTC | 4g 99s 99c | 2g 99s 90c | volatile | 5 of 11 | 1 | +93% |
+| Nightshade Leggings of the Elder | 10227 | 4g 99s 99c | 2026-12-29 14:01 UTC | 4g 99s 99c | 3g 99s 94c | moving | 6 of 11 | 1 | +67% |
 | Nightshade Leggings of the Falcon | 10227 | 3g 46s 0c | 2026-12-29 14:01 UTC | 3g 0s 99c | 2g 99s 49c | steady | 10 of 11 | 1 | +7% |
 | Nightshade Leggings of the Gorilla | 10227 | 3g 27s 90c | 2026-12-29 14:01 UTC | 2g 78s 96c | 2g 78s 96c | moving | 7 of 11 | 1 | +5% |
 | Nightshade Leggings of the Hierophant | 10227 | 4g 77s 98c | 2026-12-22 13:14 UTC | 2g 99s 90c | 2g 99s 90c | volatile | 5 of 11 | 2 | -50% |
@@ -5692,7 +5692,7 @@
 | Nightshade Leggings of the Prophet | 10227 | 6g 0s 0c | 2026-12-21 15:43 UTC | 6g 0s 0c |  | moving | 1 of 11 | 1 |  |
 | Nightshade Leggings of the Sorcerer | 10227 | 3g 57s 98c | 2026-12-29 14:01 UTC | 3g 17s 98c | 2g 80s 67c | steady | 5 of 11 | 1 | +13% |
 | Nightshade Leggings of the Tiger | 10227 | 6g 48s 80c | 2026-12-29 14:01 UTC | 6g 31s 0c | 5g 50s 97c | moving | 9 of 11 | 3 | +23% |
-| Nightshade Leggings of the Whale | 10227 | 3g 45s 99c | 2026-12-29 14:01 UTC | 3g 45s 99c | 3g 22s 94c | moving | 6 of 11 | 2 |  |
+| Nightshade Leggings of the Whale | 10227 | 3g 45s 99c | 2026-12-29 14:01 UTC | 3g 22s 0c | 3g 10s 95c | moving | 6 of 11 | 2 |  |
 | Nightshade Leggings of the Wolf | 10227 | 3g 45s 99c | 2026-12-29 14:01 UTC | 2g 77s 99c | 2g 84s 44c | steady | 10 of 11 | 1 | -4% |
 | Nightshade Spaulders | 10228 | 1g 90s 0c | 2026-12-29 14:01 UTC | 1g 70s 0c | 1g 69s 65c | steady | 11 of 11 | 65 | +5% |
 | Nightshade Spaulders of Agility | 10228 | 3g 71s 34c | 2026-12-29 14:01 UTC | 3g 2s 99c | 3g 71s 34c | volatile | 11 of 11 | 4 | -36% |

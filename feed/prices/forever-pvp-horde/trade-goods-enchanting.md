@@ -17,7 +17,7 @@
 | Greater Mystic Essence | 11135 | 19s 40c | 2026-12-29 14:01 UTC | 18s 58c | 19s 39c | steady | 11 of 11 | 1154 | -11% |
 | Greater Nether Essence | 11175 | 1g 89s 45c | 2026-12-29 14:01 UTC | 1g 71s 90c | 1g 72s 0c | steady | 11 of 11 | 2242 | +0% |
 | Hexed Pendant | 275724 | 2s 97c | 2026-12-29 14:01 UTC | 4s 88c | 3s 98c | volatile | 11 of 11 | 54 | +32% |
-| Illusion Dust | 16204 | 33s 5c | 2026-12-29 14:01 UTC | 30s 77c | 22s 99c | moving | 11 of 11 | 10206 | +57% |
+| Illusion Dust | 16204 | 43s 24c | 2026-12-29 14:01 UTC | 30s 77c | 22s 99c | moving | 11 of 11 | 10206 | +57% |
 | Large Brilliant Shard | 14344 | 2g 20s 92c | 2026-12-29 14:01 UTC | 1g 80s 64c | 2g 0s 98c | moving | 11 of 11 | 2682 | -10% |
 | Large Glimmering Shard | 11084 | 79s 89c | 2026-12-29 14:01 UTC | 64s 18c | 67s 98c | steady | 11 of 11 | 2579 | -6% |
 | Large Glowing Shard | 11139 | 79s 90c | 2026-12-29 14:01 UTC | 24s 99c | 24s 90c | steady | 11 of 11 | 891 | +4% |
@@ -28,7 +28,7 @@
 | Lesser Mana Oil | 20747 | 24s 47c | 2026-12-29 14:01 UTC | 27s 55c | 27s 55c | moving | 11 of 11 | 989 | +0% |
 | Lesser Mystic Essence | 11134 | 6s 90c | 2026-12-29 14:01 UTC | 6s 89c | 6s 90c | moving | 11 of 11 | 2100 | -19% |
 | Lesser Nether Essence | 11174 | 59s 90c | 2026-12-29 14:01 UTC | 57s 56c | 58s 32c | steady | 11 of 11 | 1642 | -1% |
-| Lesser Wizard Oil | 20746 | 12s 81c | 2026-12-29 14:01 UTC | 16s 39c | 14s 58c | moving | 11 of 11 | 388 | +19% |
+| Lesser Wizard Oil | 20746 | 23s 94c | 2026-12-29 14:01 UTC | 16s 39c | 14s 58c | moving | 11 of 11 | 478 | +19% |
 | Luminous Residue | 247884 | 12s 70c | 2026-12-29 14:01 UTC | 66c | 1s 26c | volatile | 11 of 11 | 261 | -48% |
 | Malleable Essence of Nature | 274030 | 67g 40s 31c | 2026-12-29 14:01 UTC | 79g 99s 98c | 73g 86s 19c | steady | 11 of 11 | 168 | +10% |
 | Mote of Magic | 247786 | 50c | 2026-12-29 14:01 UTC | 17c | 12c | volatile | 11 of 11 | 2497 | +55% |

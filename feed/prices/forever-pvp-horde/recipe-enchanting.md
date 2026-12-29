@@ -68,8 +68,8 @@
 | Formula: Lesser Mana Oil | 20754 | 1g 61s 88c | 2026-12-29 14:01 UTC | 1g 67s 88c | 1g 77s 58c | moving | 11 of 11 | 44 | -11% |
 | Formula: Lesser Wizard Oil | 20753 | 89s 99c | 2026-12-29 14:01 UTC | 56s 83c | 58s 0c | moving | 11 of 11 | 43 | -3% |
 | Formula: Minor Mana Oil | 20752 | 29s 46c | 2026-12-29 14:01 UTC | 36s 50c | 36s 36c | moving | 11 of 11 | 34 | +23% |
-| Formula: Minor Wizard Oil | 20758 | 7s 99c | 2026-12-29 14:01 UTC | 6s 32c | 5s 75c | volatile | 11 of 11 | 20 | +34% |
+| Formula: Minor Wizard Oil | 20758 | 1g 0s 0c | 2026-12-29 14:01 UTC | 6s 32c | 5s 75c | volatile | 11 of 11 | 20 | +34% |
 | Formula: Smoking Heart of the Mountain | 11813 | 1g 25s 75c | 2026-12-29 14:01 UTC | 38s 98c | 38s 99c | volatile | 11 of 11 | 46 | -5% |
-| Formula: Wizard Oil | 20755 | 2g 85s 86c | 2026-12-29 14:01 UTC | 2g 99s 50c | 2g 70s 99c | moving | 11 of 11 | 49 | +21% |
+| Formula: Wizard Oil | 20755 | 2g 85s 86c | 2026-12-29 14:01 UTC | 2g 99s 50c | 2g 70s 99c | moving | 11 of 11 | 62 | +21% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.

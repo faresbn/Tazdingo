@@ -39,7 +39,7 @@
 | Scroll of Protection | 3013 | 86c | 2026-12-29 14:01 UTC | 26c | 27c | moving | 11 of 11 | 173 | -7% |
 | Scroll of Protection II | 1478 | 2s 59c | 2026-12-29 14:01 UTC | 2s 99c | 2s 59c | volatile | 11 of 11 | 108 | +47% |
 | Scroll of Protection III | 4421 | 1s 40c | 2026-12-29 14:01 UTC | 1s 60c | 1s 85c | moving | 11 of 11 | 178 | -16% |
-| Scroll of Protection IV | 10305 | 1s 8c | 2026-12-29 14:01 UTC | 1s 71c | 1s 31c | moving | 11 of 11 | 440 | +50% |
+| Scroll of Protection IV | 10305 | 1s 94c | 2026-12-29 14:01 UTC | 1s 71c | 1s 31c | moving | 11 of 11 | 440 | +50% |
 | Scroll of Rat Familiar | 275069 | 75c | 2026-12-29 14:01 UTC | 75c | 75c | steady | 11 of 11 | 144 | +0% |
 | Scroll of Spirit | 1181 | 28c | 2026-12-29 14:01 UTC | 29c | 29c | volatile | 11 of 11 | 152 | -31% |
 | Scroll of Spirit II | 1712 | 3s 80c | 2026-12-29 14:01 UTC | 3s 80c | 3s 25c | volatile | 11 of 11 | 105 | +31% |

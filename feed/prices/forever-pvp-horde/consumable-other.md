@@ -233,7 +233,7 @@
 | Mind-numbing Poison II | 6951 | 6s 0c | 2026-11-24 | 3s 70c |  | volatile | 0 of 11 |  |  |
 | Mind-numbing Poison III | 9186 | 4s 90c | 2026-11-24 | 6s 99c |  | volatile | 0 of 11 |  |  |
 | Minor Mana Oil | 20745 | 5s 13c | 2026-12-29 14:01 UTC | 5s 13c | 5s 39c | steady | 11 of 11 | 257 | -6% |
-| Minor Wizard Oil | 20744 | 12s 0c | 2026-12-29 14:01 UTC | 5s 65c | 5s 99c | volatile | 11 of 11 | 579 | -7% |
+| Minor Wizard Oil | 20744 | 12s 0c | 2026-12-29 14:01 UTC | 5s 0c | 5s 65c | volatile | 11 of 11 | 579 | -18% |
 | Molten Foundry | 279952 | 1g 89s 94c | 2026-12-29 14:01 UTC | 1g 20s 99c | 1g 29s 0c | moving | 11 of 11 | 234 | -10% |
 | Nightcrawlers | 6530 | 37c | 2026-12-29 14:01 UTC | 23c | 25c | moving | 11 of 11 | 1591 | -23% |
 | Oil Covered Fish | 6458 | 22c | 2026-12-29 14:01 UTC | 34c | 60c | volatile | 11 of 11 | 146 | -83% |
@@ -304,7 +304,7 @@
 | Waylaid Crate: Journeyman Textiles | 248688 | 22s 0c | 2026-12-29 14:01 UTC | 17s 98c | 16s 97c | steady | 11 of 11 | 579 | +9% |
 | Windstone | 255663 | 13c | 2026-12-29 14:01 UTC | 7c | 15c | volatile | 11 of 11 | 512 | -59% |
 | Witherbark Mallet | 216483 | 1c | 2026-12-29 14:01 UTC | 1c | 1c | steady | 11 of 11 | 32 | +0% |
-| Wizard Oil | 20750 | 1g 29s 99c | 2026-12-29 14:01 UTC | 1g 9s 96c | 99s 97c | moving | 11 of 11 | 1013 | +22% |
+| Wizard Oil | 20750 | 1g 69s 69c | 2026-12-29 14:01 UTC | 1g 9s 96c | 99s 97c | moving | 11 of 11 | 1013 | +22% |
 | Wound Poison | 10918 | 1s 30c | 2026-11-24 | 2s 90c |  | volatile | 0 of 11 |  |  |
 | Wound Poison II | 10920 | 1s 0c | 2026-11-24 | 7s 10c |  | volatile | 0 of 11 |  |  |
 | Wound Poison III | 10921 | 3s 90c | 2026-11-24 | 15s 49c |  | volatile | 0 of 11 |  |  |

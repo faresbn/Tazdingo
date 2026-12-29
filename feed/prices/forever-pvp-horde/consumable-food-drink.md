@@ -9,7 +9,7 @@
 | A Little Somethin' | 281282 | 1g 99s 73c | 2026-12-29 14:01 UTC | 1g 99s 95c | 1g 99s 95c | steady | 11 of 11 | 37 | +0% |
 | Alterac Swiss | 8932 | 2s 20c | 2026-12-29 14:01 UTC | 2s 9c | 2s 15c | steady | 11 of 11 | 2582 | -5% |
 | Arcane Wine | 260631 | 7s 89c | 2026-12-29 14:01 UTC | 5s 97c | 6s 35c | moving | 10 of 11 | 11 | -12% |
-| Baked Salmon | 13935 | 12s 83c | 2026-12-29 14:01 UTC | 9s 51c | 9s 51c | moving | 11 of 11 | 7879 | +5% |
+| Baked Salmon | 13935 | 13s 27c | 2026-12-29 14:01 UTC | 9s 51c | 9s 51c | moving | 11 of 11 | 7879 | +5% |
 | Barbecued Buzzard Wing | 4457 | 4s 96c | 2026-12-29 14:01 UTC | 4s 96c | 4s 96c | moving | 11 of 11 | 844 | -5% |
 | Bat Hachee | 250067 | 12s 50c | 2026-12-29 14:01 UTC | 12s 50c | 12s 50c | moving | 11 of 11 | 4475 | +5% |
 | Bean Soup | 16166 | 3g 99s 0c | 2026-12-18 10:37 UTC | 3g 99s 0c |  | steady | 1 of 11 | 25 |  |

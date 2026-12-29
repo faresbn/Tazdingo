@@ -39,7 +39,7 @@
 | Recipe: Gift of Arthas | 9296 | 1g 35s 0c | 2026-12-29 14:01 UTC | 77s 17c | 77s 17c | volatile | 11 of 11 | 56 | +22% |
 | Recipe: Goblin Rocket Fuel | 10644 | 58s 98c | 2026-12-29 14:01 UTC | 31s 99c | 25s 0c | moving | 11 of 11 | 168 | +31% |
 | Recipe: Great Rage Potion | 5643 | 52s 95c | 2026-12-29 14:01 UTC | 59s 9c | 55s 54c | volatile | 11 of 11 | 58 | +14% |
-| Recipe: Greater Arcane Elixir | 13493 | 190g 77s 0c | 2026-12-27 18:43 UTC | 176g 10s 9c | 181g 50s 0c | steady | 10 of 11 | 12 | -6% |
+| Recipe: Greater Arcane Elixir | 13493 | 209g 99s 99c | 2026-12-29 14:01 UTC | 176g 10s 9c | 183g 0s 0c | steady | 11 of 11 | 13 | -5% |
 | Recipe: Greater Arcane Protection Potion | 13497 | 8g 67s 45c | 2026-12-29 14:01 UTC | 6g 99s 97c | 8g 33s 30c | moving | 11 of 11 | 24 | -23% |
 | Recipe: Greater Fire Protection Potion | 13494 | 14g 99s 90c | 2026-12-29 14:01 UTC | 13g 5s 0c | 13g 75s 50c | moving | 11 of 11 | 24 | -12% |
 | Recipe: Greater Frost Protection Potion | 13495 | 95s 98c | 2026-12-29 14:01 UTC | 1g 8s 48c | 1g 50s 55c | moving | 11 of 11 | 44 | -37% |
