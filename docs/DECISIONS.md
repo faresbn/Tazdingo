@@ -57,6 +57,13 @@ Fares asked for avoidable failures to be found and for bloat to be eliminated an
 
 - **A build change refetches the lists, not every item** (was: everything again, about two hours): item details (vendor prices, categories) are copied from the previous build's cache and only new items are fetched. Fares: "I don't think you need to download the whole new build". `foreverdb_api.py fetch --full` still fetches everything, for a big patch.
 
+## Update order (29 December)
+
+Decided by Fares on 29 December, after the Hyjal Summit raid of the night before waited 15 hours behind a failed ForeverDB download.
+- **Each upload is a task of its own, in this order: combat logs, character status (gear, talents, profession levels), Auction House prices, character details (quests, performance), ForeverDB last** ("the ForeverDB download is a separate task entirely and is the lowest priority of the upload tasks"). One failing never stops the next.
+- **Combat logs upload by themselves,** checked every 10 minutes: once the game is closed, or after 30 minutes without a new line while it's open. They need nothing from ForeverDB and don't wait for an import.
+- **A health check whose commands were refused doesn't count as the day's check.** It keeps the evidence and tries again at the next time.
+
 ## Combat logs, compact and at every level (23 December)
 
 Approved by Fares on 23 December ("the logs need to be streamlined to remove bloat but still contain all the different pieces that make them comprehensive"). Supersedes the lines marked below in the 11 November list.
