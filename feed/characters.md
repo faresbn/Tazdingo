@@ -4,7 +4,7 @@ The account's own characters, each as an addon (OneForAll or ForeverDB, whicheve
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 60 | not recorded | Affliction 35, Demonology 11, Destruction 5 | Tailoring 297/300, Enchanting 300/300, First Aid 300/300, Fishing 1/75, Cooking 300/300 | 2026-12-29 18:53:33 UTC |
+| Orc Warlock | 60 | not recorded | Affliction 35, Demonology 11, Destruction 5 | Tailoring 297/300, Enchanting 300/300, First Aid 300/300, Fishing 1/75, Cooking 300/300 | 2026-12-29 21:33:39 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, First Aid 140/225, Fishing 1/75, Cooking 90/150 | 2026-12-22 18:43:40 UTC |
 | Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, First Aid 64/150, Cooking 10/75 | 2026-12-29 14:07:23 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
@@ -17,35 +17,35 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 940 | 34 | 147 | 46 | 471 | 2026-12-29 18:37:25 UTC |
+| Orc Warlock | 948 | 34 | 147 | 46 | 471 | 2026-12-29 21:31:09 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 149 | 2026-12-22 18:43:14 UTC |
 | Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-29 13:58:13 UTC |
 
-Account-wide collections: 4 mounts, 7 pets, 1 toys, 0 titles, 1434 appearances.
+Account-wide collections: 4 mounts, 7 pets, 1 toys, 0 titles, 1448 appearances.
 
 ## Orc Warlock
 
-Horde, level 60, item level not recorded; recorded 2026-12-29 18:53:33 UTC by OneForAll.
+Horde, level 60, item level not recorded; recorded 2026-12-29 21:33:39 UTC by OneForAll.
 
 | Slot | Item | Item ID | Item level | Enchant ID |
 |---|---|---|---|---|
-| Head | Item 22267 | 22267 | not recorded | none |
-| Neck | Item 278546 | 278546 | not recorded | none |
+| Head | Spellweaver's Turban | 22267 | not recorded | none |
+| Neck | Shockseed Amulet | 278546 | not recorded | none |
 | Shoulder | Thuzadin Mantle | 22412 | 63 | none |
 | Shirt | Sweat-Stained Shirt | 270334 | 1 | none |
 | Chest | Robe of the Void | 14153 | 62 | 913 |
-| Waist | Item 272393 | 272393 | not recorded | none |
+| Waist | Magician's Cord | 272393 | not recorded | none |
 | Legs | Trousers of the Ebon Giant | 280066 | 61 | 8489 |
 | Feet | Omnicast Boots | 11822 | 59 | 8489 |
 | Wrist | Sublime Wristguards | 18497 | 60 | 7665 |
 | Hands | Felcloth Gloves | 18407 | 62 | 8489 |
 | Finger | Eye of Orgrimmar | 12545 | 60 | none |
 | Finger | Don Mauricio's Band of Domination | 22433 | 63 | none |
-| Trinket | Item 12930 | 12930 | not recorded | none |
-| Trinket | Royal Seal of Eldre'Thalas | 18467 | 62 | none |
+| Trinket | Briarwood Reed | 12930 | not recorded | none |
+| Trinket | Rune of the Dawn | 19812 | not recorded | none |
 | Back | Arcanoweave Cloak | 272411 | 65 | 1888 |
-| Main hand | Item 22335 | 22335 | not recorded | none |
-| Ranged | Item 13938 | 13938 | not recorded | none |
+| Main hand | Lord Valthalak's Staff of Command | 22335 | not recorded | none |
+| Ranged | Bonecreeper Stylus | 13938 | not recorded | none |
 
 Talents: Affliction 35, Demonology 11, Destruction 5.
 
@@ -78,7 +78,7 @@ Stats, weapon and other skills, PvP and collections below are older: 2026-12-23 
 | Gadgetzan | Friendly | 2581/6000 |
 | Powderfuse | Friendly | 2536/6000 |
 | Ratchet | Friendly | 2010/6000 |
-| Argent Dawn | Honored | 4185/12000 |
+| Argent Dawn | Honored | 5258/12000 |
 | Barkskin Burrow | Neutral | 918/3000 |
 | Bloodsail Buccaneers | Hated | 29875/36000 |
 | Bolder'ok Clan | Friendly | 261/6000 |
