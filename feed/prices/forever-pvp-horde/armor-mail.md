@@ -1069,6 +1069,7 @@
 | Bloodspattered Wristbands of the Tiger | 15495 | 65s 0c | 2026-12-29 14:01 UTC | 63s 53c | 65s 0c | moving | 7 of 11 | 2 | -17% |
 | Bloodspattered Wristbands of the Whale | 15495 | 47s 67c | 2026-12-29 14:01 UTC | 30s 0c | 21s 0c | volatile | 8 of 11 | 1 | +241% |
 | Bloodspattered Wristbands of the Wolf | 15495 | 19s 99c | 2026-12-29 14:01 UTC | 18s 44c | 18s 44c | volatile | 10 of 11 | 2 | +15% |
+| Bloody Chain Boots | 18612 | 50g 1s 0c | 2026-12-29 14:01 UTC | 50g 1s 0c |  | too new | 2 of 11 | 1 |  |
 | Blue Dragonscale Breastplate | 15048 | 12g 99s 0c | 2026-12-29 14:01 UTC | 12g 99s 0c | 15g 49s 99c | moving | 11 of 11 | 8 | -17% |
 | Blue Dragonscale Helm | 252604 | 85g 50s 0c | 2026-12-29 14:01 UTC | 91g 28s 38c | 94g 99s 98c | steady | 11 of 11 | 11 | -11% |
 | Blue Dragonscale Leggings | 20295 | 19g 99s 0c | 2026-12-29 14:01 UTC | 24g 99s 98c | 26g 0s 0c | moving | 11 of 11 | 7 | -14% |
@@ -7298,6 +7299,7 @@
 | Mithril Plate Pants | 7920 | 80s 65c | 2026-12-29 14:01 UTC | 80s 74c | 80s 65c | steady | 11 of 11 | 101 | +0% |
 | Mithril Plate Shoulders | 7932 | 5g 0s 0c | 2026-12-29 14:01 UTC | 1g 39s 0c | 1g 20s 88c | volatile | 11 of 11 | 26 | +18% |
 | Mossflayer Warlord's Girdle | 284158 | 2g 1s 90c | 2026-12-29 14:01 UTC | 2g 4s 90c | 2g 40s 0c | volatile | 11 of 11 | 7 | -51% |
+| Mountaineer Chestpiece | 2898 | 2g 99s 0c | 2026-12-29 14:01 UTC | 2g 99s 0c |  | too new | 1 of 11 | 1 |  |
 | Mourning Handguards | 279257 | 195g 85s 0c | 2026-12-29 14:01 UTC | 190g 86s 99c | 190g 86s 99c | steady | 11 of 11 | 3 | +0% |
 | Murkwater Gauntlets | 10631 | 7g 0s 0c | 2026-12-29 14:01 UTC | 7g 0s 0c | 8g 2s 0c | moving | 11 of 11 | 11 | -18% |
 | Myrmidon's Bracers | 8125 | 1g 17s 0c | 2026-12-29 14:01 UTC | 1g 4s 0c | 1g 4s 91c | moving | 11 of 11 | 23 | -11% |

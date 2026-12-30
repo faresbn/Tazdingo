@@ -451,6 +451,7 @@
 | Aboriginal Vest of the Sorcerer | 14121 | 97s 99c | 2026-12-29 14:01 UTC | 97s 99c | 1g 0s 0c | volatile | 11 of 11 | 4 | -2% |
 | Aboriginal Vest of the Whale | 14121 | 6s 69c | 2026-12-29 14:01 UTC | 8s 0c | 8s 0c | moving | 10 of 11 | 1 | +0% |
 | Acolyte's Pants | 1396 | 98s 99c | 2026-12-29 14:01 UTC | 87s 0c | 49s 0c | volatile | 7 of 11 | 1 | +87% |
+| Acolyte's Robe | 57 | 5g 58s 0c | 2026-12-29 14:01 UTC | 5g 58s 0c |  | too new | 1 of 11 | 1 |  |
 | Acolyte's Robe | 6129 | 69s 0c | 2026-12-29 14:01 UTC | 70s 0c | 95s 0c | volatile | 11 of 11 | 2 | -44% |
 | Acolyte's Shoes | 59 | 65s 98c | 2026-12-29 14:01 UTC | 88s 28c | 88s 57c | moving | 9 of 11 | 4 | -12% |
 | Admiral's Hat | 10030 | 2g 50s 74c | 2026-12-29 14:01 UTC | 2g 50s 74c | 2g 21s 76c | moving | 11 of 11 | 10 | +22% |
@@ -9478,6 +9479,7 @@
 | Neophyte's Boots | 51 | 1g 0s 0c | 2026-12-29 14:01 UTC | 98s 0c | 1g 0s 0c | volatile | 11 of 11 | 5 | -51% |
 | Neophyte's Pants | 52 | 60s 99c | 2026-12-29 14:01 UTC | 62s 99c | 55s 55c | volatile | 9 of 11 | 4 | +29% |
 | Neophyte's Robe | 6098 | 3g 55s 0c | 2026-12-27 18:43 UTC | 3g 70s 0c | 3g 70s 0c | steady | 3 of 11 | 1 |  |
+| Neophyte's Robe | 6119 | 3g 70s 0c | 2026-12-29 14:01 UTC | 3g 70s 1c |  | too new | 2 of 11 | 1 |  |
 | Neophyte's Robe | 6144 | 97s 0c | 2026-12-29 14:01 UTC | 57s 52c | 99s 50c | volatile | 10 of 11 | 2 | -72% |
 | Nightscape Cloak | 8195 | 1g 16s 97c | 2026-12-29 14:01 UTC | 1g 16s 97c | 1g 5s 38c | steady | 11 of 11 | 81 | +14% |
 | Nightshade Cloak | 10224 | 1g 89s 0c | 2026-12-29 14:01 UTC | 1g 70s 50c | 1g 68s 88c | steady | 11 of 11 | 72 | +7% |
@@ -10904,6 +10906,7 @@
 | Raven's Claws | 6628 | 60s 99c | 2026-12-29 14:01 UTC | 60s 99c | 40s 74c | volatile | 11 of 11 | 7 | +50% |
 | Rawhide Cloak | 1798 | 2s 80c | 2026-12-29 14:01 UTC | 2s 80c | 2s 88c | steady | 11 of 11 | 5 | -6% |
 | Recruit's Boots | 40 | 9g 0s 0c | 2026-12-29 14:01 UTC | 2g 70s 0c | 2g 70s 0c | volatile | 3 of 11 | 1 |  |
+| Recruit's Boots | 6122 | 3g 78s 0c | 2026-12-29 14:01 UTC | 3g 78s 0c |  | too new | 1 of 11 | 1 |  |
 | Recruit's Pants | 39 | 3g 77s 0c | 2026-12-29 14:01 UTC | 1g 90s 0c | 1g 90s 0c | volatile | 3 of 11 | 1 |  |
 | Red Linen Robe | 2572 | 12s 97c | 2026-12-29 14:01 UTC | 12s 97c | 14s 38c | volatile | 11 of 11 | 35 | -12% |
 | Red Linen Vest | 6239 | 10s 0c | 2026-12-29 14:01 UTC | 7s 47c | 5s 95c | volatile | 11 of 11 | 68 | +53% |

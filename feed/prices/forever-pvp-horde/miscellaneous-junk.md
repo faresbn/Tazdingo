@@ -232,6 +232,7 @@
 | Large Bat Fang | 11403 | 15s 92c | 2026-12-29 14:01 UTC | 15s 93c | 15s 97c | steady | 11 of 11 | 31 | +0% |
 | Large Bear Tooth | 3170 | 59c | 2026-12-29 14:01 UTC | 77c | 47c | moving | 11 of 11 | 20 | +64% |
 | Large Boar Tusk | 2295 | 70c | 2026-12-29 14:01 UTC | 70c | 74c | moving | 11 of 11 | 45 | -29% |
+| Large Fin | 8508 | 3s 0c | 2026-12-29 14:01 UTC | 3s 0c |  | too new | 1 of 11 | 1 |  |
 | Large Flat Tooth | 5118 | 75c | 2026-12-29 14:01 UTC | 75c | 75c | moving | 11 of 11 | 34 | -11% |
 | Large Hoof | 5871 | 3s 19c | 2026-12-29 14:01 UTC | 3s 20c | 3s 25c | steady | 10 of 11 | 10 | -6% |
 | Large Scorpid Claw | 19934 | 14s 0c | 2026-12-29 14:01 UTC | 14s 0c | 14s 0c | steady | 11 of 11 | 242 | +0% |
