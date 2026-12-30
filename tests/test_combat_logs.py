@@ -281,6 +281,18 @@ class CombatLogs(unittest.TestCase):
         self.assertLess(size() - before, 20_000, "the new page, not the whole branch again")
         self.assertEqual(git(remote, "rev-list", "--count", "logs"), "1")
 
+    def test_a_failed_push_is_retried_next_run(self):
+        remote, repo = self.setup_remote()
+        combat_logs.run(self.game, None, self.out, repo)
+        (self.out / "characters.md").write_text("level 30\n")
+        git(self.out, "remote", "set-url", "origin", str(Path(self.tmp.name) / "offline.git"))   # the network drops
+        with self.assertRaises(RuntimeError):
+            combat_logs.publish(self.out)
+        git(self.out, "remote", "set-url", "origin", str(remote))
+        self.assertNotEqual(combat_logs.publish(self.out), "unchanged", "committed but never pushed (29 December)")
+        self.assertEqual(git(remote, "show", "logs:characters.md"), "level 30")
+        self.assertEqual(combat_logs.publish(self.out), "unchanged")
+
     def test_unreadable_characters_never_stop_the_logs(self):
         remote, repo = self.setup_remote()
         fdb = Path(self.tmp.name) / "ForeverDB.lua"

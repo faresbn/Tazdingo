@@ -633,13 +633,17 @@ def checkout(out: Path, repo: Path, branch: str = BRANCH) -> None:
 def publish(out: Path, branch: str = BRANCH) -> str:
     """Replace the logs branch with one commit of what's in out and force-push it: no history is kept.
     Returns "unchanged" or the new commit."""
-    if not git(out, "status", "--porcelain").stdout.strip() and git(out, "rev-parse", "--verify", "-q", "HEAD", check=False).returncode == 0:
+    head = git(out, "rev-parse", "--verify", "-q", "HEAD", check=False).stdout.strip()
+    pushed = git(out, "rev-parse", "--verify", "-q", f"refs/remotes/origin/{branch}", check=False).stdout.strip()
+    clean = not git(out, "status", "--porcelain").stdout.strip()
+    if clean and head and head == pushed:
         return "unchanged"
-    git(out, "checkout", "-q", "--orphan", "logs-new")
-    git(out, "add", "-A")
-    git(out, "commit", "-q", "-m", f"Combat logs as of {datetime.now():%Y-%m-%d %H:%M} (no history kept: see README.md)")
-    git(out, "branch", "-D", branch, check=False)
-    git(out, "branch", "-m", branch)
+    if not clean or not head:   # a clean tree ahead of GitHub is a commit whose push failed: push it again
+        git(out, "checkout", "-q", "--orphan", "logs-new")
+        git(out, "add", "-A")
+        git(out, "commit", "-q", "-m", f"Combat logs as of {datetime.now():%Y-%m-%d %H:%M} (no history kept: see README.md)")
+        git(out, "branch", "-D", branch, check=False)
+        git(out, "branch", "-m", branch)
     git(out, "push", "-q", "--force", "origin", f"{branch}:{branch}")
     git(out, "update-ref", f"refs/remotes/origin/{branch}", "HEAD")
     git(out, "reflog", "expire", "--expire=now", "--all", check=False)
