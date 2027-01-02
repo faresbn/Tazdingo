@@ -1,0 +1,8 @@
+Blackrock Spire: 11-trash.txt. How to read it: the logs branch's README.md.
+units P6=Slippy; E351=Halycon; P1=Fery
+spells 1240047=Ice Lance; 11675=Drain Soul
+# 21:38:16 | Pull 39 | 1 s | Halycon
+0.00|HIT|P6|E351|1240047|1983|m819|o696|r-82|c|s16|hp0/33872
+# 21:38:16 | Between fights
+0.00|UNIT_DIED|-|E351|0
+0.41|-AURA|P1|E351|11675|DEBUFF

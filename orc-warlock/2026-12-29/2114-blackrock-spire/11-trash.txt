@@ -1,0 +1,14 @@
+Blackrock Spire: 11-trash.txt. How to read it: the logs branch's README.md.
+units N359=Warosh; P30=Lørd; P28=Sainthilda; P2=Ash
+spells 16771=Warosh Tickle; 408505=Maelstrom Weapon; 20765=Soulstone Resurrection; 19753=Divine Intervention; 1238640=Ghost Wolf
+# 21:53:35 | Between fights
+0.00|CAST|N359|-|16771|hp5893/5893|pw0/0|xy50.50,-543.20
+2.04|-AURA|P30|P30|408505|BUFF
+4.00|+AURA|P28|P28|20765|BUFF
+4.00|-AURA|P28|P28|20765|BUFF
+4.12|UNIT_DIED|-|P28|0
+20.78|CAST|N359|-|16771|hp5893/5893|pw0/0|xy34.47,-578.86
+40.64|-AURA|P2|P30|19753|BUFF
+41.04|+AURA|P30|P30|1238640|BUFF
+41.04|START|P30|-|1238640
+41.04|CAST|P30|-|1238640|hp6505/6505|pw5155/5155|cost100|xy32.02,-531.29

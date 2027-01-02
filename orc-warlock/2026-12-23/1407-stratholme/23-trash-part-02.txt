@@ -1,0 +1,6 @@
+Stratholme: 23-trash-part-02.txt (2 of 2). How to read it: the logs branch's README.md.
+units P14=Walle; P2=Fery
+spells 10929=Renew
+# 15:05:14 | Between fights
+0.00|CAST|P14|P2|10929|hp4417/4417|pw4358/5551|cost365|xy3564.88,-3004.16
+0.01|+AURA|P14|P2|10929|BUFF

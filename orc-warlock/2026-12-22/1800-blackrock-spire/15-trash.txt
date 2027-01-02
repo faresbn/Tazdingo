@@ -1,0 +1,16 @@
+Blackrock Spire: 15-trash.txt. How to read it: the logs branch's README.md.
+units P32=Jere; E264=Halycon; P31=Qt; P30=Kachan
+spells 1240047=Ice Lance; 20178=Reckoning; 1326084=Reckoning; 12536=Clearcasting; 9858=Regrowth; 1311033=Iron Creed; 1328551=Shieldsworn; 19854=Blessing of Wisdom; 25894=Greater Blessing of Wisdom
+# 18:27:53 | Pull 25 | 1 s | Halycon
+0.00|HIT|P32|E264|1240047|2136|m970|o1386|c|s16|hp0/33872
+# 18:27:53 | Between fights
+0.00|UNIT_DIED|-|E264|0
+0.00|SPELL_EXTRA_ATTACKS|P31|P31|20178|1
+0.00|-AURA|P31|P31|1326084|BUFF
+0.02|+AURA|P32|P32|12536|BUFF
+1.16|HOT|P30|P31|9858|221|hp7029/7086
+1.50|-AURA|P31|P31|1311033|BUFF
+1.50|-AURA|P31|P31|1328551|BUFF
+3.70|GAINTICK|P31|P31|19854|36|pt0
+4.14|HOT|P30|P31|9858|332|o332|c|hp7086/7086
+4.80|GAINTICK|P31|P30|25894|36|pt0

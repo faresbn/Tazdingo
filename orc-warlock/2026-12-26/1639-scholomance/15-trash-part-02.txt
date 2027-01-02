@@ -1,0 +1,16 @@
+Scholomance: 15-trash-part-02.txt (2 of 2). How to read it: the logs branch's README.md.
+units E214=Scholomance Occultist; P2=Dark; P4=Organ; P1=Kalju; P5=Fery
+spells 1328827=Poised; 20423=Seal of Fury; 10929=Renew; 20925=Holy Shield; 1311033=Iron Creed; 1328551=Shieldsworn; 6783=Prowl
+# 17:11:55 | Between fights
+0.00|UNIT_DIED|-|E214|0
+1.56|+AURA|P2|P2|1328827|BUFF
+1.56|-AURA|P4|P4|20423|BUFF
+1.56|+AURA|P4|P4|20423|BUFF
+1.56|CAST|P4|-|20423|hp6413/7041|pw1737/4637|cost200|xy115.46,1.69
+2.48|HOT|P1|P5|10929|333|o333|hp4374/4374
+2.99|+AURA|P4|P4|20925|BUFF
+2.99|CAST|P4|-|20925|hp6446/7041|pw1539/4637|cost100|xy103.60,0.87
+3.47|-AURA|P4|P4|1311033|BUFF
+3.47|-AURA|P4|P4|1328551|BUFF
+3.47|+AURA|P2|P2|6783|BUFF
+3.47|CAST|P2|-|6783|hp5342/5432|pw100/100|xy112.90,4.31

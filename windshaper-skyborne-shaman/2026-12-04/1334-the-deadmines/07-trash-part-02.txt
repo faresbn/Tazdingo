@@ -1,0 +1,12 @@
+The Deadmines: 07-trash-part-02.txt (2 of 2). How to read it: the logs branch's README.md.
+units P3=Hardrock; E131=Defias Pirate; P1=Fehris; E138=Defias Blackguard
+spells 414644=Lacerate; 17364=Stormstrike; 1785=Stealth; 6408=Faded
+# 13:46:32 | Between fights
+0.00|-AURA|P3|E131|414644|DEBUFF
+0.00|-AURA|P1|E131|17364|DEBUFF
+0.00|PARTY_KILL|P3|E131|0
+0.00|LANDED|P3|E131|170|hp0/1886
+0.03|UNIT_DIED|-|E131|0
+3.73|+AURA|E138|E138|1785|BUFF
+3.73|-AURA|E138|E138|1785|BUFF
+3.73|+AURA|E138|E138|6408|BUFF
