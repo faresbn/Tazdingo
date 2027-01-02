@@ -1,75 +1,75 @@
 # PvP Horde: Recipe: Enchanting
 
 - **Market:** PvP Horde (Forever), every item recorded.
-- **Latest scan:** 2026-12-29 14:01 UTC. Uploads in the 30-day window: 24.
+- **Latest scan:** 2027-01-02 08:34 UTC. Uploads in the 30-day window: 25.
 - **These are asking prices recorded by Auctionator, not sales.** "Latest" is the cheapest listing at the scan named; "typical" is the median daily low over the item's last seven days of records; "usual" is the median daily low over the last 14 full days, needing at least three. Steadiness: steady, moving or volatile; volatile prices are unreliable.
 
 | Item | ID | Latest | Recorded at | Typical | Usual | Steadiness | Days listed | Units usually listed | Weekly change |
 |---|---|---|---|---|---|---|---|---|---|
-| Blueprint: Arcane Forge | 273116 | 40g 0s 0c | 2026-12-29 14:01 UTC | 51g 45s 0c | 40g 0s 0c | volatile | 11 of 11 | 14 | +94% |
-| Blueprint: Arcane Salvager | 273103 | 16g 97s 79c | 2026-12-29 14:01 UTC | 13g 84s 99c | 13g 69s 99c | moving | 11 of 11 | 31 | +23% |
-| Formula: Enchant 2H Weapon - Lesser Intellect | 6349 | 25s 50c | 2026-12-29 14:01 UTC | 28s 76c | 17s 84c | volatile | 11 of 11 | 51 | +113% |
-| Formula: Enchant 2H Weapon - Lesser Spirit | 11038 | 99s 99c | 2026-12-29 14:01 UTC | 14s 99c | 14s 99c | volatile | 11 of 11 | 33 | +2% |
-| Formula: Enchant 2H Weapon - Major Intellect | 16249 | 9g 80s 97c | 2026-12-29 14:01 UTC | 8g 89s 98c | 8g 90s 0c | volatile | 11 of 11 | 19 | +0% |
-| Formula: Enchant 2H Weapon - Major Spirit | 16255 | 1g 0s 0c | 2026-12-29 14:01 UTC | 97s 49c | 94s 99c | volatile | 11 of 11 | 33 | +3% |
-| Formula: Enchant 2H Weapon - Superior Impact | 16247 | 13g 99s 99c | 2026-12-29 14:01 UTC | 16g 94s 49c | 13g 99s 99c | volatile | 11 of 11 | 19 | +37% |
-| Formula: Enchant Boots - Greater Agility | 16245 | 70s 89c | 2026-12-29 14:01 UTC | 81s 93c | 88s 0c | moving | 11 of 11 | 60 | -12% |
-| Formula: Enchant Boots - Greater Stamina | 16215 | 99s 98c | 2026-12-29 14:01 UTC | 97s 99c | 98s 0c | moving | 11 of 11 | 50 | +2% |
-| Formula: Enchant Boots - Lesser Spirit | 11167 | 25s 49c | 2026-12-29 14:01 UTC | 29s 19c | 29s 89c | moving | 11 of 11 | 36 | +6% |
-| Formula: Enchant Boots - Minor Agility | 6377 | 20s 0c | 2026-12-29 14:01 UTC | 12s 36c | 8s 0c | volatile | 11 of 11 | 57 | +46% |
-| Formula: Enchant Boots - Speed | 289560 | 16g 99s 99c | 2026-11-16 | 10g 85s 49c |  | too new | 0 of 11 |  |  |
-| Formula: Enchant Boots - Spirit | 16220 | 71s 0c | 2026-12-29 14:01 UTC | 82s 46c | 79s 99c | moving | 11 of 11 | 32 | +6% |
-| Formula: Enchant Bracer - Agility | 249488 | 48g 49s 77c | 2026-12-29 14:01 UTC | 40g 29s 85c | 42g 82s 36c | moving | 10 of 11 | 10 | -19% |
-| Formula: Enchant Bracer - Deflection | 11223 | 84s 98c | 2026-12-29 14:01 UTC | 96s 63c | 97s 95c | moving | 11 of 11 | 33 | -11% |
-| Formula: Enchant Bracer - Greater Intellect | 16214 | 23g 54s 98c | 2026-12-29 14:01 UTC | 28g 42s 33c | 29g 98s 99c | moving | 11 of 11 | 14 | -7% |
-| Formula: Enchant Bracer - Greater Spirit | 11204 | 2g 80s 94c | 2026-12-29 14:01 UTC | 50s 37c | 25s 77c | volatile | 11 of 11 | 45 | +138% |
-| Formula: Enchant Bracer - Greater Stamina | 11225 | 50s 0c | 2026-12-29 14:01 UTC | 26s 44c | 25s 97c | volatile | 11 of 11 | 43 | -6% |
-| Formula: Enchant Bracer - Lesser Spirit | 6375 | 24s 76c | 2026-12-29 14:01 UTC | 17s 76c | 15s 60c | volatile | 11 of 11 | 21 | +17% |
-| Formula: Enchant Bracer - Lesser Strength | 11101 | 46s 61c | 2026-12-29 14:01 UTC | 46s 68c | 44s 25c | steady | 11 of 11 | 43 | +6% |
-| Formula: Enchant Bracer - Minor Spirit | 6344 | 16s 0c | 2026-12-29 14:01 UTC | 11s 80c | 11s 98c | volatile | 11 of 11 | 32 | -5% |
-| Formula: Enchant Bracer - Minor Strength | 6347 | 3s 40c | 2026-12-29 14:01 UTC | 3s 19c | 2s 99c | volatile | 11 of 11 | 42 | +11% |
-| Formula: Enchant Bracer - Superior Spirit | 16218 | 85s 99c | 2026-12-29 14:01 UTC | 81s 49c | 77s 0c | moving | 11 of 11 | 28 | +6% |
-| Formula: Enchant Bracer - Superior Stamina | 16251 | 66s 0c | 2026-12-29 14:01 UTC | 74s 93c | 74s 89c | steady | 11 of 11 | 155 | +0% |
-| Formula: Enchant Bracer - Superior Strength | 16246 | 192g 98s 0c | 2026-12-29 14:01 UTC | 168g 0s 0c | 149g 99s 99c | moving | 11 of 11 | 8 | +18% |
-| Formula: Enchant Chest - Greater Stats | 16253 | 375g 0s 0c | 2026-12-29 14:01 UTC | 397g 6s 50c | 369g 88s 97c | steady | 11 of 11 | 7 | +17% |
-| Formula: Enchant Chest - Lesser Intellect | 6346 | 5g 23s 0c | 2026-12-29 14:01 UTC | 4g 37s 50c | 4g 19s 0c | moving | 11 of 11 | 10 | +7% |
-| Formula: Enchant Chest - Major Intellect | 16242 | 83g 90s 0c | 2026-12-29 14:01 UTC | 81g 94s 98c | 73g 60s 74c | moving | 11 of 11 | 12 | +15% |
-| Formula: Enchant Chest - Major Stamina | 16221 | 25g 88s 95c | 2026-12-29 14:01 UTC | 25g 19s 47c | 23g 99s 0c | moving | 11 of 11 | 16 | +32% |
-| Formula: Enchant Chest - Minor Intellect | 6342 | 3s 98c | 2026-12-29 14:01 UTC | 4s 37c | 4s 98c | volatile | 11 of 11 | 71 | -41% |
-| Formula: Enchant Cloak - Greater Resistance | 16216 | 18g 90s 0c | 2026-12-29 14:01 UTC | 22g 13s 39c | 15g 90s 0c | volatile | 11 of 11 | 18 | +129% |
-| Formula: Enchant Cloak - Lesser Agility | 11206 | 99s 0c | 2026-12-29 14:01 UTC | 89s 50c | 88s 0c | moving | 11 of 11 | 28 | +1% |
-| Formula: Enchant Cloak - Lesser Shadow Resistance | 11098 | 7g 49s 0c | 2026-12-29 14:01 UTC | 23s 97c | 24s 91c | volatile | 11 of 11 | 20 | -31% |
-| Formula: Enchant Cloak - Superior Defense | 16224 | 16g 98s 0c | 2026-12-29 14:01 UTC | 18g 9s 49c | 18g 95s 0c | moving | 11 of 11 | 15 | -8% |
-| Formula: Enchant Gloves - Advanced Herbalism | 11205 | 3g 68s 99c | 2026-12-29 14:01 UTC | 5g 65s 35c | 5g 20s 93c | moving | 11 of 11 | 27 | +12% |
-| Formula: Enchant Gloves - Advanced Mining | 11203 | 50s 0c | 2026-12-29 14:01 UTC | 11s 64c | 11s 59c | moving | 11 of 11 | 63 | +3% |
-| Formula: Enchant Gloves - Fishing | 11152 | 2g 0s 0c | 2026-12-29 14:01 UTC | 39s 24c | 24s 98c | volatile | 11 of 11 | 38 | +78% |
-| Formula: Enchant Gloves - Greater Agility | 16219 | 1g 50s 25c | 2026-12-29 14:01 UTC | 2g 0s 24c | 2g 0s 50c | moving | 11 of 11 | 59 | +9% |
-| Formula: Enchant Gloves - Greater Strength | 16244 | 10g 0s 0c | 2026-12-29 14:01 UTC | 15g 31s 48c | 11g 95s 0c | volatile | 11 of 11 | 20 | +70% |
-| Formula: Enchant Gloves - Herbalism | 11151 | 6g 15s 99c | 2026-12-29 14:01 UTC | 6g 16s 4c | 3g 75s 0c | moving | 11 of 11 | 9 | +82% |
-| Formula: Enchant Gloves - Mining | 11150 | 2g 83s 89c | 2026-12-29 14:01 UTC | 3g 41s 45c | 1g 97s 94c | volatile | 11 of 11 | 22 | +73% |
-| Formula: Enchant Gloves - Riding Skill | 11226 | 19g 69s 3c | 2026-12-29 14:01 UTC | 17g 74s 49c | 16g 48s 99c | moving | 11 of 11 | 16 | +9% |
-| Formula: Enchant Gloves - Skinning | 11166 | 24s 98c | 2026-12-29 14:01 UTC | 36s 20c | 27s 97c | volatile | 11 of 11 | 62 | +39% |
-| Formula: Enchant Shield - Frost Resistance | 11224 | 6g 11s 93c | 2026-12-29 14:01 UTC | 4g 88s 96c | 3g 40s 0c | volatile | 11 of 11 | 13 | +67% |
-| Formula: Enchant Shield - Lesser Block | 11168 | 74g 99s 99c | 2026-12-29 14:01 UTC | 82g 23s 49c | 65g 0s 0c | moving | 11 of 11 | 7 | +37% |
-| Formula: Enchant Shield - Lesser Protection | 11081 | 8s 0c | 2026-12-29 14:01 UTC | 11s 49c | 11s 80c | volatile | 11 of 11 | 33 | -3% |
-| Formula: Enchant Shield - Stamina | 11202 | 14s 0c | 2026-12-29 14:01 UTC | 20s 96c | 20s 0c | volatile | 11 of 11 | 35 | +10% |
-| Formula: Enchant Shield - Superior Spirit | 16222 | 13g 99s 0c | 2026-12-29 14:01 UTC | 22g 59s 99c | 24g 98s 99c | moving | 11 of 11 | 11 | -12% |
-| Formula: Enchant Weapon - Crusader | 16252 | 365g 0s 0c | 2026-12-29 14:01 UTC | 349g 99s 47c | 345g 50s 0c | steady | 11 of 11 | 13 | +12% |
-| Formula: Enchant Weapon - Demonslaying | 11208 | 5g 99s 90c | 2026-12-29 14:01 UTC | 17s 57c | 16s 99c | volatile | 11 of 11 | 59 | +10% |
-| Formula: Enchant Weapon - Fiery Weapon | 11207 | 88s 99c | 2026-12-29 14:01 UTC | 57s 93c | 53s 99c | volatile | 11 of 11 | 164 | +10% |
-| Formula: Enchant Weapon - Icy Chill | 16223 | 5g 30s 0c | 2026-12-29 14:01 UTC | 5g 87s 49c | 5g 50s 99c | volatile | 11 of 11 | 19 | +17% |
-| Formula: Enchant Weapon - Lesser Beastslayer | 11164 | 28s 98c | 2026-12-29 14:01 UTC | 29s 49c | 25s 45c | moving | 11 of 11 | 32 | +34% |
-| Formula: Enchant Weapon - Lesser Elemental Slayer | 11165 | 29s 54c | 2026-12-29 14:01 UTC | 29s 76c | 18s 99c | volatile | 11 of 11 | 18 | +99% |
-| Formula: Enchant Weapon - Lifestealing | 16254 | 58g 47s 92c | 2026-12-29 14:01 UTC | 31g 66s 75c | 30g 50s 99c | moving | 11 of 11 | 9 | +12% |
-| Formula: Enchant Weapon - Minor Beastslayer | 6348 | 4s 50c | 2026-12-29 14:01 UTC | 3s 99c | 3s 0c | volatile | 11 of 11 | 29 | +33% |
-| Formula: Enchant Weapon - Superior Striking | 16250 | 7g 98s 0c | 2026-12-29 14:01 UTC | 7g 5s 0c | 6g 12s 0c | volatile | 11 of 11 | 29 | +16% |
-| Formula: Enchant Weapon - Unholy Weapon | 16248 | 3g 99s 99c | 2026-12-29 14:01 UTC | 4g 36s 86c | 4g 50s 87c | moving | 11 of 11 | 22 | -13% |
-| Formula: Enchant Weapon - Winter's Might | 17725 | 3g 0s 0c | 2026-12-29 14:01 UTC | 2g 59s 98c | 1g 95s 0c | volatile | 11 of 11 | 56 | +68% |
-| Formula: Lesser Mana Oil | 20754 | 1g 61s 88c | 2026-12-29 14:01 UTC | 1g 67s 88c | 1g 77s 58c | moving | 11 of 11 | 44 | -11% |
-| Formula: Lesser Wizard Oil | 20753 | 89s 99c | 2026-12-29 14:01 UTC | 56s 83c | 58s 0c | moving | 11 of 11 | 43 | -3% |
-| Formula: Minor Mana Oil | 20752 | 29s 46c | 2026-12-29 14:01 UTC | 36s 50c | 36s 36c | moving | 11 of 11 | 34 | +23% |
-| Formula: Minor Wizard Oil | 20758 | 1g 0s 0c | 2026-12-29 14:01 UTC | 6s 32c | 5s 75c | volatile | 11 of 11 | 20 | +34% |
-| Formula: Smoking Heart of the Mountain | 11813 | 1g 25s 75c | 2026-12-29 14:01 UTC | 38s 98c | 38s 99c | volatile | 11 of 11 | 46 | -5% |
-| Formula: Wizard Oil | 20755 | 2g 85s 86c | 2026-12-29 14:01 UTC | 2g 99s 50c | 2g 70s 99c | moving | 11 of 11 | 62 | +21% |
+| Blueprint: Arcane Forge | 273116 | 19g 99s 98c | 2027-01-02 08:34 UTC | 41g 95s 0c | 40g 0s 0c | volatile | 9 of 9 | 14 | +8% |
+| Blueprint: Arcane Salvager | 273103 | 10g 9s 95c | 2027-01-02 08:34 UTC | 11g 48s 47c | 14g 0s 0c | moving | 9 of 9 | 26 | -19% |
+| Formula: Enchant 2H Weapon - Lesser Intellect | 6349 | 18s 87c | 2027-01-02 08:34 UTC | 27s 56c | 18s 87c | volatile | 9 of 9 | 40 | +55% |
+| Formula: Enchant 2H Weapon - Lesser Spirit | 11038 | 19s 0c | 2027-01-02 08:34 UTC | 14s 74c | 15s 0c | volatile | 9 of 9 | 33 | -2% |
+| Formula: Enchant 2H Weapon - Major Intellect | 16249 | 9g 0s 0c | 2027-01-02 08:34 UTC | 9g 40s 48c | 8g 90s 0c | volatile | 9 of 9 | 19 | +11% |
+| Formula: Enchant 2H Weapon - Major Spirit | 16255 | 98s 98c | 2027-01-02 08:34 UTC | 99s 49c | 95s 0c | moving | 9 of 9 | 33 | +5% |
+| Formula: Enchant 2H Weapon - Superior Impact | 16247 | 38g 90s 99c | 2027-01-02 08:34 UTC | 22g 9s 49c | 14g 99s 99c | moving | 9 of 9 | 19 | +64% |
+| Formula: Enchant Boots - Greater Agility | 16245 | 1g 0s 0c | 2027-01-02 08:34 UTC | 93s 99c | 99s 0c | moving | 9 of 9 | 60 | +5% |
+| Formula: Enchant Boots - Greater Stamina | 16215 | 99s 0c | 2027-01-02 08:34 UTC | 99s 49c | 99s 0c | moving | 9 of 9 | 50 | +5% |
+| Formula: Enchant Boots - Lesser Spirit | 11167 | 24s 98c | 2027-01-02 08:34 UTC | 26s 99c | 29s 89c | steady | 9 of 9 | 33 | -13% |
+| Formula: Enchant Boots - Minor Agility | 6377 | 29s 97c | 2027-01-02 08:34 UTC | 24s 98c | 8s 96c | volatile | 9 of 9 | 55 | +195% |
+| Formula: Enchant Boots - Speed | 289560 | 16g 99s 99c | 2026-11-16 | 10g 85s 49c |  | too new | 0 of 9 |  |  |
+| Formula: Enchant Boots - Spirit | 16220 | 55s 0c | 2027-01-02 08:34 UTC | 77s 98c | 79s 99c | moving | 9 of 9 | 23 | -5% |
+| Formula: Enchant Bracer - Agility | 249488 | 38g 21s 99c | 2027-01-02 08:34 UTC | 43g 69s 87c | 40g 0s 0c | moving | 9 of 9 | 9 | +8% |
+| Formula: Enchant Bracer - Deflection | 11223 | 2g 50s 65c | 2027-01-02 08:34 UTC | 96s 39c | 97s 95c | steady | 9 of 9 | 33 | -3% |
+| Formula: Enchant Bracer - Greater Intellect | 16214 | 23g 54s 98c | 2026-12-29 14:01 UTC | 28g 42s 33c | 30g 54s 30c | moving | 8 of 9 | 16 | -7% |
+| Formula: Enchant Bracer - Greater Spirit | 11204 | 80s 9c | 2027-01-02 08:34 UTC | 52s 93c | 31s 0c | volatile | 9 of 9 | 34 | +90% |
+| Formula: Enchant Bracer - Greater Stamina | 11225 | 39s 99c | 2027-01-02 08:34 UTC | 44s 99c | 26s 99c | volatile | 9 of 9 | 43 | +70% |
+| Formula: Enchant Bracer - Lesser Spirit | 6375 | 49s 0c | 2027-01-02 08:34 UTC | 19s 26c | 19s 99c | volatile | 9 of 9 | 24 | -4% |
+| Formula: Enchant Bracer - Lesser Strength | 11101 | 44s 76c | 2027-01-02 08:34 UTC | 46s 92c | 44s 25c | steady | 9 of 9 | 39 | +8% |
+| Formula: Enchant Bracer - Minor Spirit | 6344 | 50s 0c | 2027-01-02 08:34 UTC | 18s 49c | 11s 98c | volatile | 9 of 9 | 27 | +57% |
+| Formula: Enchant Bracer - Minor Strength | 6347 | 2s 62c | 2027-01-02 08:34 UTC | 4s 20c | 2s 99c | volatile | 9 of 9 | 41 | +52% |
+| Formula: Enchant Bracer - Superior Spirit | 16218 | 63s 0c | 2027-01-02 08:34 UTC | 78s 22c | 77s 0c | moving | 9 of 9 | 23 | -6% |
+| Formula: Enchant Bracer - Superior Stamina | 16251 | 75s 0c | 2027-01-02 08:34 UTC | 74s 91c | 74s 93c | steady | 9 of 9 | 138 | +0% |
+| Formula: Enchant Bracer - Superior Strength | 16246 | 192g 98s 0c | 2026-12-29 14:01 UTC | 168g 0s 0c | 157g 44s 49c | moving | 8 of 9 | 6 | +18% |
+| Formula: Enchant Chest - Greater Stats | 16253 | 469g 0s 0c | 2027-01-02 08:34 UTC | 402g 92s 99c | 375g 0s 0c | steady | 9 of 9 | 5 | +12% |
+| Formula: Enchant Chest - Lesser Intellect | 6346 | 6g 50s 0c | 2027-01-02 08:34 UTC | 5g 23s 50c | 4g 25s 0c | moving | 9 of 9 | 9 | +30% |
+| Formula: Enchant Chest - Major Intellect | 16242 | 69g 8s 0c | 2027-01-02 08:34 UTC | 97g 34s 0c | 73g 60s 74c | moving | 9 of 9 | 9 | +35% |
+| Formula: Enchant Chest - Major Stamina | 16221 | 25g 95s 0c | 2027-01-02 08:34 UTC | 25g 19s 47c | 25g 88s 95c | moving | 9 of 9 | 17 | -2% |
+| Formula: Enchant Chest - Minor Intellect | 6342 | 3s 62c | 2027-01-02 08:34 UTC | 4s 11c | 6s 68c | volatile | 9 of 9 | 99 | -59% |
+| Formula: Enchant Cloak - Greater Resistance | 16216 | 12g 0s 99c | 2027-01-02 08:34 UTC | 22g 20s 20c | 18g 32s 99c | volatile | 9 of 9 | 14 | +30% |
+| Formula: Enchant Cloak - Lesser Agility | 11206 | 98s 99c | 2027-01-02 08:34 UTC | 99s 0c | 88s 0c | moving | 9 of 9 | 29 | +28% |
+| Formula: Enchant Cloak - Lesser Shadow Resistance | 11098 | 29s 0c | 2027-01-02 08:34 UTC | 26s 48c | 29s 0c | volatile | 9 of 9 | 13 | -4% |
+| Formula: Enchant Cloak - Superior Defense | 16224 | 15g 25s 99c | 2027-01-02 08:34 UTC | 17g 49s 0c | 20g 49s 69c | moving | 9 of 9 | 15 | -16% |
+| Formula: Enchant Gloves - Advanced Herbalism | 11205 | 13g 95s 0c | 2027-01-02 08:34 UTC | 4g 71s 98c | 5g 98s 0c | volatile | 9 of 9 | 31 | -27% |
+| Formula: Enchant Gloves - Advanced Mining | 11203 | 11s 90c | 2027-01-02 08:34 UTC | 11s 80c | 11s 70c | moving | 9 of 9 | 55 | +2% |
+| Formula: Enchant Gloves - Fishing | 11152 | 21s 69c | 2027-01-02 08:34 UTC | 21s 29c | 34s 49c | volatile | 9 of 9 | 32 | -46% |
+| Formula: Enchant Gloves - Greater Agility | 16219 | 3g 99s 0c | 2027-01-02 08:34 UTC | 2g 0s 24c | 2g 0s 50c | volatile | 9 of 9 | 51 | +4% |
+| Formula: Enchant Gloves - Greater Strength | 16244 | 14g 0s 0c | 2027-01-02 08:34 UTC | 16g 49s 98c | 13g 74s 0c | moving | 9 of 9 | 17 | +26% |
+| Formula: Enchant Gloves - Herbalism | 11151 | 9g 94s 95c | 2027-01-02 08:34 UTC | 6g 16s 4c | 6g 0s 0c | moving | 9 of 9 | 9 | +31% |
+| Formula: Enchant Gloves - Mining | 11150 | 2g 28s 99c | 2027-01-02 08:34 UTC | 2g 83s 92c | 2g 28s 99c | volatile | 9 of 9 | 22 | +43% |
+| Formula: Enchant Gloves - Riding Skill | 11226 | 24g 99s 99c | 2027-01-02 08:34 UTC | 19g 80s 0c | 16g 50s 0c | moving | 9 of 9 | 13 | +20% |
+| Formula: Enchant Gloves - Skinning | 11166 | 30s 88c | 2027-01-02 08:34 UTC | 39s 69c | 30s 88c | volatile | 9 of 9 | 61 | +32% |
+| Formula: Enchant Shield - Frost Resistance | 11224 | 7g 22s 0c | 2027-01-02 08:34 UTC | 6g 66s 96c | 3g 40s 0c | volatile | 9 of 9 | 13 | +128% |
+| Formula: Enchant Shield - Lesser Block | 11168 | 130g 99s 97c | 2027-01-02 08:34 UTC | 87g 24s 48c | 75g 95s 98c | moving | 9 of 9 | 7 | +24% |
+| Formula: Enchant Shield - Lesser Protection | 11081 | 29s 99c | 2027-01-02 08:34 UTC | 9s 99c | 12s 99c | volatile | 9 of 9 | 29 | -33% |
+| Formula: Enchant Shield - Stamina | 11202 | 32s 99c | 2027-01-02 08:34 UTC | 20s 96c | 21s 94c | volatile | 9 of 9 | 25 | -5% |
+| Formula: Enchant Shield - Superior Spirit | 16222 | 19g 75s 99c | 2027-01-02 08:34 UTC | 18g 65s 82c | 24g 39s 99c | moving | 9 of 9 | 11 | -32% |
+| Formula: Enchant Weapon - Crusader | 16252 | 389g 9s 85c | 2027-01-02 08:34 UTC | 357g 49s 50c | 349g 99s 94c | steady | 9 of 9 | 16 | +3% |
+| Formula: Enchant Weapon - Demonslaying | 11208 | 14s 40c | 2027-01-02 08:34 UTC | 14s 45c | 20s 64c | volatile | 9 of 9 | 59 | -46% |
+| Formula: Enchant Weapon - Fiery Weapon | 11207 | 54s 40c | 2027-01-02 08:34 UTC | 54s 70c | 60s 86c | volatile | 9 of 9 | 164 | -17% |
+| Formula: Enchant Weapon - Icy Chill | 16223 | 5g 99s 98c | 2027-01-02 08:34 UTC | 5g 87s 49c | 5g 99s 98c | moving | 9 of 9 | 19 | +2% |
+| Formula: Enchant Weapon - Lesser Beastslayer | 11164 | 84s 99c | 2027-01-02 08:34 UTC | 29s 49c | 25s 45c | moving | 9 of 9 | 30 | +41% |
+| Formula: Enchant Weapon - Lesser Elemental Slayer | 11165 | 23s 79c | 2027-01-02 08:34 UTC | 26s 66c | 23s 79c | volatile | 9 of 9 | 17 | -2% |
+| Formula: Enchant Weapon - Lifestealing | 16254 | 39g 99s 0c | 2027-01-02 08:34 UTC | 35g 39s 0c | 32g 54s 50c | moving | 9 of 9 | 8 | +16% |
+| Formula: Enchant Weapon - Minor Beastslayer | 6348 | 2s 20c | 2027-01-02 08:34 UTC | 3s 35c | 2s 99c | volatile | 9 of 9 | 27 | +12% |
+| Formula: Enchant Weapon - Superior Striking | 16250 | 8g 50s 0c | 2027-01-02 08:34 UTC | 8g 24s 0c | 6g 99s 99c | volatile | 9 of 9 | 23 | +26% |
+| Formula: Enchant Weapon - Unholy Weapon | 16248 | 4g 50s 99c | 2027-01-02 08:34 UTC | 4g 25s 50c | 4g 50s 87c | steady | 9 of 9 | 22 | -10% |
+| Formula: Enchant Weapon - Winter's Might | 17725 | 3g 50s 0c | 2027-01-02 08:34 UTC | 2g 60s 0c | 2g 20s 0c | volatile | 9 of 9 | 56 | +33% |
+| Formula: Lesser Mana Oil | 20754 | 2g 89s 99c | 2027-01-02 08:34 UTC | 1g 71s 19c | 1g 86s 96c | moving | 9 of 9 | 44 | -9% |
+| Formula: Lesser Wizard Oil | 20753 | 50s 31c | 2027-01-02 08:34 UTC | 72s 11c | 55s 66c | steady | 9 of 9 | 31 | +27% |
+| Formula: Minor Mana Oil | 20752 | 34s 98c | 2027-01-02 08:34 UTC | 33s 46c | 36s 36c | moving | 9 of 9 | 34 | -10% |
+| Formula: Minor Wizard Oil | 20758 | 5s 18c | 2027-01-02 08:34 UTC | 6s 58c | 5s 75c | volatile | 9 of 9 | 61 | +4% |
+| Formula: Smoking Heart of the Mountain | 11813 | 3g 0s 0c | 2027-01-02 08:34 UTC | 82s 36c | 38s 99c | volatile | 9 of 9 | 44 | +114% |
+| Formula: Wizard Oil | 20755 | 3g 49s 88c | 2027-01-02 08:34 UTC | 3g 10s 27c | 2g 99s 0c | moving | 9 of 9 | 73 | +9% |
 
 Item names, categories, vendor prices and recipes: Data from ForeverDB.net.
