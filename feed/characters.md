@@ -4,9 +4,9 @@ The account's own characters, each as an addon (OneForAll or ForeverDB, whicheve
 
 | Character | Level | Item level | Talents | Professions | Recorded |
 |---|---|---|---|---|---|
-| Orc Warlock | 60 | not recorded | Affliction 35, Demonology 11, Destruction 5 | Tailoring 297/300, Enchanting 300/300, First Aid 300/300, Fishing 1/75, Cooking 300/300 | 2026-12-29 21:33:39 UTC |
+| Orc Warlock | 60 | not recorded | Affliction 35, Demonology 11, Destruction 5 | Tailoring 297/300, Enchanting 300/300, First Aid 300/300, Fishing 1/75, Cooking 300/300 | 2027-01-02 09:59:02 UTC |
 | Windshaper Skyborne Shaman | 33 | 32.8 | Enhancement 29 | Mining 153/225, Skinning 216/300, First Aid 140/225, Fishing 1/75, Cooking 90/150 | 2026-12-22 18:43:40 UTC |
-| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, First Aid 64/150, Cooking 10/75 | 2026-12-29 14:07:23 UTC |
+| Troll Rogue | 12 | 9 | Combat 6 | Alchemy 150/150, Herbalism 75/75, First Aid 64/150, Cooking 10/75 | 2027-01-02 08:35:10 UTC |
 | Tauren Druid | 3 | 0.3 | none | Herbalism 13/75, Skinning 68/75, First Aid 1/75 | 2026-11-07 20:40:17 UTC |
 | Troll Mage | 1 | not recorded | none | none | 2026-11-05 18:39:27 UTC |
 | Undead Paladin | 1 | not recorded | none | none | 2026-11-05 18:57:57 UTC |
@@ -17,15 +17,15 @@ Counted from AllTheThings' own record, saved when each character last played. Th
 
 | Character | Quests completed | Flight paths | Areas explored | Achievements | Spells and recipes known | Last played |
 |---|---|---|---|---|---|---|
-| Orc Warlock | 948 | 34 | 147 | 46 | 471 | 2026-12-29 21:31:09 UTC |
+| Orc Warlock | 935 | 34 | 147 | 46 | 471 | 2027-01-02 09:44:59 UTC |
 | Windshaper Skyborne Shaman | 341 | 17 | 112 | 24 | 149 | 2026-12-22 18:43:14 UTC |
-| Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2026-12-29 13:58:13 UTC |
+| Troll Rogue | 96 | 0 | 0 | 7 | 71 | 2027-01-02 08:33:09 UTC |
 
 Account-wide collections: 4 mounts, 7 pets, 1 toys, 0 titles, 1448 appearances.
 
 ## Orc Warlock
 
-Horde, level 60, item level not recorded; recorded 2026-12-29 21:33:39 UTC by OneForAll.
+Horde, level 60, item level not recorded; recorded 2027-01-02 09:59:02 UTC by OneForAll.
 
 | Slot | Item | Item ID | Item level | Enchant ID |
 |---|---|---|---|---|
@@ -41,8 +41,8 @@ Horde, level 60, item level not recorded; recorded 2026-12-29 21:33:39 UTC by On
 | Hands | Felcloth Gloves | 18407 | 62 | 8489 |
 | Finger | Eye of Orgrimmar | 12545 | 60 | none |
 | Finger | Don Mauricio's Band of Domination | 22433 | 63 | none |
-| Trinket | Briarwood Reed | 12930 | not recorded | none |
-| Trinket | Rune of the Dawn | 19812 | not recorded | none |
+| Trinket | Eye of the Beast | 13968 | 63 | none |
+| Trinket | Royal Seal of Eldre'Thalas | 18467 | 62 | none |
 | Back | Arcanoweave Cloak | 272411 | 65 | 1888 |
 | Main hand | Lord Valthalak's Staff of Command | 22335 | not recorded | none |
 | Ranged | Bonecreeper Stylus | 13938 | not recorded | none |
@@ -91,7 +91,7 @@ Stats, weapon and other skills, PvP and collections below are older: 2026-12-23 
 | Shen'dralar | Neutral | 440/3000 |
 | The Watchers | Friendly | 5476/6000 |
 | Thorium Brotherhood | Neutral | 500/3000 |
-| Timbermaw Hold | Friendly | 2904/6000 |
+| Timbermaw Hold | Friendly | 3234/6000 |
 
 Stats: Health 4704, Mana or energy 5535, Strength 64, Agility 63, Stamina 218, Intellect 248, Spirit 172, Armour 1858. PvP: Honourable kills 59, Dishonourable kills 0, Honour points 220, Renown 0. Collected: mounts 3, pets 5, titles 0.
 
@@ -162,7 +162,7 @@ Stats: Health 1779, Mana or energy 2137, Strength 92, Agility 105, Stamina 91, I
 
 ## Troll Rogue
 
-Horde, level 12, item level 9; recorded 2026-12-29 14:07:23 UTC by OneForAll.
+Horde, level 12, item level 9; recorded 2027-01-02 08:35:10 UTC by OneForAll.
 
 | Slot | Item | Item ID | Item level | Enchant ID |
 |---|---|---|---|---|

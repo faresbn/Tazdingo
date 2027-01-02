@@ -14,7 +14,7 @@
    "faction": "Horde",
    "level": 60,
    "item_level": null,
-   "recorded_at": "2026-12-29T21:33:39Z",
+   "recorded_at": "2027-01-02T09:59:02Z",
    "recorded_by": "OneForAll",
    "recorded_on": null,
    "build": null,
@@ -98,15 +98,15 @@
     },
     {
      "slot": "Trinket",
-     "item": 12930,
-     "name": "Briarwood Reed",
-     "item_level": null
+     "item": 13968,
+     "name": "Eye of the Beast",
+     "item_level": 63
     },
     {
      "slot": "Trinket",
-     "item": 19812,
-     "name": "Rune of the Dawn",
-     "item_level": null
+     "item": 18467,
+     "name": "Royal Seal of Eldre'Thalas",
+     "item_level": 62
     },
     {
      "slot": "Back",
@@ -348,7 +348,7 @@
     {
      "name": "Timbermaw Hold",
      "standing": "Friendly",
-     "progress": 2904,
+     "progress": 3234,
      "needed": 6000
     }
    ],
@@ -375,7 +375,7 @@
    },
    "snapshot_at": "2026-12-23T14:18:32Z",
    "allthethings": {
-    "last_played": "2026-12-29T21:31:09Z",
+    "last_played": "2027-01-02T09:44:59Z",
     "quests": [
      23,
      24,
@@ -862,15 +862,6 @@
      81954,
      81955,
      83934,
-     83955,
-     83957,
-     83958,
-     83993,
-     83994,
-     83995,
-     83996,
-     83997,
-     83998,
      84395,
      84396,
      84397,
@@ -1153,11 +1144,7 @@
      96059,
      96063,
      96067,
-     96075,
-     96076,
      96078,
-     96087,
-     96088,
      96101,
      96102,
      96103,
@@ -3037,7 +3024,7 @@
    "faction": "Horde",
    "level": 12,
    "item_level": 9,
-   "recorded_at": "2026-12-29T14:07:23Z",
+   "recorded_at": "2027-01-02T08:35:10Z",
    "recorded_by": "OneForAll",
    "recorded_on": null,
    "build": null,
@@ -3275,7 +3262,7 @@
    },
    "snapshot_at": "2026-12-29T13:58:10Z",
    "allthethings": {
-    "last_played": "2026-12-29T13:58:13Z",
+    "last_played": "2027-01-02T08:33:09Z",
     "quests": [
      784,
      788,
