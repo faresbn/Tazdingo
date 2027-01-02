@@ -11447,7 +11447,7 @@
 | Volcanic Breastplate | 15053 | 6g 25s 0c | 2027-01-02 08:34 UTC | 6g 0s 0c | 5g 98s 99c | steady | 9 of 9 | 23 | +9% |
 | Volcanic Leggings | 15054 | 3g 0s 0c | 2027-01-02 08:34 UTC | 3g 90s 0c | 3g 0s 0c | volatile | 9 of 9 | 4 | +48% |
 | Volcanic Shoulders | 15055 | 9g 0s 0c | 2027-01-02 08:34 UTC | 5g 0s 0c | 3g 67s 0c | moving | 9 of 9 | 17 | +39% |
-| Wanderer's Armor | 10105 | 2g 0s 0c | 2027-01-02 08:34 UTC | 1g 99s 46c | 1g 99s 30c | steady | 9 of 9 | 55 | +0% |
+| Wanderer's Armor | 10105 | 2g 0s 0c | 2027-01-02 08:34 UTC | 1g 99s 27c | 1g 99s 30c | steady | 9 of 9 | 55 | +0% |
 | Wanderer's Armor of Agility | 10105 | 3g 0s 54c | 2027-01-02 08:34 UTC | 1g 99s 46c | 3g 0s 54c | volatile | 9 of 9 | 2 | -56% |
 | Wanderer's Armor of Arcane Protection | 10105 | 1g 99s 28c | 2026-12-29 14:01 UTC | 2g 49s 64c | 1g 99s 40c | steady | 3 of 9 | 1 | +25% |
 | Wanderer's Armor of Arcane Wrath | 10105 | 2g 0s 0c | 2027-01-02 08:34 UTC | 2g 0s 0c | 3g 99s 30c | volatile | 7 of 9 | 2 | -76% |

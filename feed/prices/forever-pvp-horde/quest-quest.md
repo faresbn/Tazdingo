@@ -113,7 +113,7 @@
 | Okra | 732 | 11c | 2027-01-02 08:34 UTC | 1s 47c | 89c | volatile | 9 of 9 | 53 | +107% |
 | Packet of Tharlendris Seeds | 11022 | 4s 28c | 2027-01-02 08:34 UTC | 3s 98c | 5s 0c | moving | 9 of 9 | 1877 | -23% |
 | Portals Deck | 19277 | 97g 98s 0c | 2027-01-02 08:34 UTC | 38g 99s 99c | 25g 98s 0c | moving | 9 of 9 | 12 | +60% |
-| Pristine Black Diamond | 18335 | 29g 99s 99c | 2027-01-02 08:34 UTC | 17g 78s 98c | 12g 99s 99c | moving | 9 of 9 | 242 | +38% |
+| Pristine Black Diamond | 18335 | 30g 5s 83c | 2027-01-02 08:34 UTC | 17g 78s 98c | 12g 99s 99c | moving | 9 of 9 | 242 | +38% |
 | Pristine Hide of the Beast | 12731 | 19g 99s 95c | 2027-01-02 08:34 UTC | 12g 0s 0c | 12g 0s 0c | moving | 9 of 9 | 40 | -13% |
 | Raw Plated Armorfish | 13890 | 70c | 2027-01-02 08:34 UTC | 70c | 70c | steady | 9 of 9 | 2203 | +0% |
 | Red Power Crystal | 11186 | 10s 96c | 2027-01-02 08:34 UTC | 10s 96c | 9s 60c | moving | 9 of 9 | 7712 | +17% |

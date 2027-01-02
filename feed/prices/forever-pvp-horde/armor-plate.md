@@ -1202,7 +1202,7 @@
 | Emerald Breastplate of the Tiger | 10275 | 7g 99s 0c | 2027-01-02 08:34 UTC | 4g 88s 38c | 4g 88s 38c | volatile | 9 of 9 | 3 | +11% |
 | Emerald Breastplate of the Whale | 10275 | 2g 20s 0c | 2026-12-29 14:01 UTC | 1g 75s 99c | 1g 82s 99c | steady | 6 of 9 | 2 | -7% |
 | Emerald Breastplate of the Wolf | 10275 | 1g 90s 95c | 2026-12-29 14:01 UTC | 1g 83s 42c | 1g 77s 43c | steady | 6 of 9 | 1 | +9% |
-| Emerald Gauntlets | 10277 | 1g 90s 0c | 2027-01-02 08:34 UTC | 1g 90s 0c | 1g 70s 89c | steady | 9 of 9 | 54 | +12% |
+| Emerald Gauntlets | 10277 | 1g 90s 0c | 2027-01-02 08:34 UTC | 1g 89s 99c | 1g 70s 89c | steady | 9 of 9 | 54 | +12% |
 | Emerald Gauntlets of Agility | 10277 | 1g 95s 0c | 2026-12-29 14:01 UTC | 1g 70s 90c | 1g 70s 90c | steady | 5 of 9 | 1 |  |
 | Emerald Gauntlets of Arcane Protection | 10277 | 1g 95s 0c | 2027-01-02 08:34 UTC | 1g 95s 0c | 1g 78s 90c | steady | 7 of 9 | 1 | +11% |
 | Emerald Gauntlets of Defense | 10277 | 4g 89s 0c | 2026-12-29 14:01 UTC | 1g 73s 96c | 1g 73s 96c | steady | 7 of 9 | 2 | -1% |
@@ -1224,7 +1224,7 @@
 | Emerald Gauntlets of the Beast | 10277 | 1g 90s 0c | 2027-01-02 08:34 UTC | 1g 80s 45c | 1g 70s 90c | steady | 7 of 9 | 5 | +7% |
 | Emerald Gauntlets of the Boar | 10277 | 1g 95s 0c | 2026-12-29 14:01 UTC | 1g 70s 90c | 1g 70s 90c | steady | 7 of 9 | 2 | +1% |
 | Emerald Gauntlets of the Champion | 10277 | 1g 94s 0c | 2027-01-02 08:34 UTC | 1g 94s 0c | 1g 72s 43c | steady | 8 of 9 | 3 | +14% |
-| Emerald Gauntlets of the Defender | 10277 | 1g 90s 0c | 2027-01-02 08:34 UTC | 1g 90s 0c | 1g 74s 97c | steady | 7 of 9 | 4 | +10% |
+| Emerald Gauntlets of the Defender | 10277 | 1g 90s 0c | 2027-01-02 08:34 UTC | 1g 89s 99c | 1g 74s 97c | steady | 7 of 9 | 4 | +10% |
 | Emerald Gauntlets of the Eagle | 10277 | 1g 68s 80c | 2026-12-26 13:21 UTC | 1g 69s 39c | 1g 69s 39c | steady | 4 of 9 | 2 | -2% |
 | Emerald Gauntlets of the Falcon | 10277 | 1g 68s 69c | 2026-12-26 07:48 UTC | 1g 71s 32c | 1g 71s 32c | steady | 4 of 9 | 2 | +7% |
 | Emerald Gauntlets of the Gorilla | 10277 | 1g 95s 0c | 2026-12-29 14:01 UTC | 1g 80s 0c | 1g 80s 0c | steady | 5 of 9 | 2 | +13% |

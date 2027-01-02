@@ -12,7 +12,7 @@
 | Bolt of Silk Cloth | 4305 | 9s 5c | 2027-01-02 08:34 UTC | 8s 75c | 8s 69c | steady | 9 of 9 | 3638 | +1% |
 | Bolt of Woolen Cloth | 2997 | 8s 3c | 2027-01-02 08:34 UTC | 8s 3c | 7s 73c | steady | 9 of 9 | 2204 | +6% |
 | Coarse Thread | 2320 | 19c | 2027-01-02 08:34 UTC | 15c | 15c | steady | 9 of 9 | 4366 | +15% |
-| Felcloth | 14256 | 85s 98c | 2027-01-02 08:34 UTC | 85s 98c | 75s 55c | moving | 9 of 9 | 1623 | +45% |
+| Felcloth | 14256 | 85s 98c | 2027-01-02 08:34 UTC | 85s 64c | 75s 55c | moving | 9 of 9 | 1623 | +45% |
 | Fine Thread | 2321 | 1s 8c | 2027-01-02 08:34 UTC | 1s 8c | 98c | steady | 9 of 9 | 6080 | +10% |
 | Heavy Silken Thread | 8343 | 19s 0c | 2027-01-02 08:34 UTC | 17s 84c | 17s 84c | steady | 9 of 9 | 989 | -1% |
 | Ironweb Spider Silk | 14227 | 72s 68c | 2027-01-02 08:34 UTC | 72s 68c | 78s 89c | steady | 9 of 9 | 1467 | -8% |

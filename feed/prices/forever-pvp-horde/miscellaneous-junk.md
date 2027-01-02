@@ -68,7 +68,7 @@
 | Bear Gall Bladder | 3702 | 4s 98c | 2027-01-02 08:34 UTC | 4s 98c | 4s 98c | steady | 9 of 9 | 25 | +0% |
 | Bear Jaw | 11408 | 8s 99c | 2027-01-02 08:34 UTC | 8s 99c | 8s 98c | steady | 9 of 9 | 63 | +0% |
 | Bent Spoon | 5370 | 1g 1s 0c | 2026-12-26 07:48 UTC | 1g 1s 0c |  | volatile | 1 of 9 | 1 |  |
-| Blackmaw Pouch | 273050 | 34s 99c | 2027-01-02 08:34 UTC | 48s 99c | 35s 0c | moving | 9 of 9 | 1039 | +51% |
+| Blackmaw Pouch | 273050 | 38s 97c | 2027-01-02 08:34 UTC | 48s 99c | 35s 0c | moving | 9 of 9 | 1039 | +51% |
 | Blinding Powder | 5530 | 1s 30c | 2027-01-02 08:34 UTC | 1s 24c | 1s 20c | steady | 9 of 9 | 6690 | +7% |
 | Bloody Bat Fang | 6298 | 2s 0c | 2027-01-02 08:34 UTC | 2s 10c | 2s 38c | steady | 9 of 9 | 4 | -15% |
 | Bloody Bear Paw | 2940 | 43c | 2027-01-02 08:34 UTC | 43c | 43c | steady | 9 of 9 | 55 | +0% |

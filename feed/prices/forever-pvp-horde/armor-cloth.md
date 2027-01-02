@@ -4897,7 +4897,7 @@
 | Elegant Gloves of the Prophet | 10214 | 1g 90s 99c | 2027-01-02 08:34 UTC | 1g 90s 0c | 1g 70s 77c | steady | 9 of 9 | 2 | +12% |
 | Elegant Gloves of the Sorcerer | 10214 | 1g 90s 98c | 2027-01-02 08:34 UTC | 1g 89s 99c | 1g 70s 77c | steady | 9 of 9 | 6 | +13% |
 | Elegant Gloves of the Whale | 10214 | 1g 90s 55c | 2027-01-02 08:34 UTC | 1g 90s 0c | 1g 70s 77c | steady | 9 of 9 | 5 | +12% |
-| Elegant Leggings | 10217 | 3g 9s 0c | 2027-01-02 08:34 UTC | 3g 11s 11c | 2g 77s 0c | steady | 9 of 9 | 63 | +15% |
+| Elegant Leggings | 10217 | 8g 51s 99c | 2027-01-02 08:34 UTC | 3g 11s 11c | 2g 77s 0c | steady | 9 of 9 | 63 | +15% |
 | Elegant Leggings of Arcane Protection | 10217 | 3g 17s 97c | 2027-01-02 08:34 UTC | 3g 14s 93c | 2g 93s 30c | steady | 6 of 9 | 1 | +15% |
 | Elegant Leggings of Arcane Wrath | 10217 | 2g 78s 93c | 2026-12-25 05:21 UTC | 2g 79s 44c | 2g 79s 95c | volatile | 5 of 9 | 1 | -4% |
 | Elegant Leggings of Fiery Wrath | 10217 | 5g 86s 45c | 2027-01-02 08:34 UTC | 8g 11s 79c | 6g 75s 0c | volatile | 9 of 9 | 3 | +21% |
@@ -4908,7 +4908,7 @@
 | Elegant Leggings of Holy Wrath | 10217 | 3g 70s 88c | 2026-12-27 18:43 UTC | 5g 99s 0c | 5g 99s 48c | moving | 6 of 9 | 1 | +1% |
 | Elegant Leggings of Intellect | 10217 | 2g 59s 90c | 2026-11-24 | 2g 70s 41c |  | steady | 0 of 9 |  |  |
 | Elegant Leggings of Intellect (2) | 10217 | 3g 17s 0c | 2027-01-02 08:34 UTC | 3g 11s 11c | 2g 75s 89c | steady | 9 of 9 | 3 | +13% |
-| Elegant Leggings of Magic | 10217 | 8g 52s 0c | 2027-01-02 08:34 UTC | 8g 52s 0c | 9g 79s 5c | volatile | 8 of 9 | 4 | -46% |
+| Elegant Leggings of Magic | 10217 | 8g 52s 0c | 2027-01-02 08:34 UTC | 8g 51s 99c | 9g 79s 5c | volatile | 8 of 9 | 4 | -46% |
 | Elegant Leggings of Nature Protection | 10217 | 3g 17s 97c | 2027-01-02 08:34 UTC | 7g 60s 92c | 7g 60s 92c | moving | 5 of 9 | 2 | -14% |
 | Elegant Leggings of Shadow Protection | 10217 | 3g 69s 68c | 2026-12-29 14:01 UTC | 3g 69s 68c | 3g 23s 83c | moving | 4 of 9 | 2 |  |
 | Elegant Leggings of Shadow Wrath | 10217 | 109g 99s 0c | 2027-01-02 08:34 UTC | 99g 99s 99c | 95g 0s 0c | moving | 9 of 9 | 3 | +26% |

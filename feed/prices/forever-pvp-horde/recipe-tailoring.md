@@ -50,8 +50,8 @@
 | Pattern: Enchanted Runecloth Bag | 22308 | 2g 25s 81c | 2027-01-02 08:34 UTC | 2g 30s 96c | 2g 30s 96c | steady | 9 of 9 | 17 | +0% |
 | Pattern: Felcloth Boots | 14492 | 59s 0c | 2027-01-02 08:34 UTC | 59s 98c | 59s 98c | moving | 9 of 9 | 33 | +7% |
 | Pattern: Felcloth Hood | 14496 | 58s 99c | 2027-01-02 08:34 UTC | 57s 95c | 58s 99c | steady | 9 of 9 | 22 | -4% |
-| Pattern: Felcloth Robe | 14506 | 99s 95c | 2027-01-02 08:34 UTC | 99s 95c | 99s 90c | steady | 9 of 9 | 70 | +0% |
-| Pattern: Felcloth Shoulders | 14508 | 1g 49s 90c | 2027-01-02 08:34 UTC | 1g 49s 90c | 1g 49s 92c | steady | 9 of 9 | 76 | +0% |
+| Pattern: Felcloth Robe | 14506 | 99s 95c | 2027-01-02 08:34 UTC | 99s 95c | 99s 90c | steady | 9 of 9 | 73 | +0% |
+| Pattern: Felcloth Shoulders | 14508 | 1g 49s 99c | 2027-01-02 08:34 UTC | 1g 49s 90c | 1g 49s 92c | steady | 9 of 9 | 76 | +0% |
 | Pattern: Fiery Cord | 254042 | 19s 50c | 2027-01-02 08:34 UTC | 15s 52c | 15s 52c | steady | 9 of 9 | 16 | +1% |
 | Pattern: Fiery Gloves | 254100 | 39s 98c | 2027-01-02 08:34 UTC | 39s 89c | 39s 90c | steady | 9 of 9 | 40 | +0% |
 | Pattern: Filigreed Flame Circlet | 253980 | 11s 53c | 2027-01-02 08:34 UTC | 10s 96c | 9s 0c | moving | 9 of 9 | 22 | +46% |

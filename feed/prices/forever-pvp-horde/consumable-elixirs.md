@@ -60,7 +60,7 @@
 | Elixir of Wicked Regeneration | 250336 | 92s 58c | 2027-01-02 08:34 UTC | 99s 9c | 93s 92c | steady | 9 of 9 | 748 | +6% |
 | Elixir of Wisdom | 3383 | 1s 0c | 2027-01-02 08:34 UTC | 1s 0c | 1s 0c | steady | 9 of 9 | 2199 | +0% |
 | Gift of Arthas | 9088 | 48s 19c | 2027-01-02 08:34 UTC | 48s 83c | 48s 67c | moving | 9 of 9 | 1286 | +1% |
-| Greater Arcane Elixir | 13454 | 1g 0s 14c | 2027-01-02 08:34 UTC | 1g 1s 1c | 1g 1s 88c | steady | 9 of 9 | 3291 | +0% |
+| Greater Arcane Elixir | 13454 | 1g 0s 14c | 2027-01-02 08:34 UTC | 1g 1s 0c | 1g 1s 88c | steady | 9 of 9 | 3291 | +0% |
 | Greater Cleric's Elixir | 250333 | 36s 29c | 2027-01-02 08:34 UTC | 36s 29c | 35s 49c | moving | 9 of 9 | 3444 | +3% |
 | Greater Mageblood Elixir | 250341 | 79s 95c | 2027-01-02 08:34 UTC | 81s 91c | 80s 70c | moving | 9 of 9 | 3337 | +2% |
 | Lesser Arcane Elixir | 250342 | 9s 90c | 2027-01-02 08:34 UTC | 8s 45c | 8s 99c | moving | 9 of 9 | 2044 | -11% |
